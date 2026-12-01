@@ -10,12 +10,35 @@ def worker(brand,code):
  sys.path.insert(0,str(provider));sys.path.insert(0,str(game))
  paths=sorted(p for p in (game/'math').glob('*.json') if p.name!='schema.json')
  docs=[json.loads(p.read_text()) for p in paths]
- assert len(docs)==(45 if brand=='spribe' else 10) and all(d['complete'] for d in docs)
+ entry=next(g for g in json.loads((ROOT/'provider_inventory.json').read_text())['games'] if g['provider']==brand and g['game_code']==code)
+ assert len(docs)==entry['rounds'] and all(d.get('complete',brand=='pp') for d in docs)
  for p in paths:assert (game/'wire'/p.name).is_file()
  for name in ('INTERFACE.md','FIELD_GUIDE.md'):assert (game/'math'/name).stat().st_size
  assert (game/'analysis/field_audit.json').is_file()
  assert not any(p.name=='sessions' for p in provider.rglob('*'))
  result={'provider':brand,'game_code':code,'complete_rounds':len(paths),'wire_rounds':len(paths)}
+ if brand=='pp':
+  import replay,test_replay
+  suite=unittest.TestSuite(test_replay.ReplayTests(n) for n in ('test_20_round_cycle_balance_collect_and_client_isolation','test_hot_reload_mutation_unknown_fields_and_rejection','test_http_cookie_transport_and_no_upstream'))
+  checked=unittest.TextTestRunner(stream=sys.stderr,verbosity=1).run(suite);assert checked.wasSuccessful()
+  count=0
+  for p,d in zip(paths,docs):
+   template=json.loads((game/'wire'/p.name).read_text());payloads=list(replay.adapter.from_math(d,template))
+   if 'settlement' in d:payloads.extend(replay.adapter.settlement_from_math(d,template))
+   for raw in payloads:
+    value,wire=replay.adapter.parse_wire(raw);assert replay.adapter.encode_wire(value,wire)==raw;count+=1
+  manifest=json.loads((game/'static/manifest.json').read_text())
+  for value in manifest.values():
+   candidates=list((game/'static/objects').glob(value['sha256']+'*'));assert len(candidates)==1
+   assert hashlib.sha256(candidates[0].read_bytes()).hexdigest()==value['sha256']
+  result.update(byte_roundtrip_payloads=count,modified_math_hot_reload=True,math_and_wire_two_cycles=True,archived_static_hashes=len(manifest),loopback_http=True,passed=True)
+  print(json.dumps(result));return
+ if brand=='spadegaming':
+  import test_replay
+  suite=unittest.defaultTestLoader.loadTestsFromTestCase(test_replay.Tests);checked=unittest.TextTestRunner(stream=sys.stderr,verbosity=1).run(suite);assert checked.wasSuccessful()
+  assets=json.loads((game/'analysis/asset_dependency_validation.json').read_text());assert not assets['missing']
+  result.update(byte_roundtrip_pairs=len(paths),modified_math_hot_reload=True,math_and_wire_each_currency_two_cycles=True,archived_static_http_files=assets['required_files'],loopback_encrypted_websocket=True,edited_math_overwrite_prevented=True,passed=True)
+  print(json.dumps(result));return
  if brand=='inout':
   import verify_replay as v,jsonschema
   for d in docs:jsonschema.validate(d,json.loads((game/'math/schema.json').read_text()))
@@ -42,7 +65,7 @@ def worker(brand,code):
    finally:await runner.cleanup()
    result['archived_static_http_files']=count
   asyncio.run(run())
- else:
+ elif brand=='spribe':
   import sfs_codec as codec,math_adapter as adapter
   from replay import Engine,Server
   import test_replay
@@ -78,6 +101,7 @@ def worker(brand,code):
        assert codec.plain(codec.decode_frame(msg.data)[0])['p']['p']['code']==200
    finally:await runner.cleanup()
   asyncio.run(run());result['archived_static_http_files']=len(manifest);result['loopback_websocket']=True
+ else:raise ValueError('Unknown provider: '+brand)
  result['passed']=True
  print(json.dumps(result))
 
@@ -92,5 +116,5 @@ def main():
   r=json.loads(proc.stdout.strip().splitlines()[-1]);results.append(r);print(f"{g['provider']}/{g['game_code']}: {r['complete_rounds']} rounds, adapter/math/wire/modified replay PASS")
  report={'checked_at':datetime.now(timezone.utc).isoformat(),'scope':'Relocated files, schemas, original byte roundtrip, loopback protocol replay, modified-math replay, archived static HTTP. No upstream capture or new browser/Windows/all-locale validation.','games':results,'passed':all(x['passed'] for x in results)}
  if a.write_report:(ROOT/'provider_inventory_validation.json').write_text(json.dumps(report,ensure_ascii=False,indent=2)+'\n')
- print('TOTAL',sum(r['complete_rounds'] for r in results),'complete rounds; all four passed')
+ print('TOTAL',sum(r['complete_rounds'] for r in results),'complete rounds; all selected games passed')
 if __name__=='__main__':main()

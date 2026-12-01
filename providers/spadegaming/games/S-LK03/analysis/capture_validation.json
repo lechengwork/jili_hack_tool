@@ -1,0 +1,29 @@
+{
+  "game_code": "S-LK03",
+  "identity_evidence": "original index.jsp title Legacy Of Kong Maxways; catalog and 600 response gc=S-LK03",
+  "rounds": 31,
+  "sources": [
+    {
+      "source_file": "S-LK03-official.har",
+      "source_sha256": "cc224952cd712fde064c1274e06a89dce23cc8e841ba17581de520e9f15a1dd9",
+      "currency": "THB",
+      "decrypted_reencrypted_frames": 28,
+      "spin_604": 8,
+      "buy_feature_606": 2,
+      "source_transport_keys_in_delivery": false
+    },
+    {
+      "source_file": "S-LK03.har",
+      "source_sha256": "237aa56ac5ef16fe432f59bcd9fb80826a6c73ac47d784b27b86fa4d2e4ea568",
+      "currency": "PTS",
+      "decrypted_reencrypted_frames": 52,
+      "spin_604": 19,
+      "buy_feature_606": 2,
+      "source_transport_keys_in_delivery": false
+    }
+  ],
+  "source_response_only_count": 300,
+  "response_only_excluded_from_math": true,
+  "application_signature": "No independent signature field observed. AES-CBC payloads fully decrypted and re-encrypted against source frames; TLS separate.",
+  "new_live_rounds": 0
+}

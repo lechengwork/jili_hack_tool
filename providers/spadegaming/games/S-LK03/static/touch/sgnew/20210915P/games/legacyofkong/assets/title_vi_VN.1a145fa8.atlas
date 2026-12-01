@@ -1,0 +1,76 @@
+
+title_vi_VN.51368971.png
+size: 1024,512
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+color
+rotate: false
+xy: 359, 229
+size: 345, 241
+orig: 356, 241
+offset: 4, 0
+index: -1
+flare
+rotate: false
+xy: 359, 43
+size: 246, 120
+orig: 253, 120
+offset: 3, 0
+index: -1
+glow
+rotate: false
+xy: 2, 120
+size: 355, 350
+orig: 355, 350
+offset: 0, 0
+index: -1
+title
+rotate: false
+xy: 706, 299
+size: 214, 171
+orig: 214, 171
+offset: 0, 0
+index: -1
+title_text1
+rotate: false
+xy: 706, 222
+size: 219, 75
+orig: 219, 104
+offset: 0, 18
+index: -1
+title_text1_p
+rotate: false
+xy: 2, 61
+size: 351, 57
+orig: 351, 75
+offset: 0, 6
+index: -1
+title_text2
+rotate: false
+xy: 688, 143
+size: 200, 77
+orig: 200, 104
+offset: 0, 16
+index: -1
+title_text2_p
+rotate: false
+xy: 2, 2
+size: 347, 57
+orig: 347, 75
+offset: 0, 7
+index: -1
+title_text3
+rotate: false
+xy: 607, 48
+size: 192, 93
+orig: 192, 104
+offset: 0, 9
+index: -1
+title_text3_p
+rotate: false
+xy: 359, 165
+size: 327, 62
+orig: 327, 75
+offset: 0, 6
+index: -1

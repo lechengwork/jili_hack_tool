@@ -1,0 +1,71 @@
+
+sym_6.2f0fe6ca.png
+size: 1024,256
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+sym_6/sym_6
+rotate: false
+xy: 905, 51
+size: 114, 71
+orig: 220, 182
+offset: 53, 57
+index: -1
+sym_6/sym_6_2_000
+rotate: false
+xy: 992, 214
+size: 30, 30
+orig: 220, 182
+offset: 104, 110
+index: -1
+sym_6/sym_6_bg_1
+rotate: false
+xy: 662, 40
+size: 120, 82
+orig: 120, 82
+offset: 0, 0
+index: -1
+sym_6/sym_6_bg_2
+rotate: true
+xy: 826, 124
+size: 120, 164
+orig: 120, 164
+offset: 0, 0
+index: -1
+sym_6/sym_6_bg_3
+rotate: true
+xy: 414, 2
+size: 120, 246
+orig: 120, 246
+offset: 0, 0
+index: -1
+sym_6/sym_6_bg_4
+rotate: true
+xy: 496, 124
+size: 120, 328
+orig: 120, 328
+offset: 0, 0
+index: -1
+sym_6/sym_6_bg_5
+rotate: true
+xy: 2, 2
+size: 120, 410
+orig: 120, 410
+offset: 0, 0
+index: -1
+sym_6/sym_6_bg_6
+rotate: true
+xy: 2, 124
+size: 120, 492
+orig: 120, 492
+offset: 0, 0
+index: -1
+sym_6/sym_6_shadow
+rotate: false
+xy: 784, 46
+size: 119, 76
+orig: 220, 182
+offset: 50, 50
+index: -1
+sym_effect.b12d3f01.atlas
+sym_kuang.f4c4b196.atlas

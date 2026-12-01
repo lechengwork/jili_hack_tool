@@ -1,0 +1,43 @@
+
+select_lan_bn_BN.9736daf7.png
+size: 1024,512
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+4scatter_4_2
+rotate: false
+xy: 2, 2
+size: 165, 23
+orig: 474, 269
+offset: 153, 204
+index: -1
+4scatter_4_5
+rotate: false
+xy: 707, 337
+size: 303, 135
+orig: 474, 269
+offset: 107, 37
+index: -1
+4scatter_4_5_000
+rotate: false
+xy: 2, 27
+size: 370, 205
+orig: 474, 269
+offset: 71, 5
+index: -1
+freespin1
+rotate: false
+xy: 379, 266
+size: 326, 206
+orig: 474, 252
+offset: 95, 46
+index: -1
+freespin1_000
+rotate: false
+xy: 2, 234
+size: 375, 238
+orig: 474, 252
+offset: 77, 14
+index: -1
+
+select_common.ee44303c.atlas

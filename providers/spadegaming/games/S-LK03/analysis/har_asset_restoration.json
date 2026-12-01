@@ -1,0 +1,1514 @@
+[
+  {
+    "path": "/touch/sgnew/common/componentsnew/css/v9common-5a5b6d9f6c.css",
+    "sha256": "ded2e900eef4f34dc977df06c1504e68a22ed751efcd2bca205095647d0b5e7f",
+    "replaced_different_archive_sha256": null,
+    "source": "S-LK03-official.har",
+    "original_url": "https://loader-egame-staging.imspade.net/touch/sgnew/common/componentsnew/css/v9common-5a5b6d9f6c.css"
+  },
+  {
+    "path": "/touch/sgnew/20210915P/spade/spade-bacc931d1e.css",
+    "sha256": "902c5c077c1b8feacb96b10d8295502b2252c1ff44672fd1538a57670239059c",
+    "replaced_different_archive_sha256": null,
+    "source": "S-LK03-official.har",
+    "original_url": "https://loader-egame-staging.imspade.net/touch/sgnew/20210915P/spade/spade-bacc931d1e.css"
+  },
+  {
+    "path": "/touch/sgnew/20210915P/games/legacyofkong/css/game-377c19d15e.css",
+    "sha256": "8b4a18324c8bcb8def7483eff8aaf37c3211b113df8ffd3289dfd527e58187d3",
+    "replaced_different_archive_sha256": null,
+    "source": "S-LK03-official.har",
+    "original_url": "https://loader-egame-staging.imspade.net/touch/sgnew/20210915P/games/legacyofkong/css/game-377c19d15e.css"
+  },
+  {
+    "path": "/touch/sgnew/common/componentsnew/assets/controlbar_coin.63a56678.png",
+    "sha256": "5701f95afae06f936da098fdb448041f126edfebeca9ea729a506ef21d8d7f43",
+    "replaced_different_archive_sha256": null,
+    "source": "S-LK03-official.har",
+    "original_url": "https://loader-egame-staging.imspade.net/touch/sgnew/common/componentsnew/assets/controlbar_coin.63a56678.png"
+  },
+  {
+    "path": "/touch/sgnew/common/componentsnew/assets/controlbar_autospin.0b9cd924.png",
+    "sha256": "17169ad881483bd018b146537dc1d783ba26cda54972b7e5cbd16d1b9f199d7a",
+    "replaced_different_archive_sha256": null,
+    "source": "S-LK03-official.har",
+    "original_url": "https://loader-egame-staging.imspade.net/touch/sgnew/common/componentsnew/assets/controlbar_autospin.0b9cd924.png"
+  },
+  {
+    "path": "/touch/sgnew/common/componentsnew/assets/controlbar_autospin_lan_zh_CN.ee1e6c4c.png",
+    "sha256": "1e097d739229a27b57716c24f68135e78c92b752cd68560d2429d960da1570d1",
+    "replaced_different_archive_sha256": null,
+    "source": "S-LK03-official.har",
+    "original_url": "https://loader-egame-staging.imspade.net/touch/sgnew/common/componentsnew/assets/controlbar_autospin_lan_zh_CN.ee1e6c4c.png"
+  },
+  {
+    "path": "/touch/sgnew/common/componentsnew/assets/controlbar_bottom.c0bc7562.png",
+    "sha256": "f3c5028c073950443f44e4ee7f3af4248bcc31a371042ced3da4645023db7075",
+    "replaced_different_archive_sha256": null,
+    "source": "S-LK03-official.har",
+    "original_url": "https://loader-egame-staging.imspade.net/touch/sgnew/common/componentsnew/assets/controlbar_bottom.c0bc7562.png"
+  },
+  {
+    "path": "/touch/sgnew/20210915P/games/legacyofkong/assets/controlbar_main.afdc26c4.png",
+    "sha256": "1e9b8b425c2a7cb9339df36d6e7c2301d31a42f8af7f4e62fe65857b1ec0f843",
+    "replaced_different_archive_sha256": null,
+    "source": "S-LK03-official.har",
+    "original_url": "https://loader-egame-staging.imspade.net/touch/sgnew/20210915P/games/legacyofkong/assets/controlbar_main.afdc26c4.png"
+  },
+  {
+    "path": "/touch/sgnew/20210915P/games/legacyofkong/assets/controlbar_frame.c1a26e1f.png",
+    "sha256": "93136c267bdcc2c0b4b639ec648e67858d0c3d716ff2324193f57ada489561db",
+    "replaced_different_archive_sha256": null,
+    "source": "S-LK03-official.har",
+    "original_url": "https://loader-egame-staging.imspade.net/touch/sgnew/20210915P/games/legacyofkong/assets/controlbar_frame.c1a26e1f.png"
+  },
+  {
+    "path": "/touch/sgnew/20210915P/games/legacyofkong/assets/controlbar_frame2.001c6739.png",
+    "sha256": "f6686ebabab952f2ccb1a010b26f80f9b211010f4da9f205ef36f6b693139548",
+    "replaced_different_archive_sha256": null,
+    "source": "S-LK03-official.har",
+    "original_url": "https://loader-egame-staging.imspade.net/touch/sgnew/20210915P/games/legacyofkong/assets/controlbar_frame2.001c6739.png"
+  },
+  {
+    "path": "/touch/sgnew/20210915P/games/legacyofkong/assets/tutorial_com.754c8b2a.json",
+    "sha256": "754c8b2a850eef0696839fa7b43b3d6de0e4c254eb154c3f86226c4497576f40",
+    "replaced_different_archive_sha256": null,
+    "source": "S-LK03-official.har",
+    "original_url": "https://loader-egame-staging.imspade.net/touch/sgnew/20210915P/games/legacyofkong/assets/tutorial_com.754c8b2a.json"
+  },
+  {
+    "path": "/touch/sgnew/20210915P/games/legacyofkong/assets/tutorial_lan_zh_CN.13357d9f.json",
+    "sha256": "13357d9f2b043f5464ca0019002ee5a3f866f515c1940b6b437d8a2e5a5aade5",
+    "replaced_different_archive_sha256": null,
+    "source": "S-LK03-official.har",
+    "original_url": "https://loader-egame-staging.imspade.net/touch/sgnew/20210915P/games/legacyofkong/assets/tutorial_lan_zh_CN.13357d9f.json"
+  },
+  {
+    "path": "/touch/sgnew/20210915P/games/legacyofkong/assets/tutorial_bg_p.503a702f.jpg",
+    "sha256": "503a702fd3308347c83cef325eb46b55d5ae5a208541a2223dacce2e40c89bcd",
+    "replaced_different_archive_sha256": null,
+    "source": "S-LK03-official.har",
+    "original_url": "https://loader-egame-staging.imspade.net/touch/sgnew/20210915P/games/legacyofkong/assets/tutorial_bg_p.503a702f.jpg"
+  },
+  {
+    "path": "/touch/sgnew/20210915P/games/legacyofkong/assets/tutorial_bg.158da00b.jpg",
+    "sha256": "158da00bc806215d086bcedc5fdcbd3fd9d3bdee120d4b51886fe09813c4d143",
+    "replaced_different_archive_sha256": null,
+    "source": "S-LK03-official.har",
+    "original_url": "https://loader-egame-staging.imspade.net/touch/sgnew/20210915P/games/legacyofkong/assets/tutorial_bg.158da00b.jpg"
+  },
+  {
+    "path": "/touch/sgnew/20210915P/games/legacyofkong/assets/mg.2f79ce8c.json",
+    "sha256": "fead75c249f3d100da5d7691f27b373f56e6b7585d0d3b16b92f1f0fdc925be2",
+    "replaced_different_archive_sha256": null,
+    "source": "S-LK03-official.har",
+    "original_url": "https://loader-egame-staging.imspade.net/touch/sgnew/20210915P/games/legacyofkong/assets/mg.2f79ce8c.json"
+  },
+  {
+    "path": "/touch/sgnew/20210915P/games/legacyofkong/assets/fg.2bb3ed60.json",
+    "sha256": "a7ef9cd97064c9a41066f84ecee65c49c4c5f8f2dc36a5de2beb75522b393428",
+    "replaced_different_archive_sha256": null,
+    "source": "S-LK03-official.har",
+    "original_url": "https://loader-egame-staging.imspade.net/touch/sgnew/20210915P/games/legacyofkong/assets/fg.2bb3ed60.json"
+  },
+  {
+    "path": "/touch/sgnew/20210915P/games/legacyofkong/assets/bg_cache.b88f9b34.json",
+    "sha256": "a4f225929e13b7504e2203b5a75784efe197b22533d69e71815230b4d2a67291",
+    "replaced_different_archive_sha256": null,
+    "source": "S-LK03-official.har",
+    "original_url": "https://loader-egame-staging.imspade.net/touch/sgnew/20210915P/games/legacyofkong/assets/bg_cache.b88f9b34.json"
+  },
+  {
+    "path": "/touch/sgnew/20210915P/games/legacyofkong/assets/bgbanner.76629fef.png",
+    "sha256": "5629af71d6d85962c3a71619f71f7001ed7472992edb815091fdc5bc4c5b270a",
+    "replaced_different_archive_sha256": null,
+    "source": "S-LK03-official.har",
+    "original_url": "https://loader-egame-staging.imspade.net/touch/sgnew/20210915P/games/legacyofkong/assets/bgbanner.76629fef.png"
+  },
+  {
+    "path": "/touch/sgnew/20210915P/games/legacyofkong/assets/speedup.bfbd2203.json",
+    "sha256": "baf04bbada7abc7b102530059a48e6ea54a6b397f9264918960c2adb654361f0",
+    "replaced_different_archive_sha256": null,
+    "source": "S-LK03-official.har",
+    "original_url": "https://loader-egame-staging.imspade.net/touch/sgnew/20210915P/games/legacyofkong/assets/speedup.bfbd2203.json"
+  },
+  {
+    "path": "/touch/sgnew/20210915P/games/legacyofkong/assets/speedup_cache.94a4c451.json",
+    "sha256": "3e7cb8dd14e95addba9667668cd787c3cccc7ccde966ba9c2f4ced3444d5fdba",
+    "replaced_different_archive_sha256": null,
+    "source": "S-LK03-official.har",
+    "original_url": "https://loader-egame-staging.imspade.net/touch/sgnew/20210915P/games/legacyofkong/assets/speedup_cache.94a4c451.json"
+  },
+  {
+    "path": "/touch/sgnew/20210915P/games/legacyofkong/assets/buyfeature_common.1e17e9a1.json",
+    "sha256": "1e17e9a1d733022a0fb8ef2824be413b894263918e37a10664aaf007f864dac5",
+    "replaced_different_archive_sha256": null,
+    "source": "S-LK03-official.har",
+    "original_url": "https://loader-egame-staging.imspade.net/touch/sgnew/20210915P/games/legacyofkong/assets/buyfeature_common.1e17e9a1.json"
+  },
+  {
+    "path": "/touch/sgnew/20210915P/games/legacyofkong/assets/buyfeature_num.889d6b55.xml",
+    "sha256": "889d6b55c5305c352a72fe6b61e363148887192a8a5be171278504d85c01829a",
+    "replaced_different_archive_sha256": null,
+    "source": "S-LK03-official.har",
+    "original_url": "https://loader-egame-staging.imspade.net/touch/sgnew/20210915P/games/legacyofkong/assets/buyfeature_num.889d6b55.xml"
+  },
+  {
+    "path": "/touch/sgnew/20210915P/games/legacyofkong/assets/buyfeature_lan_zh_CN.ed1c275f.json",
+    "sha256": "ed1c275fba3aa7d28ed473254f69a88ceb8ee1d6ed6ad021f2d3d64bdd5a745a",
+    "replaced_different_archive_sha256": null,
+    "source": "S-LK03-official.har",
+    "original_url": "https://loader-egame-staging.imspade.net/touch/sgnew/20210915P/games/legacyofkong/assets/buyfeature_lan_zh_CN.ed1c275f.json"
+  },
+  {
+    "path": "/touch/sgnew/20210915P/games/legacyofkong/assets/title_zh_CN.6dae8efd.json",
+    "sha256": "d0330c4b79c2d8865383e84434bb669a8e7b29c27e1a65b14924d7f58138006e",
+    "replaced_different_archive_sha256": null,
+    "source": "S-LK03-official.har",
+    "original_url": "https://loader-egame-staging.imspade.net/touch/sgnew/20210915P/games/legacyofkong/assets/title_zh_CN.6dae8efd.json"
+  },
+  {
+    "path": "/touch/sgnew/20210915P/games/legacyofkong/assets/symbols.c526c504.json",
+    "sha256": "c526c504c159c9a9a84f7f51e5a2059ee4364a2884fd8387d2d8de83d020f2dc",
+    "replaced_different_archive_sha256": null,
+    "source": "S-LK03-official.har",
+    "original_url": "https://loader-egame-staging.imspade.net/touch/sgnew/20210915P/games/legacyofkong/assets/symbols.c526c504.json"
+  },
+  {
+    "path": "/touch/sgnew/20210915P/games/legacyofkong/assets/symbols2.23bdc274.json",
+    "sha256": "23bdc274dd51e89c66766507a8a4335d2880afbf74a3a5ef985bad59757f508c",
+    "replaced_different_archive_sha256": null,
+    "source": "S-LK03-official.har",
+    "original_url": "https://loader-egame-staging.imspade.net/touch/sgnew/20210915P/games/legacyofkong/assets/symbols2.23bdc274.json"
+  },
+  {
+    "path": "/touch/sgnew/20210915P/games/legacyofkong/assets/symbols3.3aa0da30.json",
+    "sha256": "3aa0da300302024868ad06fcd1f8fbde09be71e1188001922e6231b3f23da6dd",
+    "replaced_different_archive_sha256": null,
+    "source": "S-LK03-official.har",
+    "original_url": "https://loader-egame-staging.imspade.net/touch/sgnew/20210915P/games/legacyofkong/assets/symbols3.3aa0da30.json"
+  },
+  {
+    "path": "/touch/sgnew/20210915P/games/legacyofkong/assets/symbols4.42b6eb3a.json",
+    "sha256": "42b6eb3a8c0914323fa127cb05a7c2bb3eb1b42e0bb3dff0a0b999d641f86bd6",
+    "replaced_different_archive_sha256": null,
+    "source": "S-LK03-official.har",
+    "original_url": "https://loader-egame-staging.imspade.net/touch/sgnew/20210915P/games/legacyofkong/assets/symbols4.42b6eb3a.json"
+  },
+  {
+    "path": "/touch/sgnew/20210915P/games/legacyofkong/assets/symbols_rect.eacf14ca.json",
+    "sha256": "eacf14ca8c05c778109a6ab5a233d1b46d5db0a6fe6a752df1a52224f167abe6",
+    "replaced_different_archive_sha256": null,
+    "source": "S-LK03-official.har",
+    "original_url": "https://loader-egame-staging.imspade.net/touch/sgnew/20210915P/games/legacyofkong/assets/symbols_rect.eacf14ca.json"
+  },
+  {
+    "path": "/touch/sgnew/20210915P/games/legacyofkong/assets/bigwin_lan_zh_CN.a4e998d3.json",
+    "sha256": "04571a3339a9892e7efad13515f6e4b28264c7fcfb06a81fe8216943fae0b534",
+    "replaced_different_archive_sha256": null,
+    "source": "S-LK03-official.har",
+    "original_url": "https://loader-egame-staging.imspade.net/touch/sgnew/20210915P/games/legacyofkong/assets/bigwin_lan_zh_CN.a4e998d3.json"
+  },
+  {
+    "path": "/touch/sgnew/20210915P/games/legacyofkong/assets/bigwin_coin.27a536a0.json",
+    "sha256": "1678044325d6e287e523474c7f457af0db73e2ff7a348b416318ecfd960610a4",
+    "replaced_different_archive_sha256": null,
+    "source": "S-LK03-official.har",
+    "original_url": "https://loader-egame-staging.imspade.net/touch/sgnew/20210915P/games/legacyofkong/assets/bigwin_coin.27a536a0.json"
+  },
+  {
+    "path": "/touch/sgnew/20210915P/games/legacyofkong/assets/bigwin_cache.9d37cfb1.json",
+    "sha256": "72ca7790c87240f710ad8eb968c3e3942b8b878ab8a7372245abb32b39bde2a5",
+    "replaced_different_archive_sha256": null,
+    "source": "S-LK03-official.har",
+    "original_url": "https://loader-egame-staging.imspade.net/touch/sgnew/20210915P/games/legacyofkong/assets/bigwin_cache.9d37cfb1.json"
+  },
+  {
+    "path": "/touch/sgnew/20210915P/games/legacyofkong/assets/coin.e25a498f.json",
+    "sha256": "e25a498f553383d452cd7816946af10505953d53217342b5052a89f78eff671d",
+    "replaced_different_archive_sha256": null,
+    "source": "S-LK03-official.har",
+    "original_url": "https://loader-egame-staging.imspade.net/touch/sgnew/20210915P/games/legacyofkong/assets/coin.e25a498f.json"
+  },
+  {
+    "path": "/touch/sgnew/20210915P/games/legacyofkong/assets/bigwin_num.0c38de45.xml",
+    "sha256": "0c38de451c20d22e2f3d1c5175383f14066055bc630f2e4f0a13c4091499d069",
+    "replaced_different_archive_sha256": null,
+    "source": "S-LK03-official.har",
+    "original_url": "https://loader-egame-staging.imspade.net/touch/sgnew/20210915P/games/legacyofkong/assets/bigwin_num.0c38de45.xml"
+  },
+  {
+    "path": "/touch/sgnew/20210915P/games/legacyofkong/assets/sym_0.0499bc1f.json",
+    "sha256": "a571d61d2e503acbb3bed5e00a9071e05fe74440848b2cb7628287108b696966",
+    "replaced_different_archive_sha256": null,
+    "source": "S-LK03-official.har",
+    "original_url": "https://loader-egame-staging.imspade.net/touch/sgnew/20210915P/games/legacyofkong/assets/sym_0.0499bc1f.json"
+  },
+  {
+    "path": "/touch/sgnew/20210915P/games/legacyofkong/assets/sym_1.2381ce2e.json",
+    "sha256": "a8008b0fffe17a8d81f79826d1b95236e268f0ef847ab59a6139aa2bbbeecf87",
+    "replaced_different_archive_sha256": null,
+    "source": "S-LK03-official.har",
+    "original_url": "https://loader-egame-staging.imspade.net/touch/sgnew/20210915P/games/legacyofkong/assets/sym_1.2381ce2e.json"
+  },
+  {
+    "path": "/touch/sgnew/20210915P/games/legacyofkong/assets/sym_2.33b88b4c.json",
+    "sha256": "da98a9171d47c1d105bde4789ce2a1f483811f6e4478c06e42b6cc15a4a0ea74",
+    "replaced_different_archive_sha256": null,
+    "source": "S-LK03-official.har",
+    "original_url": "https://loader-egame-staging.imspade.net/touch/sgnew/20210915P/games/legacyofkong/assets/sym_2.33b88b4c.json"
+  },
+  {
+    "path": "/touch/sgnew/20210915P/games/legacyofkong/assets/sym_3.94aca12b.json",
+    "sha256": "fdc5b61ede50995362f3c3df40ff78c3e6a210e2b2d80f350af6aa7d989bf290",
+    "replaced_different_archive_sha256": null,
+    "source": "S-LK03-official.har",
+    "original_url": "https://loader-egame-staging.imspade.net/touch/sgnew/20210915P/games/legacyofkong/assets/sym_3.94aca12b.json"
+  },
+  {
+    "path": "/touch/sgnew/20210915P/games/legacyofkong/assets/sym_4.b77fad8e.json",
+    "sha256": "eac90f38e0cc7063e984e0d2fc24bb74a17b7f987f18a9791d90fbc240be8ba0",
+    "replaced_different_archive_sha256": null,
+    "source": "S-LK03-official.har",
+    "original_url": "https://loader-egame-staging.imspade.net/touch/sgnew/20210915P/games/legacyofkong/assets/sym_4.b77fad8e.json"
+  },
+  {
+    "path": "/touch/sgnew/20210915P/games/legacyofkong/assets/sym_5.1c1e9ea8.json",
+    "sha256": "9cf3225c2dc532889328602d600028c2105680f752f9a3e68897f76089d16e12",
+    "replaced_different_archive_sha256": null,
+    "source": "S-LK03-official.har",
+    "original_url": "https://loader-egame-staging.imspade.net/touch/sgnew/20210915P/games/legacyofkong/assets/sym_5.1c1e9ea8.json"
+  },
+  {
+    "path": "/touch/sgnew/20210915P/games/legacyofkong/assets/sym_6.877ace47.json",
+    "sha256": "1f60d62e3a793b070dde8135a188452b782dce1f8d0eff4db0db614f5edba6f1",
+    "replaced_different_archive_sha256": null,
+    "source": "S-LK03-official.har",
+    "original_url": "https://loader-egame-staging.imspade.net/touch/sgnew/20210915P/games/legacyofkong/assets/sym_6.877ace47.json"
+  },
+  {
+    "path": "/touch/sgnew/20210915P/games/legacyofkong/assets/sym_7.73ae9bed.json",
+    "sha256": "0dae904559a91bc36b76a62b91294f1522999a24f820f410ea50cda82d267055",
+    "replaced_different_archive_sha256": null,
+    "source": "S-LK03-official.har",
+    "original_url": "https://loader-egame-staging.imspade.net/touch/sgnew/20210915P/games/legacyofkong/assets/sym_7.73ae9bed.json"
+  },
+  {
+    "path": "/touch/sgnew/20210915P/games/legacyofkong/assets/sym_8.4445c300.json",
+    "sha256": "3ba8b0862582655598f6104f4e28a4d032a8c019bbd73ddfa798c2b2a8282343",
+    "replaced_different_archive_sha256": null,
+    "source": "S-LK03-official.har",
+    "original_url": "https://loader-egame-staging.imspade.net/touch/sgnew/20210915P/games/legacyofkong/assets/sym_8.4445c300.json"
+  },
+  {
+    "path": "/touch/sgnew/20210915P/games/legacyofkong/assets/sym_9.02181c4a.json",
+    "sha256": "6f5915a770d70f6174d1d0ebd1ac30ad2af7f02c150ae1b35bccd579f8c5358f",
+    "replaced_different_archive_sha256": null,
+    "source": "S-LK03-official.har",
+    "original_url": "https://loader-egame-staging.imspade.net/touch/sgnew/20210915P/games/legacyofkong/assets/sym_9.02181c4a.json"
+  },
+  {
+    "path": "/touch/sgnew/20210915P/games/legacyofkong/assets/sym_10.efcbb9f6.json",
+    "sha256": "234e47894f372f13225f417ccf25264584f3be379201724bec77b42f17800c36",
+    "replaced_different_archive_sha256": null,
+    "source": "S-LK03-official.har",
+    "original_url": "https://loader-egame-staging.imspade.net/touch/sgnew/20210915P/games/legacyofkong/assets/sym_10.efcbb9f6.json"
+  },
+  {
+    "path": "/touch/sgnew/20210915P/games/legacyofkong/assets/sym_11.195bd702.json",
+    "sha256": "f99398918b1d2ef5482fd42ed7717daf2adbe9df82c77e14b643d2738dcc52d6",
+    "replaced_different_archive_sha256": null,
+    "source": "S-LK03-official.har",
+    "original_url": "https://loader-egame-staging.imspade.net/touch/sgnew/20210915P/games/legacyofkong/assets/sym_11.195bd702.json"
+  },
+  {
+    "path": "/touch/sgnew/20210915P/games/legacyofkong/assets/sym_12.30f26666.json",
+    "sha256": "21acb83574b2c0ce656f8aa1fa9fde50223ce7350c0f10c51a8cd848d4d5e460",
+    "replaced_different_archive_sha256": null,
+    "source": "S-LK03-official.har",
+    "original_url": "https://loader-egame-staging.imspade.net/touch/sgnew/20210915P/games/legacyofkong/assets/sym_12.30f26666.json"
+  },
+  {
+    "path": "/touch/sgnew/20210915P/games/legacyofkong/assets/sym_13.6ae54168.json",
+    "sha256": "eb644270bde97d970e828a9aefdf058007543665c3a6790bfa1cd5fad828b9c2",
+    "replaced_different_archive_sha256": null,
+    "source": "S-LK03-official.har",
+    "original_url": "https://loader-egame-staging.imspade.net/touch/sgnew/20210915P/games/legacyofkong/assets/sym_13.6ae54168.json"
+  },
+  {
+    "path": "/touch/sgnew/20210915P/games/legacyofkong/assets/fly.f1c0d338.json",
+    "sha256": "8642a9e5ca430ee052ae9b2a68a8ef60a1cef8347b980aaf9a43b516850e4a6e",
+    "replaced_different_archive_sha256": null,
+    "source": "S-LK03-official.har",
+    "original_url": "https://loader-egame-staging.imspade.net/touch/sgnew/20210915P/games/legacyofkong/assets/fly.f1c0d338.json"
+  },
+  {
+    "path": "/touch/sgnew/20210915P/games/legacyofkong/assets/sym_cache.08e88f49.json",
+    "sha256": "eab0b46f6211139c0760b9b6be066f1b13ba17368fd85736d0044ae58a841d63",
+    "replaced_different_archive_sha256": null,
+    "source": "S-LK03-official.har",
+    "original_url": "https://loader-egame-staging.imspade.net/touch/sgnew/20210915P/games/legacyofkong/assets/sym_cache.08e88f49.json"
+  },
+  {
+    "path": "/touch/sgnew/20210915P/games/legacyofkong/assets/payout.4b0908cf.json",
+    "sha256": "4b0908cf127fe8cd7f3d0ffe6c812836b3ac27bcfa9daa3f7d3e65ee85f9ef8a",
+    "replaced_different_archive_sha256": null,
+    "source": "S-LK03-official.har",
+    "original_url": "https://loader-egame-staging.imspade.net/touch/sgnew/20210915P/games/legacyofkong/assets/payout.4b0908cf.json"
+  },
+  {
+    "path": "/touch/sgnew/20210915P/games/legacyofkong/assets/reelback_mg.fdcf499f.png",
+    "sha256": "43d4d9a6c8f03ba4f009c9a32b4801a6cfefa561ee64b89e2db5d5da86a79946",
+    "replaced_different_archive_sha256": null,
+    "source": "S-LK03-official.har",
+    "original_url": "https://loader-egame-staging.imspade.net/touch/sgnew/20210915P/games/legacyofkong/assets/reelback_mg.fdcf499f.png"
+  },
+  {
+    "path": "/touch/sgnew/20210915P/games/legacyofkong/assets/reelback_front_mg.f4a248b8.png",
+    "sha256": "b3993768490deb1b4aeaf7d8da362852d31bdd784be77a1fd566ad500612715e",
+    "replaced_different_archive_sha256": null,
+    "source": "S-LK03-official.har",
+    "original_url": "https://loader-egame-staging.imspade.net/touch/sgnew/20210915P/games/legacyofkong/assets/reelback_front_mg.f4a248b8.png"
+  },
+  {
+    "path": "/touch/sgnew/20210915P/games/legacyofkong/assets/reelback_fg.3cd38679.png",
+    "sha256": "ddd4da59052510be770541c048b003760804a6ce61e6314b4f6adc79bca3ff27",
+    "replaced_different_archive_sha256": null,
+    "source": "S-LK03-official.har",
+    "original_url": "https://loader-egame-staging.imspade.net/touch/sgnew/20210915P/games/legacyofkong/assets/reelback_fg.3cd38679.png"
+  },
+  {
+    "path": "/touch/sgnew/20210915P/games/legacyofkong/assets/reelback_front_fg.b4b4409d.png",
+    "sha256": "e03984e1ada435fcf4cf33e31329bcb5f070a1e208aa983f83473bcd798b74c6",
+    "replaced_different_archive_sha256": null,
+    "source": "S-LK03-official.har",
+    "original_url": "https://loader-egame-staging.imspade.net/touch/sgnew/20210915P/games/legacyofkong/assets/reelback_front_fg.b4b4409d.png"
+  },
+  {
+    "path": "/touch/sgnew/20210915P/games/legacyofkong/assets/line_num.386f2e62.xml",
+    "sha256": "386f2e625725358cbd3fdae94a1b7ac21b6a6eadf26725a0e06b7469c6193527",
+    "replaced_different_archive_sha256": null,
+    "source": "S-LK03-official.har",
+    "original_url": "https://loader-egame-staging.imspade.net/touch/sgnew/20210915P/games/legacyofkong/assets/line_num.386f2e62.xml"
+  },
+  {
+    "path": "/touch/sgnew/20210915P/games/legacyofkong/assets/free_common.1729766a.json",
+    "sha256": "1729766a6e4dae4f09dd860cfea7c934e63f23c202f141a283b311668f486da0",
+    "replaced_different_archive_sha256": null,
+    "source": "S-LK03-official.har",
+    "original_url": "https://loader-egame-staging.imspade.net/touch/sgnew/20210915P/games/legacyofkong/assets/free_common.1729766a.json"
+  },
+  {
+    "path": "/touch/sgnew/20210915P/games/legacyofkong/assets/free_common2.db82b169.json",
+    "sha256": "db82b169f13747411921cc40bcc347da8da444755acd0f444c12491876f788ee",
+    "replaced_different_archive_sha256": null,
+    "source": "S-LK03-official.har",
+    "original_url": "https://loader-egame-staging.imspade.net/touch/sgnew/20210915P/games/legacyofkong/assets/free_common2.db82b169.json"
+  },
+  {
+    "path": "/touch/sgnew/20210915P/games/legacyofkong/assets/free_lan_zh_CN.9a78d5ab.json",
+    "sha256": "9a78d5ab1c29249406415b27c4e68f11e07b1b46025c9825e06fcb1561eb675e",
+    "replaced_different_archive_sha256": null,
+    "source": "S-LK03-official.har",
+    "original_url": "https://loader-egame-staging.imspade.net/touch/sgnew/20210915P/games/legacyofkong/assets/free_lan_zh_CN.9a78d5ab.json"
+  },
+  {
+    "path": "/touch/sgnew/20210915P/games/legacyofkong/assets/totalwin.66451a30.json",
+    "sha256": "9cd89321acc19aa4824233b106951b806105aa960fc3818bcfb294eeaedb69a4",
+    "replaced_different_archive_sha256": null,
+    "source": "S-LK03-official.har",
+    "original_url": "https://loader-egame-staging.imspade.net/touch/sgnew/20210915P/games/legacyofkong/assets/totalwin.66451a30.json"
+  },
+  {
+    "path": "/touch/sgnew/20210915P/games/legacyofkong/assets/select_lan_zh_CN.7f3d55ba.json",
+    "sha256": "9f8f2d47138e7fef47fb905015397cf8c0ab3a890ced18aef9e423dffa19ebd2",
+    "replaced_different_archive_sha256": null,
+    "source": "S-LK03-official.har",
+    "original_url": "https://loader-egame-staging.imspade.net/touch/sgnew/20210915P/games/legacyofkong/assets/select_lan_zh_CN.7f3d55ba.json"
+  },
+  {
+    "path": "/touch/sgnew/20210915P/games/legacyofkong/assets/free_number.64796784.xml",
+    "sha256": "64796784ddee6490bf7f2b699dde1a6b89c0558e659c3bb792444505e7a6b4d6",
+    "replaced_different_archive_sha256": null,
+    "source": "S-LK03-official.har",
+    "original_url": "https://loader-egame-staging.imspade.net/touch/sgnew/20210915P/games/legacyofkong/assets/free_number.64796784.xml"
+  },
+  {
+    "path": "/touch/sgnew/20210915P/games/legacyofkong/assets/kong.d3b34335.json",
+    "sha256": "f945875812c87c3e11141632c7ee95b6fd0bfb34eed64cfab7b8a7de7bf889a2",
+    "replaced_different_archive_sha256": null,
+    "source": "S-LK03-official.har",
+    "original_url": "https://loader-egame-staging.imspade.net/touch/sgnew/20210915P/games/legacyofkong/assets/kong.d3b34335.json"
+  },
+  {
+    "path": "/touch/sgnew/20210915P/games/legacyofkong/assets/tutorial_com.ed794d12.png",
+    "sha256": "a5dc5448c9bd50159ac510be9b409e7a625237bb5e90a9451edd28caefb79ec0",
+    "replaced_different_archive_sha256": null,
+    "source": "S-LK03-official.har",
+    "original_url": "https://loader-egame-staging.imspade.net/touch/sgnew/20210915P/games/legacyofkong/assets/tutorial_com.ed794d12.png"
+  },
+  {
+    "path": "/touch/sgnew/20210915P/games/legacyofkong/assets/tutorial_lan_zh_CN.f25b4f68.png",
+    "sha256": "4781aa816a90f3a1e90edab47f3d5d514b874fc709a4125eb1c646c26ef532c7",
+    "replaced_different_archive_sha256": null,
+    "source": "S-LK03-official.har",
+    "original_url": "https://loader-egame-staging.imspade.net/touch/sgnew/20210915P/games/legacyofkong/assets/tutorial_lan_zh_CN.f25b4f68.png"
+  },
+  {
+    "path": "/touch/sgnew/20210915P/games/legacyofkong/assets/speedup_cache.94a4c451.atlas",
+    "sha256": "3b9d0f75fcf1b4b6ddfe584a59bc8bbd629102ac58e0beab6883b5508d6011f6",
+    "replaced_different_archive_sha256": null,
+    "source": "S-LK03-official.har",
+    "original_url": "https://loader-egame-staging.imspade.net/touch/sgnew/20210915P/games/legacyofkong/assets/speedup_cache.94a4c451.atlas"
+  },
+  {
+    "path": "/touch/sgnew/20210915P/games/legacyofkong/assets/speedup.bfbd2203.atlas",
+    "sha256": "aa5b4900fc450946b9175225d72bc0b020d9d9dfa7cf3f5042481b179fa34dfc",
+    "replaced_different_archive_sha256": null,
+    "source": "S-LK03-official.har",
+    "original_url": "https://loader-egame-staging.imspade.net/touch/sgnew/20210915P/games/legacyofkong/assets/speedup.bfbd2203.atlas"
+  },
+  {
+    "path": "/touch/sgnew/20210915P/games/legacyofkong/assets/fg.2bb3ed60.atlas",
+    "sha256": "a085b21ad047f8e7be575d9b4500eaa4b29560a1fa91c5e879e879deda432e6c",
+    "replaced_different_archive_sha256": null,
+    "source": "S-LK03-official.har",
+    "original_url": "https://loader-egame-staging.imspade.net/touch/sgnew/20210915P/games/legacyofkong/assets/fg.2bb3ed60.atlas"
+  },
+  {
+    "path": "/touch/sgnew/20210915P/games/legacyofkong/assets/bg_cache.b88f9b34.atlas",
+    "sha256": "5ae4c622c4a7d3c98f099725de3c99ae82f16a5f5a5c00069ae8d71c325fdd5b",
+    "replaced_different_archive_sha256": null,
+    "source": "S-LK03-official.har",
+    "original_url": "https://loader-egame-staging.imspade.net/touch/sgnew/20210915P/games/legacyofkong/assets/bg_cache.b88f9b34.atlas"
+  },
+  {
+    "path": "/touch/sgnew/20210915P/games/legacyofkong/assets/buyfeature_common.6b53c496.png",
+    "sha256": "6c2f035811d135675f353b07d8c1294125c11a5bc5299574237d11d08973eabd",
+    "replaced_different_archive_sha256": null,
+    "source": "S-LK03-official.har",
+    "original_url": "https://loader-egame-staging.imspade.net/touch/sgnew/20210915P/games/legacyofkong/assets/buyfeature_common.6b53c496.png"
+  },
+  {
+    "path": "/touch/sgnew/20210915P/games/legacyofkong/assets/title_zh_CN.6dae8efd.atlas",
+    "sha256": "2d526f1e4ab4939cebd19692925573c2e355a21994457f7a849a349b0ed8cfc2",
+    "replaced_different_archive_sha256": null,
+    "source": "S-LK03-official.har",
+    "original_url": "https://loader-egame-staging.imspade.net/touch/sgnew/20210915P/games/legacyofkong/assets/title_zh_CN.6dae8efd.atlas"
+  },
+  {
+    "path": "/touch/sgnew/20210915P/games/legacyofkong/assets/buyfeature_num.98946783.png",
+    "sha256": "b4121703a8237c43bbccff382d00d597004116619f9992ccce80271579117678",
+    "replaced_different_archive_sha256": null,
+    "source": "S-LK03-official.har",
+    "original_url": "https://loader-egame-staging.imspade.net/touch/sgnew/20210915P/games/legacyofkong/assets/buyfeature_num.98946783.png"
+  },
+  {
+    "path": "/touch/sgnew/20210915P/games/legacyofkong/assets/buyfeature_lan_zh_CN.335d7cb1.png",
+    "sha256": "3443f4daf1f4a679bb4fe9991d328a4d2ba7b55f5bbc5714507d14c4296688ec",
+    "replaced_different_archive_sha256": null,
+    "source": "S-LK03-official.har",
+    "original_url": "https://loader-egame-staging.imspade.net/touch/sgnew/20210915P/games/legacyofkong/assets/buyfeature_lan_zh_CN.335d7cb1.png"
+  },
+  {
+    "path": "/touch/sgnew/20210915P/games/legacyofkong/assets/symbols2.683f1831.png",
+    "sha256": "38549bc684422a88e284392a45aef1fbf648fa49bfc6b49289c9a0b046e8784b",
+    "replaced_different_archive_sha256": null,
+    "source": "S-LK03-official.har",
+    "original_url": "https://loader-egame-staging.imspade.net/touch/sgnew/20210915P/games/legacyofkong/assets/symbols2.683f1831.png"
+  },
+  {
+    "path": "/touch/sgnew/20210915P/games/legacyofkong/assets/symbols.5574571f.png",
+    "sha256": "d14a277390ea9a5a48417144c1aee009975f7d8946c20217d6b86e8d56c06c6f",
+    "replaced_different_archive_sha256": null,
+    "source": "S-LK03-official.har",
+    "original_url": "https://loader-egame-staging.imspade.net/touch/sgnew/20210915P/games/legacyofkong/assets/symbols.5574571f.png"
+  },
+  {
+    "path": "/touch/sgnew/20210915P/games/legacyofkong/assets/symbols4.16eda15d.png",
+    "sha256": "9b7610daa654c070ddf0c5e45df2ed466c2496df58c0d49024bac70382d0db5b",
+    "replaced_different_archive_sha256": null,
+    "source": "S-LK03-official.har",
+    "original_url": "https://loader-egame-staging.imspade.net/touch/sgnew/20210915P/games/legacyofkong/assets/symbols4.16eda15d.png"
+  },
+  {
+    "path": "/touch/sgnew/20210915P/games/legacyofkong/assets/symbols3.e1916630.png",
+    "sha256": "452fdc593ddffb3e3e455fcd6cbe54e7b4b6bb6a0e9e6c9054ea0758e611e71d",
+    "replaced_different_archive_sha256": null,
+    "source": "S-LK03-official.har",
+    "original_url": "https://loader-egame-staging.imspade.net/touch/sgnew/20210915P/games/legacyofkong/assets/symbols3.e1916630.png"
+  },
+  {
+    "path": "/touch/sgnew/20210915P/games/legacyofkong/assets/mg.2f79ce8c.atlas",
+    "sha256": "cfd80b022a14e394ab3e3750bf924b8f6947c8cb0366c9c58062ddf1d447bec8",
+    "replaced_different_archive_sha256": null,
+    "source": "S-LK03-official.har",
+    "original_url": "https://loader-egame-staging.imspade.net/touch/sgnew/20210915P/games/legacyofkong/assets/mg.2f79ce8c.atlas"
+  },
+  {
+    "path": "/touch/sgnew/20210915P/games/legacyofkong/assets/symbols_rect.0003f757.png",
+    "sha256": "f636ff2f53d2af7ed41e23b6dddb01e8eb296980b6d290b40a5a23e3dfe38145",
+    "replaced_different_archive_sha256": null,
+    "source": "S-LK03-official.har",
+    "original_url": "https://loader-egame-staging.imspade.net/touch/sgnew/20210915P/games/legacyofkong/assets/symbols_rect.0003f757.png"
+  },
+  {
+    "path": "/touch/sgnew/20210915P/games/legacyofkong/assets/bigwin_lan_zh_CN.a4e998d3.atlas",
+    "sha256": "bd823d8d654bf8ea7b819adad1d818232dde94576338c92df9f336090b65361b",
+    "replaced_different_archive_sha256": null,
+    "source": "S-LK03-official.har",
+    "original_url": "https://loader-egame-staging.imspade.net/touch/sgnew/20210915P/games/legacyofkong/assets/bigwin_lan_zh_CN.a4e998d3.atlas"
+  },
+  {
+    "path": "/touch/sgnew/20210915P/games/legacyofkong/assets/bigwin_coin.27a536a0.atlas",
+    "sha256": "cea4f131226a5386b4a60b8ed0497f25565ce555ec7e9955a19a2c6ec781199e",
+    "replaced_different_archive_sha256": null,
+    "source": "S-LK03-official.har",
+    "original_url": "https://loader-egame-staging.imspade.net/touch/sgnew/20210915P/games/legacyofkong/assets/bigwin_coin.27a536a0.atlas"
+  },
+  {
+    "path": "/touch/sgnew/20210915P/games/legacyofkong/assets/bigwin_cache.9d37cfb1.atlas",
+    "sha256": "6804e0ff5207696364f6b38a8778524974659dd645a6adce0907a5cdc9265667",
+    "replaced_different_archive_sha256": null,
+    "source": "S-LK03-official.har",
+    "original_url": "https://loader-egame-staging.imspade.net/touch/sgnew/20210915P/games/legacyofkong/assets/bigwin_cache.9d37cfb1.atlas"
+  },
+  {
+    "path": "/touch/sgnew/20210915P/games/legacyofkong/assets/coin.53805646.png",
+    "sha256": "0cc98f998d1c74657b75b5a9a7f961738ff64b0bda6d3eba0954753cf0de2434",
+    "replaced_different_archive_sha256": null,
+    "source": "S-LK03-official.har",
+    "original_url": "https://loader-egame-staging.imspade.net/touch/sgnew/20210915P/games/legacyofkong/assets/coin.53805646.png"
+  },
+  {
+    "path": "/touch/sgnew/20210915P/games/legacyofkong/assets/bigwin_num.5dd66523.png",
+    "sha256": "0570ff8b807dd1f48af9c3f26bb14551ed4f09a49e25cd470df653f994802951",
+    "replaced_different_archive_sha256": null,
+    "source": "S-LK03-official.har",
+    "original_url": "https://loader-egame-staging.imspade.net/touch/sgnew/20210915P/games/legacyofkong/assets/bigwin_num.5dd66523.png"
+  },
+  {
+    "path": "/touch/sgnew/20210915P/games/legacyofkong/assets/sym_3.94aca12b.atlas",
+    "sha256": "f2d5a3010bf376e1717eb9a3064aa324b564b5e95cd2dfa6c160e206a7846d50",
+    "replaced_different_archive_sha256": null,
+    "source": "S-LK03-official.har",
+    "original_url": "https://loader-egame-staging.imspade.net/touch/sgnew/20210915P/games/legacyofkong/assets/sym_3.94aca12b.atlas"
+  },
+  {
+    "path": "/touch/sgnew/20210915P/games/legacyofkong/assets/sym_4.b77fad8e.atlas",
+    "sha256": "6f3af47b5f572c2b93a97d66e20a513de3a79c47923ece3a366e5a54af66bf83",
+    "replaced_different_archive_sha256": null,
+    "source": "S-LK03-official.har",
+    "original_url": "https://loader-egame-staging.imspade.net/touch/sgnew/20210915P/games/legacyofkong/assets/sym_4.b77fad8e.atlas"
+  },
+  {
+    "path": "/touch/sgnew/20210915P/games/legacyofkong/assets/sym_5.1c1e9ea8.atlas",
+    "sha256": "d84be96bd93df2cd7ae74ee1f058c7a5e5f3a3503bbcb8c9791cbfa91fdbc19e",
+    "replaced_different_archive_sha256": null,
+    "source": "S-LK03-official.har",
+    "original_url": "https://loader-egame-staging.imspade.net/touch/sgnew/20210915P/games/legacyofkong/assets/sym_5.1c1e9ea8.atlas"
+  },
+  {
+    "path": "/touch/sgnew/20210915P/games/legacyofkong/assets/sym_6.877ace47.atlas",
+    "sha256": "8ad2111ac4615f08a6030fb28da9b2cfb51de4721e641c7e777ee6ab5e01fec3",
+    "replaced_different_archive_sha256": null,
+    "source": "S-LK03-official.har",
+    "original_url": "https://loader-egame-staging.imspade.net/touch/sgnew/20210915P/games/legacyofkong/assets/sym_6.877ace47.atlas"
+  },
+  {
+    "path": "/touch/sgnew/20210915P/games/legacyofkong/assets/sym_1.2381ce2e.atlas",
+    "sha256": "d6df9f8c5adacf78481aee89eda6694a21e5067ea07fce5918c8a9d694f6bf7d",
+    "replaced_different_archive_sha256": null,
+    "source": "S-LK03-official.har",
+    "original_url": "https://loader-egame-staging.imspade.net/touch/sgnew/20210915P/games/legacyofkong/assets/sym_1.2381ce2e.atlas"
+  },
+  {
+    "path": "/touch/sgnew/20210915P/games/legacyofkong/assets/sym_0.0499bc1f.atlas",
+    "sha256": "d13aac8eb5a9caa4a7abff5389bf81cb4299e8c2a87d596fd6ada29b61872b53",
+    "replaced_different_archive_sha256": null,
+    "source": "S-LK03-official.har",
+    "original_url": "https://loader-egame-staging.imspade.net/touch/sgnew/20210915P/games/legacyofkong/assets/sym_0.0499bc1f.atlas"
+  },
+  {
+    "path": "/touch/sgnew/20210915P/games/legacyofkong/assets/sym_2.33b88b4c.atlas",
+    "sha256": "d054811251949130f83d01acc755f443adf61bdc30ac62d5bff8d0590b44db01",
+    "replaced_different_archive_sha256": null,
+    "source": "S-LK03-official.har",
+    "original_url": "https://loader-egame-staging.imspade.net/touch/sgnew/20210915P/games/legacyofkong/assets/sym_2.33b88b4c.atlas"
+  },
+  {
+    "path": "/touch/sgnew/20210915P/games/legacyofkong/assets/sym_7.73ae9bed.atlas",
+    "sha256": "4d74a1dbe26621422e7f1eedd34efc0ee1bf0ba42c8c60a16f20f083d1c1437b",
+    "replaced_different_archive_sha256": null,
+    "source": "S-LK03-official.har",
+    "original_url": "https://loader-egame-staging.imspade.net/touch/sgnew/20210915P/games/legacyofkong/assets/sym_7.73ae9bed.atlas"
+  },
+  {
+    "path": "/touch/sgnew/20210915P/games/legacyofkong/assets/sym_8.4445c300.atlas",
+    "sha256": "0173a7599f6b1355629c676d7b5e05781e441b72ccebceb7aeb3ed5f402a8555",
+    "replaced_different_archive_sha256": null,
+    "source": "S-LK03-official.har",
+    "original_url": "https://loader-egame-staging.imspade.net/touch/sgnew/20210915P/games/legacyofkong/assets/sym_8.4445c300.atlas"
+  },
+  {
+    "path": "/touch/sgnew/20210915P/games/legacyofkong/assets/sym_9.02181c4a.atlas",
+    "sha256": "82363353f4918aabfb5aadc69753d07031f0e20a1cd11be1b4c9a24ecc1502cc",
+    "replaced_different_archive_sha256": null,
+    "source": "S-LK03-official.har",
+    "original_url": "https://loader-egame-staging.imspade.net/touch/sgnew/20210915P/games/legacyofkong/assets/sym_9.02181c4a.atlas"
+  },
+  {
+    "path": "/touch/sgnew/20210915P/games/legacyofkong/assets/sym_10.efcbb9f6.atlas",
+    "sha256": "c2bf7b8411a1bd4e5af606aca012a568b75649cc726d0ddb6e356c800fad35ed",
+    "replaced_different_archive_sha256": null,
+    "source": "S-LK03-official.har",
+    "original_url": "https://loader-egame-staging.imspade.net/touch/sgnew/20210915P/games/legacyofkong/assets/sym_10.efcbb9f6.atlas"
+  },
+  {
+    "path": "/touch/sgnew/20210915P/games/legacyofkong/assets/sym_11.195bd702.atlas",
+    "sha256": "ed0aa188c708e42b12961ef97c3a75650a0dc7794a4e2dd18bd95ef61942d802",
+    "replaced_different_archive_sha256": null,
+    "source": "S-LK03-official.har",
+    "original_url": "https://loader-egame-staging.imspade.net/touch/sgnew/20210915P/games/legacyofkong/assets/sym_11.195bd702.atlas"
+  },
+  {
+    "path": "/touch/sgnew/20210915P/games/legacyofkong/assets/sym_12.30f26666.atlas",
+    "sha256": "57928cd4457e67650c556cd164ad9f2ec5a6f38495340f225cb0a1b091832d34",
+    "replaced_different_archive_sha256": null,
+    "source": "S-LK03-official.har",
+    "original_url": "https://loader-egame-staging.imspade.net/touch/sgnew/20210915P/games/legacyofkong/assets/sym_12.30f26666.atlas"
+  },
+  {
+    "path": "/touch/sgnew/20210915P/games/legacyofkong/assets/sym_13.6ae54168.atlas",
+    "sha256": "1224fff12d62c9fc4269bbaa6ea5e28ad70f8dc3dbe19a5e5b9e3e9aadd3dedc",
+    "replaced_different_archive_sha256": null,
+    "source": "S-LK03-official.har",
+    "original_url": "https://loader-egame-staging.imspade.net/touch/sgnew/20210915P/games/legacyofkong/assets/sym_13.6ae54168.atlas"
+  },
+  {
+    "path": "/touch/sgnew/20210915P/games/legacyofkong/assets/fly.f1c0d338.atlas",
+    "sha256": "3ca45eed4b2f10d7571e58683d32641e6fc18df13a8e901f698f8cc28c60aa22",
+    "replaced_different_archive_sha256": null,
+    "source": "S-LK03-official.har",
+    "original_url": "https://loader-egame-staging.imspade.net/touch/sgnew/20210915P/games/legacyofkong/assets/fly.f1c0d338.atlas"
+  },
+  {
+    "path": "/touch/sgnew/20210915P/games/legacyofkong/assets/payout.8fcaee9a.png",
+    "sha256": "6bce4cdd2468e87ec3770b5d492ef032d8c0c7e2a5a24f2fdb78a9de80534ef2",
+    "replaced_different_archive_sha256": null,
+    "source": "S-LK03-official.har",
+    "original_url": "https://loader-egame-staging.imspade.net/touch/sgnew/20210915P/games/legacyofkong/assets/payout.8fcaee9a.png"
+  },
+  {
+    "path": "/touch/sgnew/20210915P/games/legacyofkong/assets/sym_cache.08e88f49.atlas",
+    "sha256": "b31ec8d64a116bcb712755396775ac07ef90c860ad53c0c2ca4453e4ebb6457e",
+    "replaced_different_archive_sha256": null,
+    "source": "S-LK03-official.har",
+    "original_url": "https://loader-egame-staging.imspade.net/touch/sgnew/20210915P/games/legacyofkong/assets/sym_cache.08e88f49.atlas"
+  },
+  {
+    "path": "/touch/sgnew/20210915P/games/legacyofkong/assets/line_num.00e63baf.png",
+    "sha256": "929c1b28e6dd61c91d0ffaeb7300186a72bdf8dc26fa986f3401438cd69e640f",
+    "replaced_different_archive_sha256": null,
+    "source": "S-LK03-official.har",
+    "original_url": "https://loader-egame-staging.imspade.net/touch/sgnew/20210915P/games/legacyofkong/assets/line_num.00e63baf.png"
+  },
+  {
+    "path": "/touch/sgnew/20210915P/games/legacyofkong/assets/free_common.5afb2cec.png",
+    "sha256": "d1294e6896e5e042acc1ace0938e1ef6928790013bc028ee78a31211705546bc",
+    "replaced_different_archive_sha256": null,
+    "source": "S-LK03-official.har",
+    "original_url": "https://loader-egame-staging.imspade.net/touch/sgnew/20210915P/games/legacyofkong/assets/free_common.5afb2cec.png"
+  },
+  {
+    "path": "/touch/sgnew/20210915P/games/legacyofkong/assets/free_common2.494da923.png",
+    "sha256": "35587eaed4217dec813b3396c403d81f1fb8ee8812694236e3194e4a50a6bf85",
+    "replaced_different_archive_sha256": null,
+    "source": "S-LK03-official.har",
+    "original_url": "https://loader-egame-staging.imspade.net/touch/sgnew/20210915P/games/legacyofkong/assets/free_common2.494da923.png"
+  },
+  {
+    "path": "/touch/sgnew/20210915P/games/legacyofkong/assets/free_lan_zh_CN.eb9b89e1.png",
+    "sha256": "7ef931c67ab560805aa2d1d535f27e372c15b304b552492d3e8730674bd2b6b0",
+    "replaced_different_archive_sha256": null,
+    "source": "S-LK03-official.har",
+    "original_url": "https://loader-egame-staging.imspade.net/touch/sgnew/20210915P/games/legacyofkong/assets/free_lan_zh_CN.eb9b89e1.png"
+  },
+  {
+    "path": "/touch/sgnew/20210915P/games/legacyofkong/assets/select_lan_zh_CN.7f3d55ba.atlas",
+    "sha256": "995bffa4d724beb30815fd8c2e65b63a652f5ff8990e455257454549507db112",
+    "replaced_different_archive_sha256": null,
+    "source": "S-LK03-official.har",
+    "original_url": "https://loader-egame-staging.imspade.net/touch/sgnew/20210915P/games/legacyofkong/assets/select_lan_zh_CN.7f3d55ba.atlas"
+  },
+  {
+    "path": "/touch/sgnew/20210915P/games/legacyofkong/assets/totalwin.66451a30.atlas",
+    "sha256": "6a681a12e9c8d6efdaba4f738df0125d9b50fb4e16d64ca9fea80948c13481ab",
+    "replaced_different_archive_sha256": null,
+    "source": "S-LK03-official.har",
+    "original_url": "https://loader-egame-staging.imspade.net/touch/sgnew/20210915P/games/legacyofkong/assets/totalwin.66451a30.atlas"
+  },
+  {
+    "path": "/touch/sgnew/20210915P/games/legacyofkong/assets/free_number.8c5ef5af.png",
+    "sha256": "15a5076eb801c4b815e29fea5ca723466486bfcd78f7c4098b753c91aa2b46b3",
+    "replaced_different_archive_sha256": null,
+    "source": "S-LK03-official.har",
+    "original_url": "https://loader-egame-staging.imspade.net/touch/sgnew/20210915P/games/legacyofkong/assets/free_number.8c5ef5af.png"
+  },
+  {
+    "path": "/touch/sgnew/20210915P/games/legacyofkong/assets/kong.d3b34335.atlas",
+    "sha256": "d4fb76c57cda7623b52480642071f93676a576169621fa8d09638034e842deb4",
+    "replaced_different_archive_sha256": null,
+    "source": "S-LK03-official.har",
+    "original_url": "https://loader-egame-staging.imspade.net/touch/sgnew/20210915P/games/legacyofkong/assets/kong.d3b34335.atlas"
+  },
+  {
+    "path": "/touch/sgnew/20210915P/games/legacyofkong/assets//speedup.89002e2a.png",
+    "sha256": "b78fb9c2d568ad8a70db974e79a7e9ffa6dc2de4cbd4fe027a9383bbd4aef131",
+    "replaced_different_archive_sha256": null,
+    "source": "S-LK03-official.har",
+    "original_url": "https://loader-egame-staging.imspade.net/touch/sgnew/20210915P/games/legacyofkong/assets//speedup.89002e2a.png"
+  },
+  {
+    "path": "/touch/sgnew/20210915P/games/legacyofkong/assets/fg_b.f4b5694f.atlas",
+    "sha256": "f4b5694ff342afaf01a6a90c48dbe98d3337e024ffc65332d5826baa8d664aa3",
+    "replaced_different_archive_sha256": null,
+    "source": "S-LK03-official.har",
+    "original_url": "https://loader-egame-staging.imspade.net/touch/sgnew/20210915P/games/legacyofkong/assets/fg_b.f4b5694f.atlas"
+  },
+  {
+    "path": "/touch/sgnew/20210915P/games/legacyofkong/assets/fg_effect.0369e087.atlas",
+    "sha256": "0369e0878be585f34446990cfd39b694e7244a30442080b48e380d103d15fed4",
+    "replaced_different_archive_sha256": null,
+    "source": "S-LK03-official.har",
+    "original_url": "https://loader-egame-staging.imspade.net/touch/sgnew/20210915P/games/legacyofkong/assets/fg_effect.0369e087.atlas"
+  },
+  {
+    "path": "/touch/sgnew/20210915P/games/legacyofkong/assets/mg_b.9c3634d3.atlas",
+    "sha256": "9c3634d30007a4468f9fa332e29dfe82c1d234bf6911fb8502de5c1a71cb236a",
+    "replaced_different_archive_sha256": null,
+    "source": "S-LK03-official.har",
+    "original_url": "https://loader-egame-staging.imspade.net/touch/sgnew/20210915P/games/legacyofkong/assets/mg_b.9c3634d3.atlas"
+  },
+  {
+    "path": "/touch/sgnew/20210915P/games/legacyofkong/assets/mg_c.0db3255e.atlas",
+    "sha256": "0db3255efbf3af71579bb875f8954d7168609f4e60c6d163bb12bea2a31698e0",
+    "replaced_different_archive_sha256": null,
+    "source": "S-LK03-official.har",
+    "original_url": "https://loader-egame-staging.imspade.net/touch/sgnew/20210915P/games/legacyofkong/assets/mg_c.0db3255e.atlas"
+  },
+  {
+    "path": "/touch/sgnew/20210915P/games/legacyofkong/assets/title_zh_CN.bb49c2f0.png",
+    "sha256": "36c88f6cf479127407838f8d0b89b2b6fe258a8c03060bfb66321e8a42754802",
+    "replaced_different_archive_sha256": null,
+    "source": "S-LK03-official.har",
+    "original_url": "https://loader-egame-staging.imspade.net/touch/sgnew/20210915P/games/legacyofkong/assets/title_zh_CN.bb49c2f0.png"
+  },
+  {
+    "path": "/touch/sgnew/20210915P/games/legacyofkong/assets/bigwin_common.0ac0e8e1.atlas",
+    "sha256": "0ac0e8e13657f2704a20579c20032e8ddd38da9b9f64a39bb4d1e534e00b189b",
+    "replaced_different_archive_sha256": null,
+    "source": "S-LK03-official.har",
+    "original_url": "https://loader-egame-staging.imspade.net/touch/sgnew/20210915P/games/legacyofkong/assets/bigwin_common.0ac0e8e1.atlas"
+  },
+  {
+    "path": "/touch/sgnew/20210915P/games/legacyofkong/assets/bigwin_coin.cfc58c78.png",
+    "sha256": "24a3c4e444fa62a01b34155a034739ac191cfe51be53f36fdec09b336c9c31d9",
+    "replaced_different_archive_sha256": null,
+    "source": "S-LK03-official.har",
+    "original_url": "https://loader-egame-staging.imspade.net/touch/sgnew/20210915P/games/legacyofkong/assets/bigwin_coin.cfc58c78.png"
+  },
+  {
+    "path": "/touch/sgnew/20210915P/games/legacyofkong/assets/sym_kuang.f4c4b196.atlas",
+    "sha256": "f4c4b1967119beeb6a55be763335f058c4ffef69d278f9f27f6a64ec7466727b",
+    "replaced_different_archive_sha256": null,
+    "source": "S-LK03-official.har",
+    "original_url": "https://loader-egame-staging.imspade.net/touch/sgnew/20210915P/games/legacyofkong/assets/sym_kuang.f4c4b196.atlas"
+  },
+  {
+    "path": "/touch/sgnew/20210915P/games/legacyofkong/assets/sym_effect.b12d3f01.atlas",
+    "sha256": "b12d3f013be411f3de93e3f31cd06f3a02158f72a3a4793d47581d4d536e62e5",
+    "replaced_different_archive_sha256": null,
+    "source": "S-LK03-official.har",
+    "original_url": "https://loader-egame-staging.imspade.net/touch/sgnew/20210915P/games/legacyofkong/assets/sym_effect.b12d3f01.atlas"
+  },
+  {
+    "path": "/touch/sgnew/20210915P/games/legacyofkong/assets/sym_5_a.9bbc2e87.atlas",
+    "sha256": "9bbc2e8733449af800e22a898fbc186332592073b145f49093606512a27f07c1",
+    "replaced_different_archive_sha256": null,
+    "source": "S-LK03-official.har",
+    "original_url": "https://loader-egame-staging.imspade.net/touch/sgnew/20210915P/games/legacyofkong/assets/sym_5_a.9bbc2e87.atlas"
+  },
+  {
+    "path": "/touch/sgnew/20210915P/games/legacyofkong/assets/sym_0_a.5b3daca4.atlas",
+    "sha256": "5b3daca4da4271261e8ab385acf49a20cb85db0b73ef24fe34553a44a0513e69",
+    "replaced_different_archive_sha256": null,
+    "source": "S-LK03-official.har",
+    "original_url": "https://loader-egame-staging.imspade.net/touch/sgnew/20210915P/games/legacyofkong/assets/sym_0_a.5b3daca4.atlas"
+  },
+  {
+    "path": "/touch/sgnew/20210915P/games/legacyofkong/assets/sym_1_a.cba4a547.atlas",
+    "sha256": "cba4a547eb2b15fdcdcbd5d401556a229df1f7741d9c2b4865a5be0d4c48fcb0",
+    "replaced_different_archive_sha256": null,
+    "source": "S-LK03-official.har",
+    "original_url": "https://loader-egame-staging.imspade.net/touch/sgnew/20210915P/games/legacyofkong/assets/sym_1_a.cba4a547.atlas"
+  },
+  {
+    "path": "/touch/sgnew/20210915P/games/legacyofkong/assets/sym_2_a.4081dab6.atlas",
+    "sha256": "4081dab6ba4be3d4598faa80466bcdc2521af374238917c66530f678ed98b846",
+    "replaced_different_archive_sha256": null,
+    "source": "S-LK03-official.har",
+    "original_url": "https://loader-egame-staging.imspade.net/touch/sgnew/20210915P/games/legacyofkong/assets/sym_2_a.4081dab6.atlas"
+  },
+  {
+    "path": "/touch/sgnew/20210915P/games/legacyofkong/assets/sym_13_a.b1e50c58.atlas",
+    "sha256": "b1e50c58a5f3285f375185421625fcafa9d17f3e78dd189d738c65dcfbc6eed4",
+    "replaced_different_archive_sha256": null,
+    "source": "S-LK03-official.har",
+    "original_url": "https://loader-egame-staging.imspade.net/touch/sgnew/20210915P/games/legacyofkong/assets/sym_13_a.b1e50c58.atlas"
+  },
+  {
+    "path": "/touch/sgnew/20210915P/games/legacyofkong/assets/fly.8ee2958f.png",
+    "sha256": "9089c8d293098e426aff7d748e1fb772875f2bbf080551cd7769e7ea4fff7794",
+    "replaced_different_archive_sha256": null,
+    "source": "S-LK03-official.har",
+    "original_url": "https://loader-egame-staging.imspade.net/touch/sgnew/20210915P/games/legacyofkong/assets/fly.8ee2958f.png"
+  },
+  {
+    "path": "/touch/sgnew/20210915P/games/legacyofkong/assets/select_common.ee44303c.atlas",
+    "sha256": "ee44303c1258b411c3f88a982e18b00f875a652df0d31b03a66d2b8cd41919ca",
+    "replaced_different_archive_sha256": null,
+    "source": "S-LK03-official.har",
+    "original_url": "https://loader-egame-staging.imspade.net/touch/sgnew/20210915P/games/legacyofkong/assets/select_common.ee44303c.atlas"
+  },
+  {
+    "path": "/touch/sgnew/20210915P/games/legacyofkong/assets/totalwin_lan_zh_CN.fd959e01.atlas",
+    "sha256": "fd959e014a2d238e6a46c4c82f78940f085c2afd8702313c61c5e4124cfde51a",
+    "replaced_different_archive_sha256": null,
+    "source": "S-LK03-official.har",
+    "original_url": "https://loader-egame-staging.imspade.net/touch/sgnew/20210915P/games/legacyofkong/assets/totalwin_lan_zh_CN.fd959e01.atlas"
+  },
+  {
+    "path": "/touch/sgnew/20210915P/games/legacyofkong/assets/kong.bc88dfd7.png",
+    "sha256": "8db8dbb633259e68545146b6fa610221377bedfdcd39c5106cf320151757a6e7",
+    "replaced_different_archive_sha256": null,
+    "source": "S-LK03-official.har",
+    "original_url": "https://loader-egame-staging.imspade.net/touch/sgnew/20210915P/games/legacyofkong/assets/kong.bc88dfd7.png"
+  },
+  {
+    "path": "/touch/sgnew/20210915P/games/legacyofkong/assets/kong2.8985e1f1.png",
+    "sha256": "b33eda2422b0e6a85edea71e2da4c853f7195141a7e5f5367ae7c72f61afd79e",
+    "replaced_different_archive_sha256": null,
+    "source": "S-LK03-official.har",
+    "original_url": "https://loader-egame-staging.imspade.net/touch/sgnew/20210915P/games/legacyofkong/assets/kong2.8985e1f1.png"
+  },
+  {
+    "path": "/touch/sgnew/20210915P/games/legacyofkong/assets/fg.43b1d86b.png",
+    "sha256": "6980cc70b3a5594425711ff41c799b46f3931b97b4d80322610861d8816ccfe2",
+    "replaced_different_archive_sha256": null,
+    "source": "S-LK03-official.har",
+    "original_url": "https://loader-egame-staging.imspade.net/touch/sgnew/20210915P/games/legacyofkong/assets/fg.43b1d86b.png"
+  },
+  {
+    "path": "/touch/sgnew/20210915P/games/legacyofkong/assets//fg_b.3fc05daa.jpg",
+    "sha256": "3fc05daa72a47a4602234dfd9d9d3284d3a08189685c0ac4e3209d3a0fe010d8",
+    "replaced_different_archive_sha256": null,
+    "source": "S-LK03-official.har",
+    "original_url": "https://loader-egame-staging.imspade.net/touch/sgnew/20210915P/games/legacyofkong/assets//fg_b.3fc05daa.jpg"
+  },
+  {
+    "path": "/touch/sgnew/20210915P/games/legacyofkong/assets//fg_b2.354b199f.jpg",
+    "sha256": "354b199fc010e212cdb1bd8c8dd39d958031e5b0784a78a621516a7d36b25549",
+    "replaced_different_archive_sha256": null,
+    "source": "S-LK03-official.har",
+    "original_url": "https://loader-egame-staging.imspade.net/touch/sgnew/20210915P/games/legacyofkong/assets//fg_b2.354b199f.jpg"
+  },
+  {
+    "path": "/touch/sgnew/20210915P/games/legacyofkong/assets//fg_effect.2ac7bf38.png",
+    "sha256": "f9b42ddd8968a6df6b6d777369759f2061b68cfb373cdc76461b7d404b3ccf44",
+    "replaced_different_archive_sha256": null,
+    "source": "S-LK03-official.har",
+    "original_url": "https://loader-egame-staging.imspade.net/touch/sgnew/20210915P/games/legacyofkong/assets//fg_effect.2ac7bf38.png"
+  },
+  {
+    "path": "/touch/sgnew/20210915P/games/legacyofkong/assets//mg.16aa3f57.png",
+    "sha256": "48dab9406b74b350e6fa1d0ac77a55d86c659c473db80b0bb5b801c574e452b7",
+    "replaced_different_archive_sha256": null,
+    "source": "S-LK03-official.har",
+    "original_url": "https://loader-egame-staging.imspade.net/touch/sgnew/20210915P/games/legacyofkong/assets//mg.16aa3f57.png"
+  },
+  {
+    "path": "/touch/sgnew/20210915P/games/legacyofkong/assets//mg2.45d9214d.png",
+    "sha256": "c5884f54059585e2c5585984beb96d2fccc9907ec9945e0e070da30a44ce9086",
+    "replaced_different_archive_sha256": null,
+    "source": "S-LK03-official.har",
+    "original_url": "https://loader-egame-staging.imspade.net/touch/sgnew/20210915P/games/legacyofkong/assets//mg2.45d9214d.png"
+  },
+  {
+    "path": "/touch/sgnew/20210915P/games/legacyofkong/assets//mg3.da3c80e1.png",
+    "sha256": "8682a340c9133c2eacb1260a2bb6d4181cb2a2d9ed684196340c4c5f15c5644e",
+    "replaced_different_archive_sha256": null,
+    "source": "S-LK03-official.har",
+    "original_url": "https://loader-egame-staging.imspade.net/touch/sgnew/20210915P/games/legacyofkong/assets//mg3.da3c80e1.png"
+  },
+  {
+    "path": "/touch/sgnew/20210915P/games/legacyofkong/assets//mg_b.90e11990.jpg",
+    "sha256": "90e1199008e271e796975b2f123c694f1e5c8902e29f78f85807ead1811f53e3",
+    "replaced_different_archive_sha256": null,
+    "source": "S-LK03-official.har",
+    "original_url": "https://loader-egame-staging.imspade.net/touch/sgnew/20210915P/games/legacyofkong/assets//mg_b.90e11990.jpg"
+  },
+  {
+    "path": "/touch/sgnew/20210915P/games/legacyofkong/assets//mg_b2.e4c9c218.jpg",
+    "sha256": "e4c9c218dbd0fd2946e64251d2509fb8c787b461e027c3998add9681e843cc7a",
+    "replaced_different_archive_sha256": null,
+    "source": "S-LK03-official.har",
+    "original_url": "https://loader-egame-staging.imspade.net/touch/sgnew/20210915P/games/legacyofkong/assets//mg_b2.e4c9c218.jpg"
+  },
+  {
+    "path": "/touch/sgnew/20210915P/games/legacyofkong/assets//mg_c.9c139f56.png",
+    "sha256": "1360eb8f324d443a0a766b816cf9440a8e99f8418ba3b6ffca885b5b5592ad3b",
+    "replaced_different_archive_sha256": null,
+    "source": "S-LK03-official.har",
+    "original_url": "https://loader-egame-staging.imspade.net/touch/sgnew/20210915P/games/legacyofkong/assets//mg_c.9c139f56.png"
+  },
+  {
+    "path": "/touch/sgnew/20210915P/games/legacyofkong/assets/bigwin_lan_zh_CN.ef061e07.png",
+    "sha256": "7644235c500a160ed9c4bee9b8b262a184acd282fd64bcd5c31e0c085a0b8fcb",
+    "replaced_different_archive_sha256": null,
+    "source": "S-LK03-official.har",
+    "original_url": "https://loader-egame-staging.imspade.net/touch/sgnew/20210915P/games/legacyofkong/assets/bigwin_lan_zh_CN.ef061e07.png"
+  },
+  {
+    "path": "/touch/sgnew/20210915P/games/legacyofkong/assets//bigwin_common.459b595a.png",
+    "sha256": "6537534fa847f1641a683e438909ba0e5c77b1b0740d50b022ea0c08ffa5c828",
+    "replaced_different_archive_sha256": null,
+    "source": "S-LK03-official.har",
+    "original_url": "https://loader-egame-staging.imspade.net/touch/sgnew/20210915P/games/legacyofkong/assets//bigwin_common.459b595a.png"
+  },
+  {
+    "path": "/touch/sgnew/20210915P/games/legacyofkong/assets/sym_3.479a9c68.png",
+    "sha256": "2e05f6a453fecbe6217faf1f13fd0802ff955227262d35370ef85399ca20ac1f",
+    "replaced_different_archive_sha256": null,
+    "source": "S-LK03-official.har",
+    "original_url": "https://loader-egame-staging.imspade.net/touch/sgnew/20210915P/games/legacyofkong/assets/sym_3.479a9c68.png"
+  },
+  {
+    "path": "/touch/sgnew/20210915P/games/legacyofkong/assets//sym_kuang.aab401a0.png",
+    "sha256": "5dd168db6cf2f889a71f4e620fd2af6af5c20e42c1fda481324b4646be74870f",
+    "replaced_different_archive_sha256": null,
+    "source": "S-LK03-official.har",
+    "original_url": "https://loader-egame-staging.imspade.net/touch/sgnew/20210915P/games/legacyofkong/assets//sym_kuang.aab401a0.png"
+  },
+  {
+    "path": "/touch/sgnew/20210915P/games/legacyofkong/assets//sym_effect.f9d94e70.png",
+    "sha256": "1a3f23b1df5ba8e95a77db622fa0a42dc57b31fe7dbaa3dddba16b2597a84275",
+    "replaced_different_archive_sha256": null,
+    "source": "S-LK03-official.har",
+    "original_url": "https://loader-egame-staging.imspade.net/touch/sgnew/20210915P/games/legacyofkong/assets//sym_effect.f9d94e70.png"
+  },
+  {
+    "path": "/touch/sgnew/20210915P/games/legacyofkong/assets//sym_effect2.c6678112.png",
+    "sha256": "290a257f2b25dc8b107acba15e307d25f20e7c06daac3fb7ef9389a35cee3cc2",
+    "replaced_different_archive_sha256": null,
+    "source": "S-LK03-official.har",
+    "original_url": "https://loader-egame-staging.imspade.net/touch/sgnew/20210915P/games/legacyofkong/assets//sym_effect2.c6678112.png"
+  },
+  {
+    "path": "/touch/sgnew/20210915P/games/legacyofkong/assets//sym_effect3.07c02455.png",
+    "sha256": "0bdee2ae1082b6310ba92b2bbbe1d40c66f0c5909fdd5cf9b9a7ece220aeb4b9",
+    "replaced_different_archive_sha256": null,
+    "source": "S-LK03-official.har",
+    "original_url": "https://loader-egame-staging.imspade.net/touch/sgnew/20210915P/games/legacyofkong/assets//sym_effect3.07c02455.png"
+  },
+  {
+    "path": "/touch/sgnew/20210915P/games/legacyofkong/assets//sym_effect4.109c8780.png",
+    "sha256": "b967cc20820120536f7ee8da7c810b5d47b4c13afa607df5f637e7d3ea8ef3ad",
+    "replaced_different_archive_sha256": null,
+    "source": "S-LK03-official.har",
+    "original_url": "https://loader-egame-staging.imspade.net/touch/sgnew/20210915P/games/legacyofkong/assets//sym_effect4.109c8780.png"
+  },
+  {
+    "path": "/touch/sgnew/20210915P/games/legacyofkong/assets//sym_effect5.d7416004.png",
+    "sha256": "a851922a26488b75d303c70c54e5ae179ecabe8e2d062140c4db93c565686807",
+    "replaced_different_archive_sha256": null,
+    "source": "S-LK03-official.har",
+    "original_url": "https://loader-egame-staging.imspade.net/touch/sgnew/20210915P/games/legacyofkong/assets//sym_effect5.d7416004.png"
+  },
+  {
+    "path": "/touch/sgnew/20210915P/games/legacyofkong/assets//sym_effect6.68f8715e.png",
+    "sha256": "dd347772cf59bcca4b33d44a13e2c9e190df4865ca1e52a1afb7fcf93bbdbb84",
+    "replaced_different_archive_sha256": null,
+    "source": "S-LK03-official.har",
+    "original_url": "https://loader-egame-staging.imspade.net/touch/sgnew/20210915P/games/legacyofkong/assets//sym_effect6.68f8715e.png"
+  },
+  {
+    "path": "/touch/sgnew/20210915P/games/legacyofkong/assets/sym_4.52a8b666.png",
+    "sha256": "ac23c25925a88fd39e0ab99294a4fd285062bac3ef06ec4e80c7095a04114809",
+    "replaced_different_archive_sha256": null,
+    "source": "S-LK03-official.har",
+    "original_url": "https://loader-egame-staging.imspade.net/touch/sgnew/20210915P/games/legacyofkong/assets/sym_4.52a8b666.png"
+  },
+  {
+    "path": "/touch/sgnew/20210915P/games/legacyofkong/assets/sym_5.75c6e9ae.png",
+    "sha256": "ca916e58393110f05ef1f55793c958644004585ee84f42b40511341bf8584bb0",
+    "replaced_different_archive_sha256": null,
+    "source": "S-LK03-official.har",
+    "original_url": "https://loader-egame-staging.imspade.net/touch/sgnew/20210915P/games/legacyofkong/assets/sym_5.75c6e9ae.png"
+  },
+  {
+    "path": "/touch/sgnew/20210915P/games/legacyofkong/assets//sym_5_a.12e38731.png",
+    "sha256": "c41e34d75152f603217b8905267f14ccc06bbcbd700dd1f1122a68358e745176",
+    "replaced_different_archive_sha256": null,
+    "source": "S-LK03-official.har",
+    "original_url": "https://loader-egame-staging.imspade.net/touch/sgnew/20210915P/games/legacyofkong/assets//sym_5_a.12e38731.png"
+  },
+  {
+    "path": "/touch/sgnew/20210915P/games/legacyofkong/assets/sym_6.2f0fe6ca.png",
+    "sha256": "c2019ea24a0965969ade1a4c336d960f0c007a37f18f861627c6e59102cac1a2",
+    "replaced_different_archive_sha256": null,
+    "source": "S-LK03-official.har",
+    "original_url": "https://loader-egame-staging.imspade.net/touch/sgnew/20210915P/games/legacyofkong/assets/sym_6.2f0fe6ca.png"
+  },
+  {
+    "path": "/touch/sgnew/20210915P/games/legacyofkong/assets/sym_0.776ea8aa.png",
+    "sha256": "55762ca3d4380a892ce24eaa89fbcf3dcb74b420ec94b518b9e41687d9871675",
+    "replaced_different_archive_sha256": null,
+    "source": "S-LK03-official.har",
+    "original_url": "https://loader-egame-staging.imspade.net/touch/sgnew/20210915P/games/legacyofkong/assets/sym_0.776ea8aa.png"
+  },
+  {
+    "path": "/touch/sgnew/20210915P/games/legacyofkong/assets/sym_02.19e04275.png",
+    "sha256": "f3d0221664693e4b47e2449ac0a533c2af569f5d7a9cff928cb5377916e7f49e",
+    "replaced_different_archive_sha256": null,
+    "source": "S-LK03-official.har",
+    "original_url": "https://loader-egame-staging.imspade.net/touch/sgnew/20210915P/games/legacyofkong/assets/sym_02.19e04275.png"
+  },
+  {
+    "path": "/touch/sgnew/20210915P/games/legacyofkong/assets//sym_0_a.6418f121.png",
+    "sha256": "ac3ac7fb311dce930cea89a8a89828efd15e0ec316373531b677c5a8bf6fbcc6",
+    "replaced_different_archive_sha256": null,
+    "source": "S-LK03-official.har",
+    "original_url": "https://loader-egame-staging.imspade.net/touch/sgnew/20210915P/games/legacyofkong/assets//sym_0_a.6418f121.png"
+  },
+  {
+    "path": "/touch/sgnew/20210915P/games/legacyofkong/assets/sym_1.d351eebc.png",
+    "sha256": "36c4133345b2e5ee6515d05d7cfcfdb3eca9a7c007f84a45fd97b96e4323a83f",
+    "replaced_different_archive_sha256": null,
+    "source": "S-LK03-official.har",
+    "original_url": "https://loader-egame-staging.imspade.net/touch/sgnew/20210915P/games/legacyofkong/assets/sym_1.d351eebc.png"
+  },
+  {
+    "path": "/touch/sgnew/20210915P/games/legacyofkong/assets//sym_1_a.4538c367.png",
+    "sha256": "eddab5ae38da42e75a548a7467ef147110987247d66af6e5435297e0d404349f",
+    "replaced_different_archive_sha256": null,
+    "source": "S-LK03-official.har",
+    "original_url": "https://loader-egame-staging.imspade.net/touch/sgnew/20210915P/games/legacyofkong/assets//sym_1_a.4538c367.png"
+  },
+  {
+    "path": "/touch/sgnew/20210915P/games/legacyofkong/assets/sym_2.eaafd25e.png",
+    "sha256": "be25ed4c305ee431bc7c5e7ec7459e7ee31abfac2cfb42948c259b14f418979b",
+    "replaced_different_archive_sha256": null,
+    "source": "S-LK03-official.har",
+    "original_url": "https://loader-egame-staging.imspade.net/touch/sgnew/20210915P/games/legacyofkong/assets/sym_2.eaafd25e.png"
+  },
+  {
+    "path": "/touch/sgnew/20210915P/games/legacyofkong/assets//sym_2_a.0c2f5074.png",
+    "sha256": "a79ddd54b3c109213adde172a672d7d2c41c828684c722f488be21204a3c2126",
+    "replaced_different_archive_sha256": null,
+    "source": "S-LK03-official.har",
+    "original_url": "https://loader-egame-staging.imspade.net/touch/sgnew/20210915P/games/legacyofkong/assets//sym_2_a.0c2f5074.png"
+  },
+  {
+    "path": "/touch/sgnew/20210915P/games/legacyofkong/assets/sym_7.7d06d959.png",
+    "sha256": "0a9abdaa2d897818c7017d75c86232710cab042ac333625a59254c0fa12d652a",
+    "replaced_different_archive_sha256": null,
+    "source": "S-LK03-official.har",
+    "original_url": "https://loader-egame-staging.imspade.net/touch/sgnew/20210915P/games/legacyofkong/assets/sym_7.7d06d959.png"
+  },
+  {
+    "path": "/touch/sgnew/20210915P/games/legacyofkong/assets/sym_8.91430ffd.png",
+    "sha256": "ce46ec298c4927deabff92db8cbf9b77ee5a9b2c5350c3965eface77f24ed38b",
+    "replaced_different_archive_sha256": null,
+    "source": "S-LK03-official.har",
+    "original_url": "https://loader-egame-staging.imspade.net/touch/sgnew/20210915P/games/legacyofkong/assets/sym_8.91430ffd.png"
+  },
+  {
+    "path": "/touch/sgnew/20210915P/games/legacyofkong/assets/sym_9.b8c0ec01.png",
+    "sha256": "d3823a7cc331bd5c836e430c81f37b46de67350dfe82775e4777ff4d64d7a1fc",
+    "replaced_different_archive_sha256": null,
+    "source": "S-LK03-official.har",
+    "original_url": "https://loader-egame-staging.imspade.net/touch/sgnew/20210915P/games/legacyofkong/assets/sym_9.b8c0ec01.png"
+  },
+  {
+    "path": "/touch/sgnew/20210915P/games/legacyofkong/assets/sym_10.31401ddd.png",
+    "sha256": "3dea5383ae46662e6a2d99f51e9aff450e6cf9b6a398dbf55d0d6c5a57830390",
+    "replaced_different_archive_sha256": null,
+    "source": "S-LK03-official.har",
+    "original_url": "https://loader-egame-staging.imspade.net/touch/sgnew/20210915P/games/legacyofkong/assets/sym_10.31401ddd.png"
+  },
+  {
+    "path": "/touch/sgnew/20210915P/games/legacyofkong/assets/sym_11.af12ec4e.png",
+    "sha256": "52b4b1bddcee5bdfddaf64b244e64439741e4551c52745ec2afa145b360f59ab",
+    "replaced_different_archive_sha256": null,
+    "source": "S-LK03-official.har",
+    "original_url": "https://loader-egame-staging.imspade.net/touch/sgnew/20210915P/games/legacyofkong/assets/sym_11.af12ec4e.png"
+  },
+  {
+    "path": "/touch/sgnew/20210915P/games/legacyofkong/assets/sym_12.28360a58.png",
+    "sha256": "5c7b47969fb378220bc93572c63d70e3dfc28c3aeaf58d922f2ff112a442fee5",
+    "replaced_different_archive_sha256": null,
+    "source": "S-LK03-official.har",
+    "original_url": "https://loader-egame-staging.imspade.net/touch/sgnew/20210915P/games/legacyofkong/assets/sym_12.28360a58.png"
+  },
+  {
+    "path": "/touch/sgnew/20210915P/games/legacyofkong/assets/sym_13.aae253da.png",
+    "sha256": "abb10148df630ae3b2a93b4bcfbfd81d56e0c8ed479cfb17bfe3a7a49fc44605",
+    "replaced_different_archive_sha256": null,
+    "source": "S-LK03-official.har",
+    "original_url": "https://loader-egame-staging.imspade.net/touch/sgnew/20210915P/games/legacyofkong/assets/sym_13.aae253da.png"
+  },
+  {
+    "path": "/touch/sgnew/20210915P/games/legacyofkong/assets//sym_13_a.3676a164.png",
+    "sha256": "242c21e2d95ab7e36cfcd7f8b6bf3e2c42a8403c5bde1efa827c1507f2a0730b",
+    "replaced_different_archive_sha256": null,
+    "source": "S-LK03-official.har",
+    "original_url": "https://loader-egame-staging.imspade.net/touch/sgnew/20210915P/games/legacyofkong/assets//sym_13_a.3676a164.png"
+  },
+  {
+    "path": "/touch/sgnew/20210915P/games/legacyofkong/assets//sym_13_a2.553a4855.png",
+    "sha256": "2ff97c54474fd8d522fc9d5a71a5a8fae7fa278c99fa428729abf3e3d9f8dc6e",
+    "replaced_different_archive_sha256": null,
+    "source": "S-LK03-official.har",
+    "original_url": "https://loader-egame-staging.imspade.net/touch/sgnew/20210915P/games/legacyofkong/assets//sym_13_a2.553a4855.png"
+  },
+  {
+    "path": "/touch/sgnew/20210915P/games/legacyofkong/assets/select_lan_zh_CN.c720356a.png",
+    "sha256": "25f35596a6d77ca426389860fcc55f2917d2f2bed41416ed3335a34f46009898",
+    "replaced_different_archive_sha256": null,
+    "source": "S-LK03-official.har",
+    "original_url": "https://loader-egame-staging.imspade.net/touch/sgnew/20210915P/games/legacyofkong/assets/select_lan_zh_CN.c720356a.png"
+  },
+  {
+    "path": "/touch/sgnew/20210915P/games/legacyofkong/assets//select_common.d88351c6.png",
+    "sha256": "eeecf25fa73b33d66c1ea0980d436a0eff5839ddf0492b061e33eaa17669e025",
+    "replaced_different_archive_sha256": null,
+    "source": "S-LK03-official.har",
+    "original_url": "https://loader-egame-staging.imspade.net/touch/sgnew/20210915P/games/legacyofkong/assets//select_common.d88351c6.png"
+  },
+  {
+    "path": "/touch/sgnew/20210915P/games/legacyofkong/assets/totalwin.62a29ec0.png",
+    "sha256": "781244bf67a841f115ea4aaa9b18d456ec57ec32fa662b400be5f4e07600a5e5",
+    "replaced_different_archive_sha256": null,
+    "source": "S-LK03-official.har",
+    "original_url": "https://loader-egame-staging.imspade.net/touch/sgnew/20210915P/games/legacyofkong/assets/totalwin.62a29ec0.png"
+  },
+  {
+    "path": "/touch/sgnew/20210915P/games/legacyofkong/assets//totalwin_lan_zh_CN.8d0cfdf9.png",
+    "sha256": "cd75a6350e620ba9c8cc542368792c274dcc153055a2942c2243dd4c519984ed",
+    "replaced_different_archive_sha256": null,
+    "source": "S-LK03-official.har",
+    "original_url": "https://loader-egame-staging.imspade.net/touch/sgnew/20210915P/games/legacyofkong/assets//totalwin_lan_zh_CN.8d0cfdf9.png"
+  },
+  {
+    "path": "/touch/sgnew/common/componentsnew/assets/ultra_winning.589ee029.mp3",
+    "sha256": "589ee029b7ba8ed6d729632c771ca08531e56706374721ca22fc8f7403bade13",
+    "replaced_different_archive_sha256": null,
+    "source": "S-LK03-official.har",
+    "original_url": "https://loader-egame-staging.imspade.net/touch/sgnew/common/componentsnew/assets/ultra_winning.589ee029.mp3"
+  },
+  {
+    "path": "/touch/sgnew/common/componentsnew/assets/ultra_counting.927cc9c9.mp3",
+    "sha256": "927cc9c9b290ac9dfe48ba15dc643aee6ad494204d722cb46c36b7139d5878f0",
+    "replaced_different_archive_sha256": null,
+    "source": "S-LK03-official.har",
+    "original_url": "https://loader-egame-staging.imspade.net/touch/sgnew/common/componentsnew/assets/ultra_counting.927cc9c9.mp3"
+  },
+  {
+    "path": "/touch/sgnew/common/componentsnew/assets/ultra_takewin.2f1a39d8.mp3",
+    "sha256": "2f1a39d807477c78efee98804aac41345ed29374f18d8e8913419ea18b31b238",
+    "replaced_different_archive_sha256": null,
+    "source": "S-LK03-official.har",
+    "original_url": "https://loader-egame-staging.imspade.net/touch/sgnew/common/componentsnew/assets/ultra_takewin.2f1a39d8.mp3"
+  },
+  {
+    "path": "/touch/sgnew/common/componentsnew/assets/ultra_fire.191ac14f.mp3",
+    "sha256": "191ac14f28dd7280627a2bd3483ee93ea0d2e309c33bed28082dd6b9fd994080",
+    "replaced_different_archive_sha256": null,
+    "source": "S-LK03-official.har",
+    "original_url": "https://loader-egame-staging.imspade.net/touch/sgnew/common/componentsnew/assets/ultra_fire.191ac14f.mp3"
+  },
+  {
+    "path": "/touch/sgnew/20210915P/games/legacyofkong/assets/maingame_music.7e73dfa5.ogg",
+    "sha256": "1339b51e0d5298f2ac6cc630a6cedaa612a9bb5089337c05b55544f112b569d6",
+    "replaced_different_archive_sha256": null,
+    "source": "S-LK03-official.har",
+    "original_url": "https://loader-egame-staging.imspade.net/touch/sgnew/20210915P/games/legacyofkong/assets/maingame_music.7e73dfa5.ogg"
+  },
+  {
+    "path": "/touch/sgnew/20210915P/games/legacyofkong/assets/freegames_music.4d1ebaf1.ogg",
+    "sha256": "c984973936d7166a3e32064ee87bd62e60b94969c5c72b5337a39195d465c3d0",
+    "replaced_different_archive_sha256": null,
+    "source": "S-LK03-official.har",
+    "original_url": "https://loader-egame-staging.imspade.net/touch/sgnew/20210915P/games/legacyofkong/assets/freegames_music.4d1ebaf1.ogg"
+  },
+  {
+    "path": "/touch/sgnew/20210915P/games/legacyofkong/assets/intro_music.18db4ec6.ogg",
+    "sha256": "de895f58831cb00f47a0dd0229ef4d7d812bc85342952b03b68b137b5a431eb3",
+    "replaced_different_archive_sha256": null,
+    "source": "S-LK03-official.har",
+    "original_url": "https://loader-egame-staging.imspade.net/touch/sgnew/20210915P/games/legacyofkong/assets/intro_music.18db4ec6.ogg"
+  },
+  {
+    "path": "/touch/sgnew/20210915P/games/legacyofkong/assets/btn_click.cbfb8339.mp3",
+    "sha256": "cbfb8339e94a2e3473b23261554592db282942ffbdbd953c28dd7fe413c1b644",
+    "replaced_different_archive_sha256": null,
+    "source": "S-LK03-official.har",
+    "original_url": "https://loader-egame-staging.imspade.net/touch/sgnew/20210915P/games/legacyofkong/assets/btn_click.cbfb8339.mp3"
+  },
+  {
+    "path": "/touch/sgnew/20210915P/games/legacyofkong/assets/freegame_selection.62aad7a3.mp3",
+    "sha256": "62aad7a3e050a5b4c86c37530de056d6041105b533452765609f4f0f0ca07b43",
+    "replaced_different_archive_sha256": null,
+    "source": "S-LK03-official.har",
+    "original_url": "https://loader-egame-staging.imspade.net/touch/sgnew/20210915P/games/legacyofkong/assets/freegame_selection.62aad7a3.mp3"
+  },
+  {
+    "path": "/touch/sgnew/20210915P/games/legacyofkong/assets/spinbutton.38b67dd0.mp3",
+    "sha256": "38b67dd017a3fefabb4001e735ea6dcfca65cca13f5eda4aade4d36377209781",
+    "replaced_different_archive_sha256": null,
+    "source": "S-LK03-official.har",
+    "original_url": "https://loader-egame-staging.imspade.net/touch/sgnew/20210915P/games/legacyofkong/assets/spinbutton.38b67dd0.mp3"
+  },
+  {
+    "path": "/touch/sgnew/20210915P/games/legacyofkong/assets/reel_spin.8b1e7e7a.mp3",
+    "sha256": "8b1e7e7ae7f374c5297c730b3b61f03219a7b37a59f8fc460dac4c32453307ab",
+    "replaced_different_archive_sha256": null,
+    "source": "S-LK03-official.har",
+    "original_url": "https://loader-egame-staging.imspade.net/touch/sgnew/20210915P/games/legacyofkong/assets/reel_spin.8b1e7e7a.mp3"
+  },
+  {
+    "path": "/touch/sgnew/20210915P/games/legacyofkong/assets/reel_fastspin.4865a3bf.mp3",
+    "sha256": "4865a3bfbbf384849bd6fcaf52fe1e8332d2357e129d2e23933d5bc7ce32ffcf",
+    "replaced_different_archive_sha256": null,
+    "source": "S-LK03-official.har",
+    "original_url": "https://loader-egame-staging.imspade.net/touch/sgnew/20210915P/games/legacyofkong/assets/reel_fastspin.4865a3bf.mp3"
+  },
+  {
+    "path": "/touch/sgnew/20210915P/games/legacyofkong/assets/reel_stop1.fe90a4df.mp3",
+    "sha256": "fe90a4df0f07f4da1bbdb18608dc4de083525684da69b3d72d49a63aae0690d5",
+    "replaced_different_archive_sha256": null,
+    "source": "S-LK03-official.har",
+    "original_url": "https://loader-egame-staging.imspade.net/touch/sgnew/20210915P/games/legacyofkong/assets/reel_stop1.fe90a4df.mp3"
+  },
+  {
+    "path": "/touch/sgnew/20210915P/games/legacyofkong/assets/reel_stop2.1c207408.mp3",
+    "sha256": "1c2074080d6a6acc32f554bf068489cabc5639fb8d50ef098127eea976105967",
+    "replaced_different_archive_sha256": null,
+    "source": "S-LK03-official.har",
+    "original_url": "https://loader-egame-staging.imspade.net/touch/sgnew/20210915P/games/legacyofkong/assets/reel_stop2.1c207408.mp3"
+  },
+  {
+    "path": "/touch/sgnew/20210915P/games/legacyofkong/assets/reel_stop3.7b522e3f.mp3",
+    "sha256": "7b522e3f863bfec3c2ce2ba4de1d3106f2ace4ddfdb536c02b8ea053f7721a72",
+    "replaced_different_archive_sha256": null,
+    "source": "S-LK03-official.har",
+    "original_url": "https://loader-egame-staging.imspade.net/touch/sgnew/20210915P/games/legacyofkong/assets/reel_stop3.7b522e3f.mp3"
+  },
+  {
+    "path": "/touch/sgnew/20210915P/games/legacyofkong/assets/reel_stop4.435f02ea.mp3",
+    "sha256": "435f02ea175b7cbac7d69e22e9b19c43fadef41581d8a705f83b804e07192af4",
+    "replaced_different_archive_sha256": null,
+    "source": "S-LK03-official.har",
+    "original_url": "https://loader-egame-staging.imspade.net/touch/sgnew/20210915P/games/legacyofkong/assets/reel_stop4.435f02ea.mp3"
+  },
+  {
+    "path": "/touch/sgnew/20210915P/games/legacyofkong/assets/reel_stop5.21906014.mp3",
+    "sha256": "2190601453581d6b0c522441a1ba623b57876aeedd65684b8acf56e21abda9b5",
+    "replaced_different_archive_sha256": null,
+    "source": "S-LK03-official.har",
+    "original_url": "https://loader-egame-staging.imspade.net/touch/sgnew/20210915P/games/legacyofkong/assets/reel_stop5.21906014.mp3"
+  },
+  {
+    "path": "/touch/sgnew/20210915P/games/legacyofkong/assets/reel_stop6.da2d2874.mp3",
+    "sha256": "da2d2874947f4cefb64fa3cabcf5bd70c587433187a4e0cc284cc9503bafb9a7",
+    "replaced_different_archive_sha256": null,
+    "source": "S-LK03-official.har",
+    "original_url": "https://loader-egame-staging.imspade.net/touch/sgnew/20210915P/games/legacyofkong/assets/reel_stop6.da2d2874.mp3"
+  },
+  {
+    "path": "/touch/sgnew/20210915P/games/legacyofkong/assets/reel_stop7.314e2a8a.mp3",
+    "sha256": "314e2a8a9a45897b5b441ccaf9d09698b2ccdc66a47fad25b80d7b130562430a",
+    "replaced_different_archive_sha256": null,
+    "source": "S-LK03-official.har",
+    "original_url": "https://loader-egame-staging.imspade.net/touch/sgnew/20210915P/games/legacyofkong/assets/reel_stop7.314e2a8a.mp3"
+  },
+  {
+    "path": "/touch/sgnew/20210915P/games/legacyofkong/assets/symbol_scatterhit1.27048f7a.mp3",
+    "sha256": "27048f7aa98518188e994d89e436a6460dcad69bd8b53f7e664ba7822baf1419",
+    "replaced_different_archive_sha256": null,
+    "source": "S-LK03-official.har",
+    "original_url": "https://loader-egame-staging.imspade.net/touch/sgnew/20210915P/games/legacyofkong/assets/symbol_scatterhit1.27048f7a.mp3"
+  },
+  {
+    "path": "/touch/sgnew/20210915P/games/legacyofkong/assets/symbol_scatterhit2.57c92de6.mp3",
+    "sha256": "57c92de62bcbc968ef1c637e04e661dc2366575361140125b347c977294ed41d",
+    "replaced_different_archive_sha256": null,
+    "source": "S-LK03-official.har",
+    "original_url": "https://loader-egame-staging.imspade.net/touch/sgnew/20210915P/games/legacyofkong/assets/symbol_scatterhit2.57c92de6.mp3"
+  },
+  {
+    "path": "/touch/sgnew/20210915P/games/legacyofkong/assets/symbol_scatterhit3.8876e825.mp3",
+    "sha256": "8876e825c9a5c7310a53d6f5f0c0fdafd8564cf6abc6a104bef7327e00a3849c",
+    "replaced_different_archive_sha256": null,
+    "source": "S-LK03-official.har",
+    "original_url": "https://loader-egame-staging.imspade.net/touch/sgnew/20210915P/games/legacyofkong/assets/symbol_scatterhit3.8876e825.mp3"
+  },
+  {
+    "path": "/touch/sgnew/20210915P/games/legacyofkong/assets/symbol_scatterhit4.4f5955bc.mp3",
+    "sha256": "4f5955bc039dbe4a9ff66762a904aeddf9127a39cfa8c762802a17b74b130b27",
+    "replaced_different_archive_sha256": null,
+    "source": "S-LK03-official.har",
+    "original_url": "https://loader-egame-staging.imspade.net/touch/sgnew/20210915P/games/legacyofkong/assets/symbol_scatterhit4.4f5955bc.mp3"
+  },
+  {
+    "path": "/touch/sgnew/20210915P/games/legacyofkong/assets/symbol_scatterhit5.c91d3e5e.mp3",
+    "sha256": "c91d3e5eb7bd8b4187b040e9c8b9819eef8473c8cc36cb54f89bf6b4b2989ba8",
+    "replaced_different_archive_sha256": null,
+    "source": "S-LK03-official.har",
+    "original_url": "https://loader-egame-staging.imspade.net/touch/sgnew/20210915P/games/legacyofkong/assets/symbol_scatterhit5.c91d3e5e.mp3"
+  },
+  {
+    "path": "/touch/sgnew/20210915P/games/legacyofkong/assets/symbol_scatterhit6.bfad7605.mp3",
+    "sha256": "bfad760546e7d6d9849f133376bee07f13a2eafe8278d8c96df07af2d89565c8",
+    "replaced_different_archive_sha256": null,
+    "source": "S-LK03-official.har",
+    "original_url": "https://loader-egame-staging.imspade.net/touch/sgnew/20210915P/games/legacyofkong/assets/symbol_scatterhit6.bfad7605.mp3"
+  },
+  {
+    "path": "/touch/sgnew/20210915P/games/legacyofkong/assets/symbol_explode.8178ea0f.mp3",
+    "sha256": "8178ea0f0fffac38ece3040a3821e564a1517bf460482e0e197691ca8236d7fa",
+    "replaced_different_archive_sha256": null,
+    "source": "S-LK03-official.har",
+    "original_url": "https://loader-egame-staging.imspade.net/touch/sgnew/20210915P/games/legacyofkong/assets/symbol_explode.8178ea0f.mp3"
+  },
+  {
+    "path": "/touch/sgnew/20210915P/games/legacyofkong/assets/win_level1.617c48e7.mp3",
+    "sha256": "617c48e753fcff93031e4edc31d1baa5bd7e5f79c4cf817bef71bd9c357d6ee5",
+    "replaced_different_archive_sha256": null,
+    "source": "S-LK03-official.har",
+    "original_url": "https://loader-egame-staging.imspade.net/touch/sgnew/20210915P/games/legacyofkong/assets/win_level1.617c48e7.mp3"
+  },
+  {
+    "path": "/touch/sgnew/20210915P/games/legacyofkong/assets/win_level2.63efd29c.mp3",
+    "sha256": "63efd29c2aaebb1a4926d83e0ffb24675c514d365127710d9ef1c62fed9530a0",
+    "replaced_different_archive_sha256": null,
+    "source": "S-LK03-official.har",
+    "original_url": "https://loader-egame-staging.imspade.net/touch/sgnew/20210915P/games/legacyofkong/assets/win_level2.63efd29c.mp3"
+  },
+  {
+    "path": "/touch/sgnew/20210915P/games/legacyofkong/assets/win_level3.4891d514.mp3",
+    "sha256": "4891d5145a2bf3fdb754a82cad11c14858e38a43398e4fcacb9fdb018a1d47b3",
+    "replaced_different_archive_sha256": null,
+    "source": "S-LK03-official.har",
+    "original_url": "https://loader-egame-staging.imspade.net/touch/sgnew/20210915P/games/legacyofkong/assets/win_level3.4891d514.mp3"
+  },
+  {
+    "path": "/touch/sgnew/20210915P/games/legacyofkong/assets/takewin.ccd67617.mp3",
+    "sha256": "ccd67617d9e38465718fd888c432e59ed45e293b43b53512cb17fd0f697d6479",
+    "replaced_different_archive_sha256": null,
+    "source": "S-LK03-official.har",
+    "original_url": "https://loader-egame-staging.imspade.net/touch/sgnew/20210915P/games/legacyofkong/assets/takewin.ccd67617.mp3"
+  },
+  {
+    "path": "/touch/sgnew/20210915P/games/legacyofkong/assets/symbol_scattertrigger.08c35863.mp3",
+    "sha256": "08c358632f150a002df08946dcd2f840c434b06eb2757c5c666f5e2ecc325a0c",
+    "replaced_different_archive_sha256": null,
+    "source": "S-LK03-official.har",
+    "original_url": "https://loader-egame-staging.imspade.net/touch/sgnew/20210915P/games/legacyofkong/assets/symbol_scattertrigger.08c35863.mp3"
+  },
+  {
+    "path": "/touch/sgnew/20210915P/games/legacyofkong/assets/reel_speedup.be86ac11.mp3",
+    "sha256": "be86ac112cd2c3c379c805e394b252476ee47c54cf5d5f57c9a384e9a462052b",
+    "replaced_different_archive_sha256": null,
+    "source": "S-LK03-official.har",
+    "original_url": "https://loader-egame-staging.imspade.net/touch/sgnew/20210915P/games/legacyofkong/assets/reel_speedup.be86ac11.mp3"
+  },
+  {
+    "path": "/touch/sgnew/20210915P/games/legacyofkong/assets/symbol_wildtransform.6eaac79a.mp3",
+    "sha256": "6eaac79a5d4700246d1d43d261c22bda9e6509406260c488d60febc97911861c",
+    "replaced_different_archive_sha256": null,
+    "source": "S-LK03-official.har",
+    "original_url": "https://loader-egame-staging.imspade.net/touch/sgnew/20210915P/games/legacyofkong/assets/symbol_wildtransform.6eaac79a.mp3"
+  },
+  {
+    "path": "/touch/sgnew/20210915P/games/legacyofkong/assets/megawin.9c3070bf.mp3",
+    "sha256": "9c3070bfde8263a67cacccfe165db34d07039c1df51ee0ec62aa9ae7611139c1",
+    "replaced_different_archive_sha256": null,
+    "source": "S-LK03-official.har",
+    "original_url": "https://loader-egame-staging.imspade.net/touch/sgnew/20210915P/games/legacyofkong/assets/megawin.9c3070bf.mp3"
+  },
+  {
+    "path": "/touch/sgnew/20210915P/games/legacyofkong/assets/bigwin_change_level.54289292.mp3",
+    "sha256": "5428929252bd7e8ec7ac55101a9548004fdd0a42af57297c72d348c29007d229",
+    "replaced_different_archive_sha256": null,
+    "source": "S-LK03-official.har",
+    "original_url": "https://loader-egame-staging.imspade.net/touch/sgnew/20210915P/games/legacyofkong/assets/bigwin_change_level.54289292.mp3"
+  },
+  {
+    "path": "/touch/sgnew/20210915P/games/legacyofkong/assets/freegames_totalwin.a5fab4a9.mp3",
+    "sha256": "a5fab4a94b32835b6b1ac9f82c8de3fd40efee5cf269ba12baa84854ae87bfd7",
+    "replaced_different_archive_sha256": null,
+    "source": "S-LK03-official.har",
+    "original_url": "https://loader-egame-staging.imspade.net/touch/sgnew/20210915P/games/legacyofkong/assets/freegames_totalwin.a5fab4a9.mp3"
+  },
+  {
+    "path": "/touch/sgnew/20210915P/games/legacyofkong/assets/btn_buyfeature.400c3197.mp3",
+    "sha256": "400c319793147a74236b5ce66819d5ab747fcb56cd19845c4d8741e0368b72ab",
+    "replaced_different_archive_sha256": null,
+    "source": "S-LK03-official.har",
+    "original_url": "https://loader-egame-staging.imspade.net/touch/sgnew/20210915P/games/legacyofkong/assets/btn_buyfeature.400c3197.mp3"
+  },
+  {
+    "path": "/touch/sgnew/20210915P/games/legacyofkong/assets/buyfeature_popup.e9fc750d.mp3",
+    "sha256": "e9fc750d1b86ddd49268daf0349e4a6cecea73033a8d745de51942cc9b325031",
+    "replaced_different_archive_sha256": null,
+    "source": "S-LK03-official.har",
+    "original_url": "https://loader-egame-staging.imspade.net/touch/sgnew/20210915P/games/legacyofkong/assets/buyfeature_popup.e9fc750d.mp3"
+  },
+  {
+    "path": "/touch/sgnew/20210915P/games/legacyofkong/assets/freegame_coinhit.781d5598.mp3",
+    "sha256": "781d55985611c07810d71b5366e4250ad099865177cb15eb34978c30351e8b32",
+    "replaced_different_archive_sha256": null,
+    "source": "S-LK03-official.har",
+    "original_url": "https://loader-egame-staging.imspade.net/touch/sgnew/20210915P/games/legacyofkong/assets/freegame_coinhit.781d5598.mp3"
+  },
+  {
+    "path": "/touch/sgnew/20210915P/games/legacyofkong/assets/freegame_coinfly.abc36cc4.mp3",
+    "sha256": "abc36cc448ef304b3c15ef815c27592523d299685875dd687dadc2d998ba22fd",
+    "replaced_different_archive_sha256": null,
+    "source": "S-LK03-official.har",
+    "original_url": "https://loader-egame-staging.imspade.net/touch/sgnew/20210915P/games/legacyofkong/assets/freegame_coinfly.abc36cc4.mp3"
+  },
+  {
+    "path": "/touch/sgnew/20210915P/games/legacyofkong/assets/kingkong_popout.c7f48552.mp3",
+    "sha256": "c7f485523d650ba9e466cc191ea4692aee5343f62656cf0ebfc0029f1cd5934a",
+    "replaced_different_archive_sha256": null,
+    "source": "S-LK03-official.har",
+    "original_url": "https://loader-egame-staging.imspade.net/touch/sgnew/20210915P/games/legacyofkong/assets/kingkong_popout.c7f48552.mp3"
+  },
+  {
+    "path": "/touch/sgnew/20210915P/games/legacyofkong/assets/trigger_drop.c0ea239f.mp3",
+    "sha256": "c0ea239fe46bf4b48303e9bab2cf4fc5df462f9ffa3e603bb3ba0c8425d9cb47",
+    "replaced_different_archive_sha256": null,
+    "source": "S-LK03-official.har",
+    "original_url": "https://loader-egame-staging.imspade.net/touch/sgnew/20210915P/games/legacyofkong/assets/trigger_drop.c0ea239f.mp3"
+  },
+  {
+    "path": "/touch/sgnew/common/favicon_sg.ico",
+    "sha256": "f9c571fdee763014015074c84c3f2495b0d4b365ffa33b8408d888946a93dac3",
+    "replaced_different_archive_sha256": null,
+    "source": "S-LK03-official.har",
+    "original_url": "https://loader-egame-staging.imspade.net/touch/sgnew/common/favicon_sg.ico"
+  }
+]

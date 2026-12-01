@@ -1,0 +1,211 @@
+
+fg.43b1d86b.png
+size: 1024,1024
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+free/building_smoke_02
+rotate: false
+xy: 411, 558
+size: 134, 128
+orig: 138, 130
+offset: 2, 1
+index: -1
+free/building_smoke_03
+rotate: true
+xy: 816, 696
+size: 68, 124
+orig: 69, 125
+offset: 0, 1
+index: -1
+free/building_smoke_04
+rotate: false
+xy: 150, 372
+size: 160, 93
+orig: 162, 95
+offset: 1, 1
+index: -1
+free/building_smoke_05
+rotate: false
+xy: 2, 334
+size: 146, 131
+orig: 150, 133
+offset: 2, 1
+index: -1
+free/fgb_light_01
+rotate: false
+xy: 1006, 844
+size: 16, 11
+orig: 18, 12
+offset: 1, 1
+index: -1
+free/fgb_light_02
+rotate: false
+xy: 522, 411
+size: 21, 11
+orig: 23, 13
+offset: 1, 1
+index: -1
+free/fgb_light_03
+rotate: true
+xy: 289, 356
+size: 14, 21
+orig: 16, 21
+offset: 1, 0
+index: -1
+free/fgb_smoke_03
+rotate: false
+xy: 220, 296
+size: 71, 38
+orig: 74, 40
+offset: 1, 1
+index: -1
+free/fgb_smoke_04
+rotate: true
+xy: 821, 576
+size: 19, 64
+orig: 21, 66
+offset: 1, 1
+index: -1
+free/fgb_smoke_05
+rotate: true
+xy: 150, 336
+size: 34, 137
+orig: 36, 139
+offset: 1, 1
+index: -1
+free/fgb_smoke_06
+rotate: true
+xy: 414, 363
+size: 59, 106
+orig: 61, 108
+offset: 1, 1
+index: -1
+free/fgb_smoke_08
+rotate: false
+xy: 816, 766
+size: 123, 244
+orig: 125, 246
+offset: 1, 1
+index: -1
+free/fgb_smoke_09
+rotate: true
+xy: 2, 2
+size: 42, 106
+orig: 43, 108
+offset: 0, 1
+index: -1
+free/l_building_fire_01
+rotate: false
+xy: 547, 559
+size: 121, 127
+orig: 123, 130
+offset: 1, 2
+index: -1
+free/l_building_fire_02
+rotate: false
+xy: 821, 597
+size: 76, 97
+orig: 78, 99
+offset: 1, 1
+index: -1
+free/l_building_fire_03
+rotate: true
+xy: 414, 424
+size: 61, 132
+orig: 63, 134
+offset: 1, 1
+index: -1
+free/l_building_fire_04
+rotate: false
+xy: 899, 603
+size: 71, 91
+orig: 73, 93
+offset: 1, 1
+index: -1
+free/l_building_fire_05
+rotate: false
+xy: 941, 857
+size: 73, 153
+orig: 77, 155
+offset: 2, 2
+index: -1
+free/l_building_fire_06
+rotate: false
+xy: 2, 688
+size: 812, 322
+orig: 815, 324
+offset: 2, 1
+index: -1
+free/l_building_fire_07
+rotate: false
+xy: 2, 182
+size: 111, 150
+orig: 113, 153
+offset: 1, 2
+index: -1
+free/r_building_fire_01
+rotate: false
+xy: 312, 370
+size: 100, 95
+orig: 101, 98
+offset: 0, 2
+index: -1
+free/r_building_fire_02
+rotate: false
+xy: 2, 46
+size: 99, 134
+orig: 101, 136
+offset: 1, 1
+index: -1
+free/r_building_fire_03
+rotate: true
+xy: 411, 487
+size: 69, 130
+orig: 71, 133
+offset: 1, 2
+index: -1
+free/r_building_fire_04
+rotate: false
+xy: 2, 467
+size: 407, 219
+orig: 409, 224
+offset: 1, 3
+index: -1
+free/r_building_fire_05
+rotate: false
+xy: 115, 244
+size: 40, 88
+orig: 42, 90
+offset: 1, 1
+index: -1
+free/r_building_fire_06
+rotate: false
+xy: 670, 564
+size: 104, 122
+orig: 107, 125
+offset: 1, 1
+index: -1
+free/r_building_fire_07
+rotate: false
+xy: 776, 571
+size: 43, 115
+orig: 46, 118
+offset: 1, 2
+index: -1
+free/r_building_fire_08
+rotate: false
+xy: 941, 776
+size: 63, 79
+orig: 65, 83
+offset: 1, 3
+index: -1
+free/r_building_fire_09
+rotate: false
+xy: 157, 270
+size: 61, 64
+orig: 64, 68
+offset: 2, 2
+index: -1
+fg_b.f4b5694f.atlas
+fg_effect.0369e087.atlas

@@ -1,0 +1,163 @@
+/* src/css/specific.css */
+arcade-ui {
+  font-family: "uhtuifont";
+}
+:root {
+  --uht-result-width: 90px;
+  --uht-result-height: 40px;
+  --uht-result-fontSize: 24px;
+  --uht-result-padding: 0 16px;
+  --uht-result-borderRadius: 8px;
+  --p-popover-content-padding: 12px 12px 4px 12px;
+  --uht-input-border: #2D91C0;
+  --uht-input-handle-background: #2D91C0;
+  --uht-main-color-dark: #0A2A42;
+  --uht-input-background: #08141D;
+  --uht-input-handle-dark-background-disabled: #08141D;
+  --uht-main-color-light: #0C3F5F;
+  --uht-main-panel-bgcolor: #0C3F5F;
+  --uht-input-handle-dark-background: #0A2A42;
+  --uht-toggleswitch-background: #2D91C0;
+  --uht-input-handle-dark-background-pressed: #2D91C0;
+  --uht-input-handle-background-disabled: #132c3a;
+  --uht-input-handle-background-hover: #0b1e2e;
+  --uht-input-border-hover: #2D91C0;
+  --p-drawer-background: var(--uht-main-color-dark);
+  --p-togglebutton-background: var(--uht-input-background);
+  --p-inputtext-background: var(--uht-input-background);
+  --p-inputtext-disabled-background: var(--uht-input-background);
+  --p-togglebutton-checked-background: var(--uht-input-background);
+  --p-select-background: var(--uht-input-background);
+  --p-select-disabled-background: var(--uht-input-handle-background-disabled);
+  --p-select-overlay-background: var(--uht-input-background);
+  --p-select-option-focus-background: var(--uht-input-handle-background-hover);
+  --p-select-option-selected-focus-background: var(--uht-input-handle-background);
+  --p-select-option-selected-background: var(--uht-input-handle-background);
+  --p-select-border-color: var(--uht-input-border);
+  --p-select-hover-border-color: var(--uht-input-border-hover);
+  --p-select-overlay-border-color: var(--uht-input-border);
+  --uht-input-handle-shadow: #0075A4;
+  --uht-autoplay-toggleswitch-landscape-border: rgba(0, 151, 202, 0.40);
+  --result-background: rgba(56, 56, 56, 0.80);
+}
+.uht_select_row .p-slider-range {
+  background: rgba(255, 255, 255, 0.90);
+}
+.setting_pill {
+  border: 1px solid #67A6C8;
+  color: #67A6C8;
+}
+@media (max-width: 767.98px) {
+  :root {
+    --uht-result-height: 24px;
+    --uht-result-width: 54px;
+    --uht-result-fontSize: 14px;
+    --uht-result-padding: 0 8px;
+    --uht-result-borderRadius: 6px;
+  }
+}
+@media only screen and (orientation: landscape) and (max-height: 32rem) {
+  :root {
+    --uht-result-height: 24px;
+    --uht-result-width: 54px;
+    --uht-result-fontSize: 14px;
+    --uht-result-padding: 0 8px;
+    --uht-result-borderRadius: 6px;
+  }
+}
+.p-popover-content .extraField:last-child {
+  border-bottom: none;
+}
+.resultBetLabel,
+.resultWinLabel,
+.resultBetValue,
+.resultWinValue {
+  padding: 0px;
+}
+.resultBetLabel,
+.resultWinLabel {
+  opacity: 0.6;
+}
+.p-popover-content .extraFieldLabel {
+  opacity: 0.8;
+}
+.extraField {
+  align-items: center;
+  margin-bottom: 0px;
+}
+.uht_result_green {
+  font-size: var(--uht-result-fontSize);
+  height: var(--uht-result-height);
+  min-width: var(--uht-result-width);
+  padding: var(--uht-result-padding);
+  border-radius: var(--uht-result-borderRadius);
+  font-style: normal;
+  font-weight: 900;
+  line-height: 135%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  color: #0F0;
+  border: 1px solid rgba(0, 0, 0, 0.00);
+  background: var(--result-background);
+}
+.uht_result_white {
+  font-size: var(--uht-result-fontSize);
+  height: var(--uht-result-height);
+  min-width: var(--uht-result-width);
+  padding: var(--uht-result-padding);
+  border-radius: var(--uht-result-borderRadius);
+  font-style: normal;
+  font-weight: 900;
+  line-height: 135%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  color: rgba(255, 255, 255, 0.50);
+  border: 1px solid rgba(0, 0, 0, 0.00);
+  background: var(--result-background);
+}
+.uht_result_yellow {
+  font-size: var(--uht-result-fontSize);
+  height: var(--uht-result-height);
+  min-width: var(--uht-result-width);
+  padding: var(--uht-result-padding);
+  border-radius: var(--uht-result-borderRadius);
+  font-style: normal;
+  font-weight: 900;
+  line-height: 135%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border: 1px solid rgba(0, 0, 0, 0.00);
+  color: #000;
+  text-shadow: 0 1px 0 rgba(0, 0, 0, 0.20);
+  background:
+    linear-gradient(
+      107deg,
+      #FFF000 7.67%,
+      #FFAD00 92.14%),
+    #FFA600;
+}
+.results-scroll-container {
+  display: flex;
+  gap: 0px;
+  width: 100%;
+  scrollbar-width: none;
+  overflow-x: hidden;
+  -webkit-overflow-scrolling: touch;
+}
+.results-scroll-container::-webkit-scrollbar {
+  display: none;
+}
+@media only screen and (orientation: portrait) {
+  .betPanelAutoplayInactive.betpanel_half .thepanel,
+  .betPanelAutoplayActive.betpanel_half .thepanel {
+    width: 100%;
+    height: 265px !important;
+  }
+}
+.gameSpeedOverlay {
+  background-color: rgba(12, 63, 95, 0.95);
+  border: 2px solid #005367;
+}

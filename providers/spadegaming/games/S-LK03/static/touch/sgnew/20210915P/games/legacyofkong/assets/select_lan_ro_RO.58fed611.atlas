@@ -1,0 +1,43 @@
+
+select_lan_ro_RO.21900a96.png
+size: 512,512
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+4scatter_4_2
+rotate: false
+xy: 2, 2
+size: 160, 28
+orig: 474, 269
+offset: 155, 201
+index: -1
+4scatter_4_5
+rotate: false
+xy: 2, 32
+size: 315, 104
+orig: 474, 269
+offset: 97, 60
+index: -1
+4scatter_4_5_000
+rotate: false
+xy: 2, 316
+size: 379, 186
+orig: 474, 269
+offset: 61, 18
+index: -1
+freespin1
+rotate: true
+xy: 383, 186
+size: 316, 98
+orig: 474, 252
+offset: 96, 81
+index: -1
+freespin1_000
+rotate: false
+xy: 2, 138
+size: 378, 176
+orig: 474, 252
+offset: 62, 43
+index: -1
+
+select_common.ee44303c.atlas

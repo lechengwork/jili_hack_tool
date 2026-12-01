@@ -1,0 +1,863 @@
+(() => {
+  // src/data/icons.js
+  var componentIcons = {
+    pragmaticPlay: "data:image/png;base64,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",
+    rebet: '<svg xmlns="http://www.w3.org/2000/svg" width="21" height="22" viewBox="0 0 21 22" fill="none">\n  <g filter="url(#filter0_d_6022_2498)">\n    <path d="M18.3601 12.15C17.5601 11.84 16.7501 12.22 16.4201 12.92C15.3201 15.35 12.8801 17.04 10.0501 17.04C8.26011 17.04 6.60011 16.33 5.36011 15.22L5.10011 14.96H5.71011C6.53011 14.96 7.20011 14.29 7.21011 13.47C7.22011 12.65 6.57011 11.99 5.75011 11.99H1.65011C0.790114 12.01 0.0801138 12.7 0.0701138 13.56L0.00011385 17.67C-0.00988615 18.49 0.640114 19.15 1.46011 19.15H1.59011C2.35011 19.08 2.95011 18.44 2.97011 17.67V17.1C3.13011 17.25 3.29011 17.38 3.44011 17.52C5.04011 18.92 7.11011 19.84 9.36011 20C9.59011 20.02 9.82011 20.04 10.0501 20.04C14.0701 20.04 17.5401 17.67 19.1301 14.24C19.5001 13.45 19.1701 12.47 18.3601 12.15Z" fill="white" style="fill:white;fill-opacity:1;"/>\n    <path d="M1.46082 7.89C2.26082 8.2 3.07082 7.82 3.40082 7.12C4.50082 4.69 6.94082 3 9.77082 3C11.5608 3 13.2208 3.71 14.4608 4.82L14.7208 5.08H14.1108C13.2908 5.08 12.6208 5.75 12.6108 6.57C12.6008 7.39 13.2508 8.05 14.0708 8.05H18.1808C19.0408 8.03 19.7508 7.34 19.7608 6.48L19.8308 2.37C19.8408 1.55 19.1908 0.89 18.3708 0.89H18.2408C17.4808 0.96 16.8808 1.6 16.8608 2.37V2.94C16.7008 2.79 16.5408 2.66 16.3908 2.52C14.7908 1.12 12.7208 0.2 10.4708 0.04C10.2408 0.02 10.0108 0 9.78082 0C5.76082 0 2.29082 2.37 0.700821 5.8C0.330821 6.59 0.660821 7.57 1.47082 7.89H1.46082Z" fill="white" style="fill:white;fill-opacity:1;"/>\n  </g>\n  <defs>\n    <filter id="filter0_d_6022_2498" x="0" y="0" width="20.1104" height="22.04" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">\n    <feFlood flood-opacity="0" result="BackgroundImageFix"/>\n    <feColorMatrix in="SourceAlpha" type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0" result="hardAlpha"/>\n    <feOffset dy="2"/>\n    <feComposite in2="hardAlpha" operator="out"/>\n    <feColorMatrix type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0.15 0"/>\n    <feBlend mode="normal" in2="BackgroundImageFix" result="effect1_dropShadow_6022_2498"/>\n    <feBlend mode="normal" in="SourceGraphic" in2="effect1_dropShadow_6022_2498" result="shape"/>\n    </filter>\n  </defs>\n</svg>',
+    cashOut: '<svg xmlns="http://www.w3.org/2000/svg" width="22" height="21" viewBox="0 0 22 21" fill="none">\n  <g filter="url(#filter0_d_4021_717)">\n    <path fill-rule="evenodd" clip-rule="evenodd" d="M17.2857 4.75V16.625C17.2857 17.9367 16.2304 19 14.9286 19H7.07143C5.76961 19 4.71429 17.9367 4.71429 16.625V4.75H17.2857ZM11 7.91667C10.5661 7.91667 10.2143 8.27111 10.2143 8.70833V13.1298L9.19844 12.1069C8.8916 11.7977 8.39411 11.7977 8.08727 12.1069C7.78043 12.416 7.78043 12.9173 8.08727 13.2265L10.3889 15.5455C10.7264 15.8856 11.2736 15.8856 11.6111 15.5455L13.9127 13.2265C14.2196 12.9173 14.2196 12.416 13.9127 12.1069L13.8387 12.041C13.5305 11.7995 13.0848 11.8215 12.8016 12.1069L11.7857 13.1298V8.70833C11.7857 8.27111 11.4339 7.91667 11 7.91667ZM17.6786 0C20.0652 0 22 1.94943 22 4.35417C22 6.34718 20.671 8.02745 18.8573 8.54439L18.8571 4.75C18.8571 3.87555 18.1536 3.16667 17.2857 3.16667H4.71429C3.84641 3.16667 3.14286 3.87555 3.14286 4.75L3.14351 8.54462C1.32935 8.02794 0 6.34747 0 4.35417C0 1.94943 1.93477 0 4.32143 0H17.6786Z" fill="white"/>\n  </g>\n  <defs>\n    <filter id="filter0_d_4021_717" x="0" y="0" width="22" height="21" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">\n      <feFlood flood-opacity="0" result="BackgroundImageFix"/>\n      <feColorMatrix in="SourceAlpha" type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0" result="hardAlpha"/>\n      <feOffset dy="2"/>\n      <feComposite in2="hardAlpha" operator="out"/>\n      <feColorMatrix type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0.15 0"/>\n      <feBlend mode="normal" in2="BackgroundImageFix" result="effect1_dropShadow_4021_717"/>\n      <feBlend mode="normal" in="SourceGraphic" in2="effect1_dropShadow_4021_717" result="shape"/>\n    </filter>\n  </defs>\n</svg>',
+    gameLogo: '<svg xmlns="http://www.w3.org/2000/svg" width="120" height="20" viewBox="0 0 150 36" fill="none">\n    <path d="M33.9143 6.64962H45.0556C45.2546 7.26217 45.5493 8.00209 45.7741 8.61486L51.4392 24.0507C52.1559 22.1284 52.8432 20.1262 53.535 18.1903L57.6585 6.64962H68.7671V35.6426H59.7085V21.1988C59.1685 22.8399 58.6637 24.5749 58.1513 26.2349L55.2511 35.6426H47.4679L43.0025 21.1932V35.6426H33.9143V6.64962Z" fill="white" style="fill:white;fill-opacity:1;"/>\n    <path d="M113.844 6.10701C122.09 5.48551 129.277 11.6682 129.895 19.9141C130.512 28.16 124.326 35.3443 116.08 35.958C107.84 36.5713 100.661 30.3903 100.044 22.1499C99.4271 13.9095 105.605 6.72806 113.844 6.10701ZM115.416 27.4466C116.964 27.2934 118.243 26.8849 119.24 25.6336C121.309 23.0379 121.197 17.8556 118.545 15.6723C117.5 14.8112 115.931 14.451 114.616 14.561C110.518 14.8367 109.057 18.0669 109.336 21.798C109.615 25.5377 111.712 27.5164 115.416 27.4466Z" fill="white" style="fill:white;fill-opacity:1;"/>\n    <path d="M72.8626 6.64962L83.5233 6.64851C86.837 6.64775 90.5475 6.31477 93.5599 7.90379C95.0752 8.7087 96.3626 10.0506 96.8104 11.7489C97.8846 15.822 96.4209 19.538 92.2689 20.7775C92.3419 20.7953 92.4149 20.814 92.4879 20.8336C96.9814 22.0364 98.5773 26.0979 97.4279 30.375C95.4197 36.3824 88.5327 35.6429 83.4707 35.6429L72.8626 35.6426V6.64962ZM81.9523 28.3489L84.9197 28.3528C85.9445 28.3543 87.1255 28.4784 87.9811 27.8249C88.9738 26.7285 88.5923 24.583 86.9372 24.3389C86.1853 24.228 85.5804 24.2505 84.8174 24.2512L81.9523 24.2533V28.3489ZM81.9523 17.952L84.3677 17.9566C85.3596 17.9579 86.4903 18.0606 87.3249 17.4375C87.8044 16.9351 87.8907 16.5259 87.8836 15.8511C87.8605 13.7029 85.916 13.85 84.4029 13.8514L81.9523 13.8565V17.952Z" fill="white" style="fill:white;fill-opacity:1;"/>\n    <path d="M0 6.64962H9.08827V28.76H17.8539V35.6426H0V6.64962Z" fill="white" style="fill:white;fill-opacity:1;"/>\n    <path d="M136.51 10.9774H145.085C144.667 12.9479 144.383 15.1616 143.988 17.1761H150C149.825 18.0069 149.675 18.9801 149.525 19.8291L148.542 25.3592H142.552C142.346 26.3586 142.173 27.4603 141.996 28.4709C141.822 29.4896 141.641 30.5069 141.452 31.5226H132.884L133.973 25.3592L131.882 25.3593C132.523 22.6767 132.598 19.89 132.102 17.1767L135.421 17.1761L136.51 10.9774Z" fill="#F68B2A" style="fill:#F68B2A;fill:color(display-p3 0.9647 0.5451 0.1647);fill-opacity:1;"/>\n    <path d="M20.708 12.4939H29.8038L29.8188 35.6426H20.7238L20.708 12.4939Z" fill="white" style="fill:white;fill-opacity:1;"/>\n    <path d="M24.7348 0.0219998C27.7393 -0.246704 30.3902 1.97727 30.6479 4.98278C30.9055 7.98833 28.6719 10.6311 25.6655 10.8777C22.6747 11.123 20.0486 8.90342 19.7923 5.91349C19.536 2.92352 21.7459 0.289323 24.7348 0.0219998ZM26.3763 7.67582C27.9936 7.49789 29.1656 6.05016 29.0028 4.43122C28.8401 2.81232 27.4035 1.62679 25.7831 1.77432C24.1411 1.9238 22.9362 3.38391 23.1012 5.02449C23.2661 6.66507 24.7374 7.85616 26.3763 7.67582Z" fill="#F68B2A" style="fill:#F68B2A;fill:color(display-p3 0.9647 0.5451 0.1647);fill-opacity:1;"/>\n  </svg>',
+    multiplierPreviewIcon: '<svg xmlns="http://www.w3.org/2000/svg" width="15" height="15" viewBox="0 0 15 15" fill="none">\n    <path d="M6.63333 14.6V13.2667C5.24444 13.1111 4.05278 12.5361 3.05833 11.5417C2.06389 10.5472 1.48889 9.35555 1.33333 7.96667H0V6.63333H1.33333C1.48889 5.24444 2.06389 4.05278 3.05833 3.05833C4.05278 2.06389 5.24444 1.48889 6.63333 1.33333V0H7.96667V1.33333C9.35555 1.48889 10.5472 2.06389 11.5417 3.05833C12.5361 4.05278 13.1111 5.24444 13.2667 6.63333H14.6V7.96667H13.2667C13.1111 9.35555 12.5361 10.5472 11.5417 11.5417C10.5472 12.5361 9.35555 13.1111 7.96667 13.2667V14.6H6.63333ZM10.6 10.6C11.5111 9.68889 11.9667 8.58889 11.9667 7.3C11.9667 6.01111 11.5111 4.91111 10.6 4C9.68889 3.08889 8.58889 2.63333 7.3 2.63333C6.01111 2.63333 4.91111 3.08889 4 4C3.08889 4.91111 2.63333 6.01111 2.63333 7.3C2.63333 8.58889 3.08889 9.68889 4 10.6C4.91111 11.5111 6.01111 11.9667 7.3 11.9667C8.58889 11.9667 9.68889 11.5111 10.6 10.6ZM5.41667 9.18333C4.89444 8.66111 4.63333 8.03333 4.63333 7.3C4.63333 6.56667 4.89444 5.93889 5.41667 5.41667C5.93889 4.89444 6.56667 4.63333 7.3 4.63333C8.03333 4.63333 8.66111 4.89444 9.18333 5.41667C9.70555 5.93889 9.96667 6.56667 9.96667 7.3C9.96667 8.03333 9.70555 8.66111 9.18333 9.18333C8.66111 9.70555 8.03333 9.96667 7.3 9.96667C6.56667 9.96667 5.93889 9.70555 5.41667 9.18333ZM8.24167 8.24167C8.50278 7.98056 8.63333 7.66667 8.63333 7.3C8.63333 6.93333 8.50278 6.61944 8.24167 6.35833C7.98056 6.09722 7.66667 5.96667 7.3 5.96667C6.93333 5.96667 6.61944 6.09722 6.35833 6.35833C6.09722 6.61944 5.96667 6.93333 5.96667 7.3C5.96667 7.66667 6.09722 7.98056 6.35833 8.24167C6.61944 8.50278 6.93333 8.63333 7.3 8.63333C7.66667 8.63333 7.98056 8.50278 8.24167 8.24167Z" fill="#67A6C8" style="fill:#67A6C8;fill:color(display-p3 0.4039 0.6510 0.7843);fill-opacity:1;"/>\n  </svg>',
+    chancePreviewIcon: '<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16" fill="none">\n    <path d="M13.7739 2.21183H11.6579C11.6579 2.21183 11.659 1.97015 11.6567 1.89296C11.6523 1.74537 11.5372 1.63623 11.389 1.63623C10.6525 1.63631 5.34818 1.63631 4.61164 1.63623C4.4634 1.63623 4.34838 1.74536 4.34394 1.89296C4.34165 1.97015 4.34277 2.21183 4.34277 2.21183H2.22674C1.74744 2.21183 1.64087 2.47776 1.64087 2.71445C1.64087 4.88075 2.51402 6.71174 4.62357 7.15293C4.68946 7.16671 4.74381 7.21359 4.76795 7.2759C5.3114 8.67892 6.62572 8.96909 7.0163 9.06957C7.04947 9.07811 7.07245 9.10762 7.07241 9.14159C7.07134 9.95543 7.07119 10.7693 7.07257 11.5831H6.6017C6.34165 11.5831 6.13084 11.7921 6.13084 12.0499V12.5924H5.44785C5.18781 12.5924 4.977 12.8014 4.977 13.0592V13.8968C4.977 14.1545 5.18781 14.3635 5.44785 14.3635H10.5528C10.8128 14.3635 11.0236 14.1545 11.0236 13.8968V13.0592C11.0236 12.8014 10.8128 12.5924 10.5528 12.5924H9.86979V12.0499C9.86979 11.7921 9.65898 11.5831 9.39893 11.5831H8.92806C8.92944 10.7693 8.92929 9.95543 8.92823 9.14159C8.92818 9.10762 8.95117 9.07811 8.98433 9.06957C9.37492 8.96909 10.6892 8.67892 11.2327 7.2759C11.2568 7.21359 11.3112 7.16671 11.3771 7.15293C13.4866 6.71174 14.3598 4.88075 14.3598 2.71445C14.3598 2.47777 14.2532 2.21183 13.7739 2.21183ZM4.24444 6.10467C3.81793 5.88027 2.51527 5.03639 2.51527 3.10096C2.51527 3.05238 2.52708 3.04199 2.57246 3.04215C3.13371 3.04336 3.69494 3.0429 4.25619 3.0429C4.30395 3.0429 4.34265 3.08078 4.34264 3.12813C4.3426 3.55819 4.34314 4.42074 4.34341 4.42074C4.34341 4.81646 4.3436 5.21214 4.34331 5.60789C4.34325 5.71142 4.35604 5.89675 4.36608 6.02593C4.37114 6.09092 4.30248 6.13522 4.24444 6.10467ZM11.7562 6.10467C11.6982 6.13522 11.6295 6.09092 11.6346 6.02593C11.6446 5.89675 11.6574 5.71142 11.6573 5.60789C11.657 5.21214 11.6572 4.81646 11.6572 4.42074C11.6575 4.42074 11.658 3.55819 11.658 3.12813C11.658 3.08078 11.6967 3.0429 11.7445 3.0429C12.3057 3.0429 12.8669 3.04336 13.4282 3.04215C13.4736 3.042 13.4854 3.05238 13.4854 3.10096C13.4854 5.03639 12.1827 5.88027 11.7562 6.10467Z" fill="#67A6C8" style="fill:#67A6C8;fill:color(display-p3 0.4039 0.6510 0.7843);fill-opacity:1;"/>\n  </svg>',
+    advanceSettingsPreviewIcon: '<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16" fill="none">\n    <g clip-path="url(#clip0_9441_114600)">\n    <path d="M9.33337 11.3332H3.33337M12.6667 4.6665H6.66671" stroke="#67A6C8" style="stroke:#67A6C8;stroke:color(display-p3 0.4039 0.6510 0.7843);stroke-opacity:1;" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>\n    <path fill-rule="evenodd" clip-rule="evenodd" d="M13.3334 11.333C13.3334 12.4376 12.4379 13.333 11.3334 13.333C10.2288 13.333 9.33337 12.4376 9.33337 11.333C9.33337 10.2284 10.2288 9.33301 11.3334 9.33301C12.4379 9.33301 13.3334 10.2284 13.3334 11.333Z" stroke="#67A6C8" style="stroke:#67A6C8;stroke:color(display-p3 0.4039 0.6510 0.7843);stroke-opacity:1;" stroke-width="1.5" stroke-linecap="round"/>\n    <path d="M4.66669 6.6665C5.77126 6.6665 6.66669 5.77107 6.66669 4.6665C6.66669 3.56193 5.77126 2.6665 4.66669 2.6665C3.56212 2.6665 2.66669 3.56193 2.66669 4.6665C2.66669 5.77107 3.56212 6.6665 4.66669 6.6665Z" stroke="#67A6C8" style="stroke:#67A6C8;stroke:color(display-p3 0.4039 0.6510 0.7843);stroke-opacity:1;" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>\n    </g>\n    <defs>\n    <clipPath id="clip0_9441_114600">\n    <rect width="16" height="16" fill="white" style="fill:white;fill-opacity:1;"/>\n    </clipPath>\n    </defs>\n  </svg>',
+    risk: [
+      '<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none">\n  <g opacity="0.8" clip-path="url(#clip0_3244_28112)">\n    <path d="M22.2 16C22.2 10.3667 17.6333 5.80005 12 5.80005C6.36668 5.80005 1.79999 10.3667 1.79999 16" stroke="#66d5ff6e" stroke-width="3.5" stroke-miterlimit="10" stroke-linecap="round"/>\n    <g filter="url(#filter0_d_3244_28112)">\n      <path fill-rule="evenodd" clip-rule="evenodd" d="M6.34167e-06 16.0682C-0.00211004 15.3911 0.517591 14.8267 1.19249 14.7731L12.0926 13.9068C13.2638 13.8137 14.2887 14.6877 14.3818 15.8589C14.386 15.9128 14.3883 15.9668 14.3884 16.0208L14.389 16.1965C14.3927 17.3713 13.4432 18.3268 12.2683 18.3304C12.2043 18.3306 12.1403 18.3279 12.0766 18.3224L1.19921 17.3725C0.522239 17.3134 0.00213061 16.7477 6.34167e-06 16.0682Z" fill="white"/>\n    </g>\n  </g>\n  <defs>\n    <filter id="filter0_d_3244_28112" x="0" y="13.9" width="14.389" height="4.93042" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">\n      <feFlood flood-opacity="0" result="BackgroundImageFix"/>\n      <feColorMatrix in="SourceAlpha" type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0" result="hardAlpha"/>\n      <feOffset dy="0.5"/>\n      <feComposite in2="hardAlpha" operator="out"/>\n      <feColorMatrix type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0.3 0"/>\n      <feBlend mode="normal" in2="BackgroundImageFix" result="effect1_dropShadow_3244_28112"/>\n      <feBlend mode="normal" in="SourceGraphic" in2="effect1_dropShadow_3244_28112" result="shape"/>\n    </filter>\n    <clipPath id="clip0_3244_28112">\n      <rect width="24" height="24" fill="white"/>\n    </clipPath>\n  </defs>\n</svg>',
+      '<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none">\n  <g opacity="0.8" clip-path="url(#clip0_3244_28117)">\n    <path d="M22.2 16.2C22.2 10.5667 17.6333 6 12 6C6.36668 6 1.79999 10.5667 1.79999 16.2" stroke="#66d5ff6e" stroke-width="3.5" stroke-miterlimit="10" stroke-linecap="round"/>\n    <path d="M1.79999 16.2001C1.79999 12.678 3.58513 9.57287 6.29999 7.74011" stroke="url(#paint0_linear_3244_28117)" stroke-width="3.5" stroke-miterlimit="10" stroke-linecap="round"/>\n    <g filter="url(#filter0_d_3244_28117)">\n      <path fill-rule="evenodd" clip-rule="evenodd" d="M6.03859 5.74226C6.59335 5.41952 7.31677 5.60241 7.69852 6.16192L13.8639 15.1983C14.5264 16.1692 14.3217 17.4718 13.4067 18.1076C13.3646 18.1368 13.3214 18.1643 13.2772 18.1901L13.1332 18.2738C12.1705 18.8339 10.911 18.4639 10.3201 17.4474C10.2879 17.392 10.2581 17.3353 10.2308 17.2774L5.56776 7.39988C5.27755 6.78513 5.48175 6.06621 6.03859 5.74226Z" fill="white"/>\n    </g>\n  </g>\n  <defs>\n    <filter id="filter0_d_3244_28117" x="5.43616" y="5.58325" width="8.81653" height="13.4519" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">\n      <feFlood flood-opacity="0" result="BackgroundImageFix"/>\n      <feColorMatrix in="SourceAlpha" type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0" result="hardAlpha"/>\n      <feOffset dy="0.5"/>\n      <feComposite in2="hardAlpha" operator="out"/>\n      <feColorMatrix type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0.2 0"/>\n      <feBlend mode="normal" in2="BackgroundImageFix" result="effect1_dropShadow_3244_28117"/>\n      <feBlend mode="normal" in="SourceGraphic" in2="effect1_dropShadow_3244_28117" result="shape"/>\n    </filter>\n    <linearGradient id="paint0_linear_3244_28117" x1="10.2615" y1="8.3352" x2="1.79999" y2="17.1283" gradientUnits="userSpaceOnUse">\n      <stop stop-color="#FD9217"/>\n      <stop offset="1" stop-color="#FCC10D"/>\n    </linearGradient>\n    <clipPath id="clip0_3244_28117">\n      <rect width="24" height="24" fill="white"/>\n    </clipPath>\n  </defs>\n</svg>',
+      '<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none">\n  <g opacity="0.8" clip-path="url(#clip0_3244_28128)">\n    <path d="M22.2 16.2C22.2 10.5667 17.6333 6 12 6C6.36668 6 1.79999 10.5667 1.79999 16.2" stroke="#66d5ff6e" stroke-width="3.5" stroke-miterlimit="10" stroke-linecap="round"/>\n    <path d="M1.79999 16.2C1.79999 10.5667 6.36668 6 12 6C13.6643 6 15.2355 6.39861 16.6234 7.10557" stroke="url(#paint0_linear_3244_28128)" stroke-width="3.5" stroke-miterlimit="10" stroke-linecap="round"/>\n    <g filter="url(#filter0_d_3244_28128)">\n      <path fill-rule="evenodd" clip-rule="evenodd" d="M18.0573 5.87237C18.6142 6.19144 18.8175 6.90939 18.5239 7.51974L13.7808 17.3773C13.2712 18.4365 12.0408 18.9105 11.0327 18.436C10.9863 18.4142 10.9409 18.3905 10.8965 18.3651L10.752 18.2823C9.78558 17.7286 9.4763 16.4528 10.0612 15.4328C10.093 15.3773 10.1272 15.3231 10.1637 15.2705L16.3864 6.29344C16.7736 5.73473 17.4984 5.55211 18.0573 5.87237Z" fill="white"/>\n    </g>\n  </g>\n  <defs>\n    <filter id="filter0_d_3244_28128" x="9.76538" y="5.71509" width="8.89258" height="13.4052" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">\n      <feFlood flood-opacity="0" result="BackgroundImageFix"/>\n      <feColorMatrix in="SourceAlpha" type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0" result="hardAlpha"/>\n      <feOffset dy="0.5"/>\n      <feComposite in2="hardAlpha" operator="out"/>\n      <feColorMatrix type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0.2 0"/>\n      <feBlend mode="normal" in2="BackgroundImageFix" result="effect1_dropShadow_3244_28128"/>\n      <feBlend mode="normal" in="SourceGraphic" in2="effect1_dropShadow_3244_28128" result="shape"/>\n    </filter>\n    <linearGradient id="paint0_linear_3244_28128" x1="20.1236" y1="8.31192" x2="1.79999" y2="17.1309" gradientUnits="userSpaceOnUse">\n      <stop stop-color="#FE3428"/>\n      <stop offset="1" stop-color="#FCC10D"/>\n    </linearGradient>\n    <clipPath id="clip0_3244_28128">\n      <rect width="24" height="24" fill="white"/>\n    </clipPath>\n  </defs>\n</svg>',
+      '<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none">\n  <g clip-path="url(#clip0_3244_28133)">\n    <path d="M22.2 16C22.2 10.3667 17.6333 5.80005 12 5.80005C6.36668 5.80005 1.79999 10.3667 1.79999 16" stroke="#66d5ff6e" stroke-width="3.5" stroke-miterlimit="10" stroke-linecap="round"/>\n    <path d="M22.1843 15.4291C21.8881 10.0614 17.4417 5.80005 12 5.80005C6.36668 5.80005 1.79999 10.3667 1.79999 16" stroke="url(#paint0_linear_3244_28133)" stroke-width="3.5" stroke-miterlimit="10" stroke-linecap="round"/>\n    <g filter="url(#filter0_d_3244_28133)">\n      <path fill-rule="evenodd" clip-rule="evenodd" d="M23.989 16.1623C23.9911 16.8393 23.4714 17.4037 22.7965 17.4574L11.8964 18.3236C10.7252 18.4167 9.70034 17.5427 9.60726 16.3715C9.60298 16.3177 9.60075 16.2637 9.60058 16.2096L9.60004 16.034C9.59636 14.8591 10.5458 13.9037 11.7207 13.9C11.7847 13.8998 11.8487 13.9025 11.9124 13.9081L22.7898 14.8579C23.4668 14.917 23.9869 15.4828 23.989 16.1623Z" fill="white"/>\n    </g>\n  </g>\n  <defs>\n    <filter id="filter0_d_3244_28133" x="9.60004" y="13.9" width="14.389" height="4.93042" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">\n      <feFlood flood-opacity="0" result="BackgroundImageFix"/>\n      <feColorMatrix in="SourceAlpha" type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0" result="hardAlpha"/>\n      <feOffset dy="0.5"/>\n      <feComposite in2="hardAlpha" operator="out"/>\n      <feColorMatrix type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0.2 0"/>\n      <feBlend mode="normal" in2="BackgroundImageFix" result="effect1_dropShadow_3244_28133"/>\n      <feBlend mode="normal" in="SourceGraphic" in2="effect1_dropShadow_3244_28133" result="shape"/>\n    </filter>\n    <linearGradient id="paint0_linear_3244_28133" x1="20.1236" y1="8.11197" x2="1.79999" y2="16.9309" gradientUnits="userSpaceOnUse">\n      <stop stop-color="#FF2A2A"/>\n      <stop offset="1" stop-color="#FCC10D"/>\n    </linearGradient>\n    <clipPath id="clip0_3244_28133">\n      <rect width="24" height="24" fill="white"/>\n    </clipPath>\n  </defs>\n</svg>'
+    ]
+  };
+
+  // src/data/game-options.js
+  var gameOptions = [
+    {
+      id: "default_options",
+      gameOptions: [
+        window.DefaultUIGameOptions[0]
+      ]
+    },
+    {
+      id: "options_autoplay",
+      portraitCols: 1,
+      landscapeCols: 1,
+      gameOptions: [
+        {
+          id: "bets",
+          name: "GAME_OPTIONS.NUMBER_OF_BETS",
+          type: "select",
+          options: [
+            { name: "10", value: 10 },
+            { name: "20", value: 20 },
+            { name: "30", value: 30 },
+            { name: "50", value: 50 },
+            { name: "70", value: 70 },
+            { name: "100", value: 100 },
+            { name: "500", value: 500 },
+            { name: "1000", value: 1e3 }
+          ],
+          selected: 0,
+          value: { name: "10", value: 10 }
+        }
+      ]
+    },
+    {
+      id: "options",
+      portraitCols: 2,
+      landscapeCols: 1,
+      mobilePortraitCols: 2,
+      mobileLandscapeCols: 2,
+      gameOptions: [
+        {
+          id: "winChance",
+          name: "GAME_OPTIONS.WIN_CHANCE",
+          type: "range",
+          min: 0,
+          max: 1,
+          step: 1e-6,
+          minFractionDigits: 0,
+          maxFractionDigits: 8,
+          value: 0,
+          editable: true,
+          invalidReason: "GAME_OPTIONS.CHANCE_INVALID_REASON"
+        },
+        {
+          id: "targetMultiplier",
+          name: "GAME_OPTIONS.TARGET_MULTIPLIER",
+          type: "range",
+          min: 0,
+          max: 1,
+          step: 1e-6,
+          minFractionDigits: 2,
+          maxFractionDigits: 2,
+          value: 0,
+          editable: true,
+          invalidReason: "GAME_OPTIONS.MULTIPLIER_INVALID_REASON"
+        }
+      ]
+    },
+    {
+      id: "betchangeoptions",
+      portraitCols: 1,
+      landscapeCols: 1,
+      gameOptions: [
+        {
+          id: "betChangeOnWin",
+          name: "GAME_OPTIONS.BETCHANGE_ON_WIN",
+          type: "increaseBy",
+          value: 0,
+          min: -100,
+          max: 100,
+          isReset: true,
+          resetLabel: "GAME_OPTIONS.RESET_LABEL",
+          increaseLabel: "GAME_OPTIONS.INCREASE_BY",
+          invalidReason: "GAME_OPTIONS.INCREASE_BY_INVALID_REASON",
+          soundTrigger: "Sound_UiBetController"
+        },
+        {
+          id: "betChangeOnLose",
+          name: "GAME_OPTIONS.BETCHANGE_ON_LOSS",
+          type: "increaseBy",
+          value: 0,
+          min: -100,
+          max: 100,
+          isReset: true,
+          resetLabel: "GAME_OPTIONS.RESET_LABEL",
+          increaseLabel: "GAME_OPTIONS.INCREASE_BY",
+          invalidReason: "GAME_OPTIONS.INCREASE_BY_INVALID_REASON",
+          soundTrigger: "Sound_UiBetController"
+        },
+        {
+          id: "stopAutoplayOnLoss",
+          name: "GAME_OPTIONS.STOP_ON_LOSS",
+          type: "betAmount",
+          value: 0,
+          min: 0,
+          max: 999,
+          step: 0.01,
+          showButtons: true,
+          invalidReason: "GAME_OPTIONS.STOP_ON_LOSS_INVALID_REASON",
+          soundTrigger: "Sound_UiBetController"
+        },
+        {
+          id: "stopAutoplayOnProfit",
+          name: "GAME_OPTIONS.STOP_ON_PROFIT",
+          type: "betAmount",
+          value: 0,
+          min: 0,
+          max: 1e14,
+          step: 0.01,
+          showButtons: true,
+          soundTrigger: "Sound_UiBetController"
+        }
+      ]
+    }
+  ];
+  var betOptions = [
+    {
+      id: "EndRoundWinLabels",
+      portraitCols: 1,
+      landscapeCols: 1,
+      landscapeOrder: 1,
+      portraitOrder: 1,
+      gameOptions: [
+        {
+          id: "EndRoundWin",
+          type: "multiLabel",
+          labels: [
+            {
+              id: "EndRoundWinMultiplier",
+              name: "EndRoundWinMultiplier",
+              type: "label",
+              text: "0.00x",
+              fontWeight: "900",
+              color: "#0F0"
+            },
+            {
+              id: "EndRoundWinValue",
+              name: "EndRoundWinValue",
+              type: "label",
+              text: "GAME_OPTIONS.WIN_TEXT",
+              fontSize: "28px",
+              fontWeight: "900",
+              color: "#F6AF31",
+              lineHeight: "100%"
+            },
+            {
+              id: "EndRoundWinTitle",
+              name: "EndRoundWinTitle",
+              type: "label",
+              text: '<img height="14" width="140" style="margin-bottom: 4.5px; opacity: 0.5;" src="'.concat(componentIcons.pragmaticPlay, '" />')
+            }
+          ]
+        },
+        {
+          id: "EndRoundLose",
+          type: "multiLabel",
+          labels: [
+            {
+              id: "EndRoundLoseMultiplier",
+              name: "EndRoundLoseMultiplier",
+              type: "label",
+              text: "0.00x",
+              fontWeight: "900",
+              color: "#FFF"
+            },
+            {
+              id: "EndRoundLoseResult",
+              name: "EndRoundLoseResult",
+              type: "label",
+              text: "GAME_OPTIONS.RESULT",
+              fontSize: "28px",
+              fontWeight: "900",
+              color: "#FFF",
+              lineHeight: "100%"
+            },
+            {
+              id: "EndRoundLoseTitle",
+              name: "EndRoundLoseTitle",
+              type: "label",
+              text: '<img height="14" width="140" style="margin-bottom: 4.5px; opacity: 0.5;" src="'.concat(componentIcons.pragmaticPlay, '" />')
+            }
+          ]
+        }
+      ]
+    },
+    {
+      id: "betbuttons",
+      landscapeOrder: 0,
+      portraitOrder: 2,
+      canFlip: true,
+      gameOptions: [
+        {
+          id: "betbutton",
+          name: "",
+          type: "button",
+          label: "GAME_OPTIONS.BET_LABEL",
+          buttonType: "success",
+          portraitOrder: 1,
+          landscapeOrder: 0,
+          soundTrigger: "Sound_UiStartButton"
+        }
+      ]
+    },
+    {
+      id: "autoplaybuttons",
+      portraitCols: 1,
+      landscapeCols: 1,
+      landscapeOrder: 0,
+      portraitOrder: 3,
+      gameOptions: [
+        {
+          id: "autoplayStartButton",
+          name: "",
+          type: "button",
+          label: "GAME_OPTIONS.START_AUTOBET",
+          buttonType: "success",
+          soundTrigger: "Sound_UiStartButton"
+        },
+        {
+          id: "autoplayStopButton",
+          name: "",
+          type: "button",
+          label: "GAME_OPTIONS.STOP_AUTOBET",
+          buttonType: "danger",
+          badgeValue: "0"
+        }
+      ]
+    },
+    window.DefaultUIGameOptions[1],
+    window.DefaultUIGameOptions[2]
+  ];
+  var settingsOptions = window.DefaultUIGameSettings;
+
+  // src/secondFile.js
+  function InitUI() {
+    UHT_UIGameEvents.dispatch("GE_SET_GAME_SETTINGS", settingsOptions);
+    UHT_UIGameEvents.dispatch("GE_SET_GAME_OPTIONS", gameOptions);
+    UHT_UIGameEvents.dispatch("GE_SET_BET_OPTIONS", betOptions);
+    UHT_UIEvents.subscribe("UE_GAME_OPTION_CHANGED", OnOptionChanged);
+    UHT_UIEvents.subscribe("UE_BUTTON_CLICKED", OnButtonClicked);
+    UHT_UIEvents.subscribe("UE_AUTOPLAY_ACTIVE", OnAutoplayToggle);
+    UHT_UIEvents.subscribe("UE_BET_PANEL_CLOSE_PRESSED", OnBetPanelClose);
+  }
+  var autoBetBadgeValue = 0;
+  function UpdateAutoBetBadge() {
+    var badgeValue = 0;
+    var bets = UHT_AUI.getGameOption("bets");
+    if (bets && bets.options[bets.selected])
+      badgeValue = bets.options[bets.selected].value;
+    if (badgeValue != autoBetBadgeValue) {
+      autoBetBadgeValue = badgeValue;
+      UHT_UIGameEvents.dispatch("GE_UPDATE_GAME_OPTION", { id: "autoplayStartButton", badgeValue });
+    }
+  }
+  function OnBetPanelClose(event) {
+    HideOptions(["EndRoundLose", "EndRoundWin"]);
+    UHT_UIGameEvents.dispatch("GE_SET_BET_PANEL_STATE", 1);
+    UHT_UIGameEvents.dispatch("GE_BET_RUNNING", false);
+    UHT_UIGameEvents.dispatch("GE_ROUND_ENDED", false);
+    uiXTTranslator.betRunningSet = false;
+    UHT_UIGameEvents.dispatch("GE_UPDATE_GAME_OPTION", { id: "betbutton", label: "GAME_OPTIONS.BET_LABEL", icon: null });
+  }
+  function OnOptionChanged(event) {
+    switch (event.id) {
+      case "def_betController":
+        UpdateMaxWin();
+        break;
+      case "bets":
+        UpdateAutoBetBadge();
+        break;
+      case "betChangeOnWin":
+      case "betChangeOnLose":
+      case "stopAutoplayOnLoss":
+      case "stopAutoplayOnProfit":
+        var value = UHT_AUI.getGameOption(event.id).value;
+        if (value > UHT_AUI.getGameOption(event.id).max || value < UHT_AUI.getGameOption(event.id).min) {
+          UHT_UIGameEvents.dispatch("GE_UPDATE_GAME_OPTION", { id: event.id, isInvalid: true });
+        } else if (UHT_AUI.getGameOption(event.id).isInvalid) {
+          UHT_UIGameEvents.dispatch("GE_UPDATE_GAME_OPTION", { id: event.id, isInvalid: false });
+        }
+        if (UHT_AUI.getGameOption("betChangeOnWin").value != 0 && UHT_AUI.getGameOption("betChangeOnWin").isReset == false || UHT_AUI.getGameOption("betChangeOnLose").value != 0 && UHT_AUI.getGameOption("betChangeOnLose").isReset == false || UHT_AUI.getGameOption("stopAutoplayOnLoss").value != 0 || UHT_AUI.getGameOption("stopAutoplayOnProfit").value != 0) {
+          uiXTTranslator.hasAdvancedOptionsModified = true;
+        } else {
+          uiXTTranslator.hasAdvancedOptionsModified = false;
+        }
+        if (uiXTTranslator.isMALL)
+          UHT_UIGameEvents.dispatch("GE_UPDATE_GAME_OPTION", { id: "autoplayStartButton", disabled: !UHT_AUI.getGameOption("stopAutoplayOnLoss").value > 0 });
+        UpdateOptionsPreview();
+        break;
+      case "winChance":
+      case "targetMultiplier":
+        var isValid = true;
+        var value = UHT_AUI.getGameOption(event.id).valueNum;
+        if (value > UHT_AUI.getGameOption(event.id).maxNum || value < UHT_AUI.getGameOption(event.id).minNum) {
+          UHT_UIGameEvents.dispatch("GE_UPDATE_GAME_OPTION", { id: event.id, isInvalid: true });
+          isValid = false;
+        } else if (UHT_AUI.getGameOption(event.id).isInvalid) {
+          UHT_UIGameEvents.dispatch("GE_UPDATE_GAME_OPTION", { id: event.id, isInvalid: false });
+        }
+        if (isValid) {
+          if (event.id == "winChance") {
+            if (UHT_AUI.getGameOption(event.id).value != uiXTTranslator.sliderChance) {
+              uiXTTranslator.sliderChance = UHT_AUI.getGameOption(event.id).value;
+              XTInSync.SetFloat("LimboWinChance_SliderValue", uiXTTranslator.sliderChance);
+            }
+            if (UHT_AUI.getGameOption(event.id).valueNum != uiXTTranslator.numChance) {
+              uiXTTranslator.numChance = UHT_AUI.getGameOption(event.id).valueNum;
+              XTInSync.SetFloat("LimboBet_WinChance", uiXTTranslator.numChance);
+            }
+          } else if (event.id == "targetMultiplier") {
+            if (UHT_AUI.getGameOption(event.id).value != uiXTTranslator.sliderMulti) {
+              uiXTTranslator.sliderMulti = UHT_AUI.getGameOption(event.id).value;
+              XTInSync.SetFloat("LimboMultiplier_SliderValue", uiXTTranslator.sliderMulti);
+            }
+            if (UHT_AUI.getGameOption(event.id).valueNum != uiXTTranslator.numMulti) {
+              uiXTTranslator.numMulti = UHT_AUI.getGameOption(event.id).valueNum;
+              XTInSync.SetFloat("LimboBet_Multiplier", uiXTTranslator.numMulti);
+            }
+          }
+          UpdateOptionsPreview();
+          UpdateMaxWin();
+        }
+        break;
+    }
+    UHT_UIGameEvents.dispatch("GE_UPDATE_GAME_OPTION", { id: "betbutton", label: "GAME_OPTIONS.BET_LABEL", icon: null });
+  }
+  function OnAutoplayToggle(event) {
+    if (event == true) {
+      HideSingleBetOptions();
+      UpdateAutoplaySettings();
+      HideOptions("autoplayStopButton");
+    } else {
+      HideAutoplayOptions();
+    }
+    UpdateOptionsPreview();
+    HideOptions(["EndRoundLose", "EndRoundWin"]);
+    UHT_UIGameEvents.dispatch("GE_UPDATE_GAME_OPTION", { id: "betbutton", label: "GAME_OPTIONS.BET_LABEL", icon: null });
+    UHT_UIGameEvents.dispatch("GE_BET_RUNNING", false);
+    UHT_UIGameEvents.dispatch("GE_ROUND_ENDED", false);
+    uiXTTranslator.betRunningSet = false;
+  }
+  function OnButtonClicked(event) {
+    switch (event.id) {
+      case "betbutton": {
+        XTInSync.TriggerEvent(Vars.Evt_DataToCode_Pressed_Spin);
+        break;
+      }
+      case "autoplayStartButton": {
+        FillAutoplaySettings();
+        XTInSync.TriggerEvent(Vars.Evt_DataToCode_StartAutoplay);
+        break;
+      }
+      case "autoplayStopButton": {
+        if (VSGameStateManager.GetState() == VSGameState.ArcadeMainResult || VSGameStateManager.GetState() == VSGameState.ArcadeMainResultBonusRounds) {
+          HideOptions(["EndRoundWin", "EndRoundLose"]);
+          UHT_UIGameEvents.dispatch("GE_BET_RUNNING", false);
+          UHT_UIGameEvents.dispatch("GE_ROUND_ENDED", false);
+        }
+        UHT_UIGameEvents.dispatch("GE_AUTOPLAY_ACTIVE", false);
+        HideAutoplayOptions();
+        UpdateOptionsPreview();
+        XTInSync.TriggerEvent(Vars.Evt_DataToCode_StopAutoplay);
+        break;
+      }
+    }
+  }
+  function UpdateOptionsPreview() {
+    var options = [];
+    options.push({ id: "winChance", icon: componentIcons.chancePreviewIcon, label: "GAME_OPTIONS.CHANCE_RESULT", labelParams: { chanceValue: XT.GetFloat("LimboBet_WinChance") } });
+    options.push({ id: "targetMultiplier", icon: componentIcons.multiplierPreviewIcon, label: "GAME_OPTIONS.MULTIPLIER_RESULT", labelParams: { multiValue: XT.GetFloat("LimboBet_Multiplier") } });
+    if (UHT_AUI.isAutoPlayActive() && uiXTTranslator.hasAdvancedOptionsModified) {
+      options.push({ id: "betChangeOnWin", icon: componentIcons.advanceSettingsPreviewIcon });
+    }
+    UHT_UIGameEvents.dispatch("GE_SET_BET_OPTIONS_PREVIEW", options);
+  }
+  function UpdateAutoplaySettings() {
+    var CashDecreasesMaxValue = XT.GetDouble(Vars.BalanceReceived) + XT.GetDouble(Vars.BonusBalanceReceived);
+    var decreaseValue = UHT_AUI.getGameOption("stopAutoplayOnLoss").value;
+    decreaseValue = UHTMath.clamp(decreaseValue, 0, CashDecreasesMaxValue);
+    UHT_UIGameEvents.dispatch("GE_UPDATE_GAME_OPTION", { id: "stopAutoplayOnLoss", value: decreaseValue, max: CashDecreasesMaxValue });
+  }
+  function FillAutoplaySettings() {
+    if (UHT_AUI.getGameOption("bets").value.value == Infinity) {
+      XTInSync.SetInt(Vars.AutoplaySpinsRequested, 99999999);
+    } else {
+      XTInSync.SetInt(Vars.AutoplaySpinsRequested, UHT_AUI.getGameOption("bets").value.value);
+    }
+    var s = new AdvancedAutoplaySettings();
+    s.cashIncreasesValue = Math.round(UHT_AUI.getGameOption("stopAutoplayOnProfit").value * 100) / 100;
+    s.stopIfCashIncreases = s.cashIncreasesValue > 0;
+    s.cashDecreasesValue = Math.round(UHT_AUI.getGameOption("stopAutoplayOnLoss").value * 100) / 100;
+    s.stopIfCashDecreases = XT.GetBool(Vars.Jurisdiction_MandatoryAutoplayLossLimit) || s.cashDecreasesValue > 0;
+    s.onWinBetReset = UHT_AUI.getGameOption("betChangeOnWin").isReset;
+    s.onWinBetPercentChange = UHT_AUI.getGameOption("betChangeOnWin").value;
+    s.onLoseBetReset = UHT_AUI.getGameOption("betChangeOnLose").isReset;
+    s.onLoseBetPercentChange = UHT_AUI.getGameOption("betChangeOnLose").value;
+    s.initialBalance = XT.GetDouble(Vars.BalanceReceived) + XT.GetDouble(Vars.BonusBalanceReceived);
+    s.initialBet = CoinManager.GetNextTotalBet();
+    XTInSync.SetObject(Vars.AdvancedAutoplaySettings, s);
+  }
+  var CurrentHiddenOptions = ["bets", "autoplayStartButton", "autoplayStopButton", "betChangeOnWin", "betChangeOnLose", "stopAutoplayOnLoss", "stopAutoplayOnProfit", "betbutton", "EndRoundWin", "EndRoundLose", "winChance", "targetMultiplier", "SHOEXC", "MINBETW"];
+  var SingleBetOptions = ["betbutton", "winChance", "targetMultiplier"];
+  var AutoplayOptions = ["bets", "autoplayStartButton", "autoplayStopButton", "betChangeOnWin", "betChangeOnLose", "stopAutoplayOnLoss", "stopAutoplayOnProfit", "winChance", "targetMultiplier"];
+  function EnableOptionsOnEndRun() {
+    if (!uiXTTranslator.betPlaced) {
+      UHT_UIGameEvents.dispatch("GE_UPDATE_GAME_OPTION", { id: "betbutton", label: "GAME_OPTIONS.BET_LABEL", icon: null });
+    } else {
+      UHT_UIGameEvents.dispatch("GE_UPDATE_GAME_OPTION", { id: "betbutton", label: "GAME_OPTIONS.REBET", icon: componentIcons.rebet });
+    }
+    if (uiXTTranslator.isInBonusRounds) {
+      uiXTTranslator.betAmountShouldEnable = true;
+    } else {
+      UHT_UIGameEvents.dispatch("GE_UPDATE_GAME_OPTION", { id: "def_betController", disabled: false });
+      UHT_UIGameEvents.dispatch("GE_UPDATE_GAME_OPTION", { id: "betChangeOnLose", disabled: false });
+      UHT_UIGameEvents.dispatch("GE_UPDATE_GAME_OPTION", { id: "betChangeOnWin", disabled: false });
+    }
+    UHT_UIGameEvents.dispatch("GE_UPDATE_GAME_OPTION", { id: "betbutton", disabled: false });
+    if (!uiXTTranslator.isMALL || UHT_AUI.getGameOption("stopAutoplayOnLoss").value > 0)
+      UHT_UIGameEvents.dispatch("GE_UPDATE_GAME_OPTION", { id: "autoplayStartButton", disabled: false });
+    UHT_UIGameEvents.dispatch("GE_UPDATE_GAME_OPTION", { id: "bets", disabled: false });
+    UHT_UIGameEvents.dispatch("GE_UPDATE_GAME_OPTION", { id: "stopAutoplayOnLoss", disabled: false });
+    UHT_UIGameEvents.dispatch("GE_UPDATE_GAME_OPTION", { id: "stopAutoplayOnProfit", disabled: false });
+    UHT_UIGameEvents.dispatch("GE_UPDATE_GAME_OPTION", { id: "winChance", disabled: false });
+    UHT_UIGameEvents.dispatch("GE_UPDATE_GAME_OPTION", { id: "targetMultiplier", disabled: false });
+    UHT_UIGameEvents.dispatch("GE_BET_INPUT_DISABLED", false);
+    UHT_UIGameEvents.dispatch("GE_AUTOPLAY_DISABLED", false);
+  }
+  function DisableOptionsOnStartRun() {
+    uiXTTranslator.betAmountShouldEnable = false;
+    UHT_UIGameEvents.dispatch("GE_UPDATE_GAME_OPTION", { id: "betbutton", disabled: true });
+    UHT_UIGameEvents.dispatch("GE_UPDATE_GAME_OPTION", { id: "def_betController", disabled: true });
+    UHT_UIGameEvents.dispatch("GE_UPDATE_GAME_OPTION", { id: "bets", disabled: true });
+    UHT_UIGameEvents.dispatch("GE_UPDATE_GAME_OPTION", { id: "autoplayStartButton", disabled: true });
+    UHT_UIGameEvents.dispatch("GE_UPDATE_GAME_OPTION", { id: "stopAutoplayOnLoss", disabled: true });
+    UHT_UIGameEvents.dispatch("GE_UPDATE_GAME_OPTION", { id: "stopAutoplayOnProfit", disabled: true });
+    UHT_UIGameEvents.dispatch("GE_UPDATE_GAME_OPTION", { id: "betChangeOnLose", disabled: true });
+    UHT_UIGameEvents.dispatch("GE_UPDATE_GAME_OPTION", { id: "betChangeOnWin", disabled: true });
+    UHT_UIGameEvents.dispatch("GE_UPDATE_GAME_OPTION", { id: "winChance", disabled: true });
+    UHT_UIGameEvents.dispatch("GE_UPDATE_GAME_OPTION", { id: "targetMultiplier", disabled: true });
+    UHT_UIGameEvents.dispatch("GE_BET_INPUT_DISABLED", true);
+    UHT_UIGameEvents.dispatch("GE_AUTOPLAY_DISABLED", true);
+  }
+  function HideAutoplayOptions() {
+    CurrentHiddenOptions = CurrentHiddenOptions.concat(AutoplayOptions);
+    CurrentHiddenOptions = CurrentHiddenOptions.filter((word) => !SingleBetOptions.includes(word));
+    CurrentHiddenOptions = CurrentHiddenOptions.filter((item, idx) => CurrentHiddenOptions.indexOf(item) === idx);
+    UHT_UIGameEvents.dispatch("GE_HIDDEN_GAME_OPTIONS", CurrentHiddenOptions);
+  }
+  function HideSingleBetOptions() {
+    CurrentHiddenOptions = CurrentHiddenOptions.concat(SingleBetOptions);
+    CurrentHiddenOptions = CurrentHiddenOptions.filter((word) => !AutoplayOptions.includes(word));
+    CurrentHiddenOptions = CurrentHiddenOptions.filter((item, idx) => CurrentHiddenOptions.indexOf(item) === idx);
+    UHT_UIGameEvents.dispatch("GE_HIDDEN_GAME_OPTIONS", CurrentHiddenOptions);
+  }
+  function HideOptions(Options) {
+    if (Options != void 0)
+      CurrentHiddenOptions = CurrentHiddenOptions.concat(Options);
+    CurrentHiddenOptions = CurrentHiddenOptions.filter((item, idx) => CurrentHiddenOptions.indexOf(item) === idx);
+    UHT_UIGameEvents.dispatch("GE_HIDDEN_GAME_OPTIONS", CurrentHiddenOptions);
+  }
+  function ShowOptions(Options) {
+    if (Options != void 0)
+      CurrentHiddenOptions = CurrentHiddenOptions.filter((word) => !Options.includes(word));
+    UHT_UIGameEvents.dispatch("GE_HIDDEN_GAME_OPTIONS", CurrentHiddenOptions);
+  }
+  function CheckLimitAutoPlays() {
+    var checkLimap = checkIsRequired("LIMAP");
+    if (!checkLimap)
+      return;
+    var limit = _number.otoi(checkLimap[0]);
+    if (!limit)
+      return;
+    var changed = false;
+    var options = UHT_AUI.getGameOption("bets").options;
+    while (options[options.length - 1].value > limit) {
+      options.pop();
+      changed = true;
+    }
+    if (changed) {
+      UHT_UIGameEvents.dispatch("GE_UPDATE_GAME_OPTION", { id: "bets", options });
+    }
+  }
+  function CheckMinBetW() {
+    if (checkIsRequired("MINBETW")) {
+      UHT_UIEvents.subscribe("UHT_Arcade_MINBETW", (data) => {
+        console.log("#show:", data);
+        if (data.show) {
+          UHT_UIGameEvents.dispatch("GE_UPDATE_GAME_OPTION", { id: "MINBETW", textParams: { val: data.minBet } });
+          ShowOptions(["MINBETW"]);
+        } else {
+          HideOptions(["MINBETW"]);
+        }
+      });
+    }
+  }
+  function UpdateMaxWin() {
+    var betValue = UHT_AUI.getGameOption("def_betController").value;
+    var maxWin = 0;
+    if (betValue < XT.GetDouble(Vars.MinTotalBetFromServer) || XT.GetDouble("CurrentAllowedMaxTotalBet") < betValue) {
+      UHT_UIGameEvents.dispatch("GE_UPDATE_GAME_OPTION", { id: "def_betController", rightLabel: "" });
+      return;
+    } else if (UHT_AUI.getGameOption("def_betController").rightLabel == "") {
+      UHT_UIGameEvents.dispatch("GE_UPDATE_GAME_OPTION", { id: "def_betController", rightLabel: "GAME_OPTIONS.MAX_WIN_INFO" });
+    }
+    maxWin = betValue * XT.GetFloat("LimboBet_Multiplier");
+    let maxwinstr = LocaleManager.FormatValue(maxWin, new FormatOptions());
+    UHT_UIGameEvents.dispatch("GE_UPDATE_GAME_OPTION", { id: "def_betController", rightLabelParams: { maxWin: maxwinstr } });
+  }
+
+  // src/main.js
+  InitUI();
+  var UIXTTranslator = class {
+    constructor() {
+      this.bettingData = null;
+      this.roundID = "";
+      this.resultIndex = 0;
+      this.betPlaced = false;
+      this.sliderMulti = 0;
+      this.sliderChance = 0;
+      this.numMulti = 0;
+      this.numChance = 0;
+      this.lastLimboResponse = null;
+      this.hasAdvancedOptionsModified = false;
+      this.isInBonusRounds = false;
+      this.betAmountShouldEnable = false;
+      this.continuousSpin = false;
+      this.optionsShouldEnable = false;
+      this.isMALL = false;
+      this.canvasRect = null;
+      this.uiIsHidden = false;
+      EventManager.AddHandler(GameEvents["evtXTRegisterCallbacks"], () => {
+        this.XTRegisterCallbacks();
+      }, this);
+    }
+    XTRegisterCallbacks() {
+      XT.RegisterCallbackObject(Arcade_Vars.BettingData, this.OnBettingDataObject, this);
+      XT.RegisterCallbackEvent(Vars.Evt_Internal_GameInit, this.OnGameInit, this);
+      XT.RegisterCallbackInt(Vars.AutoplaySpinsLeft, this.AutoplaySpinsLeft, this);
+      XT.RegisterCallbackInt(Vars.AutoplaySpinsLeftDisplayed, this.AutoplayDisplayChanged, this);
+      XT.RegisterCallbackBool("InputActive", this.OnCanChangeOptions, this);
+      XT.RegisterCallbackBool(Vars.ContinuousSpin, this.OnContinuousSpin, this);
+      XT.RegisterCallbackBool(Arcade_Vars.BonusRounds_isBonusRounds, this.OnBonusRounds, this);
+      XT.RegisterCallbackEvent(Vars.Evt_Internal_ChangeVSGameState, this.OnStateChanged, this);
+      XT.RegisterCallbackEvent(Vars.Evt_DataToCode_Pressed_Spin, this.OnPressedSpin, this);
+      XT.RegisterCallbackEvent(Vars.Evt_Internal_BetChanged, UpdateAutoplaySettings, this);
+      XT.RegisterCallbackEvent(Vars.BalanceDisplayed, UpdateAutoplaySettings, this);
+      XT.RegisterCallbackString("RoundId", this.OnRoundIdChanged, this);
+      XT.RegisterCallbackFloat("LimboBet_Multiplier", this.UpdateMultiplierNumericValue, this);
+      XT.RegisterCallbackFloat("LimboBet_WinChance", this.UpdateWinChanceNumericValue, this);
+      XT.RegisterCallbackFloat("LimboMultiplier_SliderValue", this.UpdateMultiplierSliderValue, this);
+      XT.RegisterCallbackFloat("LimboWinChance_SliderValue", this.UpdateWinChanceSliderValue, this);
+      XT.RegisterCallbackObject("lastLimboResponse", this.UpdateLimboResponse, this);
+      XT.RegisterCallbackEvent(Arcade_Vars.BetPlaced, this.OnBetPlaced, this);
+      UHT_UIEvents.subscribe("UE_CANVAS_RESIZED", this.OnCanvasResized);
+      XT.RegisterCallbackObject("CanvasRect", this.OnCanvasRect, this);
+      XT.RegisterCallbackDouble("CurrentAllowedMaxTotalBet", UpdateMaxWin, this);
+      XT.RegisterCallbackEvent(Vars.Evt_Internal_ForceUpdateBetValues, UpdateMaxWin, this);
+      XT.RegisterCallbackEvent("Evt_SetSmartBetFinished", UpdateMaxWin, this);
+      XT.RegisterCallbackEvent(Vars.Evt_Internal_BetChanged, UpdateMaxWin, this);
+      XT.RegisterCallbackEvent(Arcade_Vars.PlayRoundStarted, this.OnPlayRoundStarted, this);
+    }
+    OnPlayRoundStarted() {
+      if (UHT_AUI.isAutoPlayActive()) {
+        HideOptions("autoplayStartButton");
+        ShowOptions("autoplayStopButton");
+      }
+    }
+    OnCanvasResized(event) {
+      XT.SetObject("CanvasRect", event.rect);
+    }
+    OnCanvasRect(rect) {
+      this.canvasRect = rect;
+      this.uiIsHidden = this.canvasRect.orientation == "landscape" && rect.width == window.innerWidth;
+    }
+    ShowOrHideTitle() {
+      var hideTitle = false;
+      if (!this.uiIsHidden) {
+        hideTitle = this.canvasRect.height < 300;
+      }
+      XT.SetBool("ToggleGameTitle", !hideTitle);
+    }
+    OnBetPlaced() {
+      requestAnimationFrame(() => {
+        window.dispatchEvent(new FocusEvent("focus"));
+      });
+    }
+    OnContinuousSpin(param) {
+      this.continuousSpin = param;
+      if (!this.continuousSpin) {
+        if (this.optionsShouldEnable) {
+          this.optionsShouldEnable = false;
+          EnableOptionsOnEndRun();
+        }
+      }
+    }
+    OnBonusRounds(param) {
+      if (param == true) {
+        UHT_UIGameEvents.dispatch("GE_UPDATE_GAME_OPTION", { id: "def_betController", disabled: true });
+        UHT_UIGameEvents.dispatch("GE_UPDATE_GAME_OPTION", { id: "betChangeOnLose", disabled: true, isReset: true });
+        UHT_UIGameEvents.dispatch("GE_UPDATE_GAME_OPTION", { id: "betChangeOnWin", disabled: true, isReset: true });
+      } else if (this.betAmountShouldEnable) {
+        this.betAmountShouldEnable = false;
+        UHT_UIGameEvents.dispatch("GE_UPDATE_GAME_OPTION", { id: "def_betController", disabled: false });
+        UHT_UIGameEvents.dispatch("GE_UPDATE_GAME_OPTION", { id: "betChangeOnLose", disabled: false });
+        UHT_UIGameEvents.dispatch("GE_UPDATE_GAME_OPTION", { id: "betChangeOnWin", disabled: false });
+      }
+      this.isInBonusRounds = param;
+    }
+    UpdateLimboResponse(param) {
+      this.lastLimboResponse = param;
+    }
+    UpdateMultiplierSliderValue(param) {
+      if (this.sliderMulti != param) {
+        this.sliderMulti = param;
+        UHT_UIGameEvents.dispatch("GE_UPDATE_GAME_OPTION", { id: "targetMultiplier", value: param });
+      }
+      UpdateOptionsPreview();
+    }
+    UpdateWinChanceSliderValue(param) {
+      if (this.sliderChance != param) {
+        this.sliderChance = param;
+        UHT_UIGameEvents.dispatch("GE_UPDATE_GAME_OPTION", { id: "winChance", value: param });
+      }
+      UpdateOptionsPreview();
+    }
+    UpdateMultiplierNumericValue(param) {
+      if (this.numMulti != param) {
+        this.numMulti = param;
+        UHT_UIGameEvents.dispatch("GE_UPDATE_GAME_OPTION", { id: "targetMultiplier", valueNum: param });
+      }
+      UpdateOptionsPreview();
+      UpdateMaxWin();
+    }
+    UpdateWinChanceNumericValue(param) {
+      if (this.numChance != param) {
+        this.numChance = param;
+        UHT_UIGameEvents.dispatch("GE_UPDATE_GAME_OPTION", { id: "winChance", valueNum: param });
+      }
+      UpdateOptionsPreview();
+    }
+    OnRoundIdChanged(param) {
+      this.roundID = param;
+      UHT_UIGameEvents.dispatch("GE_SET_GAME_INFO", { gameName: "GAME_OPTIONS.GAME_NAME", sessionID: this.roundID, gameLogo: componentIcons.gameLogo });
+    }
+    OnBettingDataObject(param) {
+      this.bettingData = param;
+      UHT_UIGameEvents.dispatch("GE_UPDATE_GAME_OPTION", {
+        id: "targetMultiplier",
+        minNum: this.bettingData.multiplierRange[0],
+        maxNum: this.bettingData.multiplierRange[1],
+        invalidReasonParams: { minMulti: this.bettingData.multiplierRange[0], maxMulti: this.bettingData.multiplierRange[1] }
+      });
+      UHT_UIGameEvents.dispatch("GE_UPDATE_GAME_OPTION", {
+        id: "winChance",
+        minNum: this.bettingData.winChanceRange[0],
+        maxNum: this.bettingData.winChanceRange[1],
+        invalidReasonParams: { minChance: this.bettingData.winChanceRange[0], maxChance: this.bettingData.winChanceRange[1] }
+      });
+    }
+    OnPressedSpin() {
+      this.currentLaneWin = 0;
+      this.nextLaneWin = 0;
+      this.betPlaced = true;
+      if (UHT_AUI.isAutoPlayActive() && XT.GetInt(Vars.AutoplaySpinsLeft) < 0) {
+        UHT_UIGameEvents.dispatch("GE_AUTOPLAY_ACTIVE", false);
+        HideAutoplayOptions();
+      }
+    }
+    ForcePanelSize() {
+      var panel = document.getElementsByClassName("thepanel");
+      if (panel && panel[0]) {
+        panel[0].classList.add("winPanelSizeSpecific");
+      }
+    }
+    RemoveForcedPanelSize() {
+      var panel = document.getElementsByClassName("thepanel");
+      if (panel && panel[0]) {
+        panel[0].classList.remove("winPanelSizeSpecific");
+      }
+    }
+    OnStateChanged() {
+      if (VSGameStateManager.GetPreviousState() == VSGameStateManager.GetState()) {
+        return;
+      }
+      switch (VSGameStateManager.GetState()) {
+        case VSGameState.ArcadeShowBetResult:
+        case VSGameState.ArcadeBetPlaced:
+        case VSGameState.ArcadeBetPlacedBonusRounds:
+          UHT_UIGameEvents.dispatch("GE_BET_RUNNING", true);
+          UHT_UIGameEvents.dispatch("GE_ROUND_ENDED", false);
+          break;
+        case VSGameState.ArcadeMainResult:
+        case VSGameState.ArcadeMainResultBonusRounds:
+          if (!this.betPlaced)
+            break;
+          var win = XT.GetDouble(Vars.WinDisplayed);
+          var multitext = "0.00x";
+          if (win > 1e-3) {
+            this.countdownWin = win;
+            UHT_UIGameEvents.dispatch("GE_BET_RUNNING", true);
+            var multi = XT.GetDouble(Arcade_Vars.WinDisplayed_AsBetMultiple);
+            var multiFormat = new FormatOptions();
+            multiFormat.hasCurrency = false;
+            multitext = LocaleManager.FormatValue(multi, multiFormat) + "x";
+            var wintext = LocaleManager.FormatValue(win, new FormatOptions());
+            UHT_UIGameEvents.dispatch("GE_UPDATE_GAME_OPTION", { id: "EndRoundWinMultiplier", text: multitext });
+            var isBigWin = VS_Utils.IsBigWin(this.lastLimboResponse.winValue);
+            UHT_UIGameEvents.dispatch("GE_UPDATE_GAME_OPTION", { id: "EndRoundWinValue", text: isBigWin ? "GAME_OPTIONS.BIG_WIN_TEXT" : "GAME_OPTIONS.WIN_TEXT", textParams: { amount: "<span style='color: white;'>" + wintext + "</span>" } });
+            ShowOptions("EndRoundWin");
+            HideOptions("EndRoundLose");
+          } else {
+            UHT_UIGameEvents.dispatch("GE_UPDATE_GAME_OPTION", { id: "EndRoundLoseMultiplier", text: this.lastLimboResponse.svResponseMultiplier + "x" });
+            ShowOptions("EndRoundLose");
+            HideOptions("EndRoundWin");
+          }
+          if (UHT_AUI.isAutoPlayActive() && XT.GetInt(Vars.AutoplaySpinsLeft) < 0 || !UHT_AUI.isAutoPlayActive()) {
+            UHT_UIGameEvents.dispatch("GE_ROUND_ENDED", true);
+          }
+          this.AddNewResult(multitext, win);
+          break;
+      }
+    }
+    AddNewResult(multi, value) {
+      XT.SetBool("ToggleGameTitle", false);
+      var wintext = LocaleManager.FormatValue(value, new FormatOptions());
+      var timeNow = /* @__PURE__ */ new Date();
+      var mins = timeNow.getMinutes();
+      var secs = timeNow.getSeconds();
+      mins = mins < 10 ? "0" + mins.toString() : mins.toString();
+      secs = secs < 10 ? "0" + secs.toString() : secs.toString();
+      var formattedTime = timeNow.getHours().toString() + ":" + mins + ":" + secs;
+      let result = {};
+      result.betLabel = "GAME_OPTIONS.BET_LABEL";
+      result.winLabel = "GAME_OPTIONS.WIN_LABEL";
+      result.index = this.resultIndex++;
+      var multiFormat = new FormatOptions();
+      multiFormat.hasCurrency = false;
+      var multitext = LocaleManager.FormatValue(this.lastLimboResponse.svResponseMultiplier, multiFormat);
+      result.result = multitext + "x";
+      result.bet = LocaleManager.FormatValue(CoinManager.GetLastTotalBet(), new FormatOptions());
+      result.win = wintext;
+      if (value > 1e-3) {
+        if (this.lastLimboResponse.targetMultiplier >= 15)
+          result.cssClass = "uht_result_yellow";
+        else
+          result.cssClass = "uht_result_green";
+      } else {
+        result.cssClass = "uht_result_white";
+      }
+      multitext = LocaleManager.FormatValue(this.lastLimboResponse.targetMultiplier, multiFormat);
+      result.extraFields = [
+        {
+          label: "GAME_OPTIONS.TARGET_MULTIPLIER",
+          value: "GAME_OPTIONS.MULTIPLIER_RESULT",
+          valueParams: { multiValue: multitext }
+        },
+        {
+          label: "GAME_OPTIONS.WIN_CHANCE",
+          value: "GAME_OPTIONS.CHANCE_RESULT",
+          valueParams: { chanceValue: this.lastLimboResponse.targetWinChance }
+        },
+        {
+          label: "GAME_OPTIONS.ROUND_ID",
+          value: this.roundID
+        },
+        {
+          label: "GAME_OPTIONS.TIME_STAMP",
+          value: formattedTime
+        }
+      ];
+      UHT_UIGameEvents.dispatch("GE_ADD_RESULT", result);
+    }
+    OnCanChangeOptions(can) {
+      if (can) {
+        if (this.continuousSpin) {
+          this.optionsShouldEnable = true;
+        } else {
+          EnableOptionsOnEndRun();
+        }
+      } else {
+        this.optionsShouldEnable = false;
+        DisableOptionsOnStartRun();
+      }
+    }
+    OnGameInit() {
+      UpdateAutoBetBadge();
+      if (checkIsRequired("AAP")) {
+        var nbOfAutobets = UHT_AUI.getGameOption("bets").options;
+        var trimmed = nbOfAutobets.filter((element) => element.value <= 100);
+        UHT_UIGameEvents.dispatch("GE_UPDATE_GAME_OPTION", { id: "bets", options: trimmed });
+      } else if (checkIsRequired("INFAP")) {
+        var nbOfAutobets = UHT_AUI.getGameOption("bets").options;
+        nbOfAutobets.push({ name: "Infinit", value: Infinity });
+        UHT_UIGameEvents.dispatch("GE_UPDATE_GAME_OPTION", { id: "bets", options: nbOfAutobets });
+      }
+      UHT_UIGameEvents.dispatch("GE_UPDATE_GAME_OPTION", { id: "targetMultiplier", value: XT.GetFloat("LimboMultiplier_SliderValue") });
+      UHT_UIGameEvents.dispatch("GE_UPDATE_GAME_OPTION", { id: "winChance", value: XT.GetFloat("LimboWinChance_SliderValue") });
+      var currency = LocaleManager.GetCurrencySymbol();
+      UHT_UIGameEvents.dispatch("GE_UPDATE_GAME_OPTION", { id: "stopAutoplayOnLoss", currency });
+      UHT_UIGameEvents.dispatch("GE_UPDATE_GAME_OPTION", { id: "stopAutoplayOnProfit", currency });
+      if (checkIsRequired("SHOEXC")) {
+        ShowOptions("SHOEXC");
+      }
+      ShowOptions(["betbutton", "targetMultiplier", "winChance"]);
+      UHT_UIGameEvents.dispatch("GE_SET_GAME_INFO", { gameName: "GAME_OPTIONS.GAME_NAME", sessionID: this.roundID, gameLogo: componentIcons.gameLogo });
+      UHT_UIGameEvents.dispatch("GE_UPDATE_GAME_OPTION", { id: "winChance", prefix: "GAME_OPTIONS.WIN_CHANCE_PREFFIX", suffix: "GAME_OPTIONS.WIN_CHANCE_SUFFIX" });
+      UHT_UIGameEvents.dispatch("GE_UPDATE_GAME_OPTION", { id: "targetMultiplier", prefix: "GAME_OPTIONS.TARGET_MULTIPLIER_PREFFIX", suffix: "GAME_OPTIONS.TARGET_MULTIPLIER_SUFFIX" });
+      UpdateOptionsPreview();
+      CheckLimitAutoPlays();
+      CheckMinBetW();
+      if (XT.GetBool(Vars.Jurisdiction_MandatoryAutoplayLossLimit)) {
+        this.isMALL = true;
+        UHT_UIGameEvents.dispatch("GE_UPDATE_GAME_OPTION", { id: "autoplayStartButton", disabled: true });
+      }
+      if (checkIsRequired("NOPP")) {
+        UHT_UIGameEvents.dispatch("GE_UPDATE_GAME_OPTION", { id: "EndRoundWinTitle", text: " ", fontSize: "14px" });
+        UHT_UIGameEvents.dispatch("GE_UPDATE_GAME_OPTION", { id: "EndRoundLoseTitle", text: " ", fontSize: "20px" });
+      }
+    }
+    AutoplayDisplayChanged(spins) {
+      if (spins > 1e3) {
+        UHT_UIGameEvents.dispatch("GE_UPDATE_GAME_OPTION", { id: "autoplayStopButton", badgeValue: Infinity });
+      } else {
+        UHT_UIGameEvents.dispatch("GE_UPDATE_GAME_OPTION", { id: "autoplayStopButton", badgeValue: spins });
+      }
+    }
+    AutoplaySpinsLeft(spins) {
+      if (spins == -1 && UHT_AUI.isAutoPlayActive()) {
+        HideOptions("autoplayStopButton");
+        ShowOptions("autoplayStartButton");
+      }
+      console.log("Autoplay ended");
+    }
+  };
+  var uiXTTranslator = new UIXTTranslator();
+})();

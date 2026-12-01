@@ -1,0 +1,76 @@
+
+title_tr_TR.229dba1e.png
+size: 1024,512
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+color
+rotate: false
+xy: 359, 227
+size: 345, 241
+orig: 356, 241
+offset: 4, 0
+index: -1
+flare
+rotate: false
+xy: 706, 175
+size: 246, 120
+orig: 253, 120
+offset: 3, 0
+index: -1
+glow
+rotate: false
+xy: 2, 118
+size: 355, 350
+orig: 355, 350
+offset: 0, 0
+index: -1
+title
+rotate: false
+xy: 706, 297
+size: 214, 171
+orig: 214, 171
+offset: 0, 0
+index: -1
+title_text1
+rotate: false
+xy: 359, 148
+size: 228, 77
+orig: 228, 104
+offset: 0, 11
+index: -1
+title_text1_p
+rotate: false
+xy: 2, 60
+size: 379, 56
+orig: 379, 75
+offset: 0, 5
+index: -1
+title_text2
+rotate: true
+xy: 922, 314
+size: 154, 75
+orig: 154, 104
+offset: 0, 13
+index: -1
+title_text2_p
+rotate: false
+xy: 2, 2
+size: 282, 56
+orig: 282, 75
+offset: 0, 5
+index: -1
+title_text3
+rotate: false
+xy: 383, 75
+size: 200, 71
+orig: 200, 104
+offset: 0, 27
+index: -1
+title_text3_p
+rotate: false
+xy: 383, 7
+size: 239, 66
+orig: 239, 75
+offset: 0, 2
+index: -1

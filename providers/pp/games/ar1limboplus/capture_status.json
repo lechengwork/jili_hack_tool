@@ -1,0 +1,13 @@
+{
+  "platform_id": "129092943",
+  "code": "ar1limboplus",
+  "session": "20261116T095940+0800",
+  "currency": "IDR",
+  "account_type": "R",
+  "requests": 174,
+  "static_files": 56,
+  "errors": 0,
+  "phase": "stopped",
+  "math_rounds": 10,
+  "updated_at": "2026-11-16T02:01:59.746743+00:00"
+}

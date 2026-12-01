@@ -1,0 +1,12 @@
+[
+  {
+    "path": "/touch/sgnew/20210915P/assets/zh_CN.dac4b8dc.json",
+    "url": "https://loader-egame-staging.imspade.net/touch/sgnew/20210915P/assets/zh_CN.dac4b8dc.json",
+    "error": "HTTP Error 403: Forbidden"
+  },
+  {
+    "path": "/touch/sgnew/common/componentsnew/assets/zh_CN.ec900e84.json",
+    "url": "https://loader-egame-staging.imspade.net/touch/sgnew/common/componentsnew/assets/zh_CN.ec900e84.json",
+    "error": "HTTP Error 403: Forbidden"
+  }
+]

@@ -1,0 +1,154 @@
+
+sym_12.28360a58.png
+size: 1024,1024
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+sym_12/ground_1
+rotate: true
+xy: 964, 640
+size: 120, 58
+orig: 120, 82
+offset: 0, 0
+index: -1
+sym_12/ground_2
+rotate: false
+xy: 731, 783
+size: 120, 99
+orig: 120, 164
+offset: 0, 0
+index: -1
+sym_12/ground_3
+rotate: true
+xy: 853, 762
+size: 120, 140
+orig: 120, 246
+offset: 0, 0
+index: -1
+sym_12/ground_4
+rotate: false
+xy: 755, 221
+size: 120, 181
+orig: 120, 328
+offset: 0, 0
+index: -1
+sym_12/ground_5
+rotate: false
+xy: 633, 180
+size: 120, 222
+orig: 120, 410
+offset: 0, 0
+index: -1
+sym_12/ground_6
+rotate: false
+xy: 389, 139
+size: 120, 263
+orig: 120, 492
+offset: 0, 0
+index: -1
+sym_12/scatter
+rotate: false
+xy: 2, 17
+size: 120, 36
+orig: 220, 182
+offset: 50, 50
+index: -1
+sym_12/scatter_00
+rotate: false
+xy: 324, 770
+size: 405, 246
+orig: 420, 382
+offset: 7, 38
+index: -1
+sym_12/scatter_frame_1
+rotate: false
+xy: 389, 55
+size: 120, 82
+orig: 120, 82
+offset: 0, 0
+index: -1
+sym_12/scatter_frame_2
+rotate: true
+xy: 511, 34
+size: 120, 164
+orig: 120, 164
+offset: 0, 0
+index: -1
+sym_12/scatter_frame_3
+rotate: false
+xy: 511, 156
+size: 120, 246
+orig: 120, 246
+offset: 0, 0
+index: -1
+sym_12/scatter_frame_4
+rotate: false
+xy: 267, 64
+size: 120, 328
+orig: 120, 328
+offset: 0, 0
+index: -1
+sym_12/scatter_frame_5
+rotate: true
+xy: 324, 648
+size: 120, 410
+orig: 123, 410
+offset: 2, 0
+index: -1
+sym_12/scatter_frame_6
+rotate: true
+xy: 324, 526
+size: 120, 492
+orig: 120, 492
+offset: 0, 0
+index: -1
+sym_12/skull
+rotate: false
+xy: 736, 668
+size: 90, 113
+orig: 320, 692
+offset: 116, 303
+index: -1
+sym_12/skull2_00
+rotate: false
+xy: 2, 55
+size: 263, 337
+orig: 320, 692
+offset: 21, 227
+index: -1
+sym_12/skull_00
+rotate: false
+xy: 2, 394
+size: 320, 622
+orig: 320, 692
+offset: 0, 70
+index: -1
+sym_12/sym_12_bg_1
+rotate: true
+xy: 324, 404
+size: 120, 492
+orig: 220, 592
+offset: 50, 50
+index: -1
+sym_12/sym_12_bg_2
+rotate: true
+xy: 828, 628
+size: 132, 134
+orig: 220, 592
+offset: 47, 238
+index: -1
+sym_12/sym_12_bg_3
+rotate: true
+xy: 731, 884
+size: 132, 261
+orig: 220, 592
+offset: 47, 281
+index: -1
+sym_12/sym_12_bg_4
+rotate: false
+xy: 677, 2
+size: 127, 176
+orig: 220, 592
+offset: 52, 212
+index: -1
+sym_effect.b12d3f01.atlas

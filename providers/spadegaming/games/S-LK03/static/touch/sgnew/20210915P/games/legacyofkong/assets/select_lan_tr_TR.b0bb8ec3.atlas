@@ -1,0 +1,42 @@
+
+select_lan_tr_TR.d2af65b8.png
+size: 1024,512
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+4scatter_4_2
+rotate: false
+xy: 2, 2
+size: 124, 38
+orig: 474, 269
+offset: 174, 196
+index: -1
+4scatter_4_5
+rotate: false
+xy: 399, 183
+size: 329, 126
+orig: 474, 269
+offset: 66, 45
+index: -1
+4scatter_4_5_000
+rotate: false
+xy: 2, 248
+size: 395, 197
+orig: 474, 269
+offset: 30, 13
+index: -1
+freespin1
+rotate: false
+xy: 399, 311
+size: 325, 134
+orig: 474, 252
+offset: 67, 52
+index: -1
+freespin1_000
+rotate: false
+xy: 2, 42
+size: 388, 204
+orig: 474, 252
+offset: 34, 21
+index: -1
+select_common.ee44303c.atlas

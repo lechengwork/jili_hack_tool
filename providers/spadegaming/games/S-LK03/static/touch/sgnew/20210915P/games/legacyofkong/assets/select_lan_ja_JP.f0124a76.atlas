@@ -1,0 +1,42 @@
+
+select_lan_ja_JP.38b3fc93.png
+size: 1024,512
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+4scatter_4_2
+rotate: false
+xy: 745, 442
+size: 124, 38
+orig: 474, 269
+offset: 176, 197
+index: -1
+4scatter_4_5
+rotate: false
+xy: 2, 2
+size: 306, 125
+orig: 474, 269
+offset: 110, 46
+index: -1
+4scatter_4_5_000
+rotate: false
+xy: 369, 282
+size: 374, 198
+orig: 474, 269
+offset: 74, 12
+index: -1
+freespin1
+rotate: false
+xy: 2, 129
+size: 299, 138
+orig: 474, 252
+offset: 112, 51
+index: -1
+freespin1_000
+rotate: false
+xy: 2, 269
+size: 365, 211
+orig: 474, 252
+offset: 78, 17
+index: -1
+select_common.ee44303c.atlas

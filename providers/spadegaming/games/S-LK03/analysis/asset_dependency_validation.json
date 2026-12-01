@@ -1,0 +1,2314 @@
+{
+  "dependency_source": "Original game/common decoded literal assets, original configs, sprite meta.image, Spine atlas names/pages, font XML pages",
+  "required_files": 727,
+  "present": 727,
+  "missing": [],
+  "failures": {},
+  "rejected_old_html_files": [],
+  "required": {
+    "touch/sgnew/20210915P/games/legacyofkong/Loader_Resource.CDC0QTgq.bundle.iife.js": [
+      "original game entry"
+    ],
+    "touch/sgnew/20210915P/games/legacyofkong/assets/bg_cache.b88f9b34.atlas": [
+      "touch/sgnew/20210915P/games/legacyofkong/assets/bg_cache.b88f9b34.json Spine atlas rule (observed original HTTP)"
+    ],
+    "touch/sgnew/20210915P/games/legacyofkong/assets/bg_cache.b88f9b34.json": [
+      "game.decoded.js"
+    ],
+    "touch/sgnew/20210915P/games/legacyofkong/assets/bgbanner.76629fef.png": [
+      "game.decoded.js"
+    ],
+    "touch/sgnew/20210915P/games/legacyofkong/assets/bigwin_cache.9d37cfb1.atlas": [
+      "touch/sgnew/20210915P/games/legacyofkong/assets/bigwin_cache.9d37cfb1.json Spine atlas rule (observed original HTTP)"
+    ],
+    "touch/sgnew/20210915P/games/legacyofkong/assets/bigwin_cache.9d37cfb1.json": [
+      "game.decoded.js"
+    ],
+    "touch/sgnew/20210915P/games/legacyofkong/assets/bigwin_change_level.54289292.mp3": [
+      "game.decoded.js"
+    ],
+    "touch/sgnew/20210915P/games/legacyofkong/assets/bigwin_coin.27a536a0.atlas": [
+      "touch/sgnew/20210915P/games/legacyofkong/assets/bigwin_coin.27a536a0.json Spine atlas rule (observed original HTTP)"
+    ],
+    "touch/sgnew/20210915P/games/legacyofkong/assets/bigwin_coin.27a536a0.json": [
+      "game.decoded.js"
+    ],
+    "touch/sgnew/20210915P/games/legacyofkong/assets/bigwin_coin.cea4f131.atlas": [
+      "touch/sgnew/20210915P/games/legacyofkong/assets/bigwin_cache.9d37cfb1.atlas atlas page"
+    ],
+    "touch/sgnew/20210915P/games/legacyofkong/assets/bigwin_coin.cfc58c78.png": [
+      "touch/sgnew/20210915P/games/legacyofkong/assets/bigwin_coin.27a536a0.atlas atlas page",
+      "touch/sgnew/20210915P/games/legacyofkong/assets/bigwin_coin.cea4f131.atlas atlas page"
+    ],
+    "touch/sgnew/20210915P/games/legacyofkong/assets/bigwin_common.0ac0e8e1.atlas": [
+      "touch/sgnew/20210915P/games/legacyofkong/assets/bigwin_cache.9d37cfb1.atlas atlas page",
+      "touch/sgnew/20210915P/games/legacyofkong/assets/bigwin_lan_bn_BN.c6dc54df.atlas atlas page",
+      "touch/sgnew/20210915P/games/legacyofkong/assets/bigwin_lan_en_US.adc982b2.atlas atlas page",
+      "touch/sgnew/20210915P/games/legacyofkong/assets/bigwin_lan_es_ES.f56e1156.atlas atlas page",
+      "touch/sgnew/20210915P/games/legacyofkong/assets/bigwin_lan_fr_FR.5f10bafa.atlas atlas page",
+      "touch/sgnew/20210915P/games/legacyofkong/assets/bigwin_lan_hi_HI.157f699f.atlas atlas page",
+      "touch/sgnew/20210915P/games/legacyofkong/assets/bigwin_lan_id_ID.f02360b0.atlas atlas page",
+      "touch/sgnew/20210915P/games/legacyofkong/assets/bigwin_lan_it_IT.f5f79e8f.atlas atlas page",
+      "touch/sgnew/20210915P/games/legacyofkong/assets/bigwin_lan_ja_JP.b6b2c366.atlas atlas page",
+      "touch/sgnew/20210915P/games/legacyofkong/assets/bigwin_lan_ko_KR.fba194bf.atlas atlas page",
+      "touch/sgnew/20210915P/games/legacyofkong/assets/bigwin_lan_pt_PT.a97f6110.atlas atlas page",
+      "touch/sgnew/20210915P/games/legacyofkong/assets/bigwin_lan_ro_RO.2f18b1bc.atlas atlas page",
+      "touch/sgnew/20210915P/games/legacyofkong/assets/bigwin_lan_ru_RU.bd3bb58c.atlas atlas page",
+      "touch/sgnew/20210915P/games/legacyofkong/assets/bigwin_lan_th_TH.83f85853.atlas atlas page",
+      "touch/sgnew/20210915P/games/legacyofkong/assets/bigwin_lan_tr_TR.9f8e9780.atlas atlas page",
+      "touch/sgnew/20210915P/games/legacyofkong/assets/bigwin_lan_vi_VN.4852a939.atlas atlas page",
+      "touch/sgnew/20210915P/games/legacyofkong/assets/bigwin_lan_zh_CN.a4e998d3.atlas atlas page"
+    ],
+    "touch/sgnew/20210915P/games/legacyofkong/assets/bigwin_common.459b595a.png": [
+      "touch/sgnew/20210915P/games/legacyofkong/assets/bigwin_common.0ac0e8e1.atlas atlas page"
+    ],
+    "touch/sgnew/20210915P/games/legacyofkong/assets/bigwin_lan2_bn_BN.b47f276d.png": [
+      "touch/sgnew/20210915P/games/legacyofkong/assets/bigwin_lan_bn_BN.c6dc54df.atlas atlas page"
+    ],
+    "touch/sgnew/20210915P/games/legacyofkong/assets/bigwin_lan2_es_ES.a9c119f4.png": [
+      "touch/sgnew/20210915P/games/legacyofkong/assets/bigwin_lan_es_ES.f56e1156.atlas atlas page"
+    ],
+    "touch/sgnew/20210915P/games/legacyofkong/assets/bigwin_lan2_fr_FR.b48d4320.png": [
+      "touch/sgnew/20210915P/games/legacyofkong/assets/bigwin_lan_fr_FR.5f10bafa.atlas atlas page"
+    ],
+    "touch/sgnew/20210915P/games/legacyofkong/assets/bigwin_lan2_hi_HI.b55bdf63.png": [
+      "touch/sgnew/20210915P/games/legacyofkong/assets/bigwin_lan_hi_HI.157f699f.atlas atlas page"
+    ],
+    "touch/sgnew/20210915P/games/legacyofkong/assets/bigwin_lan2_id_ID.f4a9f38a.png": [
+      "touch/sgnew/20210915P/games/legacyofkong/assets/bigwin_lan_id_ID.f02360b0.atlas atlas page"
+    ],
+    "touch/sgnew/20210915P/games/legacyofkong/assets/bigwin_lan2_it_IT.ee448518.png": [
+      "touch/sgnew/20210915P/games/legacyofkong/assets/bigwin_lan_it_IT.f5f79e8f.atlas atlas page"
+    ],
+    "touch/sgnew/20210915P/games/legacyofkong/assets/bigwin_lan2_ja_JP.96d0c2fa.png": [
+      "touch/sgnew/20210915P/games/legacyofkong/assets/bigwin_lan_ja_JP.b6b2c366.atlas atlas page"
+    ],
+    "touch/sgnew/20210915P/games/legacyofkong/assets/bigwin_lan2_ko_KR.a8a78d53.png": [
+      "touch/sgnew/20210915P/games/legacyofkong/assets/bigwin_lan_ko_KR.fba194bf.atlas atlas page"
+    ],
+    "touch/sgnew/20210915P/games/legacyofkong/assets/bigwin_lan2_pt_PT.39e5bd8f.png": [
+      "touch/sgnew/20210915P/games/legacyofkong/assets/bigwin_lan_pt_PT.a97f6110.atlas atlas page"
+    ],
+    "touch/sgnew/20210915P/games/legacyofkong/assets/bigwin_lan2_ro_RO.16bac6ab.png": [
+      "touch/sgnew/20210915P/games/legacyofkong/assets/bigwin_lan_ro_RO.2f18b1bc.atlas atlas page"
+    ],
+    "touch/sgnew/20210915P/games/legacyofkong/assets/bigwin_lan2_ru_RU.f28c758d.png": [
+      "touch/sgnew/20210915P/games/legacyofkong/assets/bigwin_lan_ru_RU.bd3bb58c.atlas atlas page"
+    ],
+    "touch/sgnew/20210915P/games/legacyofkong/assets/bigwin_lan2_th_TH.0aa4dbda.png": [
+      "touch/sgnew/20210915P/games/legacyofkong/assets/bigwin_lan_th_TH.83f85853.atlas atlas page"
+    ],
+    "touch/sgnew/20210915P/games/legacyofkong/assets/bigwin_lan2_tr_TR.1bf94ae9.png": [
+      "touch/sgnew/20210915P/games/legacyofkong/assets/bigwin_lan_tr_TR.9f8e9780.atlas atlas page"
+    ],
+    "touch/sgnew/20210915P/games/legacyofkong/assets/bigwin_lan2_vi_VN.9c7696a5.png": [
+      "touch/sgnew/20210915P/games/legacyofkong/assets/bigwin_lan_vi_VN.4852a939.atlas atlas page"
+    ],
+    "touch/sgnew/20210915P/games/legacyofkong/assets/bigwin_lan3_fr_FR.312ce552.png": [
+      "touch/sgnew/20210915P/games/legacyofkong/assets/bigwin_lan_fr_FR.5f10bafa.atlas atlas page"
+    ],
+    "touch/sgnew/20210915P/games/legacyofkong/assets/bigwin_lan_bn_BN.9324d374.png": [
+      "touch/sgnew/20210915P/games/legacyofkong/assets/bigwin_lan_bn_BN.c6dc54df.atlas atlas page"
+    ],
+    "touch/sgnew/20210915P/games/legacyofkong/assets/bigwin_lan_bn_BN.c6dc54df.atlas": [
+      "touch/sgnew/20210915P/games/legacyofkong/assets/bigwin_lan_bn_BN.c6dc54df.json Spine atlas rule (observed original HTTP)"
+    ],
+    "touch/sgnew/20210915P/games/legacyofkong/assets/bigwin_lan_bn_BN.c6dc54df.json": [
+      "game.decoded.js"
+    ],
+    "touch/sgnew/20210915P/games/legacyofkong/assets/bigwin_lan_en_US.3cd16d1b.png": [
+      "touch/sgnew/20210915P/games/legacyofkong/assets/bigwin_lan_en_US.adc982b2.atlas atlas page"
+    ],
+    "touch/sgnew/20210915P/games/legacyofkong/assets/bigwin_lan_en_US.adc982b2.atlas": [
+      "touch/sgnew/20210915P/games/legacyofkong/assets/bigwin_lan_en_US.adc982b2.json Spine atlas rule (observed original HTTP)"
+    ],
+    "touch/sgnew/20210915P/games/legacyofkong/assets/bigwin_lan_en_US.adc982b2.json": [
+      "game.decoded.js"
+    ],
+    "touch/sgnew/20210915P/games/legacyofkong/assets/bigwin_lan_es_ES.2081e957.png": [
+      "touch/sgnew/20210915P/games/legacyofkong/assets/bigwin_lan_es_ES.f56e1156.atlas atlas page"
+    ],
+    "touch/sgnew/20210915P/games/legacyofkong/assets/bigwin_lan_es_ES.f56e1156.atlas": [
+      "touch/sgnew/20210915P/games/legacyofkong/assets/bigwin_lan_es_ES.f56e1156.json Spine atlas rule (observed original HTTP)"
+    ],
+    "touch/sgnew/20210915P/games/legacyofkong/assets/bigwin_lan_es_ES.f56e1156.json": [
+      "game.decoded.js"
+    ],
+    "touch/sgnew/20210915P/games/legacyofkong/assets/bigwin_lan_fr_FR.380b5011.png": [
+      "touch/sgnew/20210915P/games/legacyofkong/assets/bigwin_lan_fr_FR.5f10bafa.atlas atlas page"
+    ],
+    "touch/sgnew/20210915P/games/legacyofkong/assets/bigwin_lan_fr_FR.5f10bafa.atlas": [
+      "touch/sgnew/20210915P/games/legacyofkong/assets/bigwin_lan_fr_FR.5f10bafa.json Spine atlas rule (observed original HTTP)"
+    ],
+    "touch/sgnew/20210915P/games/legacyofkong/assets/bigwin_lan_fr_FR.5f10bafa.json": [
+      "game.decoded.js"
+    ],
+    "touch/sgnew/20210915P/games/legacyofkong/assets/bigwin_lan_hi_HI.157f699f.atlas": [
+      "touch/sgnew/20210915P/games/legacyofkong/assets/bigwin_lan_hi_HI.157f699f.json Spine atlas rule (observed original HTTP)"
+    ],
+    "touch/sgnew/20210915P/games/legacyofkong/assets/bigwin_lan_hi_HI.157f699f.json": [
+      "game.decoded.js"
+    ],
+    "touch/sgnew/20210915P/games/legacyofkong/assets/bigwin_lan_hi_HI.dcfe8017.png": [
+      "touch/sgnew/20210915P/games/legacyofkong/assets/bigwin_lan_hi_HI.157f699f.atlas atlas page"
+    ],
+    "touch/sgnew/20210915P/games/legacyofkong/assets/bigwin_lan_id_ID.143db116.png": [
+      "touch/sgnew/20210915P/games/legacyofkong/assets/bigwin_lan_id_ID.f02360b0.atlas atlas page"
+    ],
+    "touch/sgnew/20210915P/games/legacyofkong/assets/bigwin_lan_id_ID.f02360b0.atlas": [
+      "touch/sgnew/20210915P/games/legacyofkong/assets/bigwin_lan_id_ID.f02360b0.json Spine atlas rule (observed original HTTP)"
+    ],
+    "touch/sgnew/20210915P/games/legacyofkong/assets/bigwin_lan_id_ID.f02360b0.json": [
+      "game.decoded.js"
+    ],
+    "touch/sgnew/20210915P/games/legacyofkong/assets/bigwin_lan_it_IT.8fdb6650.png": [
+      "touch/sgnew/20210915P/games/legacyofkong/assets/bigwin_lan_it_IT.f5f79e8f.atlas atlas page"
+    ],
+    "touch/sgnew/20210915P/games/legacyofkong/assets/bigwin_lan_it_IT.f5f79e8f.atlas": [
+      "touch/sgnew/20210915P/games/legacyofkong/assets/bigwin_lan_it_IT.f5f79e8f.json Spine atlas rule (observed original HTTP)"
+    ],
+    "touch/sgnew/20210915P/games/legacyofkong/assets/bigwin_lan_it_IT.f5f79e8f.json": [
+      "game.decoded.js"
+    ],
+    "touch/sgnew/20210915P/games/legacyofkong/assets/bigwin_lan_ja_JP.b6b2c366.atlas": [
+      "touch/sgnew/20210915P/games/legacyofkong/assets/bigwin_lan_ja_JP.b6b2c366.json Spine atlas rule (observed original HTTP)"
+    ],
+    "touch/sgnew/20210915P/games/legacyofkong/assets/bigwin_lan_ja_JP.b6b2c366.json": [
+      "game.decoded.js"
+    ],
+    "touch/sgnew/20210915P/games/legacyofkong/assets/bigwin_lan_ja_JP.d61ef4ba.png": [
+      "touch/sgnew/20210915P/games/legacyofkong/assets/bigwin_lan_ja_JP.b6b2c366.atlas atlas page"
+    ],
+    "touch/sgnew/20210915P/games/legacyofkong/assets/bigwin_lan_ko_KR.bbd762af.png": [
+      "touch/sgnew/20210915P/games/legacyofkong/assets/bigwin_lan_ko_KR.fba194bf.atlas atlas page"
+    ],
+    "touch/sgnew/20210915P/games/legacyofkong/assets/bigwin_lan_ko_KR.fba194bf.atlas": [
+      "touch/sgnew/20210915P/games/legacyofkong/assets/bigwin_lan_ko_KR.fba194bf.json Spine atlas rule (observed original HTTP)"
+    ],
+    "touch/sgnew/20210915P/games/legacyofkong/assets/bigwin_lan_ko_KR.fba194bf.json": [
+      "game.decoded.js"
+    ],
+    "touch/sgnew/20210915P/games/legacyofkong/assets/bigwin_lan_pt_PT.a97f6110.atlas": [
+      "touch/sgnew/20210915P/games/legacyofkong/assets/bigwin_lan_pt_PT.a97f6110.json Spine atlas rule (observed original HTTP)"
+    ],
+    "touch/sgnew/20210915P/games/legacyofkong/assets/bigwin_lan_pt_PT.a97f6110.json": [
+      "game.decoded.js"
+    ],
+    "touch/sgnew/20210915P/games/legacyofkong/assets/bigwin_lan_pt_PT.e664304c.png": [
+      "touch/sgnew/20210915P/games/legacyofkong/assets/bigwin_lan_pt_PT.a97f6110.atlas atlas page"
+    ],
+    "touch/sgnew/20210915P/games/legacyofkong/assets/bigwin_lan_ro_RO.2f18b1bc.atlas": [
+      "touch/sgnew/20210915P/games/legacyofkong/assets/bigwin_lan_ro_RO.2f18b1bc.json Spine atlas rule (observed original HTTP)"
+    ],
+    "touch/sgnew/20210915P/games/legacyofkong/assets/bigwin_lan_ro_RO.2f18b1bc.json": [
+      "game.decoded.js"
+    ],
+    "touch/sgnew/20210915P/games/legacyofkong/assets/bigwin_lan_ro_RO.c40525ac.png": [
+      "touch/sgnew/20210915P/games/legacyofkong/assets/bigwin_lan_ro_RO.2f18b1bc.atlas atlas page"
+    ],
+    "touch/sgnew/20210915P/games/legacyofkong/assets/bigwin_lan_ru_RU.6ab14d5e.png": [
+      "touch/sgnew/20210915P/games/legacyofkong/assets/bigwin_lan_ru_RU.bd3bb58c.atlas atlas page"
+    ],
+    "touch/sgnew/20210915P/games/legacyofkong/assets/bigwin_lan_ru_RU.bd3bb58c.atlas": [
+      "touch/sgnew/20210915P/games/legacyofkong/assets/bigwin_lan_ru_RU.bd3bb58c.json Spine atlas rule (observed original HTTP)"
+    ],
+    "touch/sgnew/20210915P/games/legacyofkong/assets/bigwin_lan_ru_RU.bd3bb58c.json": [
+      "game.decoded.js"
+    ],
+    "touch/sgnew/20210915P/games/legacyofkong/assets/bigwin_lan_th_TH.83f85853.atlas": [
+      "touch/sgnew/20210915P/games/legacyofkong/assets/bigwin_lan_th_TH.83f85853.json Spine atlas rule (observed original HTTP)"
+    ],
+    "touch/sgnew/20210915P/games/legacyofkong/assets/bigwin_lan_th_TH.83f85853.json": [
+      "game.decoded.js"
+    ],
+    "touch/sgnew/20210915P/games/legacyofkong/assets/bigwin_lan_th_TH.9fafb567.png": [
+      "touch/sgnew/20210915P/games/legacyofkong/assets/bigwin_lan_th_TH.83f85853.atlas atlas page"
+    ],
+    "touch/sgnew/20210915P/games/legacyofkong/assets/bigwin_lan_tr_TR.3d5db931.png": [
+      "touch/sgnew/20210915P/games/legacyofkong/assets/bigwin_lan_tr_TR.9f8e9780.atlas atlas page"
+    ],
+    "touch/sgnew/20210915P/games/legacyofkong/assets/bigwin_lan_tr_TR.9f8e9780.atlas": [
+      "touch/sgnew/20210915P/games/legacyofkong/assets/bigwin_lan_tr_TR.9f8e9780.json Spine atlas rule (observed original HTTP)"
+    ],
+    "touch/sgnew/20210915P/games/legacyofkong/assets/bigwin_lan_tr_TR.9f8e9780.json": [
+      "game.decoded.js"
+    ],
+    "touch/sgnew/20210915P/games/legacyofkong/assets/bigwin_lan_vi_VN.2ddebc85.png": [
+      "touch/sgnew/20210915P/games/legacyofkong/assets/bigwin_lan_vi_VN.4852a939.atlas atlas page"
+    ],
+    "touch/sgnew/20210915P/games/legacyofkong/assets/bigwin_lan_vi_VN.4852a939.atlas": [
+      "touch/sgnew/20210915P/games/legacyofkong/assets/bigwin_lan_vi_VN.4852a939.json Spine atlas rule (observed original HTTP)"
+    ],
+    "touch/sgnew/20210915P/games/legacyofkong/assets/bigwin_lan_vi_VN.4852a939.json": [
+      "game.decoded.js"
+    ],
+    "touch/sgnew/20210915P/games/legacyofkong/assets/bigwin_lan_zh_CN.a4e998d3.atlas": [
+      "touch/sgnew/20210915P/games/legacyofkong/assets/bigwin_lan_zh_CN.a4e998d3.json Spine atlas rule (observed original HTTP)"
+    ],
+    "touch/sgnew/20210915P/games/legacyofkong/assets/bigwin_lan_zh_CN.a4e998d3.json": [
+      "game.decoded.js"
+    ],
+    "touch/sgnew/20210915P/games/legacyofkong/assets/bigwin_lan_zh_CN.ef061e07.png": [
+      "touch/sgnew/20210915P/games/legacyofkong/assets/bigwin_lan_zh_CN.a4e998d3.atlas atlas page"
+    ],
+    "touch/sgnew/20210915P/games/legacyofkong/assets/bigwin_num.0c38de45.xml": [
+      "game.decoded.js"
+    ],
+    "touch/sgnew/20210915P/games/legacyofkong/assets/bigwin_num.5dd66523.png": [
+      "touch/sgnew/20210915P/games/legacyofkong/assets/bigwin_num.0c38de45.xml font page"
+    ],
+    "touch/sgnew/20210915P/games/legacyofkong/assets/btn_buyfeature.400c3197.mp3": [
+      "game.decoded.js"
+    ],
+    "touch/sgnew/20210915P/games/legacyofkong/assets/btn_click.cbfb8339.mp3": [
+      "game.decoded.js"
+    ],
+    "touch/sgnew/20210915P/games/legacyofkong/assets/buyfeature_common.1e17e9a1.json": [
+      "game.decoded.js"
+    ],
+    "touch/sgnew/20210915P/games/legacyofkong/assets/buyfeature_common.6b53c496.png": [
+      "touch/sgnew/20210915P/games/legacyofkong/assets/buyfeature_common.1e17e9a1.json meta.image"
+    ],
+    "touch/sgnew/20210915P/games/legacyofkong/assets/buyfeature_lan_bn_BN.3cdf5ec2.png": [
+      "touch/sgnew/20210915P/games/legacyofkong/assets/buyfeature_lan_bn_BN.d3401399.json meta.image"
+    ],
+    "touch/sgnew/20210915P/games/legacyofkong/assets/buyfeature_lan_bn_BN.d3401399.json": [
+      "game.decoded.js"
+    ],
+    "touch/sgnew/20210915P/games/legacyofkong/assets/buyfeature_lan_en_US.5acee395.png": [
+      "touch/sgnew/20210915P/games/legacyofkong/assets/buyfeature_lan_en_US.88f09e4f.json meta.image"
+    ],
+    "touch/sgnew/20210915P/games/legacyofkong/assets/buyfeature_lan_en_US.88f09e4f.json": [
+      "game.decoded.js"
+    ],
+    "touch/sgnew/20210915P/games/legacyofkong/assets/buyfeature_lan_es_ES.78cf5573.png": [
+      "touch/sgnew/20210915P/games/legacyofkong/assets/buyfeature_lan_es_ES.aae83836.json meta.image"
+    ],
+    "touch/sgnew/20210915P/games/legacyofkong/assets/buyfeature_lan_es_ES.aae83836.json": [
+      "game.decoded.js"
+    ],
+    "touch/sgnew/20210915P/games/legacyofkong/assets/buyfeature_lan_fr_FR.56b8e17c.json": [
+      "game.decoded.js"
+    ],
+    "touch/sgnew/20210915P/games/legacyofkong/assets/buyfeature_lan_fr_FR.600ff982.png": [
+      "touch/sgnew/20210915P/games/legacyofkong/assets/buyfeature_lan_fr_FR.56b8e17c.json meta.image"
+    ],
+    "touch/sgnew/20210915P/games/legacyofkong/assets/buyfeature_lan_hi_HI.198d8381.json": [
+      "game.decoded.js"
+    ],
+    "touch/sgnew/20210915P/games/legacyofkong/assets/buyfeature_lan_hi_HI.58bcfe2e.png": [
+      "touch/sgnew/20210915P/games/legacyofkong/assets/buyfeature_lan_hi_HI.198d8381.json meta.image"
+    ],
+    "touch/sgnew/20210915P/games/legacyofkong/assets/buyfeature_lan_id_ID.1a9e64e5.png": [
+      "touch/sgnew/20210915P/games/legacyofkong/assets/buyfeature_lan_id_ID.9256f1fb.json meta.image"
+    ],
+    "touch/sgnew/20210915P/games/legacyofkong/assets/buyfeature_lan_id_ID.9256f1fb.json": [
+      "game.decoded.js"
+    ],
+    "touch/sgnew/20210915P/games/legacyofkong/assets/buyfeature_lan_it_IT.69f07ee1.png": [
+      "touch/sgnew/20210915P/games/legacyofkong/assets/buyfeature_lan_it_IT.ece94660.json meta.image"
+    ],
+    "touch/sgnew/20210915P/games/legacyofkong/assets/buyfeature_lan_it_IT.ece94660.json": [
+      "game.decoded.js"
+    ],
+    "touch/sgnew/20210915P/games/legacyofkong/assets/buyfeature_lan_ja_JP.11b2be9d.png": [
+      "touch/sgnew/20210915P/games/legacyofkong/assets/buyfeature_lan_ja_JP.ca47d5b4.json meta.image"
+    ],
+    "touch/sgnew/20210915P/games/legacyofkong/assets/buyfeature_lan_ja_JP.ca47d5b4.json": [
+      "game.decoded.js"
+    ],
+    "touch/sgnew/20210915P/games/legacyofkong/assets/buyfeature_lan_ko_KR.31f49e66.json": [
+      "game.decoded.js"
+    ],
+    "touch/sgnew/20210915P/games/legacyofkong/assets/buyfeature_lan_ko_KR.790dfdf0.png": [
+      "touch/sgnew/20210915P/games/legacyofkong/assets/buyfeature_lan_ko_KR.31f49e66.json meta.image"
+    ],
+    "touch/sgnew/20210915P/games/legacyofkong/assets/buyfeature_lan_pt_PT.2d0a29f4.json": [
+      "game.decoded.js"
+    ],
+    "touch/sgnew/20210915P/games/legacyofkong/assets/buyfeature_lan_pt_PT.b40817f3.png": [
+      "touch/sgnew/20210915P/games/legacyofkong/assets/buyfeature_lan_pt_PT.2d0a29f4.json meta.image"
+    ],
+    "touch/sgnew/20210915P/games/legacyofkong/assets/buyfeature_lan_ro_RO.249fa3f7.json": [
+      "game.decoded.js"
+    ],
+    "touch/sgnew/20210915P/games/legacyofkong/assets/buyfeature_lan_ro_RO.6a458ee9.png": [
+      "touch/sgnew/20210915P/games/legacyofkong/assets/buyfeature_lan_ro_RO.249fa3f7.json meta.image"
+    ],
+    "touch/sgnew/20210915P/games/legacyofkong/assets/buyfeature_lan_ru_RU.b0c31888.json": [
+      "game.decoded.js"
+    ],
+    "touch/sgnew/20210915P/games/legacyofkong/assets/buyfeature_lan_ru_RU.f35c4568.png": [
+      "touch/sgnew/20210915P/games/legacyofkong/assets/buyfeature_lan_ru_RU.b0c31888.json meta.image"
+    ],
+    "touch/sgnew/20210915P/games/legacyofkong/assets/buyfeature_lan_th_TH.3c4fe1c2.json": [
+      "game.decoded.js"
+    ],
+    "touch/sgnew/20210915P/games/legacyofkong/assets/buyfeature_lan_th_TH.7fad6cc4.png": [
+      "touch/sgnew/20210915P/games/legacyofkong/assets/buyfeature_lan_th_TH.3c4fe1c2.json meta.image"
+    ],
+    "touch/sgnew/20210915P/games/legacyofkong/assets/buyfeature_lan_tr_TR.5592bf0e.json": [
+      "game.decoded.js"
+    ],
+    "touch/sgnew/20210915P/games/legacyofkong/assets/buyfeature_lan_tr_TR.eba8eb24.png": [
+      "touch/sgnew/20210915P/games/legacyofkong/assets/buyfeature_lan_tr_TR.5592bf0e.json meta.image"
+    ],
+    "touch/sgnew/20210915P/games/legacyofkong/assets/buyfeature_lan_vi_VN.3953b974.png": [
+      "touch/sgnew/20210915P/games/legacyofkong/assets/buyfeature_lan_vi_VN.70845d80.json meta.image"
+    ],
+    "touch/sgnew/20210915P/games/legacyofkong/assets/buyfeature_lan_vi_VN.70845d80.json": [
+      "game.decoded.js"
+    ],
+    "touch/sgnew/20210915P/games/legacyofkong/assets/buyfeature_lan_zh_CN.335d7cb1.png": [
+      "touch/sgnew/20210915P/games/legacyofkong/assets/buyfeature_lan_zh_CN.ed1c275f.json meta.image"
+    ],
+    "touch/sgnew/20210915P/games/legacyofkong/assets/buyfeature_lan_zh_CN.ed1c275f.json": [
+      "game.decoded.js"
+    ],
+    "touch/sgnew/20210915P/games/legacyofkong/assets/buyfeature_num.889d6b55.xml": [
+      "game.decoded.js"
+    ],
+    "touch/sgnew/20210915P/games/legacyofkong/assets/buyfeature_num.98946783.png": [
+      "touch/sgnew/20210915P/games/legacyofkong/assets/buyfeature_num.889d6b55.xml font page"
+    ],
+    "touch/sgnew/20210915P/games/legacyofkong/assets/buyfeature_popup.e9fc750d.mp3": [
+      "game.decoded.js"
+    ],
+    "touch/sgnew/20210915P/games/legacyofkong/assets/coin.53805646.png": [
+      "touch/sgnew/20210915P/games/legacyofkong/assets/coin.e25a498f.json meta.image"
+    ],
+    "touch/sgnew/20210915P/games/legacyofkong/assets/coin.e25a498f.json": [
+      "game.decoded.js"
+    ],
+    "touch/sgnew/20210915P/games/legacyofkong/assets/controlbar_frame.c1a26e1f.png": [
+      "game.decoded.js"
+    ],
+    "touch/sgnew/20210915P/games/legacyofkong/assets/controlbar_frame2.001c6739.png": [
+      "game.decoded.js"
+    ],
+    "touch/sgnew/20210915P/games/legacyofkong/assets/controlbar_main.afdc26c4.png": [
+      "game.decoded.js"
+    ],
+    "touch/sgnew/20210915P/games/legacyofkong/assets/fg.2bb3ed60.atlas": [
+      "touch/sgnew/20210915P/games/legacyofkong/assets/fg.2bb3ed60.json Spine atlas rule (observed original HTTP)"
+    ],
+    "touch/sgnew/20210915P/games/legacyofkong/assets/fg.2bb3ed60.json": [
+      "game.decoded.js"
+    ],
+    "touch/sgnew/20210915P/games/legacyofkong/assets/fg.43b1d86b.png": [
+      "touch/sgnew/20210915P/games/legacyofkong/assets/fg.2bb3ed60.atlas atlas page",
+      "touch/sgnew/20210915P/games/legacyofkong/assets/fg.a085b21a.atlas atlas page"
+    ],
+    "touch/sgnew/20210915P/games/legacyofkong/assets/fg.a085b21a.atlas": [
+      "touch/sgnew/20210915P/games/legacyofkong/assets/bg_cache.b88f9b34.atlas atlas page"
+    ],
+    "touch/sgnew/20210915P/games/legacyofkong/assets/fg_b.3fc05daa.jpg": [
+      "touch/sgnew/20210915P/games/legacyofkong/assets/fg_b.f4b5694f.atlas atlas page"
+    ],
+    "touch/sgnew/20210915P/games/legacyofkong/assets/fg_b.f4b5694f.atlas": [
+      "touch/sgnew/20210915P/games/legacyofkong/assets/bg_cache.b88f9b34.atlas atlas page",
+      "touch/sgnew/20210915P/games/legacyofkong/assets/fg.2bb3ed60.atlas atlas page",
+      "touch/sgnew/20210915P/games/legacyofkong/assets/fg.a085b21a.atlas atlas page"
+    ],
+    "touch/sgnew/20210915P/games/legacyofkong/assets/fg_b2.354b199f.jpg": [
+      "touch/sgnew/20210915P/games/legacyofkong/assets/fg_b.f4b5694f.atlas atlas page"
+    ],
+    "touch/sgnew/20210915P/games/legacyofkong/assets/fg_effect.0369e087.atlas": [
+      "touch/sgnew/20210915P/games/legacyofkong/assets/bg_cache.b88f9b34.atlas atlas page",
+      "touch/sgnew/20210915P/games/legacyofkong/assets/fg.2bb3ed60.atlas atlas page",
+      "touch/sgnew/20210915P/games/legacyofkong/assets/fg.a085b21a.atlas atlas page"
+    ],
+    "touch/sgnew/20210915P/games/legacyofkong/assets/fg_effect.2ac7bf38.png": [
+      "touch/sgnew/20210915P/games/legacyofkong/assets/fg_effect.0369e087.atlas atlas page"
+    ],
+    "touch/sgnew/20210915P/games/legacyofkong/assets/fly.8ee2958f.png": [
+      "touch/sgnew/20210915P/games/legacyofkong/assets/fly.f1c0d338.atlas atlas page"
+    ],
+    "touch/sgnew/20210915P/games/legacyofkong/assets/fly.f1c0d338.atlas": [
+      "touch/sgnew/20210915P/games/legacyofkong/assets/fly.f1c0d338.json Spine atlas rule (observed original HTTP)"
+    ],
+    "touch/sgnew/20210915P/games/legacyofkong/assets/fly.f1c0d338.json": [
+      "game.decoded.js"
+    ],
+    "touch/sgnew/20210915P/games/legacyofkong/assets/free_common.1729766a.json": [
+      "game.decoded.js"
+    ],
+    "touch/sgnew/20210915P/games/legacyofkong/assets/free_common.5afb2cec.png": [
+      "touch/sgnew/20210915P/games/legacyofkong/assets/free_common.1729766a.json meta.image"
+    ],
+    "touch/sgnew/20210915P/games/legacyofkong/assets/free_common2.494da923.png": [
+      "touch/sgnew/20210915P/games/legacyofkong/assets/free_common2.db82b169.json meta.image"
+    ],
+    "touch/sgnew/20210915P/games/legacyofkong/assets/free_common2.db82b169.json": [
+      "game.decoded.js"
+    ],
+    "touch/sgnew/20210915P/games/legacyofkong/assets/free_lan_bn_BN.37adef39.png": [
+      "touch/sgnew/20210915P/games/legacyofkong/assets/free_lan_bn_BN.6feb334c.json meta.image"
+    ],
+    "touch/sgnew/20210915P/games/legacyofkong/assets/free_lan_bn_BN.6feb334c.json": [
+      "game.decoded.js"
+    ],
+    "touch/sgnew/20210915P/games/legacyofkong/assets/free_lan_en_US.9c6006a4.png": [
+      "touch/sgnew/20210915P/games/legacyofkong/assets/free_lan_en_US.dd4d3056.json meta.image"
+    ],
+    "touch/sgnew/20210915P/games/legacyofkong/assets/free_lan_en_US.dd4d3056.json": [
+      "game.decoded.js"
+    ],
+    "touch/sgnew/20210915P/games/legacyofkong/assets/free_lan_es_ES.a748d095.json": [
+      "game.decoded.js"
+    ],
+    "touch/sgnew/20210915P/games/legacyofkong/assets/free_lan_es_ES.e03fe0e2.png": [
+      "touch/sgnew/20210915P/games/legacyofkong/assets/free_lan_es_ES.a748d095.json meta.image"
+    ],
+    "touch/sgnew/20210915P/games/legacyofkong/assets/free_lan_fr_FR.7171d5ec.json": [
+      "game.decoded.js"
+    ],
+    "touch/sgnew/20210915P/games/legacyofkong/assets/free_lan_fr_FR.74932041.png": [
+      "touch/sgnew/20210915P/games/legacyofkong/assets/free_lan_fr_FR.7171d5ec.json meta.image"
+    ],
+    "touch/sgnew/20210915P/games/legacyofkong/assets/free_lan_hi_HI.b15b0737.png": [
+      "touch/sgnew/20210915P/games/legacyofkong/assets/free_lan_hi_HI.b7e60ee2.json meta.image"
+    ],
+    "touch/sgnew/20210915P/games/legacyofkong/assets/free_lan_hi_HI.b7e60ee2.json": [
+      "game.decoded.js"
+    ],
+    "touch/sgnew/20210915P/games/legacyofkong/assets/free_lan_id_ID.72ea58e1.png": [
+      "touch/sgnew/20210915P/games/legacyofkong/assets/free_lan_id_ID.cd463628.json meta.image"
+    ],
+    "touch/sgnew/20210915P/games/legacyofkong/assets/free_lan_id_ID.cd463628.json": [
+      "game.decoded.js"
+    ],
+    "touch/sgnew/20210915P/games/legacyofkong/assets/free_lan_it_IT.3babb04d.json": [
+      "game.decoded.js"
+    ],
+    "touch/sgnew/20210915P/games/legacyofkong/assets/free_lan_it_IT.aa0693fd.png": [
+      "touch/sgnew/20210915P/games/legacyofkong/assets/free_lan_it_IT.3babb04d.json meta.image"
+    ],
+    "touch/sgnew/20210915P/games/legacyofkong/assets/free_lan_ja_JP.1d0b18be.png": [
+      "touch/sgnew/20210915P/games/legacyofkong/assets/free_lan_ja_JP.da11a827.json meta.image"
+    ],
+    "touch/sgnew/20210915P/games/legacyofkong/assets/free_lan_ja_JP.da11a827.json": [
+      "game.decoded.js"
+    ],
+    "touch/sgnew/20210915P/games/legacyofkong/assets/free_lan_ko_KR.8836c678.png": [
+      "touch/sgnew/20210915P/games/legacyofkong/assets/free_lan_ko_KR.8ba34a01.json meta.image"
+    ],
+    "touch/sgnew/20210915P/games/legacyofkong/assets/free_lan_ko_KR.8ba34a01.json": [
+      "game.decoded.js"
+    ],
+    "touch/sgnew/20210915P/games/legacyofkong/assets/free_lan_pt_PT.20029735.png": [
+      "touch/sgnew/20210915P/games/legacyofkong/assets/free_lan_pt_PT.8ec2c1a7.json meta.image"
+    ],
+    "touch/sgnew/20210915P/games/legacyofkong/assets/free_lan_pt_PT.8ec2c1a7.json": [
+      "game.decoded.js"
+    ],
+    "touch/sgnew/20210915P/games/legacyofkong/assets/free_lan_ro_RO.01c6d1e6.json": [
+      "game.decoded.js"
+    ],
+    "touch/sgnew/20210915P/games/legacyofkong/assets/free_lan_ro_RO.0865f9e3.png": [
+      "touch/sgnew/20210915P/games/legacyofkong/assets/free_lan_ro_RO.01c6d1e6.json meta.image"
+    ],
+    "touch/sgnew/20210915P/games/legacyofkong/assets/free_lan_ru_RU.3e02af1f.png": [
+      "touch/sgnew/20210915P/games/legacyofkong/assets/free_lan_ru_RU.60417ddb.json meta.image"
+    ],
+    "touch/sgnew/20210915P/games/legacyofkong/assets/free_lan_ru_RU.60417ddb.json": [
+      "game.decoded.js"
+    ],
+    "touch/sgnew/20210915P/games/legacyofkong/assets/free_lan_th_TH.2228120f.json": [
+      "game.decoded.js"
+    ],
+    "touch/sgnew/20210915P/games/legacyofkong/assets/free_lan_th_TH.cf4d833a.png": [
+      "touch/sgnew/20210915P/games/legacyofkong/assets/free_lan_th_TH.2228120f.json meta.image"
+    ],
+    "touch/sgnew/20210915P/games/legacyofkong/assets/free_lan_tr_TR.6545d2e4.png": [
+      "touch/sgnew/20210915P/games/legacyofkong/assets/free_lan_tr_TR.f1642afe.json meta.image"
+    ],
+    "touch/sgnew/20210915P/games/legacyofkong/assets/free_lan_tr_TR.f1642afe.json": [
+      "game.decoded.js"
+    ],
+    "touch/sgnew/20210915P/games/legacyofkong/assets/free_lan_vi_VN.121b39d9.png": [
+      "touch/sgnew/20210915P/games/legacyofkong/assets/free_lan_vi_VN.26ad3612.json meta.image"
+    ],
+    "touch/sgnew/20210915P/games/legacyofkong/assets/free_lan_vi_VN.26ad3612.json": [
+      "game.decoded.js"
+    ],
+    "touch/sgnew/20210915P/games/legacyofkong/assets/free_lan_zh_CN.9a78d5ab.json": [
+      "game.decoded.js"
+    ],
+    "touch/sgnew/20210915P/games/legacyofkong/assets/free_lan_zh_CN.eb9b89e1.png": [
+      "touch/sgnew/20210915P/games/legacyofkong/assets/free_lan_zh_CN.9a78d5ab.json meta.image"
+    ],
+    "touch/sgnew/20210915P/games/legacyofkong/assets/free_number.64796784.xml": [
+      "game.decoded.js"
+    ],
+    "touch/sgnew/20210915P/games/legacyofkong/assets/free_number.8c5ef5af.png": [
+      "touch/sgnew/20210915P/games/legacyofkong/assets/free_number.64796784.xml font page"
+    ],
+    "touch/sgnew/20210915P/games/legacyofkong/assets/freegame_coinfly.abc36cc4.mp3": [
+      "game.decoded.js"
+    ],
+    "touch/sgnew/20210915P/games/legacyofkong/assets/freegame_coinhit.781d5598.mp3": [
+      "game.decoded.js"
+    ],
+    "touch/sgnew/20210915P/games/legacyofkong/assets/freegame_selection.62aad7a3.mp3": [
+      "game.decoded.js"
+    ],
+    "touch/sgnew/20210915P/games/legacyofkong/assets/freegames_music.4d1ebaf1.ogg": [
+      "game.decoded.js"
+    ],
+    "touch/sgnew/20210915P/games/legacyofkong/assets/freegames_music.df7bb11a.mp3": [
+      "game.decoded.js"
+    ],
+    "touch/sgnew/20210915P/games/legacyofkong/assets/freegames_totalwin.a5fab4a9.mp3": [
+      "game.decoded.js"
+    ],
+    "touch/sgnew/20210915P/games/legacyofkong/assets/help_base.b7ae38ea.png": [
+      "game.decoded.js"
+    ],
+    "touch/sgnew/20210915P/games/legacyofkong/assets/help_lan_en_US.8e08c139.png": [
+      "game.decoded.js"
+    ],
+    "touch/sgnew/20210915P/games/legacyofkong/assets/help_lan_pt_PT.47300668.png": [
+      "game.decoded.js"
+    ],
+    "touch/sgnew/20210915P/games/legacyofkong/assets/help_lan_ru_RU.83dc0a51.png": [
+      "game.decoded.js"
+    ],
+    "touch/sgnew/20210915P/games/legacyofkong/assets/help_lan_zh_CN.0c250636.png": [
+      "game.decoded.js"
+    ],
+    "touch/sgnew/20210915P/games/legacyofkong/assets/intro_music.0f057e21.mp3": [
+      "game.decoded.js"
+    ],
+    "touch/sgnew/20210915P/games/legacyofkong/assets/intro_music.18db4ec6.ogg": [
+      "game.decoded.js"
+    ],
+    "touch/sgnew/20210915P/games/legacyofkong/assets/kingkong_popout.c7f48552.mp3": [
+      "game.decoded.js"
+    ],
+    "touch/sgnew/20210915P/games/legacyofkong/assets/kong.bc88dfd7.png": [
+      "touch/sgnew/20210915P/games/legacyofkong/assets/kong.d3b34335.atlas atlas page"
+    ],
+    "touch/sgnew/20210915P/games/legacyofkong/assets/kong.d3b34335.atlas": [
+      "touch/sgnew/20210915P/games/legacyofkong/assets/kong.d3b34335.json Spine atlas rule (observed original HTTP)"
+    ],
+    "touch/sgnew/20210915P/games/legacyofkong/assets/kong.d3b34335.json": [
+      "game.decoded.js"
+    ],
+    "touch/sgnew/20210915P/games/legacyofkong/assets/kong2.8985e1f1.png": [
+      "touch/sgnew/20210915P/games/legacyofkong/assets/kong.d3b34335.atlas atlas page"
+    ],
+    "touch/sgnew/20210915P/games/legacyofkong/assets/line_num.00e63baf.png": [
+      "touch/sgnew/20210915P/games/legacyofkong/assets/line_num.386f2e62.xml font page"
+    ],
+    "touch/sgnew/20210915P/games/legacyofkong/assets/line_num.386f2e62.xml": [
+      "game.decoded.js"
+    ],
+    "touch/sgnew/20210915P/games/legacyofkong/assets/maingame_music.7e73dfa5.ogg": [
+      "game.decoded.js"
+    ],
+    "touch/sgnew/20210915P/games/legacyofkong/assets/maingame_music.fb19395d.mp3": [
+      "game.decoded.js"
+    ],
+    "touch/sgnew/20210915P/games/legacyofkong/assets/megawin.9c3070bf.mp3": [
+      "game.decoded.js"
+    ],
+    "touch/sgnew/20210915P/games/legacyofkong/assets/mg.16aa3f57.png": [
+      "touch/sgnew/20210915P/games/legacyofkong/assets/mg.2f79ce8c.atlas atlas page",
+      "touch/sgnew/20210915P/games/legacyofkong/assets/mg.cfd80b02.atlas atlas page"
+    ],
+    "touch/sgnew/20210915P/games/legacyofkong/assets/mg.2f79ce8c.atlas": [
+      "touch/sgnew/20210915P/games/legacyofkong/assets/mg.2f79ce8c.json Spine atlas rule (observed original HTTP)"
+    ],
+    "touch/sgnew/20210915P/games/legacyofkong/assets/mg.2f79ce8c.json": [
+      "game.decoded.js"
+    ],
+    "touch/sgnew/20210915P/games/legacyofkong/assets/mg.cfd80b02.atlas": [
+      "touch/sgnew/20210915P/games/legacyofkong/assets/bg_cache.b88f9b34.atlas atlas page"
+    ],
+    "touch/sgnew/20210915P/games/legacyofkong/assets/mg2.45d9214d.png": [
+      "touch/sgnew/20210915P/games/legacyofkong/assets/mg.2f79ce8c.atlas atlas page",
+      "touch/sgnew/20210915P/games/legacyofkong/assets/mg.cfd80b02.atlas atlas page"
+    ],
+    "touch/sgnew/20210915P/games/legacyofkong/assets/mg3.da3c80e1.png": [
+      "touch/sgnew/20210915P/games/legacyofkong/assets/mg.2f79ce8c.atlas atlas page",
+      "touch/sgnew/20210915P/games/legacyofkong/assets/mg.cfd80b02.atlas atlas page"
+    ],
+    "touch/sgnew/20210915P/games/legacyofkong/assets/mg_b.90e11990.jpg": [
+      "touch/sgnew/20210915P/games/legacyofkong/assets/mg_b.9c3634d3.atlas atlas page"
+    ],
+    "touch/sgnew/20210915P/games/legacyofkong/assets/mg_b.9c3634d3.atlas": [
+      "touch/sgnew/20210915P/games/legacyofkong/assets/bg_cache.b88f9b34.atlas atlas page",
+      "touch/sgnew/20210915P/games/legacyofkong/assets/mg.2f79ce8c.atlas atlas page",
+      "touch/sgnew/20210915P/games/legacyofkong/assets/mg.cfd80b02.atlas atlas page"
+    ],
+    "touch/sgnew/20210915P/games/legacyofkong/assets/mg_b2.e4c9c218.jpg": [
+      "touch/sgnew/20210915P/games/legacyofkong/assets/mg_b.9c3634d3.atlas atlas page"
+    ],
+    "touch/sgnew/20210915P/games/legacyofkong/assets/mg_c.0db3255e.atlas": [
+      "touch/sgnew/20210915P/games/legacyofkong/assets/bg_cache.b88f9b34.atlas atlas page",
+      "touch/sgnew/20210915P/games/legacyofkong/assets/mg.2f79ce8c.atlas atlas page",
+      "touch/sgnew/20210915P/games/legacyofkong/assets/mg.cfd80b02.atlas atlas page"
+    ],
+    "touch/sgnew/20210915P/games/legacyofkong/assets/mg_c.9c139f56.png": [
+      "touch/sgnew/20210915P/games/legacyofkong/assets/mg_c.0db3255e.atlas atlas page"
+    ],
+    "touch/sgnew/20210915P/games/legacyofkong/assets/payout.4b0908cf.json": [
+      "game.decoded.js"
+    ],
+    "touch/sgnew/20210915P/games/legacyofkong/assets/payout.8fcaee9a.png": [
+      "touch/sgnew/20210915P/games/legacyofkong/assets/payout.4b0908cf.json meta.image"
+    ],
+    "touch/sgnew/20210915P/games/legacyofkong/assets/paytable_base.47cab38a.png": [
+      "game.decoded.js"
+    ],
+    "touch/sgnew/20210915P/games/legacyofkong/assets/paytable_lan_bn_BN.b5a30df7.png": [
+      "game.decoded.js"
+    ],
+    "touch/sgnew/20210915P/games/legacyofkong/assets/paytable_lan_en_US.5bb62ee2.png": [
+      "game.decoded.js"
+    ],
+    "touch/sgnew/20210915P/games/legacyofkong/assets/paytable_lan_es_ES.3c3c0959.png": [
+      "game.decoded.js"
+    ],
+    "touch/sgnew/20210915P/games/legacyofkong/assets/paytable_lan_fr_FR.38936bd2.png": [
+      "game.decoded.js"
+    ],
+    "touch/sgnew/20210915P/games/legacyofkong/assets/paytable_lan_hi_HI.4c5a7c58.png": [
+      "game.decoded.js"
+    ],
+    "touch/sgnew/20210915P/games/legacyofkong/assets/paytable_lan_id_ID.d8cdb86b.png": [
+      "game.decoded.js"
+    ],
+    "touch/sgnew/20210915P/games/legacyofkong/assets/paytable_lan_it_IT.55b932c1.png": [
+      "game.decoded.js"
+    ],
+    "touch/sgnew/20210915P/games/legacyofkong/assets/paytable_lan_ja_JP.aec951cb.png": [
+      "game.decoded.js"
+    ],
+    "touch/sgnew/20210915P/games/legacyofkong/assets/paytable_lan_ko_KR.4edccfc2.png": [
+      "game.decoded.js"
+    ],
+    "touch/sgnew/20210915P/games/legacyofkong/assets/paytable_lan_pt_PT.0058b51b.png": [
+      "game.decoded.js"
+    ],
+    "touch/sgnew/20210915P/games/legacyofkong/assets/paytable_lan_ro_RO.3c978fe1.png": [
+      "game.decoded.js"
+    ],
+    "touch/sgnew/20210915P/games/legacyofkong/assets/paytable_lan_ru_RU.1f512465.png": [
+      "game.decoded.js"
+    ],
+    "touch/sgnew/20210915P/games/legacyofkong/assets/paytable_lan_th_TH.9453bb6b.png": [
+      "game.decoded.js"
+    ],
+    "touch/sgnew/20210915P/games/legacyofkong/assets/paytable_lan_tr_TR.316ad9af.png": [
+      "game.decoded.js"
+    ],
+    "touch/sgnew/20210915P/games/legacyofkong/assets/paytable_lan_vi_VN.22d19620.png": [
+      "game.decoded.js"
+    ],
+    "touch/sgnew/20210915P/games/legacyofkong/assets/paytable_lan_zh_CN.f19879f3.png": [
+      "game.decoded.js"
+    ],
+    "touch/sgnew/20210915P/games/legacyofkong/assets/reel_fastspin.4865a3bf.mp3": [
+      "game.decoded.js"
+    ],
+    "touch/sgnew/20210915P/games/legacyofkong/assets/reel_speedup.be86ac11.mp3": [
+      "game.decoded.js"
+    ],
+    "touch/sgnew/20210915P/games/legacyofkong/assets/reel_spin.8b1e7e7a.mp3": [
+      "game.decoded.js"
+    ],
+    "touch/sgnew/20210915P/games/legacyofkong/assets/reel_stop1.fe90a4df.mp3": [
+      "game.decoded.js"
+    ],
+    "touch/sgnew/20210915P/games/legacyofkong/assets/reel_stop2.1c207408.mp3": [
+      "game.decoded.js"
+    ],
+    "touch/sgnew/20210915P/games/legacyofkong/assets/reel_stop3.7b522e3f.mp3": [
+      "game.decoded.js"
+    ],
+    "touch/sgnew/20210915P/games/legacyofkong/assets/reel_stop4.435f02ea.mp3": [
+      "game.decoded.js"
+    ],
+    "touch/sgnew/20210915P/games/legacyofkong/assets/reel_stop5.21906014.mp3": [
+      "game.decoded.js"
+    ],
+    "touch/sgnew/20210915P/games/legacyofkong/assets/reel_stop6.da2d2874.mp3": [
+      "game.decoded.js"
+    ],
+    "touch/sgnew/20210915P/games/legacyofkong/assets/reel_stop7.314e2a8a.mp3": [
+      "game.decoded.js"
+    ],
+    "touch/sgnew/20210915P/games/legacyofkong/assets/reelback_fg.3cd38679.png": [
+      "game.decoded.js"
+    ],
+    "touch/sgnew/20210915P/games/legacyofkong/assets/reelback_front_fg.b4b4409d.png": [
+      "game.decoded.js"
+    ],
+    "touch/sgnew/20210915P/games/legacyofkong/assets/reelback_front_mg.f4a248b8.png": [
+      "game.decoded.js"
+    ],
+    "touch/sgnew/20210915P/games/legacyofkong/assets/reelback_mg.fdcf499f.png": [
+      "game.decoded.js"
+    ],
+    "touch/sgnew/20210915P/games/legacyofkong/assets/select_common.d88351c6.png": [
+      "touch/sgnew/20210915P/games/legacyofkong/assets/select_common.ee44303c.atlas atlas page"
+    ],
+    "touch/sgnew/20210915P/games/legacyofkong/assets/select_common.ee44303c.atlas": [
+      "touch/sgnew/20210915P/games/legacyofkong/assets/select_lan_bn_BN.7a19b224.atlas atlas page",
+      "touch/sgnew/20210915P/games/legacyofkong/assets/select_lan_en_US.1f3fb24e.atlas atlas page",
+      "touch/sgnew/20210915P/games/legacyofkong/assets/select_lan_es_ES.9390b4ea.atlas atlas page",
+      "touch/sgnew/20210915P/games/legacyofkong/assets/select_lan_fr_FR.f4fdae09.atlas atlas page",
+      "touch/sgnew/20210915P/games/legacyofkong/assets/select_lan_hi_HI.967dcd69.atlas atlas page",
+      "touch/sgnew/20210915P/games/legacyofkong/assets/select_lan_id_ID.f7b03051.atlas atlas page",
+      "touch/sgnew/20210915P/games/legacyofkong/assets/select_lan_it_IT.cb2a32df.atlas atlas page",
+      "touch/sgnew/20210915P/games/legacyofkong/assets/select_lan_ja_JP.f0124a76.atlas atlas page",
+      "touch/sgnew/20210915P/games/legacyofkong/assets/select_lan_ko_KR.21942e84.atlas atlas page",
+      "touch/sgnew/20210915P/games/legacyofkong/assets/select_lan_pt_PT.44fee185.atlas atlas page",
+      "touch/sgnew/20210915P/games/legacyofkong/assets/select_lan_ro_RO.58fed611.atlas atlas page",
+      "touch/sgnew/20210915P/games/legacyofkong/assets/select_lan_ru_RU.c537e2f2.atlas atlas page",
+      "touch/sgnew/20210915P/games/legacyofkong/assets/select_lan_th_TH.6dcca0b1.atlas atlas page",
+      "touch/sgnew/20210915P/games/legacyofkong/assets/select_lan_tr_TR.b0bb8ec3.atlas atlas page",
+      "touch/sgnew/20210915P/games/legacyofkong/assets/select_lan_vi_VN.fbe395c4.atlas atlas page",
+      "touch/sgnew/20210915P/games/legacyofkong/assets/select_lan_zh_CN.7f3d55ba.atlas atlas page"
+    ],
+    "touch/sgnew/20210915P/games/legacyofkong/assets/select_lan_bn_BN.7a19b224.atlas": [
+      "touch/sgnew/20210915P/games/legacyofkong/assets/select_lan_bn_BN.7a19b224.json Spine atlas rule (observed original HTTP)"
+    ],
+    "touch/sgnew/20210915P/games/legacyofkong/assets/select_lan_bn_BN.7a19b224.json": [
+      "game.decoded.js"
+    ],
+    "touch/sgnew/20210915P/games/legacyofkong/assets/select_lan_bn_BN.9736daf7.png": [
+      "touch/sgnew/20210915P/games/legacyofkong/assets/select_lan_bn_BN.7a19b224.atlas atlas page"
+    ],
+    "touch/sgnew/20210915P/games/legacyofkong/assets/select_lan_en_US.1f3fb24e.atlas": [
+      "touch/sgnew/20210915P/games/legacyofkong/assets/select_lan_en_US.1f3fb24e.json Spine atlas rule (observed original HTTP)"
+    ],
+    "touch/sgnew/20210915P/games/legacyofkong/assets/select_lan_en_US.1f3fb24e.json": [
+      "game.decoded.js"
+    ],
+    "touch/sgnew/20210915P/games/legacyofkong/assets/select_lan_en_US.99a65d26.png": [
+      "touch/sgnew/20210915P/games/legacyofkong/assets/select_lan_en_US.1f3fb24e.atlas atlas page"
+    ],
+    "touch/sgnew/20210915P/games/legacyofkong/assets/select_lan_es_ES.9390b4ea.atlas": [
+      "touch/sgnew/20210915P/games/legacyofkong/assets/select_lan_es_ES.9390b4ea.json Spine atlas rule (observed original HTTP)"
+    ],
+    "touch/sgnew/20210915P/games/legacyofkong/assets/select_lan_es_ES.9390b4ea.json": [
+      "game.decoded.js"
+    ],
+    "touch/sgnew/20210915P/games/legacyofkong/assets/select_lan_es_ES.dca925b1.png": [
+      "touch/sgnew/20210915P/games/legacyofkong/assets/select_lan_es_ES.9390b4ea.atlas atlas page"
+    ],
+    "touch/sgnew/20210915P/games/legacyofkong/assets/select_lan_fr_FR.bd851be5.png": [
+      "touch/sgnew/20210915P/games/legacyofkong/assets/select_lan_fr_FR.f4fdae09.atlas atlas page"
+    ],
+    "touch/sgnew/20210915P/games/legacyofkong/assets/select_lan_fr_FR.f4fdae09.atlas": [
+      "touch/sgnew/20210915P/games/legacyofkong/assets/select_lan_fr_FR.f4fdae09.json Spine atlas rule (observed original HTTP)"
+    ],
+    "touch/sgnew/20210915P/games/legacyofkong/assets/select_lan_fr_FR.f4fdae09.json": [
+      "game.decoded.js"
+    ],
+    "touch/sgnew/20210915P/games/legacyofkong/assets/select_lan_hi_HI.04d3604b.png": [
+      "touch/sgnew/20210915P/games/legacyofkong/assets/select_lan_hi_HI.967dcd69.atlas atlas page"
+    ],
+    "touch/sgnew/20210915P/games/legacyofkong/assets/select_lan_hi_HI.967dcd69.atlas": [
+      "touch/sgnew/20210915P/games/legacyofkong/assets/select_lan_hi_HI.967dcd69.json Spine atlas rule (observed original HTTP)"
+    ],
+    "touch/sgnew/20210915P/games/legacyofkong/assets/select_lan_hi_HI.967dcd69.json": [
+      "game.decoded.js"
+    ],
+    "touch/sgnew/20210915P/games/legacyofkong/assets/select_lan_id_ID.aac67687.png": [
+      "touch/sgnew/20210915P/games/legacyofkong/assets/select_lan_id_ID.f7b03051.atlas atlas page"
+    ],
+    "touch/sgnew/20210915P/games/legacyofkong/assets/select_lan_id_ID.f7b03051.atlas": [
+      "touch/sgnew/20210915P/games/legacyofkong/assets/select_lan_id_ID.f7b03051.json Spine atlas rule (observed original HTTP)"
+    ],
+    "touch/sgnew/20210915P/games/legacyofkong/assets/select_lan_id_ID.f7b03051.json": [
+      "game.decoded.js"
+    ],
+    "touch/sgnew/20210915P/games/legacyofkong/assets/select_lan_it_IT.9d2d2d35.png": [
+      "touch/sgnew/20210915P/games/legacyofkong/assets/select_lan_it_IT.cb2a32df.atlas atlas page"
+    ],
+    "touch/sgnew/20210915P/games/legacyofkong/assets/select_lan_it_IT.cb2a32df.atlas": [
+      "touch/sgnew/20210915P/games/legacyofkong/assets/select_lan_it_IT.cb2a32df.json Spine atlas rule (observed original HTTP)"
+    ],
+    "touch/sgnew/20210915P/games/legacyofkong/assets/select_lan_it_IT.cb2a32df.json": [
+      "game.decoded.js"
+    ],
+    "touch/sgnew/20210915P/games/legacyofkong/assets/select_lan_ja_JP.38b3fc93.png": [
+      "touch/sgnew/20210915P/games/legacyofkong/assets/select_lan_ja_JP.f0124a76.atlas atlas page"
+    ],
+    "touch/sgnew/20210915P/games/legacyofkong/assets/select_lan_ja_JP.f0124a76.atlas": [
+      "touch/sgnew/20210915P/games/legacyofkong/assets/select_lan_ja_JP.f0124a76.json Spine atlas rule (observed original HTTP)"
+    ],
+    "touch/sgnew/20210915P/games/legacyofkong/assets/select_lan_ja_JP.f0124a76.json": [
+      "game.decoded.js"
+    ],
+    "touch/sgnew/20210915P/games/legacyofkong/assets/select_lan_ko_KR.16ff6217.png": [
+      "touch/sgnew/20210915P/games/legacyofkong/assets/select_lan_ko_KR.21942e84.atlas atlas page"
+    ],
+    "touch/sgnew/20210915P/games/legacyofkong/assets/select_lan_ko_KR.21942e84.atlas": [
+      "touch/sgnew/20210915P/games/legacyofkong/assets/select_lan_ko_KR.21942e84.json Spine atlas rule (observed original HTTP)"
+    ],
+    "touch/sgnew/20210915P/games/legacyofkong/assets/select_lan_ko_KR.21942e84.json": [
+      "game.decoded.js"
+    ],
+    "touch/sgnew/20210915P/games/legacyofkong/assets/select_lan_pt_PT.44fee185.atlas": [
+      "touch/sgnew/20210915P/games/legacyofkong/assets/select_lan_pt_PT.44fee185.json Spine atlas rule (observed original HTTP)"
+    ],
+    "touch/sgnew/20210915P/games/legacyofkong/assets/select_lan_pt_PT.44fee185.json": [
+      "game.decoded.js"
+    ],
+    "touch/sgnew/20210915P/games/legacyofkong/assets/select_lan_pt_PT.9c3f448d.png": [
+      "touch/sgnew/20210915P/games/legacyofkong/assets/select_lan_pt_PT.44fee185.atlas atlas page"
+    ],
+    "touch/sgnew/20210915P/games/legacyofkong/assets/select_lan_ro_RO.21900a96.png": [
+      "touch/sgnew/20210915P/games/legacyofkong/assets/select_lan_ro_RO.58fed611.atlas atlas page"
+    ],
+    "touch/sgnew/20210915P/games/legacyofkong/assets/select_lan_ro_RO.58fed611.atlas": [
+      "touch/sgnew/20210915P/games/legacyofkong/assets/select_lan_ro_RO.58fed611.json Spine atlas rule (observed original HTTP)"
+    ],
+    "touch/sgnew/20210915P/games/legacyofkong/assets/select_lan_ro_RO.58fed611.json": [
+      "game.decoded.js"
+    ],
+    "touch/sgnew/20210915P/games/legacyofkong/assets/select_lan_ru_RU.aaf9ea1d.png": [
+      "touch/sgnew/20210915P/games/legacyofkong/assets/select_lan_ru_RU.c537e2f2.atlas atlas page"
+    ],
+    "touch/sgnew/20210915P/games/legacyofkong/assets/select_lan_ru_RU.c537e2f2.atlas": [
+      "touch/sgnew/20210915P/games/legacyofkong/assets/select_lan_ru_RU.c537e2f2.json Spine atlas rule (observed original HTTP)"
+    ],
+    "touch/sgnew/20210915P/games/legacyofkong/assets/select_lan_ru_RU.c537e2f2.json": [
+      "game.decoded.js"
+    ],
+    "touch/sgnew/20210915P/games/legacyofkong/assets/select_lan_th_TH.0c4adb5f.png": [
+      "touch/sgnew/20210915P/games/legacyofkong/assets/select_lan_th_TH.6dcca0b1.atlas atlas page"
+    ],
+    "touch/sgnew/20210915P/games/legacyofkong/assets/select_lan_th_TH.6dcca0b1.atlas": [
+      "touch/sgnew/20210915P/games/legacyofkong/assets/select_lan_th_TH.6dcca0b1.json Spine atlas rule (observed original HTTP)"
+    ],
+    "touch/sgnew/20210915P/games/legacyofkong/assets/select_lan_th_TH.6dcca0b1.json": [
+      "game.decoded.js"
+    ],
+    "touch/sgnew/20210915P/games/legacyofkong/assets/select_lan_tr_TR.b0bb8ec3.atlas": [
+      "touch/sgnew/20210915P/games/legacyofkong/assets/select_lan_tr_TR.b0bb8ec3.json Spine atlas rule (observed original HTTP)"
+    ],
+    "touch/sgnew/20210915P/games/legacyofkong/assets/select_lan_tr_TR.b0bb8ec3.json": [
+      "game.decoded.js"
+    ],
+    "touch/sgnew/20210915P/games/legacyofkong/assets/select_lan_tr_TR.d2af65b8.png": [
+      "touch/sgnew/20210915P/games/legacyofkong/assets/select_lan_tr_TR.b0bb8ec3.atlas atlas page"
+    ],
+    "touch/sgnew/20210915P/games/legacyofkong/assets/select_lan_vi_VN.1d1fd838.png": [
+      "touch/sgnew/20210915P/games/legacyofkong/assets/select_lan_vi_VN.fbe395c4.atlas atlas page"
+    ],
+    "touch/sgnew/20210915P/games/legacyofkong/assets/select_lan_vi_VN.fbe395c4.atlas": [
+      "touch/sgnew/20210915P/games/legacyofkong/assets/select_lan_vi_VN.fbe395c4.json Spine atlas rule (observed original HTTP)"
+    ],
+    "touch/sgnew/20210915P/games/legacyofkong/assets/select_lan_vi_VN.fbe395c4.json": [
+      "game.decoded.js"
+    ],
+    "touch/sgnew/20210915P/games/legacyofkong/assets/select_lan_zh_CN.7f3d55ba.atlas": [
+      "touch/sgnew/20210915P/games/legacyofkong/assets/select_lan_zh_CN.7f3d55ba.json Spine atlas rule (observed original HTTP)"
+    ],
+    "touch/sgnew/20210915P/games/legacyofkong/assets/select_lan_zh_CN.7f3d55ba.json": [
+      "game.decoded.js"
+    ],
+    "touch/sgnew/20210915P/games/legacyofkong/assets/select_lan_zh_CN.c720356a.png": [
+      "touch/sgnew/20210915P/games/legacyofkong/assets/select_lan_zh_CN.7f3d55ba.atlas atlas page"
+    ],
+    "touch/sgnew/20210915P/games/legacyofkong/assets/social_lan_en_US_social.045e5e84.png": [
+      "touch/sgnew/20210915P/games/legacyofkong/assets/social_lan_en_US_social.639e0265.json meta.image"
+    ],
+    "touch/sgnew/20210915P/games/legacyofkong/assets/social_lan_en_US_social.639e0265.json": [
+      "game.decoded.js"
+    ],
+    "touch/sgnew/20210915P/games/legacyofkong/assets/speedup.89002e2a.png": [
+      "touch/sgnew/20210915P/games/legacyofkong/assets/speedup.aa5b4900.atlas atlas page",
+      "touch/sgnew/20210915P/games/legacyofkong/assets/speedup.bfbd2203.atlas atlas page"
+    ],
+    "touch/sgnew/20210915P/games/legacyofkong/assets/speedup.aa5b4900.atlas": [
+      "touch/sgnew/20210915P/games/legacyofkong/assets/speedup_cache.94a4c451.atlas atlas page"
+    ],
+    "touch/sgnew/20210915P/games/legacyofkong/assets/speedup.bfbd2203.atlas": [
+      "touch/sgnew/20210915P/games/legacyofkong/assets/speedup.bfbd2203.json Spine atlas rule (observed original HTTP)"
+    ],
+    "touch/sgnew/20210915P/games/legacyofkong/assets/speedup.bfbd2203.json": [
+      "game.decoded.js"
+    ],
+    "touch/sgnew/20210915P/games/legacyofkong/assets/speedup_cache.94a4c451.atlas": [
+      "touch/sgnew/20210915P/games/legacyofkong/assets/speedup_cache.94a4c451.json Spine atlas rule (observed original HTTP)"
+    ],
+    "touch/sgnew/20210915P/games/legacyofkong/assets/speedup_cache.94a4c451.json": [
+      "game.decoded.js"
+    ],
+    "touch/sgnew/20210915P/games/legacyofkong/assets/spinbutton.38b67dd0.mp3": [
+      "game.decoded.js"
+    ],
+    "touch/sgnew/20210915P/games/legacyofkong/assets/sym_0.0499bc1f.atlas": [
+      "touch/sgnew/20210915P/games/legacyofkong/assets/sym_0.0499bc1f.json Spine atlas rule (observed original HTTP)"
+    ],
+    "touch/sgnew/20210915P/games/legacyofkong/assets/sym_0.0499bc1f.json": [
+      "game.decoded.js"
+    ],
+    "touch/sgnew/20210915P/games/legacyofkong/assets/sym_0.776ea8aa.png": [
+      "touch/sgnew/20210915P/games/legacyofkong/assets/sym_0.0499bc1f.atlas atlas page",
+      "touch/sgnew/20210915P/games/legacyofkong/assets/sym_0.d13aac8e.atlas atlas page"
+    ],
+    "touch/sgnew/20210915P/games/legacyofkong/assets/sym_0.d13aac8e.atlas": [
+      "touch/sgnew/20210915P/games/legacyofkong/assets/sym_cache.08e88f49.atlas atlas page"
+    ],
+    "touch/sgnew/20210915P/games/legacyofkong/assets/sym_02.19e04275.png": [
+      "touch/sgnew/20210915P/games/legacyofkong/assets/sym_0.0499bc1f.atlas atlas page",
+      "touch/sgnew/20210915P/games/legacyofkong/assets/sym_0.d13aac8e.atlas atlas page"
+    ],
+    "touch/sgnew/20210915P/games/legacyofkong/assets/sym_0_a.5b3daca4.atlas": [
+      "touch/sgnew/20210915P/games/legacyofkong/assets/sym_0.0499bc1f.atlas atlas page",
+      "touch/sgnew/20210915P/games/legacyofkong/assets/sym_0.d13aac8e.atlas atlas page",
+      "touch/sgnew/20210915P/games/legacyofkong/assets/sym_cache.08e88f49.atlas atlas page"
+    ],
+    "touch/sgnew/20210915P/games/legacyofkong/assets/sym_0_a.6418f121.png": [
+      "touch/sgnew/20210915P/games/legacyofkong/assets/sym_0_a.5b3daca4.atlas atlas page"
+    ],
+    "touch/sgnew/20210915P/games/legacyofkong/assets/sym_1.2381ce2e.atlas": [
+      "touch/sgnew/20210915P/games/legacyofkong/assets/sym_1.2381ce2e.json Spine atlas rule (observed original HTTP)"
+    ],
+    "touch/sgnew/20210915P/games/legacyofkong/assets/sym_1.2381ce2e.json": [
+      "game.decoded.js"
+    ],
+    "touch/sgnew/20210915P/games/legacyofkong/assets/sym_1.d351eebc.png": [
+      "touch/sgnew/20210915P/games/legacyofkong/assets/sym_1.2381ce2e.atlas atlas page",
+      "touch/sgnew/20210915P/games/legacyofkong/assets/sym_1.d6df9f8c.atlas atlas page"
+    ],
+    "touch/sgnew/20210915P/games/legacyofkong/assets/sym_1.d6df9f8c.atlas": [
+      "touch/sgnew/20210915P/games/legacyofkong/assets/sym_cache.08e88f49.atlas atlas page"
+    ],
+    "touch/sgnew/20210915P/games/legacyofkong/assets/sym_10.31401ddd.png": [
+      "touch/sgnew/20210915P/games/legacyofkong/assets/sym_10.c2bf7b84.atlas atlas page",
+      "touch/sgnew/20210915P/games/legacyofkong/assets/sym_10.efcbb9f6.atlas atlas page"
+    ],
+    "touch/sgnew/20210915P/games/legacyofkong/assets/sym_10.c2bf7b84.atlas": [
+      "touch/sgnew/20210915P/games/legacyofkong/assets/sym_cache.08e88f49.atlas atlas page"
+    ],
+    "touch/sgnew/20210915P/games/legacyofkong/assets/sym_10.efcbb9f6.atlas": [
+      "touch/sgnew/20210915P/games/legacyofkong/assets/sym_10.efcbb9f6.json Spine atlas rule (observed original HTTP)"
+    ],
+    "touch/sgnew/20210915P/games/legacyofkong/assets/sym_10.efcbb9f6.json": [
+      "game.decoded.js"
+    ],
+    "touch/sgnew/20210915P/games/legacyofkong/assets/sym_11.195bd702.atlas": [
+      "touch/sgnew/20210915P/games/legacyofkong/assets/sym_11.195bd702.json Spine atlas rule (observed original HTTP)"
+    ],
+    "touch/sgnew/20210915P/games/legacyofkong/assets/sym_11.195bd702.json": [
+      "game.decoded.js"
+    ],
+    "touch/sgnew/20210915P/games/legacyofkong/assets/sym_11.af12ec4e.png": [
+      "touch/sgnew/20210915P/games/legacyofkong/assets/sym_11.195bd702.atlas atlas page",
+      "touch/sgnew/20210915P/games/legacyofkong/assets/sym_11.ed0aa188.atlas atlas page"
+    ],
+    "touch/sgnew/20210915P/games/legacyofkong/assets/sym_11.ed0aa188.atlas": [
+      "touch/sgnew/20210915P/games/legacyofkong/assets/sym_cache.08e88f49.atlas atlas page"
+    ],
+    "touch/sgnew/20210915P/games/legacyofkong/assets/sym_12.28360a58.png": [
+      "touch/sgnew/20210915P/games/legacyofkong/assets/sym_12.30f26666.atlas atlas page",
+      "touch/sgnew/20210915P/games/legacyofkong/assets/sym_12.57928cd4.atlas atlas page"
+    ],
+    "touch/sgnew/20210915P/games/legacyofkong/assets/sym_12.30f26666.atlas": [
+      "touch/sgnew/20210915P/games/legacyofkong/assets/sym_12.30f26666.json Spine atlas rule (observed original HTTP)"
+    ],
+    "touch/sgnew/20210915P/games/legacyofkong/assets/sym_12.30f26666.json": [
+      "game.decoded.js"
+    ],
+    "touch/sgnew/20210915P/games/legacyofkong/assets/sym_12.57928cd4.atlas": [
+      "touch/sgnew/20210915P/games/legacyofkong/assets/sym_cache.08e88f49.atlas atlas page"
+    ],
+    "touch/sgnew/20210915P/games/legacyofkong/assets/sym_13.1224fff1.atlas": [
+      "touch/sgnew/20210915P/games/legacyofkong/assets/sym_cache.08e88f49.atlas atlas page"
+    ],
+    "touch/sgnew/20210915P/games/legacyofkong/assets/sym_13.6ae54168.atlas": [
+      "touch/sgnew/20210915P/games/legacyofkong/assets/sym_13.6ae54168.json Spine atlas rule (observed original HTTP)"
+    ],
+    "touch/sgnew/20210915P/games/legacyofkong/assets/sym_13.6ae54168.json": [
+      "game.decoded.js"
+    ],
+    "touch/sgnew/20210915P/games/legacyofkong/assets/sym_13.aae253da.png": [
+      "touch/sgnew/20210915P/games/legacyofkong/assets/sym_13.1224fff1.atlas atlas page",
+      "touch/sgnew/20210915P/games/legacyofkong/assets/sym_13.6ae54168.atlas atlas page"
+    ],
+    "touch/sgnew/20210915P/games/legacyofkong/assets/sym_13_a.3676a164.png": [
+      "touch/sgnew/20210915P/games/legacyofkong/assets/sym_13_a.b1e50c58.atlas atlas page"
+    ],
+    "touch/sgnew/20210915P/games/legacyofkong/assets/sym_13_a.b1e50c58.atlas": [
+      "touch/sgnew/20210915P/games/legacyofkong/assets/sym_13.1224fff1.atlas atlas page",
+      "touch/sgnew/20210915P/games/legacyofkong/assets/sym_13.6ae54168.atlas atlas page",
+      "touch/sgnew/20210915P/games/legacyofkong/assets/sym_cache.08e88f49.atlas atlas page"
+    ],
+    "touch/sgnew/20210915P/games/legacyofkong/assets/sym_13_a2.553a4855.png": [
+      "touch/sgnew/20210915P/games/legacyofkong/assets/sym_13_a.b1e50c58.atlas atlas page"
+    ],
+    "touch/sgnew/20210915P/games/legacyofkong/assets/sym_1_a.4538c367.png": [
+      "touch/sgnew/20210915P/games/legacyofkong/assets/sym_1_a.cba4a547.atlas atlas page"
+    ],
+    "touch/sgnew/20210915P/games/legacyofkong/assets/sym_1_a.cba4a547.atlas": [
+      "touch/sgnew/20210915P/games/legacyofkong/assets/sym_1.2381ce2e.atlas atlas page",
+      "touch/sgnew/20210915P/games/legacyofkong/assets/sym_1.d6df9f8c.atlas atlas page",
+      "touch/sgnew/20210915P/games/legacyofkong/assets/sym_cache.08e88f49.atlas atlas page"
+    ],
+    "touch/sgnew/20210915P/games/legacyofkong/assets/sym_2.33b88b4c.atlas": [
+      "touch/sgnew/20210915P/games/legacyofkong/assets/sym_2.33b88b4c.json Spine atlas rule (observed original HTTP)"
+    ],
+    "touch/sgnew/20210915P/games/legacyofkong/assets/sym_2.33b88b4c.json": [
+      "game.decoded.js"
+    ],
+    "touch/sgnew/20210915P/games/legacyofkong/assets/sym_2.d0548112.atlas": [
+      "touch/sgnew/20210915P/games/legacyofkong/assets/sym_cache.08e88f49.atlas atlas page"
+    ],
+    "touch/sgnew/20210915P/games/legacyofkong/assets/sym_2.eaafd25e.png": [
+      "touch/sgnew/20210915P/games/legacyofkong/assets/sym_2.33b88b4c.atlas atlas page",
+      "touch/sgnew/20210915P/games/legacyofkong/assets/sym_2.d0548112.atlas atlas page"
+    ],
+    "touch/sgnew/20210915P/games/legacyofkong/assets/sym_2_a.0c2f5074.png": [
+      "touch/sgnew/20210915P/games/legacyofkong/assets/sym_2_a.4081dab6.atlas atlas page"
+    ],
+    "touch/sgnew/20210915P/games/legacyofkong/assets/sym_2_a.4081dab6.atlas": [
+      "touch/sgnew/20210915P/games/legacyofkong/assets/sym_2.33b88b4c.atlas atlas page",
+      "touch/sgnew/20210915P/games/legacyofkong/assets/sym_2.d0548112.atlas atlas page",
+      "touch/sgnew/20210915P/games/legacyofkong/assets/sym_cache.08e88f49.atlas atlas page"
+    ],
+    "touch/sgnew/20210915P/games/legacyofkong/assets/sym_3.479a9c68.png": [
+      "touch/sgnew/20210915P/games/legacyofkong/assets/sym_3.94aca12b.atlas atlas page",
+      "touch/sgnew/20210915P/games/legacyofkong/assets/sym_3.f2d5a301.atlas atlas page"
+    ],
+    "touch/sgnew/20210915P/games/legacyofkong/assets/sym_3.94aca12b.atlas": [
+      "touch/sgnew/20210915P/games/legacyofkong/assets/sym_3.94aca12b.json Spine atlas rule (observed original HTTP)"
+    ],
+    "touch/sgnew/20210915P/games/legacyofkong/assets/sym_3.94aca12b.json": [
+      "game.decoded.js"
+    ],
+    "touch/sgnew/20210915P/games/legacyofkong/assets/sym_3.f2d5a301.atlas": [
+      "touch/sgnew/20210915P/games/legacyofkong/assets/sym_cache.08e88f49.atlas atlas page"
+    ],
+    "touch/sgnew/20210915P/games/legacyofkong/assets/sym_4.52a8b666.png": [
+      "touch/sgnew/20210915P/games/legacyofkong/assets/sym_4.6f3af47b.atlas atlas page",
+      "touch/sgnew/20210915P/games/legacyofkong/assets/sym_4.b77fad8e.atlas atlas page"
+    ],
+    "touch/sgnew/20210915P/games/legacyofkong/assets/sym_4.6f3af47b.atlas": [
+      "touch/sgnew/20210915P/games/legacyofkong/assets/sym_cache.08e88f49.atlas atlas page"
+    ],
+    "touch/sgnew/20210915P/games/legacyofkong/assets/sym_4.b77fad8e.atlas": [
+      "touch/sgnew/20210915P/games/legacyofkong/assets/sym_4.b77fad8e.json Spine atlas rule (observed original HTTP)"
+    ],
+    "touch/sgnew/20210915P/games/legacyofkong/assets/sym_4.b77fad8e.json": [
+      "game.decoded.js"
+    ],
+    "touch/sgnew/20210915P/games/legacyofkong/assets/sym_5.1c1e9ea8.atlas": [
+      "touch/sgnew/20210915P/games/legacyofkong/assets/sym_5.1c1e9ea8.json Spine atlas rule (observed original HTTP)"
+    ],
+    "touch/sgnew/20210915P/games/legacyofkong/assets/sym_5.1c1e9ea8.json": [
+      "game.decoded.js"
+    ],
+    "touch/sgnew/20210915P/games/legacyofkong/assets/sym_5.75c6e9ae.png": [
+      "touch/sgnew/20210915P/games/legacyofkong/assets/sym_5.1c1e9ea8.atlas atlas page",
+      "touch/sgnew/20210915P/games/legacyofkong/assets/sym_5.d84be96b.atlas atlas page"
+    ],
+    "touch/sgnew/20210915P/games/legacyofkong/assets/sym_5.d84be96b.atlas": [
+      "touch/sgnew/20210915P/games/legacyofkong/assets/sym_cache.08e88f49.atlas atlas page"
+    ],
+    "touch/sgnew/20210915P/games/legacyofkong/assets/sym_5_a.12e38731.png": [
+      "touch/sgnew/20210915P/games/legacyofkong/assets/sym_5_a.9bbc2e87.atlas atlas page"
+    ],
+    "touch/sgnew/20210915P/games/legacyofkong/assets/sym_5_a.9bbc2e87.atlas": [
+      "touch/sgnew/20210915P/games/legacyofkong/assets/sym_5.1c1e9ea8.atlas atlas page",
+      "touch/sgnew/20210915P/games/legacyofkong/assets/sym_5.d84be96b.atlas atlas page",
+      "touch/sgnew/20210915P/games/legacyofkong/assets/sym_cache.08e88f49.atlas atlas page"
+    ],
+    "touch/sgnew/20210915P/games/legacyofkong/assets/sym_6.2f0fe6ca.png": [
+      "touch/sgnew/20210915P/games/legacyofkong/assets/sym_6.877ace47.atlas atlas page",
+      "touch/sgnew/20210915P/games/legacyofkong/assets/sym_6.8ad2111a.atlas atlas page"
+    ],
+    "touch/sgnew/20210915P/games/legacyofkong/assets/sym_6.877ace47.atlas": [
+      "touch/sgnew/20210915P/games/legacyofkong/assets/sym_6.877ace47.json Spine atlas rule (observed original HTTP)"
+    ],
+    "touch/sgnew/20210915P/games/legacyofkong/assets/sym_6.877ace47.json": [
+      "game.decoded.js"
+    ],
+    "touch/sgnew/20210915P/games/legacyofkong/assets/sym_6.8ad2111a.atlas": [
+      "touch/sgnew/20210915P/games/legacyofkong/assets/sym_cache.08e88f49.atlas atlas page"
+    ],
+    "touch/sgnew/20210915P/games/legacyofkong/assets/sym_7.4d74a1db.atlas": [
+      "touch/sgnew/20210915P/games/legacyofkong/assets/sym_cache.08e88f49.atlas atlas page"
+    ],
+    "touch/sgnew/20210915P/games/legacyofkong/assets/sym_7.73ae9bed.atlas": [
+      "touch/sgnew/20210915P/games/legacyofkong/assets/sym_7.73ae9bed.json Spine atlas rule (observed original HTTP)"
+    ],
+    "touch/sgnew/20210915P/games/legacyofkong/assets/sym_7.73ae9bed.json": [
+      "game.decoded.js"
+    ],
+    "touch/sgnew/20210915P/games/legacyofkong/assets/sym_7.7d06d959.png": [
+      "touch/sgnew/20210915P/games/legacyofkong/assets/sym_7.4d74a1db.atlas atlas page",
+      "touch/sgnew/20210915P/games/legacyofkong/assets/sym_7.73ae9bed.atlas atlas page"
+    ],
+    "touch/sgnew/20210915P/games/legacyofkong/assets/sym_8.0173a759.atlas": [
+      "touch/sgnew/20210915P/games/legacyofkong/assets/sym_cache.08e88f49.atlas atlas page"
+    ],
+    "touch/sgnew/20210915P/games/legacyofkong/assets/sym_8.4445c300.atlas": [
+      "touch/sgnew/20210915P/games/legacyofkong/assets/sym_8.4445c300.json Spine atlas rule (observed original HTTP)"
+    ],
+    "touch/sgnew/20210915P/games/legacyofkong/assets/sym_8.4445c300.json": [
+      "game.decoded.js"
+    ],
+    "touch/sgnew/20210915P/games/legacyofkong/assets/sym_8.91430ffd.png": [
+      "touch/sgnew/20210915P/games/legacyofkong/assets/sym_8.0173a759.atlas atlas page",
+      "touch/sgnew/20210915P/games/legacyofkong/assets/sym_8.4445c300.atlas atlas page"
+    ],
+    "touch/sgnew/20210915P/games/legacyofkong/assets/sym_9.02181c4a.atlas": [
+      "touch/sgnew/20210915P/games/legacyofkong/assets/sym_9.02181c4a.json Spine atlas rule (observed original HTTP)"
+    ],
+    "touch/sgnew/20210915P/games/legacyofkong/assets/sym_9.02181c4a.json": [
+      "game.decoded.js"
+    ],
+    "touch/sgnew/20210915P/games/legacyofkong/assets/sym_9.82363353.atlas": [
+      "touch/sgnew/20210915P/games/legacyofkong/assets/sym_cache.08e88f49.atlas atlas page"
+    ],
+    "touch/sgnew/20210915P/games/legacyofkong/assets/sym_9.b8c0ec01.png": [
+      "touch/sgnew/20210915P/games/legacyofkong/assets/sym_9.02181c4a.atlas atlas page",
+      "touch/sgnew/20210915P/games/legacyofkong/assets/sym_9.82363353.atlas atlas page"
+    ],
+    "touch/sgnew/20210915P/games/legacyofkong/assets/sym_cache.08e88f49.atlas": [
+      "touch/sgnew/20210915P/games/legacyofkong/assets/sym_cache.08e88f49.json Spine atlas rule (observed original HTTP)"
+    ],
+    "touch/sgnew/20210915P/games/legacyofkong/assets/sym_cache.08e88f49.json": [
+      "game.decoded.js"
+    ],
+    "touch/sgnew/20210915P/games/legacyofkong/assets/sym_effect.b12d3f01.atlas": [
+      "touch/sgnew/20210915P/games/legacyofkong/assets/sym_0.0499bc1f.atlas atlas page",
+      "touch/sgnew/20210915P/games/legacyofkong/assets/sym_0.d13aac8e.atlas atlas page",
+      "touch/sgnew/20210915P/games/legacyofkong/assets/sym_1.2381ce2e.atlas atlas page",
+      "touch/sgnew/20210915P/games/legacyofkong/assets/sym_1.d6df9f8c.atlas atlas page",
+      "touch/sgnew/20210915P/games/legacyofkong/assets/sym_10.c2bf7b84.atlas atlas page",
+      "touch/sgnew/20210915P/games/legacyofkong/assets/sym_10.efcbb9f6.atlas atlas page",
+      "touch/sgnew/20210915P/games/legacyofkong/assets/sym_11.195bd702.atlas atlas page",
+      "touch/sgnew/20210915P/games/legacyofkong/assets/sym_11.ed0aa188.atlas atlas page",
+      "touch/sgnew/20210915P/games/legacyofkong/assets/sym_12.30f26666.atlas atlas page",
+      "touch/sgnew/20210915P/games/legacyofkong/assets/sym_12.57928cd4.atlas atlas page",
+      "touch/sgnew/20210915P/games/legacyofkong/assets/sym_13.1224fff1.atlas atlas page",
+      "touch/sgnew/20210915P/games/legacyofkong/assets/sym_13.6ae54168.atlas atlas page",
+      "touch/sgnew/20210915P/games/legacyofkong/assets/sym_2.33b88b4c.atlas atlas page",
+      "touch/sgnew/20210915P/games/legacyofkong/assets/sym_2.d0548112.atlas atlas page",
+      "touch/sgnew/20210915P/games/legacyofkong/assets/sym_3.94aca12b.atlas atlas page",
+      "touch/sgnew/20210915P/games/legacyofkong/assets/sym_3.f2d5a301.atlas atlas page",
+      "touch/sgnew/20210915P/games/legacyofkong/assets/sym_4.6f3af47b.atlas atlas page",
+      "touch/sgnew/20210915P/games/legacyofkong/assets/sym_4.b77fad8e.atlas atlas page",
+      "touch/sgnew/20210915P/games/legacyofkong/assets/sym_5.1c1e9ea8.atlas atlas page",
+      "touch/sgnew/20210915P/games/legacyofkong/assets/sym_5.d84be96b.atlas atlas page",
+      "touch/sgnew/20210915P/games/legacyofkong/assets/sym_6.877ace47.atlas atlas page",
+      "touch/sgnew/20210915P/games/legacyofkong/assets/sym_6.8ad2111a.atlas atlas page",
+      "touch/sgnew/20210915P/games/legacyofkong/assets/sym_7.4d74a1db.atlas atlas page",
+      "touch/sgnew/20210915P/games/legacyofkong/assets/sym_7.73ae9bed.atlas atlas page",
+      "touch/sgnew/20210915P/games/legacyofkong/assets/sym_8.0173a759.atlas atlas page",
+      "touch/sgnew/20210915P/games/legacyofkong/assets/sym_8.4445c300.atlas atlas page",
+      "touch/sgnew/20210915P/games/legacyofkong/assets/sym_9.02181c4a.atlas atlas page",
+      "touch/sgnew/20210915P/games/legacyofkong/assets/sym_9.82363353.atlas atlas page",
+      "touch/sgnew/20210915P/games/legacyofkong/assets/sym_cache.08e88f49.atlas atlas page"
+    ],
+    "touch/sgnew/20210915P/games/legacyofkong/assets/sym_effect.f9d94e70.png": [
+      "touch/sgnew/20210915P/games/legacyofkong/assets/sym_effect.b12d3f01.atlas atlas page"
+    ],
+    "touch/sgnew/20210915P/games/legacyofkong/assets/sym_effect2.c6678112.png": [
+      "touch/sgnew/20210915P/games/legacyofkong/assets/sym_effect.b12d3f01.atlas atlas page"
+    ],
+    "touch/sgnew/20210915P/games/legacyofkong/assets/sym_effect3.07c02455.png": [
+      "touch/sgnew/20210915P/games/legacyofkong/assets/sym_effect.b12d3f01.atlas atlas page"
+    ],
+    "touch/sgnew/20210915P/games/legacyofkong/assets/sym_effect4.109c8780.png": [
+      "touch/sgnew/20210915P/games/legacyofkong/assets/sym_effect.b12d3f01.atlas atlas page"
+    ],
+    "touch/sgnew/20210915P/games/legacyofkong/assets/sym_effect5.d7416004.png": [
+      "touch/sgnew/20210915P/games/legacyofkong/assets/sym_effect.b12d3f01.atlas atlas page"
+    ],
+    "touch/sgnew/20210915P/games/legacyofkong/assets/sym_effect6.68f8715e.png": [
+      "touch/sgnew/20210915P/games/legacyofkong/assets/sym_effect.b12d3f01.atlas atlas page"
+    ],
+    "touch/sgnew/20210915P/games/legacyofkong/assets/sym_kuang.aab401a0.png": [
+      "touch/sgnew/20210915P/games/legacyofkong/assets/sym_kuang.f4c4b196.atlas atlas page"
+    ],
+    "touch/sgnew/20210915P/games/legacyofkong/assets/sym_kuang.f4c4b196.atlas": [
+      "touch/sgnew/20210915P/games/legacyofkong/assets/sym_1.2381ce2e.atlas atlas page",
+      "touch/sgnew/20210915P/games/legacyofkong/assets/sym_1.d6df9f8c.atlas atlas page",
+      "touch/sgnew/20210915P/games/legacyofkong/assets/sym_10.c2bf7b84.atlas atlas page",
+      "touch/sgnew/20210915P/games/legacyofkong/assets/sym_10.efcbb9f6.atlas atlas page",
+      "touch/sgnew/20210915P/games/legacyofkong/assets/sym_11.195bd702.atlas atlas page",
+      "touch/sgnew/20210915P/games/legacyofkong/assets/sym_11.ed0aa188.atlas atlas page",
+      "touch/sgnew/20210915P/games/legacyofkong/assets/sym_2.33b88b4c.atlas atlas page",
+      "touch/sgnew/20210915P/games/legacyofkong/assets/sym_2.d0548112.atlas atlas page",
+      "touch/sgnew/20210915P/games/legacyofkong/assets/sym_3.94aca12b.atlas atlas page",
+      "touch/sgnew/20210915P/games/legacyofkong/assets/sym_3.f2d5a301.atlas atlas page",
+      "touch/sgnew/20210915P/games/legacyofkong/assets/sym_4.6f3af47b.atlas atlas page",
+      "touch/sgnew/20210915P/games/legacyofkong/assets/sym_4.b77fad8e.atlas atlas page",
+      "touch/sgnew/20210915P/games/legacyofkong/assets/sym_5.1c1e9ea8.atlas atlas page",
+      "touch/sgnew/20210915P/games/legacyofkong/assets/sym_5.d84be96b.atlas atlas page",
+      "touch/sgnew/20210915P/games/legacyofkong/assets/sym_6.877ace47.atlas atlas page",
+      "touch/sgnew/20210915P/games/legacyofkong/assets/sym_6.8ad2111a.atlas atlas page",
+      "touch/sgnew/20210915P/games/legacyofkong/assets/sym_7.4d74a1db.atlas atlas page",
+      "touch/sgnew/20210915P/games/legacyofkong/assets/sym_7.73ae9bed.atlas atlas page",
+      "touch/sgnew/20210915P/games/legacyofkong/assets/sym_8.0173a759.atlas atlas page",
+      "touch/sgnew/20210915P/games/legacyofkong/assets/sym_8.4445c300.atlas atlas page",
+      "touch/sgnew/20210915P/games/legacyofkong/assets/sym_9.02181c4a.atlas atlas page",
+      "touch/sgnew/20210915P/games/legacyofkong/assets/sym_9.82363353.atlas atlas page",
+      "touch/sgnew/20210915P/games/legacyofkong/assets/sym_cache.08e88f49.atlas atlas page"
+    ],
+    "touch/sgnew/20210915P/games/legacyofkong/assets/symbol_explode.8178ea0f.mp3": [
+      "game.decoded.js"
+    ],
+    "touch/sgnew/20210915P/games/legacyofkong/assets/symbol_scatterhit1.27048f7a.mp3": [
+      "game.decoded.js"
+    ],
+    "touch/sgnew/20210915P/games/legacyofkong/assets/symbol_scatterhit2.57c92de6.mp3": [
+      "game.decoded.js"
+    ],
+    "touch/sgnew/20210915P/games/legacyofkong/assets/symbol_scatterhit3.8876e825.mp3": [
+      "game.decoded.js"
+    ],
+    "touch/sgnew/20210915P/games/legacyofkong/assets/symbol_scatterhit4.4f5955bc.mp3": [
+      "game.decoded.js"
+    ],
+    "touch/sgnew/20210915P/games/legacyofkong/assets/symbol_scatterhit5.c91d3e5e.mp3": [
+      "game.decoded.js"
+    ],
+    "touch/sgnew/20210915P/games/legacyofkong/assets/symbol_scatterhit6.bfad7605.mp3": [
+      "game.decoded.js"
+    ],
+    "touch/sgnew/20210915P/games/legacyofkong/assets/symbol_scattertrigger.08c35863.mp3": [
+      "game.decoded.js"
+    ],
+    "touch/sgnew/20210915P/games/legacyofkong/assets/symbol_wildtransform.6eaac79a.mp3": [
+      "game.decoded.js"
+    ],
+    "touch/sgnew/20210915P/games/legacyofkong/assets/symbols.5574571f.png": [
+      "touch/sgnew/20210915P/games/legacyofkong/assets/symbols.c526c504.json meta.image"
+    ],
+    "touch/sgnew/20210915P/games/legacyofkong/assets/symbols.c526c504.json": [
+      "game.decoded.js"
+    ],
+    "touch/sgnew/20210915P/games/legacyofkong/assets/symbols2.23bdc274.json": [
+      "game.decoded.js"
+    ],
+    "touch/sgnew/20210915P/games/legacyofkong/assets/symbols2.683f1831.png": [
+      "touch/sgnew/20210915P/games/legacyofkong/assets/symbols2.23bdc274.json meta.image"
+    ],
+    "touch/sgnew/20210915P/games/legacyofkong/assets/symbols3.3aa0da30.json": [
+      "game.decoded.js"
+    ],
+    "touch/sgnew/20210915P/games/legacyofkong/assets/symbols3.e1916630.png": [
+      "touch/sgnew/20210915P/games/legacyofkong/assets/symbols3.3aa0da30.json meta.image"
+    ],
+    "touch/sgnew/20210915P/games/legacyofkong/assets/symbols4.16eda15d.png": [
+      "touch/sgnew/20210915P/games/legacyofkong/assets/symbols4.42b6eb3a.json meta.image"
+    ],
+    "touch/sgnew/20210915P/games/legacyofkong/assets/symbols4.42b6eb3a.json": [
+      "game.decoded.js"
+    ],
+    "touch/sgnew/20210915P/games/legacyofkong/assets/symbols_rect.0003f757.png": [
+      "touch/sgnew/20210915P/games/legacyofkong/assets/symbols_rect.eacf14ca.json meta.image"
+    ],
+    "touch/sgnew/20210915P/games/legacyofkong/assets/symbols_rect.eacf14ca.json": [
+      "game.decoded.js"
+    ],
+    "touch/sgnew/20210915P/games/legacyofkong/assets/takewin.ccd67617.mp3": [
+      "game.decoded.js"
+    ],
+    "touch/sgnew/20210915P/games/legacyofkong/assets/title_bn_BN.6ecbae61.png": [
+      "touch/sgnew/20210915P/games/legacyofkong/assets/title_bn_BN.dc6a0ad5.atlas atlas page"
+    ],
+    "touch/sgnew/20210915P/games/legacyofkong/assets/title_bn_BN.dc6a0ad5.atlas": [
+      "touch/sgnew/20210915P/games/legacyofkong/assets/title_bn_BN.dc6a0ad5.json Spine atlas rule (observed original HTTP)"
+    ],
+    "touch/sgnew/20210915P/games/legacyofkong/assets/title_bn_BN.dc6a0ad5.json": [
+      "game.decoded.js"
+    ],
+    "touch/sgnew/20210915P/games/legacyofkong/assets/title_en_US.8bb9dee8.atlas": [
+      "touch/sgnew/20210915P/games/legacyofkong/assets/title_en_US.8bb9dee8.json Spine atlas rule (observed original HTTP)"
+    ],
+    "touch/sgnew/20210915P/games/legacyofkong/assets/title_en_US.8bb9dee8.json": [
+      "game.decoded.js"
+    ],
+    "touch/sgnew/20210915P/games/legacyofkong/assets/title_en_US.e7ac0560.png": [
+      "touch/sgnew/20210915P/games/legacyofkong/assets/title_en_US.8bb9dee8.atlas atlas page"
+    ],
+    "touch/sgnew/20210915P/games/legacyofkong/assets/title_es_ES.045bcb48.png": [
+      "touch/sgnew/20210915P/games/legacyofkong/assets/title_es_ES.e2dffcd4.atlas atlas page"
+    ],
+    "touch/sgnew/20210915P/games/legacyofkong/assets/title_es_ES.e2dffcd4.atlas": [
+      "touch/sgnew/20210915P/games/legacyofkong/assets/title_es_ES.e2dffcd4.json Spine atlas rule (observed original HTTP)"
+    ],
+    "touch/sgnew/20210915P/games/legacyofkong/assets/title_es_ES.e2dffcd4.json": [
+      "game.decoded.js"
+    ],
+    "touch/sgnew/20210915P/games/legacyofkong/assets/title_fr_FR.7e851a86.atlas": [
+      "touch/sgnew/20210915P/games/legacyofkong/assets/title_fr_FR.7e851a86.json Spine atlas rule (observed original HTTP)"
+    ],
+    "touch/sgnew/20210915P/games/legacyofkong/assets/title_fr_FR.7e851a86.json": [
+      "game.decoded.js"
+    ],
+    "touch/sgnew/20210915P/games/legacyofkong/assets/title_fr_FR.afe8e6a9.png": [
+      "touch/sgnew/20210915P/games/legacyofkong/assets/title_fr_FR.7e851a86.atlas atlas page"
+    ],
+    "touch/sgnew/20210915P/games/legacyofkong/assets/title_hi_HI.4aa13719.png": [
+      "touch/sgnew/20210915P/games/legacyofkong/assets/title_hi_HI.f2ddabd0.atlas atlas page"
+    ],
+    "touch/sgnew/20210915P/games/legacyofkong/assets/title_hi_HI.f2ddabd0.atlas": [
+      "touch/sgnew/20210915P/games/legacyofkong/assets/title_hi_HI.f2ddabd0.json Spine atlas rule (observed original HTTP)"
+    ],
+    "touch/sgnew/20210915P/games/legacyofkong/assets/title_hi_HI.f2ddabd0.json": [
+      "game.decoded.js"
+    ],
+    "touch/sgnew/20210915P/games/legacyofkong/assets/title_id_ID.94f8736d.atlas": [
+      "touch/sgnew/20210915P/games/legacyofkong/assets/title_id_ID.94f8736d.json Spine atlas rule (observed original HTTP)"
+    ],
+    "touch/sgnew/20210915P/games/legacyofkong/assets/title_id_ID.94f8736d.json": [
+      "game.decoded.js"
+    ],
+    "touch/sgnew/20210915P/games/legacyofkong/assets/title_id_ID.a33821ad.png": [
+      "touch/sgnew/20210915P/games/legacyofkong/assets/title_id_ID.94f8736d.atlas atlas page"
+    ],
+    "touch/sgnew/20210915P/games/legacyofkong/assets/title_it_IT.a6b8a5e9.atlas": [
+      "touch/sgnew/20210915P/games/legacyofkong/assets/title_it_IT.a6b8a5e9.json Spine atlas rule (observed original HTTP)"
+    ],
+    "touch/sgnew/20210915P/games/legacyofkong/assets/title_it_IT.a6b8a5e9.json": [
+      "game.decoded.js"
+    ],
+    "touch/sgnew/20210915P/games/legacyofkong/assets/title_it_IT.d855f3d1.png": [
+      "touch/sgnew/20210915P/games/legacyofkong/assets/title_it_IT.a6b8a5e9.atlas atlas page"
+    ],
+    "touch/sgnew/20210915P/games/legacyofkong/assets/title_ja_JP.4291136a.png": [
+      "touch/sgnew/20210915P/games/legacyofkong/assets/title_ja_JP.43d1f286.atlas atlas page"
+    ],
+    "touch/sgnew/20210915P/games/legacyofkong/assets/title_ja_JP.43d1f286.atlas": [
+      "touch/sgnew/20210915P/games/legacyofkong/assets/title_ja_JP.43d1f286.json Spine atlas rule (observed original HTTP)"
+    ],
+    "touch/sgnew/20210915P/games/legacyofkong/assets/title_ja_JP.43d1f286.json": [
+      "game.decoded.js"
+    ],
+    "touch/sgnew/20210915P/games/legacyofkong/assets/title_ko_KR.a22ba8ec.atlas": [
+      "touch/sgnew/20210915P/games/legacyofkong/assets/title_ko_KR.a22ba8ec.json Spine atlas rule (observed original HTTP)"
+    ],
+    "touch/sgnew/20210915P/games/legacyofkong/assets/title_ko_KR.a22ba8ec.json": [
+      "game.decoded.js"
+    ],
+    "touch/sgnew/20210915P/games/legacyofkong/assets/title_ko_KR.ba0747a3.png": [
+      "touch/sgnew/20210915P/games/legacyofkong/assets/title_ko_KR.a22ba8ec.atlas atlas page"
+    ],
+    "touch/sgnew/20210915P/games/legacyofkong/assets/title_pt_PT.5266c6b8.png": [
+      "touch/sgnew/20210915P/games/legacyofkong/assets/title_pt_PT.e2ccdf7b.atlas atlas page"
+    ],
+    "touch/sgnew/20210915P/games/legacyofkong/assets/title_pt_PT.e2ccdf7b.atlas": [
+      "touch/sgnew/20210915P/games/legacyofkong/assets/title_pt_PT.e2ccdf7b.json Spine atlas rule (observed original HTTP)"
+    ],
+    "touch/sgnew/20210915P/games/legacyofkong/assets/title_pt_PT.e2ccdf7b.json": [
+      "game.decoded.js"
+    ],
+    "touch/sgnew/20210915P/games/legacyofkong/assets/title_ro_RO.8687d276.atlas": [
+      "touch/sgnew/20210915P/games/legacyofkong/assets/title_ro_RO.8687d276.json Spine atlas rule (observed original HTTP)"
+    ],
+    "touch/sgnew/20210915P/games/legacyofkong/assets/title_ro_RO.8687d276.json": [
+      "game.decoded.js"
+    ],
+    "touch/sgnew/20210915P/games/legacyofkong/assets/title_ro_RO.d4876d6d.png": [
+      "touch/sgnew/20210915P/games/legacyofkong/assets/title_ro_RO.8687d276.atlas atlas page"
+    ],
+    "touch/sgnew/20210915P/games/legacyofkong/assets/title_ru_RU.3b6ec08b.png": [
+      "touch/sgnew/20210915P/games/legacyofkong/assets/title_ru_RU.631dee93.atlas atlas page"
+    ],
+    "touch/sgnew/20210915P/games/legacyofkong/assets/title_ru_RU.631dee93.atlas": [
+      "touch/sgnew/20210915P/games/legacyofkong/assets/title_ru_RU.631dee93.json Spine atlas rule (observed original HTTP)"
+    ],
+    "touch/sgnew/20210915P/games/legacyofkong/assets/title_ru_RU.631dee93.json": [
+      "game.decoded.js"
+    ],
+    "touch/sgnew/20210915P/games/legacyofkong/assets/title_th_TH.a1daacf7.png": [
+      "touch/sgnew/20210915P/games/legacyofkong/assets/title_th_TH.a3260028.atlas atlas page"
+    ],
+    "touch/sgnew/20210915P/games/legacyofkong/assets/title_th_TH.a3260028.atlas": [
+      "touch/sgnew/20210915P/games/legacyofkong/assets/title_th_TH.a3260028.json Spine atlas rule (observed original HTTP)"
+    ],
+    "touch/sgnew/20210915P/games/legacyofkong/assets/title_th_TH.a3260028.json": [
+      "game.decoded.js"
+    ],
+    "touch/sgnew/20210915P/games/legacyofkong/assets/title_tr_TR.228a6467.atlas": [
+      "touch/sgnew/20210915P/games/legacyofkong/assets/title_tr_TR.228a6467.json Spine atlas rule (observed original HTTP)"
+    ],
+    "touch/sgnew/20210915P/games/legacyofkong/assets/title_tr_TR.228a6467.json": [
+      "game.decoded.js"
+    ],
+    "touch/sgnew/20210915P/games/legacyofkong/assets/title_tr_TR.229dba1e.png": [
+      "touch/sgnew/20210915P/games/legacyofkong/assets/title_tr_TR.228a6467.atlas atlas page"
+    ],
+    "touch/sgnew/20210915P/games/legacyofkong/assets/title_vi_VN.1a145fa8.atlas": [
+      "touch/sgnew/20210915P/games/legacyofkong/assets/title_vi_VN.1a145fa8.json Spine atlas rule (observed original HTTP)"
+    ],
+    "touch/sgnew/20210915P/games/legacyofkong/assets/title_vi_VN.1a145fa8.json": [
+      "game.decoded.js"
+    ],
+    "touch/sgnew/20210915P/games/legacyofkong/assets/title_vi_VN.51368971.png": [
+      "touch/sgnew/20210915P/games/legacyofkong/assets/title_vi_VN.1a145fa8.atlas atlas page"
+    ],
+    "touch/sgnew/20210915P/games/legacyofkong/assets/title_zh_CN.6dae8efd.atlas": [
+      "touch/sgnew/20210915P/games/legacyofkong/assets/title_zh_CN.6dae8efd.json Spine atlas rule (observed original HTTP)"
+    ],
+    "touch/sgnew/20210915P/games/legacyofkong/assets/title_zh_CN.6dae8efd.json": [
+      "game.decoded.js"
+    ],
+    "touch/sgnew/20210915P/games/legacyofkong/assets/title_zh_CN.bb49c2f0.png": [
+      "touch/sgnew/20210915P/games/legacyofkong/assets/title_zh_CN.6dae8efd.atlas atlas page"
+    ],
+    "touch/sgnew/20210915P/games/legacyofkong/assets/totalwin.62a29ec0.png": [
+      "touch/sgnew/20210915P/games/legacyofkong/assets/totalwin.66451a30.atlas atlas page"
+    ],
+    "touch/sgnew/20210915P/games/legacyofkong/assets/totalwin.66451a30.atlas": [
+      "touch/sgnew/20210915P/games/legacyofkong/assets/totalwin.66451a30.json Spine atlas rule (observed original HTTP)"
+    ],
+    "touch/sgnew/20210915P/games/legacyofkong/assets/totalwin.66451a30.json": [
+      "game.decoded.js"
+    ],
+    "touch/sgnew/20210915P/games/legacyofkong/assets/trigger_drop.c0ea239f.mp3": [
+      "game.decoded.js"
+    ],
+    "touch/sgnew/20210915P/games/legacyofkong/assets/tutorial_bg.158da00b.jpg": [
+      "game.decoded.js"
+    ],
+    "touch/sgnew/20210915P/games/legacyofkong/assets/tutorial_bg_p.503a702f.jpg": [
+      "game.decoded.js"
+    ],
+    "touch/sgnew/20210915P/games/legacyofkong/assets/tutorial_com.754c8b2a.json": [
+      "game.decoded.js"
+    ],
+    "touch/sgnew/20210915P/games/legacyofkong/assets/tutorial_com.ed794d12.png": [
+      "touch/sgnew/20210915P/games/legacyofkong/assets/tutorial_com.754c8b2a.json meta.image"
+    ],
+    "touch/sgnew/20210915P/games/legacyofkong/assets/tutorial_lan_bn_BN.0ee68f38.png": [
+      "touch/sgnew/20210915P/games/legacyofkong/assets/tutorial_lan_bn_BN.52735f8b.json meta.image"
+    ],
+    "touch/sgnew/20210915P/games/legacyofkong/assets/tutorial_lan_bn_BN.52735f8b.json": [
+      "game.decoded.js"
+    ],
+    "touch/sgnew/20210915P/games/legacyofkong/assets/tutorial_lan_en_US.bf473cdd.json": [
+      "game.decoded.js"
+    ],
+    "touch/sgnew/20210915P/games/legacyofkong/assets/tutorial_lan_en_US.e34588e5.png": [
+      "touch/sgnew/20210915P/games/legacyofkong/assets/tutorial_lan_en_US.bf473cdd.json meta.image"
+    ],
+    "touch/sgnew/20210915P/games/legacyofkong/assets/tutorial_lan_es_ES.8eae3a17.png": [
+      "touch/sgnew/20210915P/games/legacyofkong/assets/tutorial_lan_es_ES.ed19a501.json meta.image"
+    ],
+    "touch/sgnew/20210915P/games/legacyofkong/assets/tutorial_lan_es_ES.ed19a501.json": [
+      "game.decoded.js"
+    ],
+    "touch/sgnew/20210915P/games/legacyofkong/assets/tutorial_lan_fr_FR.019531ed.png": [
+      "touch/sgnew/20210915P/games/legacyofkong/assets/tutorial_lan_fr_FR.5c8264b7.json meta.image"
+    ],
+    "touch/sgnew/20210915P/games/legacyofkong/assets/tutorial_lan_fr_FR.5c8264b7.json": [
+      "game.decoded.js"
+    ],
+    "touch/sgnew/20210915P/games/legacyofkong/assets/tutorial_lan_hi_HI.ab4b3896.png": [
+      "touch/sgnew/20210915P/games/legacyofkong/assets/tutorial_lan_hi_HI.f1cf8273.json meta.image"
+    ],
+    "touch/sgnew/20210915P/games/legacyofkong/assets/tutorial_lan_hi_HI.f1cf8273.json": [
+      "game.decoded.js"
+    ],
+    "touch/sgnew/20210915P/games/legacyofkong/assets/tutorial_lan_id_ID.12eff164.json": [
+      "game.decoded.js"
+    ],
+    "touch/sgnew/20210915P/games/legacyofkong/assets/tutorial_lan_id_ID.acf9646f.png": [
+      "touch/sgnew/20210915P/games/legacyofkong/assets/tutorial_lan_id_ID.12eff164.json meta.image"
+    ],
+    "touch/sgnew/20210915P/games/legacyofkong/assets/tutorial_lan_it_IT.40ea589f.json": [
+      "game.decoded.js"
+    ],
+    "touch/sgnew/20210915P/games/legacyofkong/assets/tutorial_lan_it_IT.bb26a792.png": [
+      "touch/sgnew/20210915P/games/legacyofkong/assets/tutorial_lan_it_IT.40ea589f.json meta.image"
+    ],
+    "touch/sgnew/20210915P/games/legacyofkong/assets/tutorial_lan_ja_JP.08e47b6d.json": [
+      "game.decoded.js"
+    ],
+    "touch/sgnew/20210915P/games/legacyofkong/assets/tutorial_lan_ja_JP.86db9c29.png": [
+      "touch/sgnew/20210915P/games/legacyofkong/assets/tutorial_lan_ja_JP.08e47b6d.json meta.image"
+    ],
+    "touch/sgnew/20210915P/games/legacyofkong/assets/tutorial_lan_ko_KR.8dac5fb9.json": [
+      "game.decoded.js"
+    ],
+    "touch/sgnew/20210915P/games/legacyofkong/assets/tutorial_lan_ko_KR.d849074d.png": [
+      "touch/sgnew/20210915P/games/legacyofkong/assets/tutorial_lan_ko_KR.8dac5fb9.json meta.image"
+    ],
+    "touch/sgnew/20210915P/games/legacyofkong/assets/tutorial_lan_pt_PT.6695f60c.json": [
+      "game.decoded.js"
+    ],
+    "touch/sgnew/20210915P/games/legacyofkong/assets/tutorial_lan_pt_PT.cfdc4539.png": [
+      "touch/sgnew/20210915P/games/legacyofkong/assets/tutorial_lan_pt_PT.6695f60c.json meta.image"
+    ],
+    "touch/sgnew/20210915P/games/legacyofkong/assets/tutorial_lan_ro_RO.146cc30a.json": [
+      "game.decoded.js"
+    ],
+    "touch/sgnew/20210915P/games/legacyofkong/assets/tutorial_lan_ro_RO.3133433c.png": [
+      "touch/sgnew/20210915P/games/legacyofkong/assets/tutorial_lan_ro_RO.146cc30a.json meta.image"
+    ],
+    "touch/sgnew/20210915P/games/legacyofkong/assets/tutorial_lan_ru_RU.5451c4b5.png": [
+      "touch/sgnew/20210915P/games/legacyofkong/assets/tutorial_lan_ru_RU.666ee3d9.json meta.image"
+    ],
+    "touch/sgnew/20210915P/games/legacyofkong/assets/tutorial_lan_ru_RU.666ee3d9.json": [
+      "game.decoded.js"
+    ],
+    "touch/sgnew/20210915P/games/legacyofkong/assets/tutorial_lan_th_TH.667c9f47.png": [
+      "touch/sgnew/20210915P/games/legacyofkong/assets/tutorial_lan_th_TH.a4e11888.json meta.image"
+    ],
+    "touch/sgnew/20210915P/games/legacyofkong/assets/tutorial_lan_th_TH.a4e11888.json": [
+      "game.decoded.js"
+    ],
+    "touch/sgnew/20210915P/games/legacyofkong/assets/tutorial_lan_tr_TR.808f6888.json": [
+      "game.decoded.js"
+    ],
+    "touch/sgnew/20210915P/games/legacyofkong/assets/tutorial_lan_tr_TR.82d61b27.png": [
+      "touch/sgnew/20210915P/games/legacyofkong/assets/tutorial_lan_tr_TR.808f6888.json meta.image"
+    ],
+    "touch/sgnew/20210915P/games/legacyofkong/assets/tutorial_lan_vi_VN.5b902770.png": [
+      "touch/sgnew/20210915P/games/legacyofkong/assets/tutorial_lan_vi_VN.9fdabaca.json meta.image"
+    ],
+    "touch/sgnew/20210915P/games/legacyofkong/assets/tutorial_lan_vi_VN.9fdabaca.json": [
+      "game.decoded.js"
+    ],
+    "touch/sgnew/20210915P/games/legacyofkong/assets/tutorial_lan_zh_CN.13357d9f.json": [
+      "game.decoded.js"
+    ],
+    "touch/sgnew/20210915P/games/legacyofkong/assets/tutorial_lan_zh_CN.f25b4f68.png": [
+      "touch/sgnew/20210915P/games/legacyofkong/assets/tutorial_lan_zh_CN.13357d9f.json meta.image"
+    ],
+    "touch/sgnew/20210915P/games/legacyofkong/assets/win_level1.617c48e7.mp3": [
+      "game.decoded.js"
+    ],
+    "touch/sgnew/20210915P/games/legacyofkong/assets/win_level2.63efd29c.mp3": [
+      "game.decoded.js"
+    ],
+    "touch/sgnew/20210915P/games/legacyofkong/assets/win_level3.4891d514.mp3": [
+      "game.decoded.js"
+    ],
+    "touch/sgnew/20210915P/games/legacyofkong/css/game-377c19d15e.css": [
+      "touch/sgnew/20210915P/games/legacyofkong/project.json cssList"
+    ],
+    "touch/sgnew/20210915P/games/legacyofkong/index.jsp": [
+      "original game entry"
+    ],
+    "touch/sgnew/20210915P/games/legacyofkong/js/game-dff23a8184.js": [
+      "touch/sgnew/20210915P/games/legacyofkong/project.json jsList"
+    ],
+    "touch/sgnew/20210915P/games/legacyofkong/project.json": [
+      "original game entry"
+    ],
+    "touch/sgnew/20210915P/project_common.json": [
+      "original app loader"
+    ],
+    "touch/sgnew/common.json": [
+      "original app loader"
+    ],
+    "touch/sgnew/common/componentsnew/assets/bn_BN.9312d543.json": [
+      "v9common.decoded.js"
+    ],
+    "touch/sgnew/common/componentsnew/assets/bn_BN_social.11f36581.json": [
+      "v9common.decoded.js"
+    ],
+    "touch/sgnew/common/componentsnew/assets/controlbar_autospin.0b9cd924.png": [
+      "game.decoded.js"
+    ],
+    "touch/sgnew/common/componentsnew/assets/controlbar_autospin_lan_bn_BN.ad39c947.png": [
+      "game.decoded.js"
+    ],
+    "touch/sgnew/common/componentsnew/assets/controlbar_autospin_lan_en_US.cfabb34f.png": [
+      "game.decoded.js"
+    ],
+    "touch/sgnew/common/componentsnew/assets/controlbar_autospin_lan_es_ES.5b838ad4.png": [
+      "game.decoded.js"
+    ],
+    "touch/sgnew/common/componentsnew/assets/controlbar_autospin_lan_fr_FR.59952956.png": [
+      "game.decoded.js"
+    ],
+    "touch/sgnew/common/componentsnew/assets/controlbar_autospin_lan_hi_HI.6eb94b3f.png": [
+      "game.decoded.js"
+    ],
+    "touch/sgnew/common/componentsnew/assets/controlbar_autospin_lan_id_ID.3d387fbc.png": [
+      "game.decoded.js"
+    ],
+    "touch/sgnew/common/componentsnew/assets/controlbar_autospin_lan_it_IT.8244dc5d.png": [
+      "game.decoded.js"
+    ],
+    "touch/sgnew/common/componentsnew/assets/controlbar_autospin_lan_ja_JP.9de67cfc.png": [
+      "game.decoded.js"
+    ],
+    "touch/sgnew/common/componentsnew/assets/controlbar_autospin_lan_ko_KR.8e0137e7.png": [
+      "game.decoded.js"
+    ],
+    "touch/sgnew/common/componentsnew/assets/controlbar_autospin_lan_pt_PT.ec93b9ec.png": [
+      "game.decoded.js"
+    ],
+    "touch/sgnew/common/componentsnew/assets/controlbar_autospin_lan_ro_RO.1ba860ab.png": [
+      "game.decoded.js"
+    ],
+    "touch/sgnew/common/componentsnew/assets/controlbar_autospin_lan_ru_RU.9065f88c.png": [
+      "game.decoded.js"
+    ],
+    "touch/sgnew/common/componentsnew/assets/controlbar_autospin_lan_th_TH.e337c26d.png": [
+      "game.decoded.js"
+    ],
+    "touch/sgnew/common/componentsnew/assets/controlbar_autospin_lan_tr_TR.20fd4bdc.png": [
+      "game.decoded.js"
+    ],
+    "touch/sgnew/common/componentsnew/assets/controlbar_autospin_lan_vi_VN.2fd9a506.png": [
+      "game.decoded.js"
+    ],
+    "touch/sgnew/common/componentsnew/assets/controlbar_autospin_lan_zh_CN.ee1e6c4c.png": [
+      "game.decoded.js"
+    ],
+    "touch/sgnew/common/componentsnew/assets/controlbar_bottom.c0bc7562.png": [
+      "game.decoded.js"
+    ],
+    "touch/sgnew/common/componentsnew/assets/controlbar_coin.63a56678.png": [
+      "game.decoded.js"
+    ],
+    "touch/sgnew/common/componentsnew/assets/en_US.952a240b.json": [
+      "v9common.decoded.js"
+    ],
+    "touch/sgnew/common/componentsnew/assets/en_US_social.59ae8062.json": [
+      "v9common.decoded.js"
+    ],
+    "touch/sgnew/common/componentsnew/assets/es_ES.a26680fd.json": [
+      "v9common.decoded.js"
+    ],
+    "touch/sgnew/common/componentsnew/assets/fr_FR.f4cc433e.json": [
+      "v9common.decoded.js"
+    ],
+    "touch/sgnew/common/componentsnew/assets/fr_FR_social.11f36581.json": [
+      "v9common.decoded.js"
+    ],
+    "touch/sgnew/common/componentsnew/assets/freespinpromotion.677ea1d8.png": [
+      "v9common.decoded.js"
+    ],
+    "touch/sgnew/common/componentsnew/assets/freespinpromotion.80d254b6.png": [
+      "v9common.decoded.js"
+    ],
+    "touch/sgnew/common/componentsnew/assets/freespinpromotion_lan_bn_BN.d99e0626.png": [
+      "v9common.decoded.js"
+    ],
+    "touch/sgnew/common/componentsnew/assets/freespinpromotion_lan_bn_BN.f20f4c52.png": [
+      "v9common.decoded.js"
+    ],
+    "touch/sgnew/common/componentsnew/assets/freespinpromotion_lan_en_US.6a0725ee.png": [
+      "v9common.decoded.js"
+    ],
+    "touch/sgnew/common/componentsnew/assets/freespinpromotion_lan_en_US.f94aa4eb.png": [
+      "v9common.decoded.js"
+    ],
+    "touch/sgnew/common/componentsnew/assets/freespinpromotion_lan_es_ES.03ee2e61.png": [
+      "v9common.decoded.js"
+    ],
+    "touch/sgnew/common/componentsnew/assets/freespinpromotion_lan_es_ES.63550b9d.png": [
+      "v9common.decoded.js"
+    ],
+    "touch/sgnew/common/componentsnew/assets/freespinpromotion_lan_fr_FR.3c0e274f.png": [
+      "v9common.decoded.js"
+    ],
+    "touch/sgnew/common/componentsnew/assets/freespinpromotion_lan_fr_FR.8315c8d7.png": [
+      "v9common.decoded.js"
+    ],
+    "touch/sgnew/common/componentsnew/assets/freespinpromotion_lan_hi_HI.41de0a07.png": [
+      "v9common.decoded.js"
+    ],
+    "touch/sgnew/common/componentsnew/assets/freespinpromotion_lan_hi_HI.ac46c0fc.png": [
+      "v9common.decoded.js"
+    ],
+    "touch/sgnew/common/componentsnew/assets/freespinpromotion_lan_id_ID.822615ae.png": [
+      "v9common.decoded.js"
+    ],
+    "touch/sgnew/common/componentsnew/assets/freespinpromotion_lan_id_ID.f9cc1266.png": [
+      "v9common.decoded.js"
+    ],
+    "touch/sgnew/common/componentsnew/assets/freespinpromotion_lan_ja_JP.1ac67868.png": [
+      "v9common.decoded.js"
+    ],
+    "touch/sgnew/common/componentsnew/assets/freespinpromotion_lan_ja_JP.6e2ae6ed.png": [
+      "v9common.decoded.js"
+    ],
+    "touch/sgnew/common/componentsnew/assets/freespinpromotion_lan_ko_KR.2c1b69b1.png": [
+      "v9common.decoded.js"
+    ],
+    "touch/sgnew/common/componentsnew/assets/freespinpromotion_lan_ko_KR.d2b75ea4.png": [
+      "v9common.decoded.js"
+    ],
+    "touch/sgnew/common/componentsnew/assets/freespinpromotion_lan_pt_PT.3f60f3e5.png": [
+      "v9common.decoded.js"
+    ],
+    "touch/sgnew/common/componentsnew/assets/freespinpromotion_lan_pt_PT.a08ae837.png": [
+      "v9common.decoded.js"
+    ],
+    "touch/sgnew/common/componentsnew/assets/freespinpromotion_lan_ru_RU.46de32ae.png": [
+      "v9common.decoded.js"
+    ],
+    "touch/sgnew/common/componentsnew/assets/freespinpromotion_lan_ru_RU.9922dc35.png": [
+      "v9common.decoded.js"
+    ],
+    "touch/sgnew/common/componentsnew/assets/freespinpromotion_lan_th_TH.0da410fe.png": [
+      "v9common.decoded.js"
+    ],
+    "touch/sgnew/common/componentsnew/assets/freespinpromotion_lan_th_TH.6cd17ee2.png": [
+      "v9common.decoded.js"
+    ],
+    "touch/sgnew/common/componentsnew/assets/freespinpromotion_lan_tr_TR.31f43320.png": [
+      "v9common.decoded.js"
+    ],
+    "touch/sgnew/common/componentsnew/assets/freespinpromotion_lan_tr_TR.d2f8b20f.png": [
+      "v9common.decoded.js"
+    ],
+    "touch/sgnew/common/componentsnew/assets/freespinpromotion_lan_vi_VN.213624f0.png": [
+      "v9common.decoded.js"
+    ],
+    "touch/sgnew/common/componentsnew/assets/freespinpromotion_lan_vi_VN.8ac0a28f.png": [
+      "v9common.decoded.js"
+    ],
+    "touch/sgnew/common/componentsnew/assets/freespinpromotion_lan_zh_CN.4e4594ca.png": [
+      "v9common.decoded.js"
+    ],
+    "touch/sgnew/common/componentsnew/assets/freespinpromotion_lan_zh_CN.cbbfc9bf.png": [
+      "v9common.decoded.js"
+    ],
+    "touch/sgnew/common/componentsnew/assets/fsvip.7e164074.png": [
+      "v9common.decoded.js"
+    ],
+    "touch/sgnew/common/componentsnew/assets/fsvip_lan_bn_BN.0f11a3fc.png": [
+      "v9common.decoded.js"
+    ],
+    "touch/sgnew/common/componentsnew/assets/fsvip_lan_en_US.a6c1b1f9.png": [
+      "v9common.decoded.js"
+    ],
+    "touch/sgnew/common/componentsnew/assets/fsvip_lan_es_ES.75676249.png": [
+      "v9common.decoded.js"
+    ],
+    "touch/sgnew/common/componentsnew/assets/fsvip_lan_fr_FR.27f4827d.png": [
+      "v9common.decoded.js"
+    ],
+    "touch/sgnew/common/componentsnew/assets/fsvip_lan_hi_HI.4697eeef.png": [
+      "v9common.decoded.js"
+    ],
+    "touch/sgnew/common/componentsnew/assets/fsvip_lan_id_ID.21073d96.png": [
+      "v9common.decoded.js"
+    ],
+    "touch/sgnew/common/componentsnew/assets/fsvip_lan_ja_JP.932ab986.png": [
+      "v9common.decoded.js"
+    ],
+    "touch/sgnew/common/componentsnew/assets/fsvip_lan_ko_KR.549c5e25.png": [
+      "v9common.decoded.js"
+    ],
+    "touch/sgnew/common/componentsnew/assets/fsvip_lan_pt_PT.fc3d8a69.png": [
+      "v9common.decoded.js"
+    ],
+    "touch/sgnew/common/componentsnew/assets/fsvip_lan_ru_RU.f44b882b.png": [
+      "v9common.decoded.js"
+    ],
+    "touch/sgnew/common/componentsnew/assets/fsvip_lan_th_TH.38d7bd9a.png": [
+      "v9common.decoded.js"
+    ],
+    "touch/sgnew/common/componentsnew/assets/fsvip_lan_tr_TR.560a4b45.png": [
+      "v9common.decoded.js"
+    ],
+    "touch/sgnew/common/componentsnew/assets/fsvip_lan_vi_VN.a86935d6.png": [
+      "v9common.decoded.js"
+    ],
+    "touch/sgnew/common/componentsnew/assets/fsvip_lan_zh_CN.24a0f741.png": [
+      "v9common.decoded.js"
+    ],
+    "touch/sgnew/common/componentsnew/assets/hi_HI.239ced9a.json": [
+      "v9common.decoded.js"
+    ],
+    "touch/sgnew/common/componentsnew/assets/hi_HI_social.11f36581.json": [
+      "v9common.decoded.js"
+    ],
+    "touch/sgnew/common/componentsnew/assets/id_ID.436f755d.json": [
+      "v9common.decoded.js"
+    ],
+    "touch/sgnew/common/componentsnew/assets/id_ID_social.11f36581.json": [
+      "v9common.decoded.js"
+    ],
+    "touch/sgnew/common/componentsnew/assets/it_IT.4f695ece.json": [
+      "v9common.decoded.js"
+    ],
+    "touch/sgnew/common/componentsnew/assets/it_IT_social.11f36581.json": [
+      "v9common.decoded.js"
+    ],
+    "touch/sgnew/common/componentsnew/assets/ja_JP.a88e01d5.json": [
+      "v9common.decoded.js"
+    ],
+    "touch/sgnew/common/componentsnew/assets/ja_JP_social.11f36581.json": [
+      "v9common.decoded.js"
+    ],
+    "touch/sgnew/common/componentsnew/assets/ko_KR.a9a658d7.json": [
+      "v9common.decoded.js"
+    ],
+    "touch/sgnew/common/componentsnew/assets/ko_KR_social.11f36581.json": [
+      "v9common.decoded.js"
+    ],
+    "touch/sgnew/common/componentsnew/assets/luckywheel.71c6cf37.png": [
+      "v9common.decoded.js"
+    ],
+    "touch/sgnew/common/componentsnew/assets/luckywheel_lan_bn_BN.62f076ec.png": [
+      "v9common.decoded.js"
+    ],
+    "touch/sgnew/common/componentsnew/assets/luckywheel_lan_en_US.86ff140e.png": [
+      "v9common.decoded.js"
+    ],
+    "touch/sgnew/common/componentsnew/assets/luckywheel_lan_es_ES.6772dea3.png": [
+      "v9common.decoded.js"
+    ],
+    "touch/sgnew/common/componentsnew/assets/luckywheel_lan_fr_FR.5f821ce4.png": [
+      "v9common.decoded.js"
+    ],
+    "touch/sgnew/common/componentsnew/assets/luckywheel_lan_hi_HI.b99e6adf.png": [
+      "v9common.decoded.js"
+    ],
+    "touch/sgnew/common/componentsnew/assets/luckywheel_lan_id_ID.146665eb.png": [
+      "v9common.decoded.js"
+    ],
+    "touch/sgnew/common/componentsnew/assets/luckywheel_lan_it_IT.86ff140e.png": [
+      "v9common.decoded.js"
+    ],
+    "touch/sgnew/common/componentsnew/assets/luckywheel_lan_ja_JP.25af1949.png": [
+      "v9common.decoded.js"
+    ],
+    "touch/sgnew/common/componentsnew/assets/luckywheel_lan_ko_KR.aeb8b700.png": [
+      "v9common.decoded.js"
+    ],
+    "touch/sgnew/common/componentsnew/assets/luckywheel_lan_pt_PT.fdf99a48.png": [
+      "v9common.decoded.js"
+    ],
+    "touch/sgnew/common/componentsnew/assets/luckywheel_lan_ro_RO.86ff140e.png": [
+      "v9common.decoded.js"
+    ],
+    "touch/sgnew/common/componentsnew/assets/luckywheel_lan_ru_RU.9b4f820c.png": [
+      "v9common.decoded.js"
+    ],
+    "touch/sgnew/common/componentsnew/assets/luckywheel_lan_th_TH.1155e7fc.png": [
+      "v9common.decoded.js"
+    ],
+    "touch/sgnew/common/componentsnew/assets/luckywheel_lan_tr_TR.a9779b93.png": [
+      "v9common.decoded.js"
+    ],
+    "touch/sgnew/common/componentsnew/assets/luckywheel_lan_vi_VN.de3734dc.png": [
+      "v9common.decoded.js"
+    ],
+    "touch/sgnew/common/componentsnew/assets/luckywheel_lan_zh_CN.f1851c8e.png": [
+      "v9common.decoded.js"
+    ],
+    "touch/sgnew/common/componentsnew/assets/prizedrop.3643d8be.png": [
+      "v9common.decoded.js"
+    ],
+    "touch/sgnew/common/componentsnew/assets/prizedrop_lan_bn_BN.7a08d124.png": [
+      "v9common.decoded.js"
+    ],
+    "touch/sgnew/common/componentsnew/assets/prizedrop_lan_en_US.5c87dd97.png": [
+      "v9common.decoded.js"
+    ],
+    "touch/sgnew/common/componentsnew/assets/prizedrop_lan_es_ES.ede0de81.png": [
+      "v9common.decoded.js"
+    ],
+    "touch/sgnew/common/componentsnew/assets/prizedrop_lan_fr_FR.6f7141a2.png": [
+      "v9common.decoded.js"
+    ],
+    "touch/sgnew/common/componentsnew/assets/prizedrop_lan_hi_HI.a7990665.png": [
+      "v9common.decoded.js"
+    ],
+    "touch/sgnew/common/componentsnew/assets/prizedrop_lan_id_ID.fe355c49.png": [
+      "v9common.decoded.js"
+    ],
+    "touch/sgnew/common/componentsnew/assets/prizedrop_lan_it_IT.5c87dd97.png": [
+      "v9common.decoded.js"
+    ],
+    "touch/sgnew/common/componentsnew/assets/prizedrop_lan_ja_JP.28364929.png": [
+      "v9common.decoded.js"
+    ],
+    "touch/sgnew/common/componentsnew/assets/prizedrop_lan_ko_KR.8081f265.png": [
+      "v9common.decoded.js"
+    ],
+    "touch/sgnew/common/componentsnew/assets/prizedrop_lan_pt_PT.b10d251b.png": [
+      "v9common.decoded.js"
+    ],
+    "touch/sgnew/common/componentsnew/assets/prizedrop_lan_ro_RO.5c87dd97.png": [
+      "v9common.decoded.js"
+    ],
+    "touch/sgnew/common/componentsnew/assets/prizedrop_lan_ru_RU.21559175.png": [
+      "v9common.decoded.js"
+    ],
+    "touch/sgnew/common/componentsnew/assets/prizedrop_lan_th_TH.25b4c493.png": [
+      "v9common.decoded.js"
+    ],
+    "touch/sgnew/common/componentsnew/assets/prizedrop_lan_tr_TR.9d142455.png": [
+      "v9common.decoded.js"
+    ],
+    "touch/sgnew/common/componentsnew/assets/prizedrop_lan_vi_VN.b667b058.png": [
+      "v9common.decoded.js"
+    ],
+    "touch/sgnew/common/componentsnew/assets/prizedrop_lan_zh_CN.4bc90064.png": [
+      "v9common.decoded.js"
+    ],
+    "touch/sgnew/common/componentsnew/assets/prizedrop_redeem_amount_bg.729eafb2.jpg": [
+      "v9common.decoded.js"
+    ],
+    "touch/sgnew/common/componentsnew/assets/prizedrop_redeem_amount_bg_p.34e070e9.jpg": [
+      "v9common.decoded.js"
+    ],
+    "touch/sgnew/common/componentsnew/assets/prizedrop_redeem_free_bg.42fc9c80.jpg": [
+      "v9common.decoded.js"
+    ],
+    "touch/sgnew/common/componentsnew/assets/prizedrop_redeem_free_bg_p.7a1c589b.jpg": [
+      "v9common.decoded.js"
+    ],
+    "touch/sgnew/common/componentsnew/assets/promotion_bg.11b74a2a.jpg": [
+      "v9common.decoded.js"
+    ],
+    "touch/sgnew/common/componentsnew/assets/promotion_bg.24f17363.jpg": [
+      "v9common.decoded.js"
+    ],
+    "touch/sgnew/common/componentsnew/assets/promotion_bg.2db3a4b7.jpg": [
+      "v9common.decoded.js"
+    ],
+    "touch/sgnew/common/componentsnew/assets/promotion_bg.3b74cc29.jpg": [
+      "v9common.decoded.js"
+    ],
+    "touch/sgnew/common/componentsnew/assets/promotion_bg.620f92f0.jpg": [
+      "v9common.decoded.js"
+    ],
+    "touch/sgnew/common/componentsnew/assets/promotion_bg.65b7043c.jpg": [
+      "v9common.decoded.js"
+    ],
+    "touch/sgnew/common/componentsnew/assets/promotion_bg.90c3ff61.jpg": [
+      "v9common.decoded.js"
+    ],
+    "touch/sgnew/common/componentsnew/assets/promotion_bg.ce20623b.jpg": [
+      "v9common.decoded.js"
+    ],
+    "touch/sgnew/common/componentsnew/assets/promotion_bg.d3af4698.jpg": [
+      "v9common.decoded.js"
+    ],
+    "touch/sgnew/common/componentsnew/assets/promotion_bg.d7f3f400.jpg": [
+      "v9common.decoded.js"
+    ],
+    "touch/sgnew/common/componentsnew/assets/promotion_bg_p.265eca17.jpg": [
+      "v9common.decoded.js"
+    ],
+    "touch/sgnew/common/componentsnew/assets/promotion_bg_p.46f292d9.jpg": [
+      "v9common.decoded.js"
+    ],
+    "touch/sgnew/common/componentsnew/assets/promotion_bg_p.6d8985b6.jpg": [
+      "v9common.decoded.js"
+    ],
+    "touch/sgnew/common/componentsnew/assets/promotion_bg_p.7a55dcb3.jpg": [
+      "v9common.decoded.js"
+    ],
+    "touch/sgnew/common/componentsnew/assets/promotion_bg_p.82fae20d.jpg": [
+      "v9common.decoded.js"
+    ],
+    "touch/sgnew/common/componentsnew/assets/promotion_bg_p.83780c90.jpg": [
+      "v9common.decoded.js"
+    ],
+    "touch/sgnew/common/componentsnew/assets/promotion_bg_p.8a21ea94.jpg": [
+      "v9common.decoded.js"
+    ],
+    "touch/sgnew/common/componentsnew/assets/promotion_bg_p.9a224e85.jpg": [
+      "v9common.decoded.js"
+    ],
+    "touch/sgnew/common/componentsnew/assets/promotion_bg_p.9e04ef0d.jpg": [
+      "v9common.decoded.js"
+    ],
+    "touch/sgnew/common/componentsnew/assets/pt_PT.dc228d0d.json": [
+      "v9common.decoded.js"
+    ],
+    "touch/sgnew/common/componentsnew/assets/pt_PT_social.11f36581.json": [
+      "v9common.decoded.js"
+    ],
+    "touch/sgnew/common/componentsnew/assets/redpacket.6f044959.png": [
+      "v9common.decoded.js"
+    ],
+    "touch/sgnew/common/componentsnew/assets/redpacket.af74e496.png": [
+      "v9common.decoded.js"
+    ],
+    "touch/sgnew/common/componentsnew/assets/redpacket_lan_bn_BN.819524d1.png": [
+      "v9common.decoded.js"
+    ],
+    "touch/sgnew/common/componentsnew/assets/redpacket_lan_bn_BN.82a2cbb3.png": [
+      "v9common.decoded.js"
+    ],
+    "touch/sgnew/common/componentsnew/assets/redpacket_lan_en_US.93292475.png": [
+      "v9common.decoded.js"
+    ],
+    "touch/sgnew/common/componentsnew/assets/redpacket_lan_en_US.a61f66fa.png": [
+      "v9common.decoded.js"
+    ],
+    "touch/sgnew/common/componentsnew/assets/redpacket_lan_es_ES.3b6c1126.png": [
+      "v9common.decoded.js"
+    ],
+    "touch/sgnew/common/componentsnew/assets/redpacket_lan_es_ES.89b9d397.png": [
+      "v9common.decoded.js"
+    ],
+    "touch/sgnew/common/componentsnew/assets/redpacket_lan_fr_FR.864136aa.png": [
+      "v9common.decoded.js"
+    ],
+    "touch/sgnew/common/componentsnew/assets/redpacket_lan_fr_FR.97dcc9b9.png": [
+      "v9common.decoded.js"
+    ],
+    "touch/sgnew/common/componentsnew/assets/redpacket_lan_hi_HI.1591465b.png": [
+      "v9common.decoded.js"
+    ],
+    "touch/sgnew/common/componentsnew/assets/redpacket_lan_hi_HI.a7f49432.png": [
+      "v9common.decoded.js"
+    ],
+    "touch/sgnew/common/componentsnew/assets/redpacket_lan_id_ID.2651ff1f.png": [
+      "v9common.decoded.js"
+    ],
+    "touch/sgnew/common/componentsnew/assets/redpacket_lan_id_ID.5aef00da.png": [
+      "v9common.decoded.js"
+    ],
+    "touch/sgnew/common/componentsnew/assets/redpacket_lan_ja_JP.3764936c.png": [
+      "v9common.decoded.js"
+    ],
+    "touch/sgnew/common/componentsnew/assets/redpacket_lan_ja_JP.561a7493.png": [
+      "v9common.decoded.js"
+    ],
+    "touch/sgnew/common/componentsnew/assets/redpacket_lan_ko_KR.b0151a93.png": [
+      "v9common.decoded.js"
+    ],
+    "touch/sgnew/common/componentsnew/assets/redpacket_lan_ko_KR.cbc9cec9.png": [
+      "v9common.decoded.js"
+    ],
+    "touch/sgnew/common/componentsnew/assets/redpacket_lan_pt_PT.6d0d9c90.png": [
+      "v9common.decoded.js"
+    ],
+    "touch/sgnew/common/componentsnew/assets/redpacket_lan_pt_PT.8fc2a9c6.png": [
+      "v9common.decoded.js"
+    ],
+    "touch/sgnew/common/componentsnew/assets/redpacket_lan_ru_RU.5cf9f0e9.png": [
+      "v9common.decoded.js"
+    ],
+    "touch/sgnew/common/componentsnew/assets/redpacket_lan_ru_RU.84bcb89e.png": [
+      "v9common.decoded.js"
+    ],
+    "touch/sgnew/common/componentsnew/assets/redpacket_lan_th_TH.5f0b8553.png": [
+      "v9common.decoded.js"
+    ],
+    "touch/sgnew/common/componentsnew/assets/redpacket_lan_th_TH.66ea2a04.png": [
+      "v9common.decoded.js"
+    ],
+    "touch/sgnew/common/componentsnew/assets/redpacket_lan_tr_TR.9a8c7acb.png": [
+      "v9common.decoded.js"
+    ],
+    "touch/sgnew/common/componentsnew/assets/redpacket_lan_tr_TR.d51bc41d.png": [
+      "v9common.decoded.js"
+    ],
+    "touch/sgnew/common/componentsnew/assets/redpacket_lan_vi_VN.29228f93.png": [
+      "v9common.decoded.js"
+    ],
+    "touch/sgnew/common/componentsnew/assets/redpacket_lan_vi_VN.f7f53170.png": [
+      "v9common.decoded.js"
+    ],
+    "touch/sgnew/common/componentsnew/assets/redpacket_lan_zh_CN.119b80f1.png": [
+      "v9common.decoded.js"
+    ],
+    "touch/sgnew/common/componentsnew/assets/redpacket_lan_zh_CN.b2c12899.png": [
+      "v9common.decoded.js"
+    ],
+    "touch/sgnew/common/componentsnew/assets/redpacketnew.abef345a.png": [
+      "v9common.decoded.js"
+    ],
+    "touch/sgnew/common/componentsnew/assets/redpacketnew.f2bb7711.png": [
+      "v9common.decoded.js"
+    ],
+    "touch/sgnew/common/componentsnew/assets/redpacketnew2.439dfad0.png": [
+      "v9common.decoded.js"
+    ],
+    "touch/sgnew/common/componentsnew/assets/redpacketnew2.8079f249.png": [
+      "v9common.decoded.js"
+    ],
+    "touch/sgnew/common/componentsnew/assets/redpacketnew_lan_bn_BN.43a95fe0.png": [
+      "v9common.decoded.js"
+    ],
+    "touch/sgnew/common/componentsnew/assets/redpacketnew_lan_bn_BN.7a9d1f52.png": [
+      "v9common.decoded.js"
+    ],
+    "touch/sgnew/common/componentsnew/assets/redpacketnew_lan_en_US.82340536.png": [
+      "v9common.decoded.js"
+    ],
+    "touch/sgnew/common/componentsnew/assets/redpacketnew_lan_en_US.e209fede.png": [
+      "v9common.decoded.js"
+    ],
+    "touch/sgnew/common/componentsnew/assets/redpacketnew_lan_es_ES.d7c43f02.png": [
+      "v9common.decoded.js"
+    ],
+    "touch/sgnew/common/componentsnew/assets/redpacketnew_lan_es_ES.e6ed4419.png": [
+      "v9common.decoded.js"
+    ],
+    "touch/sgnew/common/componentsnew/assets/redpacketnew_lan_fr_FR.5ddf798e.png": [
+      "v9common.decoded.js"
+    ],
+    "touch/sgnew/common/componentsnew/assets/redpacketnew_lan_fr_FR.8926549b.png": [
+      "v9common.decoded.js"
+    ],
+    "touch/sgnew/common/componentsnew/assets/redpacketnew_lan_hi_HI.7aedbe98.png": [
+      "v9common.decoded.js"
+    ],
+    "touch/sgnew/common/componentsnew/assets/redpacketnew_lan_hi_HI.8bb2856a.png": [
+      "v9common.decoded.js"
+    ],
+    "touch/sgnew/common/componentsnew/assets/redpacketnew_lan_id_ID.58ee12af.png": [
+      "v9common.decoded.js"
+    ],
+    "touch/sgnew/common/componentsnew/assets/redpacketnew_lan_id_ID.7a3292f6.png": [
+      "v9common.decoded.js"
+    ],
+    "touch/sgnew/common/componentsnew/assets/redpacketnew_lan_ja_JP.31f0e1c5.png": [
+      "v9common.decoded.js"
+    ],
+    "touch/sgnew/common/componentsnew/assets/redpacketnew_lan_ja_JP.7ec9180c.png": [
+      "v9common.decoded.js"
+    ],
+    "touch/sgnew/common/componentsnew/assets/redpacketnew_lan_ko_KR.3dd5cbc8.png": [
+      "v9common.decoded.js"
+    ],
+    "touch/sgnew/common/componentsnew/assets/redpacketnew_lan_ko_KR.d2d82327.png": [
+      "v9common.decoded.js"
+    ],
+    "touch/sgnew/common/componentsnew/assets/redpacketnew_lan_pt_PT.17186993.png": [
+      "v9common.decoded.js"
+    ],
+    "touch/sgnew/common/componentsnew/assets/redpacketnew_lan_pt_PT.6c074aaf.png": [
+      "v9common.decoded.js"
+    ],
+    "touch/sgnew/common/componentsnew/assets/redpacketnew_lan_ru_RU.6b0840b0.png": [
+      "v9common.decoded.js"
+    ],
+    "touch/sgnew/common/componentsnew/assets/redpacketnew_lan_ru_RU.e4d8829f.png": [
+      "v9common.decoded.js"
+    ],
+    "touch/sgnew/common/componentsnew/assets/redpacketnew_lan_th_TH.07f349a7.png": [
+      "v9common.decoded.js"
+    ],
+    "touch/sgnew/common/componentsnew/assets/redpacketnew_lan_th_TH.f2f3d024.png": [
+      "v9common.decoded.js"
+    ],
+    "touch/sgnew/common/componentsnew/assets/redpacketnew_lan_tr_TR.09ae2c98.png": [
+      "v9common.decoded.js"
+    ],
+    "touch/sgnew/common/componentsnew/assets/redpacketnew_lan_tr_TR.6bf42150.png": [
+      "v9common.decoded.js"
+    ],
+    "touch/sgnew/common/componentsnew/assets/redpacketnew_lan_vi_VN.78ef124b.png": [
+      "v9common.decoded.js"
+    ],
+    "touch/sgnew/common/componentsnew/assets/redpacketnew_lan_vi_VN.beae9d57.png": [
+      "v9common.decoded.js"
+    ],
+    "touch/sgnew/common/componentsnew/assets/redpacketnew_lan_zh_CN.a6e464fe.png": [
+      "v9common.decoded.js"
+    ],
+    "touch/sgnew/common/componentsnew/assets/redpacketnew_lan_zh_CN.f9326898.png": [
+      "v9common.decoded.js"
+    ],
+    "touch/sgnew/common/componentsnew/assets/ro_RO.0ce64319.json": [
+      "v9common.decoded.js"
+    ],
+    "touch/sgnew/common/componentsnew/assets/ro_RO_social.11f36581.json": [
+      "v9common.decoded.js"
+    ],
+    "touch/sgnew/common/componentsnew/assets/ru_RU.a6825a09.json": [
+      "v9common.decoded.js"
+    ],
+    "touch/sgnew/common/componentsnew/assets/ru_RU_social.11f36581.json": [
+      "v9common.decoded.js"
+    ],
+    "touch/sgnew/common/componentsnew/assets/th_TH.0c1b987a.json": [
+      "v9common.decoded.js"
+    ],
+    "touch/sgnew/common/componentsnew/assets/th_TH_social.11f36581.json": [
+      "v9common.decoded.js"
+    ],
+    "touch/sgnew/common/componentsnew/assets/tournament.0eab51fa.png": [
+      "v9common.decoded.js"
+    ],
+    "touch/sgnew/common/componentsnew/assets/tournament_lan_bn_BN.9381f041.png": [
+      "v9common.decoded.js"
+    ],
+    "touch/sgnew/common/componentsnew/assets/tournament_lan_en_US.7deba3cc.png": [
+      "v9common.decoded.js"
+    ],
+    "touch/sgnew/common/componentsnew/assets/tournament_lan_es_ES.dabb2778.png": [
+      "v9common.decoded.js"
+    ],
+    "touch/sgnew/common/componentsnew/assets/tournament_lan_fr_FR.1c08a716.png": [
+      "v9common.decoded.js"
+    ],
+    "touch/sgnew/common/componentsnew/assets/tournament_lan_hi_HI.c2af7737.png": [
+      "v9common.decoded.js"
+    ],
+    "touch/sgnew/common/componentsnew/assets/tournament_lan_id_ID.6ca2c75d.png": [
+      "v9common.decoded.js"
+    ],
+    "touch/sgnew/common/componentsnew/assets/tournament_lan_ja_JP.f5878db3.png": [
+      "v9common.decoded.js"
+    ],
+    "touch/sgnew/common/componentsnew/assets/tournament_lan_ko_KR.9697ea15.png": [
+      "v9common.decoded.js"
+    ],
+    "touch/sgnew/common/componentsnew/assets/tournament_lan_pt_PT.701f12ce.png": [
+      "v9common.decoded.js"
+    ],
+    "touch/sgnew/common/componentsnew/assets/tournament_lan_ru_RU.b86de004.png": [
+      "v9common.decoded.js"
+    ],
+    "touch/sgnew/common/componentsnew/assets/tournament_lan_th_TH.2915061c.png": [
+      "v9common.decoded.js"
+    ],
+    "touch/sgnew/common/componentsnew/assets/tournament_lan_tr_TR.d3252ff8.png": [
+      "v9common.decoded.js"
+    ],
+    "touch/sgnew/common/componentsnew/assets/tournament_lan_vi_VN.a88feaca.png": [
+      "v9common.decoded.js"
+    ],
+    "touch/sgnew/common/componentsnew/assets/tournament_lan_zh_CN.12b92886.png": [
+      "v9common.decoded.js"
+    ],
+    "touch/sgnew/common/componentsnew/assets/tr_TR.d660c76b.json": [
+      "v9common.decoded.js"
+    ],
+    "touch/sgnew/common/componentsnew/assets/tr_TR_social.11f36581.json": [
+      "v9common.decoded.js"
+    ],
+    "touch/sgnew/common/componentsnew/assets/ultra_counting.927cc9c9.mp3": [
+      "game.decoded.js"
+    ],
+    "touch/sgnew/common/componentsnew/assets/ultra_fire.191ac14f.mp3": [
+      "game.decoded.js"
+    ],
+    "touch/sgnew/common/componentsnew/assets/ultra_takewin.2f1a39d8.mp3": [
+      "game.decoded.js"
+    ],
+    "touch/sgnew/common/componentsnew/assets/ultra_winning.589ee029.mp3": [
+      "game.decoded.js"
+    ],
+    "touch/sgnew/common/componentsnew/assets/vi_VN.fbdbec2f.json": [
+      "v9common.decoded.js"
+    ],
+    "touch/sgnew/common/componentsnew/assets/vi_VN_social.11f36581.json": [
+      "v9common.decoded.js"
+    ],
+    "touch/sgnew/common/componentsnew/assets/zh_CN.65b90264.json": [
+      "v9common.decoded.js"
+    ],
+    "touch/sgnew/common/componentsnew/assets/zh_CN_social.11f36581.json": [
+      "v9common.decoded.js"
+    ]
+  },
+  "all_locales_browser_verified": false,
+  "dynamic_dependencies_not_exhaustively_proven": true,
+  "filename_version_is_not_always_sha256": true
+}

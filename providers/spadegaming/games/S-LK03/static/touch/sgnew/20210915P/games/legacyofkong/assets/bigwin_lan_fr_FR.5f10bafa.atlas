@@ -1,0 +1,362 @@
+
+bigwin_lan_fr_FR.380b5011.png
+size: 1024,1024
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+bigwin_000
+rotate: false
+xy: 974, 301
+size: 39, 75
+orig: 1040, 500
+offset: 380, 193
+index: -1
+bigwin_005
+rotate: false
+xy: 114, 535
+size: 125, 80
+orig: 1040, 500
+offset: 422, 195
+index: -1
+bigwin_006
+rotate: false
+xy: 596, 532
+size: 116, 83
+orig: 1040, 500
+offset: 447, 192
+index: -1
+bigwin_007
+rotate: false
+xy: 476, 533
+size: 118, 82
+orig: 1040, 500
+offset: 468, 193
+index: -1
+bigwin_008
+rotate: false
+xy: 714, 535
+size: 118, 80
+orig: 1040, 500
+offset: 492, 195
+index: -1
+megawin_00
+rotate: false
+xy: 2, 145
+size: 970, 376
+orig: 2080, 1000
+offset: 561, 346
+index: -1
+megawin_000
+rotate: false
+xy: 974, 444
+size: 47, 77
+orig: 1040, 500
+offset: 297, 198
+index: -1
+megawin_002
+rotate: true
+xy: 927, 523
+size: 116, 94
+orig: 1040, 500
+offset: 302, 198
+index: -1
+megawin_003
+rotate: true
+xy: 296, 2
+size: 141, 128
+orig: 1040, 500
+offset: 325, 176
+index: -1
+megawin_004
+rotate: false
+xy: 162, 5
+size: 132, 138
+orig: 1040, 500
+offset: 360, 176
+index: -1
+megawin_005
+rotate: false
+xy: 426, 11
+size: 131, 132
+orig: 1040, 500
+offset: 397, 183
+index: -1
+megawin_006
+rotate: false
+xy: 2, 7
+size: 158, 136
+orig: 1040, 500
+offset: 421, 178
+index: -1
+megawin_007
+rotate: true
+xy: 559, 9
+size: 134, 117
+orig: 1040, 500
+offset: 472, 175
+index: -1
+megawin_008
+rotate: true
+xy: 678, 11
+size: 132, 112
+orig: 1040, 500
+offset: 508, 179
+index: -1
+megawin_009
+rotate: true
+xy: 927, 641
+size: 120, 95
+orig: 1040, 500
+offset: 557, 197
+index: -1
+megawin_010
+rotate: true
+xy: 898, 12
+size: 131, 108
+orig: 1040, 500
+offset: 583, 198
+index: -1
+megawin_012
+rotate: true
+xy: 241, 530
+size: 85, 116
+orig: 1040, 500
+offset: 656, 199
+index: -1
+megawin_013
+rotate: false
+xy: 974, 378
+size: 46, 64
+orig: 1040, 500
+offset: 694, 227
+index: -1
+superwin_00
+rotate: false
+xy: 2, 617
+size: 923, 396
+orig: 2080, 1000
+offset: 585, 315
+index: -1
+superwin_001
+rotate: false
+xy: 834, 530
+size: 89, 85
+orig: 1040, 500
+offset: 312, 201
+index: -1
+superwin_004
+rotate: true
+xy: 927, 763
+size: 124, 93
+orig: 1040, 500
+offset: 374, 193
+index: -1
+superwin_005
+rotate: false
+xy: 359, 530
+size: 115, 85
+orig: 1040, 500
+offset: 412, 201
+index: -1
+superwin_006
+rotate: true
+xy: 792, 4
+size: 139, 104
+orig: 1040, 500
+offset: 440, 183
+index: -1
+superwin_009
+rotate: false
+xy: 2, 524
+size: 110, 91
+orig: 1040, 500
+offset: 556, 195
+index: -1
+superwin_010
+rotate: true
+xy: 927, 889
+size: 124, 95
+orig: 1040, 500
+offset: 573, 201
+index: -1
+
+bigwin_lan2_fr_FR.b48d4320.png
+size: 1024,1024
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+bigwin_00
+rotate: false
+xy: 2, 110
+size: 648, 339
+orig: 2080, 1000
+offset: 720, 338
+index: -1
+bigwin_001
+rotate: false
+xy: 589, 26
+size: 59, 82
+orig: 1040, 500
+offset: 379, 193
+index: -1
+bigwin_002
+rotate: true
+xy: 855, 366
+size: 85, 80
+orig: 1040, 500
+offset: 381, 195
+index: -1
+bigwin_003
+rotate: false
+xy: 482, 37
+size: 105, 71
+orig: 1040, 500
+offset: 385, 204
+index: -1
+bigwin_004
+rotate: false
+xy: 366, 40
+size: 114, 68
+orig: 1040, 500
+offset: 396, 207
+index: -1
+bigwin_009
+rotate: true
+xy: 780, 345
+size: 104, 73
+orig: 1040, 500
+offset: 528, 205
+index: -1
+bigwin_010
+rotate: false
+xy: 251, 25
+size: 113, 83
+orig: 1040, 500
+offset: 540, 208
+index: -1
+bigwin_011
+rotate: true
+xy: 843, 522
+size: 89, 83
+orig: 1040, 500
+offset: 567, 208
+index: -1
+bigwin_012
+rotate: true
+xy: 843, 453
+size: 67, 82
+orig: 1040, 500
+offset: 589, 209
+index: -1
+bigwin_013
+rotate: false
+xy: 790, 173
+size: 54, 75
+orig: 1040, 500
+offset: 602, 216
+index: -1
+megawin
+rotate: false
+xy: 2, 710
+size: 888, 282
+orig: 2080, 1000
+offset: 594, 350
+index: -1
+megawin_001
+rotate: false
+xy: 769, 250
+size: 81, 93
+orig: 1040, 500
+offset: 298, 198
+index: -1
+megawin_011
+rotate: false
+xy: 892, 875
+size: 117, 117
+orig: 1040, 500
+offset: 621, 198
+index: -1
+shine_000
+rotate: false
+xy: 736, 98
+size: 55, 55
+orig: 56, 56
+offset: 1, 0
+index: -1
+superwin
+rotate: false
+xy: 2, 451
+size: 839, 257
+orig: 2080, 1000
+offset: 618, 361
+index: -1
+superwin_000
+rotate: false
+xy: 736, 155
+size: 52, 81
+orig: 1040, 500
+offset: 309, 201
+index: -1
+superwin_002
+rotate: false
+xy: 132, 4
+size: 117, 104
+orig: 1040, 500
+offset: 319, 182
+index: -1
+superwin_003
+rotate: true
+xy: 892, 751
+size: 122, 103
+orig: 1040, 500
+offset: 340, 182
+index: -1
+superwin_007
+rotate: false
+xy: 2, 2
+size: 128, 106
+orig: 1040, 500
+offset: 474, 180
+index: -1
+superwin_008
+rotate: false
+xy: 652, 346
+size: 126, 103
+orig: 1040, 500
+offset: 507, 183
+index: -1
+superwin_011
+rotate: false
+xy: 652, 238
+size: 115, 106
+orig: 1040, 500
+offset: 610, 201
+index: -1
+superwin_012
+rotate: false
+xy: 652, 130
+size: 82, 106
+orig: 1040, 500
+offset: 646, 202
+index: -1
+superwin_013
+rotate: false
+xy: 843, 613
+size: 68, 95
+orig: 1040, 500
+offset: 660, 212
+index: -1
+
+bigwin_lan3_fr_FR.312ce552.png
+size: 1024,256
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+bigwin
+rotate: false
+xy: 2, 2
+size: 555, 198
+orig: 2080, 1000
+offset: 758, 384
+index: -1
+bigwin_common.0ac0e8e1.atlas

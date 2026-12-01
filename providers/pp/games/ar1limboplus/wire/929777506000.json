@@ -1,0 +1,277 @@
+{
+  "request": {
+    "entries": [
+      {
+        "key": "action",
+        "raw_key": "action",
+        "raw_value": "doBet",
+        "value": "doBet"
+      },
+      {
+        "key": "symbol",
+        "raw_key": "symbol",
+        "raw_value": "ar1limboplus",
+        "value": "ar1limboplus"
+      },
+      {
+        "key": "c",
+        "raw_key": "c",
+        "raw_value": "2000",
+        "value": 2000
+      },
+      {
+        "key": "l",
+        "raw_key": "l",
+        "raw_value": "1",
+        "value": 1
+      },
+      {
+        "key": "inp",
+        "raw_key": "inp",
+        "raw_value": "200",
+        "value": 200
+      },
+      {
+        "key": "index",
+        "raw_key": "index",
+        "raw_value": "11",
+        "value": 11
+      },
+      {
+        "key": "counter",
+        "raw_key": "counter",
+        "raw_value": "21",
+        "value": 21
+      },
+      {
+        "key": "repeat",
+        "raw_key": "repeat",
+        "raw_value": "0",
+        "value": 0
+      },
+      {
+        "key": "mgckey",
+        "raw_key": "mgckey",
+        "raw_value": "LOCALMOCK",
+        "value": "LOCALMOCK"
+      }
+    ],
+    "suffix": ""
+  },
+  "response": {
+    "entries": [
+      {
+        "key": "tw",
+        "raw_key": "tw",
+        "raw_value": "4,000.00",
+        "value": 4000
+      },
+      {
+        "key": "rid",
+        "raw_key": "rid",
+        "raw_value": "929777506000",
+        "value": "929777506000"
+      },
+      {
+        "key": "dp_mu",
+        "raw_key": "dp_mu",
+        "raw_value": "2.00",
+        "value": 2
+      },
+      {
+        "key": "trail",
+        "raw_key": "trail",
+        "raw_value": "rm~2.03;tr_rtp~97.50",
+        "value": {
+          "rm": 2.03,
+          "tr_rtp": 97.5
+        }
+      },
+      {
+        "key": "balance",
+        "raw_key": "balance",
+        "raw_value": "3,182,380.00",
+        "value": 3182380
+      },
+      {
+        "key": "index",
+        "raw_key": "index",
+        "raw_value": "11",
+        "value": 11
+      },
+      {
+        "key": "balance_cash",
+        "raw_key": "balance_cash",
+        "raw_value": "3,182,380.00",
+        "value": 3182380
+      },
+      {
+        "key": "dp_w",
+        "raw_key": "dp_w",
+        "raw_value": "4000.00",
+        "value": 4000
+      },
+      {
+        "key": "balance_bonus",
+        "raw_key": "balance_bonus",
+        "raw_value": "0.00",
+        "value": 0
+      },
+      {
+        "key": "na",
+        "raw_key": "na",
+        "raw_value": "c",
+        "value": "c"
+      },
+      {
+        "key": "stime",
+        "raw_key": "stime",
+        "raw_value": "1794794467530",
+        "value": 1794794467530
+      },
+      {
+        "key": "dp_c",
+        "raw_key": "dp_c",
+        "raw_value": "1",
+        "value": 1
+      },
+      {
+        "key": "c",
+        "raw_key": "c",
+        "raw_value": "2000.00",
+        "value": 2000
+      },
+      {
+        "key": "sver",
+        "raw_key": "sver",
+        "raw_value": "5",
+        "value": 5
+      },
+      {
+        "key": "counter",
+        "raw_key": "counter",
+        "raw_value": "22",
+        "value": 22
+      },
+      {
+        "key": "ntp",
+        "raw_key": "ntp",
+        "raw_value": "4000.00",
+        "value": 4000
+      },
+      {
+        "key": "l",
+        "raw_key": "l",
+        "raw_value": "1",
+        "value": 1
+      },
+      {
+        "key": "w",
+        "raw_key": "w",
+        "raw_value": "4,000.00",
+        "value": 4000
+      }
+    ],
+    "suffix": ""
+  },
+  "settlement_request": {
+    "entries": [
+      {
+        "key": "symbol",
+        "raw_key": "symbol",
+        "raw_value": "ar1limboplus",
+        "value": "ar1limboplus"
+      },
+      {
+        "key": "action",
+        "raw_key": "action",
+        "raw_value": "doCollect",
+        "value": "doCollect"
+      },
+      {
+        "key": "index",
+        "raw_key": "index",
+        "raw_value": "12",
+        "value": 12
+      },
+      {
+        "key": "counter",
+        "raw_key": "counter",
+        "raw_value": "23",
+        "value": 23
+      },
+      {
+        "key": "repeat",
+        "raw_key": "repeat",
+        "raw_value": "0",
+        "value": 0
+      },
+      {
+        "key": "mgckey",
+        "raw_key": "mgckey",
+        "raw_value": "LOCALMOCK",
+        "value": "LOCALMOCK"
+      }
+    ],
+    "suffix": ""
+  },
+  "settlement_response": {
+    "entries": [
+      {
+        "key": "balance",
+        "raw_key": "balance",
+        "raw_value": "3,186,380.00",
+        "value": 3186380
+      },
+      {
+        "key": "index",
+        "raw_key": "index",
+        "raw_value": "12",
+        "value": 12
+      },
+      {
+        "key": "balance_cash",
+        "raw_key": "balance_cash",
+        "raw_value": "3,186,380.00",
+        "value": 3186380
+      },
+      {
+        "key": "balance_bonus",
+        "raw_key": "balance_bonus",
+        "raw_value": "0.00",
+        "value": 0
+      },
+      {
+        "key": "na",
+        "raw_key": "na",
+        "raw_value": "bt",
+        "value": "bt"
+      },
+      {
+        "key": "stime",
+        "raw_key": "stime",
+        "raw_value": "1794794468210",
+        "value": 1794794468210
+      },
+      {
+        "key": "sver",
+        "raw_key": "sver",
+        "raw_value": "5",
+        "value": 5
+      },
+      {
+        "key": "counter",
+        "raw_key": "counter",
+        "raw_value": "24",
+        "value": 24
+      },
+      {
+        "key": "ntp",
+        "raw_key": "ntp",
+        "raw_value": "8000.00",
+        "value": 8000
+      }
+    ],
+    "suffix": ""
+  }
+}

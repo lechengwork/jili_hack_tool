@@ -1,0 +1,76 @@
+
+title_es_ES.045bcb48.png
+size: 2048,512
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+color
+rotate: false
+xy: 410, 232
+size: 394, 275
+orig: 406, 275
+offset: 4, 0
+index: -1
+flare
+rotate: false
+xy: 806, 229
+size: 282, 138
+orig: 290, 138
+offset: 3, 0
+index: -1
+glow
+rotate: false
+xy: 2, 107
+size: 406, 400
+orig: 406, 400
+offset: 0, 0
+index: -1
+title
+rotate: false
+xy: 410, 35
+size: 245, 195
+orig: 245, 195
+offset: 0, 0
+index: -1
+title_text1
+rotate: false
+xy: 1231, 367
+size: 245, 76
+orig: 269, 119
+offset: 12, 20
+index: -1
+title_text1_p
+rotate: false
+xy: 806, 369
+size: 413, 62
+orig: 560, 120
+offset: 72, 28
+index: -1
+title_text2
+rotate: false
+xy: 1663, 430
+size: 264, 77
+orig: 269, 119
+offset: 3, 21
+index: -1
+title_text2_p
+rotate: false
+xy: 1231, 445
+size: 430, 62
+orig: 560, 120
+offset: 65, 28
+index: -1
+title_text3
+rotate: false
+xy: 2, 2
+size: 263, 103
+orig: 269, 119
+offset: 4, 12
+index: -1
+title_text3_p
+rotate: false
+xy: 806, 433
+size: 423, 74
+orig: 560, 120
+offset: 62, 27
+index: -1

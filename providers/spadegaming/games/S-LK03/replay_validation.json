@@ -1,0 +1,17 @@
+{
+  "verified_at": "2026-12-01",
+  "rounds": 31,
+  "normal_spin": 27,
+  "buy_feature": 4,
+  "tests_passed": 5,
+  "byte_roundtrip_pairs": 31,
+  "source_cipher_frame_roundtrips": 80,
+  "math_and_wire_each_currency_two_cycles": true,
+  "modified_math_hot_reload": true,
+  "original_request_mutation_rejected": true,
+  "edited_math_overwrite_prevented": true,
+  "loopback_encrypted_websocket": true,
+  "required_static_http_files": 727,
+  "no_upstream_proxy": true,
+  "browser_report": "browser_validation.json"
+}

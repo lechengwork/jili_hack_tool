@@ -1,0 +1,76 @@
+
+title_hi_HI.4aa13719.png
+size: 1024,512
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+color
+rotate: false
+xy: 410, 229
+size: 394, 275
+orig: 406, 275
+offset: 4, 0
+index: -1
+flare
+rotate: false
+xy: 410, 89
+size: 282, 138
+orig: 290, 138
+offset: 3, 0
+index: -1
+glow
+rotate: false
+xy: 2, 104
+size: 406, 400
+orig: 406, 400
+offset: 0, 0
+index: -1
+title
+rotate: true
+xy: 806, 259
+size: 245, 195
+orig: 245, 195
+offset: 0, 0
+index: -1
+title_text1
+rotate: false
+xy: 804, 90
+size: 181, 83
+orig: 269, 119
+offset: 44, 12
+index: -1
+title_text1_p
+rotate: false
+xy: 2, 39
+size: 281, 63
+orig: 281, 86
+offset: 0, 8
+index: -1
+title_text2
+rotate: false
+xy: 524, 2
+size: 149, 85
+orig: 269, 119
+offset: 60, 11
+index: -1
+title_text2_p
+rotate: false
+xy: 285, 21
+size: 237, 66
+orig: 237, 86
+offset: 0, 7
+index: -1
+title_text3
+rotate: true
+xy: 694, 92
+size: 135, 108
+orig: 269, 119
+offset: 67, 4
+index: -1
+title_text3_p
+rotate: false
+xy: 806, 175
+size: 198, 82
+orig: 198, 86
+offset: 0, 0
+index: -1

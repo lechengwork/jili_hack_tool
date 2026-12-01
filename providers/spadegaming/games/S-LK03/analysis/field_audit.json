@@ -1,0 +1,1435 @@
+{
+  "rounds": 31,
+  "field_paths": 130,
+  "fields": [
+    {
+      "path": "schema_version",
+      "types": [
+        "number"
+      ],
+      "meaning": "本機 math 格式版本。",
+      "confidence": "已確認／實包對照",
+      "frontend_alias": []
+    },
+    {
+      "path": "provider",
+      "types": [
+        "string"
+      ],
+      "meaning": "供應商名稱。",
+      "confidence": "已確認／實包對照",
+      "frontend_alias": []
+    },
+    {
+      "path": "game_code",
+      "types": [
+        "string"
+      ],
+      "meaning": "供應商原始代碼 S-LK03；不是 CMS 平台 ID。",
+      "confidence": "已確認／實包對照",
+      "frontend_alias": []
+    },
+    {
+      "path": "round_id",
+      "types": [
+        "string"
+      ],
+      "meaning": "回應 tnum 的字串表示；本回應交易單號，不與內部連消／免費局單號混用。",
+      "confidence": "已確認／實包對照",
+      "frontend_alias": []
+    },
+    {
+      "path": "round_id_source",
+      "types": [
+        "string"
+      ],
+      "meaning": "工具記錄的單號來源。",
+      "confidence": "已確認／實包對照",
+      "frontend_alias": []
+    },
+    {
+      "path": "capture_session",
+      "types": [
+        "string"
+      ],
+      "meaning": "來源 HAR 名稱；同一檔的登入、幣別與初始化獨立保存。",
+      "confidence": "已確認／實包對照",
+      "frontend_alias": []
+    },
+    {
+      "path": "currency",
+      "types": [
+        "string"
+      ],
+      "meaning": "來源登入 acct.currency：PTS 或 THB。PTS 顯示 € 不等於 EUR，不混用帳本。",
+      "confidence": "已確認／實包對照",
+      "frontend_alias": []
+    },
+    {
+      "path": "command",
+      "types": [
+        "number"
+      ],
+      "meaning": "原始應用層指令：604 一般 SPIN、606 BUY_FEATURE。",
+      "confidence": "已確認／實包對照",
+      "frontend_alias": []
+    },
+    {
+      "path": "complete",
+      "types": [
+        "boolean"
+      ],
+      "meaning": "本樣本有成功完整回應；606 的 srs 最後免費局 spi=0。",
+      "confidence": "已確認／實包對照",
+      "frontend_alias": []
+    },
+    {
+      "path": "spinReq",
+      "types": [
+        "object"
+      ],
+      "meaning": "原始請求；登入 token/sessionId 已替換為 LOCALMOCK，其餘欄位完整保留。",
+      "confidence": "已確認／實包對照",
+      "frontend_alias": []
+    },
+    {
+      "path": "spinReq.crd",
+      "types": [
+        "number"
+      ],
+      "meaning": "credit，原始下注組態，本批20；與 lba 共同構成觀察到的 tb。",
+      "confidence": "已確認／實包對照",
+      "frontend_alias": [
+        "credit"
+      ]
+    },
+    {
+      "path": "spinReq.line",
+      "types": [
+        "number"
+      ],
+      "meaning": "原始 Ways 組態 200704；不是每局扣款要再乘的付費線數。",
+      "confidence": "已確認／實包對照",
+      "frontend_alias": [
+        "line"
+      ]
+    },
+    {
+      "path": "spinReq.dmn",
+      "types": [
+        "number"
+      ],
+      "meaning": "原客戶端拼字 domination，面額參數；不把它當固定外幣匯率。",
+      "confidence": "已確認／實包對照",
+      "frontend_alias": [
+        "domination"
+      ]
+    },
+    {
+      "path": "spinReq.gc",
+      "types": [
+        "string"
+      ],
+      "meaning": "原始供應商遊戲代碼。",
+      "confidence": "已確認／實包對照",
+      "frontend_alias": [
+        "gameCode"
+      ]
+    },
+    {
+      "path": "spinReq.tb",
+      "types": [
+        "number"
+      ],
+      "meaning": "totalBet，本次動作的本金：一般為 2／4／80，購買為 100／200；直接來源幣值。",
+      "confidence": "已確認／實包對照",
+      "frontend_alias": [
+        "totalBet"
+      ]
+    },
+    {
+      "path": "spinReq.lba",
+      "types": [
+        "number"
+      ],
+      "meaning": "lineBetAmt，下注組態中的金額參數；樣本 tb=crd×lba。不要再乘 Ways 數。",
+      "confidence": "已確認／實包對照",
+      "frontend_alias": [
+        "lineBetAmt"
+      ]
+    },
+    {
+      "path": "spinReq.fsp",
+      "types": [
+        "number"
+      ],
+      "meaning": "freeSpin 請求旗標／計數，本批0；未觀察非0獨立指令。",
+      "confidence": "可判讀",
+      "frontend_alias": [
+        "freeSpin"
+      ]
+    },
+    {
+      "path": "spinReq.serialNo",
+      "types": [
+        "string"
+      ],
+      "meaning": "通訊請求／回應配對序號；不是 round_id。mock 回傳當前客戶端的序號。",
+      "confidence": "已確認／實包對照",
+      "frontend_alias": []
+    },
+    {
+      "path": "spinReq.sessionId",
+      "types": [
+        "string"
+      ],
+      "meaning": "去識別傳輸欄，固定 LOCALMOCK；不是機率輸入。",
+      "confidence": "已確認／實包對照",
+      "frontend_alias": []
+    },
+    {
+      "path": "spinReq.token",
+      "types": [
+        "string"
+      ],
+      "meaning": "去識別傳輸欄，固定 LOCALMOCK；不是機率輸入。",
+      "confidence": "已確認／實包對照",
+      "frontend_alias": []
+    },
+    {
+      "path": "data",
+      "types": [
+        "object"
+      ],
+      "meaning": "原始結果；保留所有內嵌連消、免費局與未知欄位。",
+      "confidence": "已確認／實包對照",
+      "frontend_alias": []
+    },
+    {
+      "path": "data.serialNo",
+      "types": [
+        "string"
+      ],
+      "meaning": "通訊請求／回應配對序號；不是 round_id。mock 回傳當前客戶端的序號。",
+      "confidence": "已確認／實包對照",
+      "frontend_alias": []
+    },
+    {
+      "path": "data.code",
+      "types": [
+        "number"
+      ],
+      "meaning": "服務端結果碼，0成功；失敗不算逐局樣本。",
+      "confidence": "已確認／實包對照",
+      "frontend_alias": [
+        "code"
+      ]
+    },
+    {
+      "path": "data.tm",
+      "types": [
+        "number"
+      ],
+      "meaning": "原始服務端 Unix 毫秒時間，不是賠率。",
+      "confidence": "已確認／實包對照",
+      "frontend_alias": []
+    },
+    {
+      "path": "data.tnum",
+      "types": [
+        "number"
+      ],
+      "meaning": "服務端交易／子交易單號；頂層為本檔 round_id，lnw／srs 內是各自子結果，不當作另一筆本金。",
+      "confidence": "已確認／實包對照",
+      "frontend_alias": []
+    },
+    {
+      "path": "data.tw",
+      "types": [
+        "number"
+      ],
+      "meaning": "totalWin，這一層的贏分。頂層一般 SPIN 為該次總贏；購買局的免費總贏另包在 srs[].tw。lnw[].tw 已含在母層，不重複相加。",
+      "confidence": "已確認／實包對照",
+      "frontend_alias": [
+        "totalWin"
+      ]
+    },
+    {
+      "path": "data.blc",
+      "types": [
+        "number"
+      ],
+      "meaning": "來源服務端回報餘額；本機回放使用獨立模擬帳本覆寫傳出值。",
+      "confidence": "已確認／實包對照",
+      "frontend_alias": [
+        "balance"
+      ]
+    },
+    {
+      "path": "data.ssb",
+      "types": [
+        "number"
+      ],
+      "meaning": "successBet，本層已接受本金；免費子局可為0。不把父子各層再累加扣款。",
+      "confidence": "已確認／實包對照",
+      "frontend_alias": [
+        "successBet"
+      ]
+    },
+    {
+      "path": "data.rid",
+      "types": [
+        "number"
+      ],
+      "meaning": "roundId，內部模式／免費局關聯值；普通樣本0，不能拿它代替 tnum 當檔名。",
+      "confidence": "已確認／實包對照",
+      "frontend_alias": [
+        "resultId",
+        "roundId"
+      ]
+    },
+    {
+      "path": "data.syb",
+      "types": [
+        "array"
+      ],
+      "meaning": "symbol，原始48格符號陣列，位置及0值原樣保留；0不擅自改成空格或 Wild。",
+      "confidence": "已確認／實包對照",
+      "frontend_alias": [
+        "symbol"
+      ]
+    },
+    {
+      "path": "data.syb[]",
+      "types": [
+        "number"
+      ],
+      "meaning": "symbol，原始48格符號陣列，位置及0值原樣保留；0不擅自改成空格或 Wild。",
+      "confidence": "已確認／實包對照",
+      "frontend_alias": [
+        "symbol"
+      ]
+    },
+    {
+      "path": "data.sbw",
+      "types": [
+        "array"
+      ],
+      "meaning": "symbolWins，符號／Ways 中獎明細；wn 已反映在所屬層 tw。",
+      "confidence": "已確認／實包對照",
+      "frontend_alias": [
+        "symbolWins"
+      ]
+    },
+    {
+      "path": "data.lnw",
+      "types": [
+        "array"
+      ],
+      "meaning": "原前端別名 lineWins；本款包含有序連消子結果，內有 rs、sbw、tw，不能套用一般付費線 schema。",
+      "confidence": "已確認／實包對照",
+      "frontend_alias": [
+        "lineWins"
+      ]
+    },
+    {
+      "path": "data.bmt",
+      "types": [
+        "number"
+      ],
+      "meaning": "baseMultiple，基本倍率。",
+      "confidence": "已確認／實包對照",
+      "frontend_alias": [
+        "baseMultiple"
+      ]
+    },
+    {
+      "path": "data.lps",
+      "types": [
+        "array"
+      ],
+      "meaning": "logicParams，客戶端邏輯／特殊表現資料，本批多為空；保留原始型別。",
+      "confidence": "可判讀",
+      "frontend_alias": [
+        "logicParams"
+      ]
+    },
+    {
+      "path": "data.lps[]",
+      "types": [
+        "object"
+      ],
+      "meaning": "logicParams，客戶端邏輯／特殊表現資料，本批多為空；保留原始型別。",
+      "confidence": "可判讀",
+      "frontend_alias": [
+        "logicParams"
+      ]
+    },
+    {
+      "path": "data.lps[].idx",
+      "types": [
+        "number"
+      ],
+      "meaning": "index，所在連消／免費模式物件的序號；不同層可有不同起點，不當局號。",
+      "confidence": "已確認／實包對照",
+      "frontend_alias": [
+        "index"
+      ]
+    },
+    {
+      "path": "data.lps[].tp",
+      "types": [
+        "number"
+      ],
+      "meaning": "type，中獎類型原碼，本批N；其他值未驗證。",
+      "confidence": "可判讀",
+      "frontend_alias": [
+        "type"
+      ]
+    },
+    {
+      "path": "data.lnw[]",
+      "types": [
+        "object"
+      ],
+      "meaning": "原前端別名 lineWins；本款包含有序連消子結果，內有 rs、sbw、tw，不能套用一般付費線 schema。",
+      "confidence": "已確認／實包對照",
+      "frontend_alias": [
+        "lineWins"
+      ]
+    },
+    {
+      "path": "data.lnw[].tnum",
+      "types": [
+        "number"
+      ],
+      "meaning": "服務端交易／子交易單號；頂層為本檔 round_id，lnw／srs 內是各自子結果，不當作另一筆本金。",
+      "confidence": "已確認／實包對照",
+      "frontend_alias": []
+    },
+    {
+      "path": "data.lnw[].idx",
+      "types": [
+        "number"
+      ],
+      "meaning": "index，所在連消／免費模式物件的序號；不同層可有不同起點，不當局號。",
+      "confidence": "已確認／實包對照",
+      "frontend_alias": [
+        "index"
+      ]
+    },
+    {
+      "path": "data.lnw[].rs",
+      "types": [
+        "array"
+      ],
+      "meaning": "result，連消子步的48格結果；照原順序演出。",
+      "confidence": "已確認／實包對照",
+      "frontend_alias": [
+        "result",
+        "results"
+      ]
+    },
+    {
+      "path": "data.lnw[].rs[]",
+      "types": [
+        "number"
+      ],
+      "meaning": "result，連消子步的48格結果；照原順序演出。",
+      "confidence": "已確認／實包對照",
+      "frontend_alias": [
+        "result",
+        "results"
+      ]
+    },
+    {
+      "path": "data.lnw[].rsr",
+      "types": [
+        "string"
+      ],
+      "meaning": "resultRule，原始字串，觀察到 \"[]\"／\"BUY\"；不是 JSON 陣列，不能改型別。",
+      "confidence": "已確認／實包對照",
+      "frontend_alias": [
+        "resultRule"
+      ]
+    },
+    {
+      "path": "data.lnw[].sbw",
+      "types": [
+        "array"
+      ],
+      "meaning": "symbolWins，符號／Ways 中獎明細；wn 已反映在所屬層 tw。",
+      "confidence": "已確認／實包對照",
+      "frontend_alias": [
+        "symbolWins"
+      ]
+    },
+    {
+      "path": "data.lnw[].sbw[]",
+      "types": [
+        "object"
+      ],
+      "meaning": "symbolWins，符號／Ways 中獎明細；wn 已反映在所屬層 tw。",
+      "confidence": "已確認／實包對照",
+      "frontend_alias": [
+        "symbolWins"
+      ]
+    },
+    {
+      "path": "data.lnw[].sbw[].sb",
+      "types": [
+        "number"
+      ],
+      "meaning": "symbol，中獎符號代碼。",
+      "confidence": "已確認／實包對照",
+      "frontend_alias": [
+        "symbol"
+      ]
+    },
+    {
+      "path": "data.lnw[].sbw[].ht",
+      "types": [
+        "number"
+      ],
+      "meaning": "hits，中獎命中數。",
+      "confidence": "已確認／實包對照",
+      "frontend_alias": [
+        "hits"
+      ]
+    },
+    {
+      "path": "data.lnw[].sbw[].wn",
+      "types": [
+        "number"
+      ],
+      "meaning": "win，該筆符號中獎金額，來源幣值。",
+      "confidence": "已確認／實包對照",
+      "frontend_alias": [
+        "win"
+      ]
+    },
+    {
+      "path": "data.lnw[].sbw[].tp",
+      "types": [
+        "string"
+      ],
+      "meaning": "type，中獎類型原碼，本批N；其他值未驗證。",
+      "confidence": "可判讀",
+      "frontend_alias": [
+        "type"
+      ]
+    },
+    {
+      "path": "data.lnw[].sbw[].bx",
+      "types": [
+        "array"
+      ],
+      "meaning": "box，中獎格子原始索引清單，保留位置與順序。",
+      "confidence": "已確認／實包對照",
+      "frontend_alias": [
+        "box"
+      ]
+    },
+    {
+      "path": "data.lnw[].sbw[].bx[]",
+      "types": [
+        "number"
+      ],
+      "meaning": "box，中獎格子原始索引清單，保留位置與順序。",
+      "confidence": "已確認／實包對照",
+      "frontend_alias": [
+        "box"
+      ]
+    },
+    {
+      "path": "data.lnw[].sbw[].ws",
+      "types": [
+        "number"
+      ],
+      "meaning": "wilds，原始 Wild 計數／資料，本批0；完整模式值域未確認。",
+      "confidence": "可判讀",
+      "frontend_alias": [
+        "wilds"
+      ]
+    },
+    {
+      "path": "data.lnw[].sbw[].sd",
+      "types": [
+        "string"
+      ],
+      "meaning": "side，中獎方向，本批L。",
+      "confidence": "已確認／實包對照",
+      "frontend_alias": [
+        "side"
+      ]
+    },
+    {
+      "path": "data.lnw[].mty",
+      "types": [
+        "number"
+      ],
+      "meaning": "multiply，該連消步倍率。",
+      "confidence": "已確認／實包對照",
+      "frontend_alias": [
+        "multiply"
+      ]
+    },
+    {
+      "path": "data.lnw[].tw",
+      "types": [
+        "number"
+      ],
+      "meaning": "totalWin，這一層的贏分。頂層一般 SPIN 為該次總贏；購買局的免費總贏另包在 srs[].tw。lnw[].tw 已含在母層，不重複相加。",
+      "confidence": "已確認／實包對照",
+      "frontend_alias": [
+        "totalWin"
+      ]
+    },
+    {
+      "path": "data.lnw[].lpm",
+      "types": [
+        "array"
+      ],
+      "meaning": "logicParam，該子步邏輯資料，本批空；未捕獲內容不虛構。",
+      "confidence": "可判讀",
+      "frontend_alias": [
+        "logicParam"
+      ]
+    },
+    {
+      "path": "data.lnw[].wws",
+      "types": [
+        "array"
+      ],
+      "meaning": "原始欄位；前端可見別名：wildWins。保留原值，完整作用域待確認。",
+      "confidence": "待確認細節",
+      "frontend_alias": [
+        "wildWins"
+      ]
+    },
+    {
+      "path": "data.lnw[].wws[]",
+      "types": [
+        "number"
+      ],
+      "meaning": "原始欄位；前端可見別名：wildWins。保留原值，完整作用域待確認。",
+      "confidence": "待確認細節",
+      "frontend_alias": [
+        "wildWins"
+      ]
+    },
+    {
+      "path": "spinReq.bfs",
+      "types": [
+        "number"
+      ],
+      "meaning": "購買免費局選項，本批5／10／15；與回應 srs 個數相符。",
+      "confidence": "已確認／實包對照",
+      "frontend_alias": [
+        "bfs"
+      ]
+    },
+    {
+      "path": "spinReq.lvl",
+      "types": [
+        "number"
+      ],
+      "meaning": "level，購買級別，本批1／2／3；完整值域未驗證。",
+      "confidence": "可判讀",
+      "frontend_alias": [
+        "level"
+      ]
+    },
+    {
+      "path": "data.lnw[].tkr",
+      "types": [
+        "string"
+      ],
+      "meaning": "ticketResult，逗號分隔的盤面文字；屬原始演出資料，不能把它當數字。",
+      "confidence": "已確認／實包對照",
+      "frontend_alias": [
+        "ticketResult"
+      ]
+    },
+    {
+      "path": "data.srs",
+      "types": [
+        "array"
+      ],
+      "meaning": "spinResults，購買局的一整組免費局，保留順序及其內部連消；不各扣一次本金。",
+      "confidence": "已確認／實包對照",
+      "frontend_alias": [
+        "spinResults"
+      ]
+    },
+    {
+      "path": "data.srs[]",
+      "types": [
+        "object"
+      ],
+      "meaning": "spinResults，購買局的一整組免費局，保留順序及其內部連消；不各扣一次本金。",
+      "confidence": "已確認／實包對照",
+      "frontend_alias": [
+        "spinResults"
+      ]
+    },
+    {
+      "path": "data.srs[].tnum",
+      "types": [
+        "number"
+      ],
+      "meaning": "服務端交易／子交易單號；頂層為本檔 round_id，lnw／srs 內是各自子結果，不當作另一筆本金。",
+      "confidence": "已確認／實包對照",
+      "frontend_alias": []
+    },
+    {
+      "path": "data.srs[].rid",
+      "types": [
+        "number"
+      ],
+      "meaning": "roundId，內部模式／免費局關聯值；普通樣本0，不能拿它代替 tnum 當檔名。",
+      "confidence": "已確認／實包對照",
+      "frontend_alias": [
+        "resultId",
+        "roundId"
+      ]
+    },
+    {
+      "path": "data.srs[].idx",
+      "types": [
+        "number"
+      ],
+      "meaning": "index，所在連消／免費模式物件的序號；不同層可有不同起點，不當局號。",
+      "confidence": "已確認／實包對照",
+      "frontend_alias": [
+        "index"
+      ]
+    },
+    {
+      "path": "data.srs[].tw",
+      "types": [
+        "number"
+      ],
+      "meaning": "totalWin，這一層的贏分。頂層一般 SPIN 為該次總贏；購買局的免費總贏另包在 srs[].tw。lnw[].tw 已含在母層，不重複相加。",
+      "confidence": "已確認／實包對照",
+      "frontend_alias": [
+        "totalWin"
+      ]
+    },
+    {
+      "path": "data.srs[].etw",
+      "types": [
+        "number"
+      ],
+      "meaning": "extraWin，原始額外贏分欄；本批0，與tw在其他模式的包含關係未驗證。",
+      "confidence": "可判讀",
+      "frontend_alias": [
+        "extraWin"
+      ]
+    },
+    {
+      "path": "data.srs[].syb",
+      "types": [
+        "array"
+      ],
+      "meaning": "symbol，原始48格符號陣列，位置及0值原樣保留；0不擅自改成空格或 Wild。",
+      "confidence": "已確認／實包對照",
+      "frontend_alias": [
+        "symbol"
+      ]
+    },
+    {
+      "path": "data.srs[].syb[]",
+      "types": [
+        "number"
+      ],
+      "meaning": "symbol，原始48格符號陣列，位置及0值原樣保留；0不擅自改成空格或 Wild。",
+      "confidence": "已確認／實包對照",
+      "frontend_alias": [
+        "symbol"
+      ]
+    },
+    {
+      "path": "data.srs[].lnw",
+      "types": [
+        "array"
+      ],
+      "meaning": "原前端別名 lineWins；本款包含有序連消子結果，內有 rs、sbw、tw，不能套用一般付費線 schema。",
+      "confidence": "已確認／實包對照",
+      "frontend_alias": [
+        "lineWins"
+      ]
+    },
+    {
+      "path": "data.srs[].lnw[]",
+      "types": [
+        "object"
+      ],
+      "meaning": "原前端別名 lineWins；本款包含有序連消子結果，內有 rs、sbw、tw，不能套用一般付費線 schema。",
+      "confidence": "已確認／實包對照",
+      "frontend_alias": [
+        "lineWins"
+      ]
+    },
+    {
+      "path": "data.srs[].lnw[].tnum",
+      "types": [
+        "number"
+      ],
+      "meaning": "服務端交易／子交易單號；頂層為本檔 round_id，lnw／srs 內是各自子結果，不當作另一筆本金。",
+      "confidence": "已確認／實包對照",
+      "frontend_alias": []
+    },
+    {
+      "path": "data.srs[].lnw[].idx",
+      "types": [
+        "number"
+      ],
+      "meaning": "index，所在連消／免費模式物件的序號；不同層可有不同起點，不當局號。",
+      "confidence": "已確認／實包對照",
+      "frontend_alias": [
+        "index"
+      ]
+    },
+    {
+      "path": "data.srs[].lnw[].rs",
+      "types": [
+        "array"
+      ],
+      "meaning": "result，連消子步的48格結果；照原順序演出。",
+      "confidence": "已確認／實包對照",
+      "frontend_alias": [
+        "result",
+        "results"
+      ]
+    },
+    {
+      "path": "data.srs[].lnw[].rs[]",
+      "types": [
+        "number"
+      ],
+      "meaning": "result，連消子步的48格結果；照原順序演出。",
+      "confidence": "已確認／實包對照",
+      "frontend_alias": [
+        "result",
+        "results"
+      ]
+    },
+    {
+      "path": "data.srs[].lnw[].tkr",
+      "types": [
+        "string"
+      ],
+      "meaning": "ticketResult，逗號分隔的盤面文字；屬原始演出資料，不能把它當數字。",
+      "confidence": "已確認／實包對照",
+      "frontend_alias": [
+        "ticketResult"
+      ]
+    },
+    {
+      "path": "data.srs[].lnw[].rsr",
+      "types": [
+        "string"
+      ],
+      "meaning": "resultRule，原始字串，觀察到 \"[]\"／\"BUY\"；不是 JSON 陣列，不能改型別。",
+      "confidence": "已確認／實包對照",
+      "frontend_alias": [
+        "resultRule"
+      ]
+    },
+    {
+      "path": "data.srs[].lnw[].sbw",
+      "types": [
+        "array"
+      ],
+      "meaning": "symbolWins，符號／Ways 中獎明細；wn 已反映在所屬層 tw。",
+      "confidence": "已確認／實包對照",
+      "frontend_alias": [
+        "symbolWins"
+      ]
+    },
+    {
+      "path": "data.srs[].lnw[].sbw[]",
+      "types": [
+        "object"
+      ],
+      "meaning": "symbolWins，符號／Ways 中獎明細；wn 已反映在所屬層 tw。",
+      "confidence": "已確認／實包對照",
+      "frontend_alias": [
+        "symbolWins"
+      ]
+    },
+    {
+      "path": "data.srs[].lnw[].sbw[].sb",
+      "types": [
+        "number"
+      ],
+      "meaning": "symbol，中獎符號代碼。",
+      "confidence": "已確認／實包對照",
+      "frontend_alias": [
+        "symbol"
+      ]
+    },
+    {
+      "path": "data.srs[].lnw[].sbw[].ht",
+      "types": [
+        "number"
+      ],
+      "meaning": "hits，中獎命中數。",
+      "confidence": "已確認／實包對照",
+      "frontend_alias": [
+        "hits"
+      ]
+    },
+    {
+      "path": "data.srs[].lnw[].sbw[].wn",
+      "types": [
+        "number"
+      ],
+      "meaning": "win，該筆符號中獎金額，來源幣值。",
+      "confidence": "已確認／實包對照",
+      "frontend_alias": [
+        "win"
+      ]
+    },
+    {
+      "path": "data.srs[].lnw[].sbw[].tp",
+      "types": [
+        "string"
+      ],
+      "meaning": "type，中獎類型原碼，本批N；其他值未驗證。",
+      "confidence": "可判讀",
+      "frontend_alias": [
+        "type"
+      ]
+    },
+    {
+      "path": "data.srs[].lnw[].sbw[].bx",
+      "types": [
+        "array"
+      ],
+      "meaning": "box，中獎格子原始索引清單，保留位置與順序。",
+      "confidence": "已確認／實包對照",
+      "frontend_alias": [
+        "box"
+      ]
+    },
+    {
+      "path": "data.srs[].lnw[].sbw[].bx[]",
+      "types": [
+        "number"
+      ],
+      "meaning": "box，中獎格子原始索引清單，保留位置與順序。",
+      "confidence": "已確認／實包對照",
+      "frontend_alias": [
+        "box"
+      ]
+    },
+    {
+      "path": "data.srs[].lnw[].sbw[].ws",
+      "types": [
+        "number"
+      ],
+      "meaning": "wilds，原始 Wild 計數／資料，本批0；完整模式值域未確認。",
+      "confidence": "可判讀",
+      "frontend_alias": [
+        "wilds"
+      ]
+    },
+    {
+      "path": "data.srs[].lnw[].sbw[].sd",
+      "types": [
+        "string"
+      ],
+      "meaning": "side，中獎方向，本批L。",
+      "confidence": "已確認／實包對照",
+      "frontend_alias": [
+        "side"
+      ]
+    },
+    {
+      "path": "data.srs[].lnw[].mty",
+      "types": [
+        "number"
+      ],
+      "meaning": "multiply，該連消步倍率。",
+      "confidence": "已確認／實包對照",
+      "frontend_alias": [
+        "multiply"
+      ]
+    },
+    {
+      "path": "data.srs[].lnw[].tw",
+      "types": [
+        "number"
+      ],
+      "meaning": "totalWin，這一層的贏分。頂層一般 SPIN 為該次總贏；購買局的免費總贏另包在 srs[].tw。lnw[].tw 已含在母層，不重複相加。",
+      "confidence": "已確認／實包對照",
+      "frontend_alias": [
+        "totalWin"
+      ]
+    },
+    {
+      "path": "data.srs[].lnw[].lpm",
+      "types": [
+        "array"
+      ],
+      "meaning": "logicParam，該子步邏輯資料，本批空；未捕獲內容不虛構。",
+      "confidence": "可判讀",
+      "frontend_alias": [
+        "logicParam"
+      ]
+    },
+    {
+      "path": "data.srs[].sbw",
+      "types": [
+        "array"
+      ],
+      "meaning": "symbolWins，符號／Ways 中獎明細；wn 已反映在所屬層 tw。",
+      "confidence": "已確認／實包對照",
+      "frontend_alias": [
+        "symbolWins"
+      ]
+    },
+    {
+      "path": "data.srs[].lps",
+      "types": [
+        "array"
+      ],
+      "meaning": "免費子局的 logicParams，部分樣本含作用索引、符號與倍率，保留原始物件順序。",
+      "confidence": "可判讀",
+      "frontend_alias": [
+        "logicParams"
+      ]
+    },
+    {
+      "path": "data.srs[].spct",
+      "types": [
+        "string"
+      ],
+      "meaning": "specialType，本批免費子局 Free。",
+      "confidence": "已確認／實包對照",
+      "frontend_alias": [
+        "specialType"
+      ]
+    },
+    {
+      "path": "data.srs[].fg",
+      "types": [
+        "object"
+      ],
+      "meaning": "freeGame，本層免費局狀態；父層摘要與各子局的剩餘狀態不可混用。",
+      "confidence": "已確認／實包對照",
+      "frontend_alias": [
+        "freeGame"
+      ]
+    },
+    {
+      "path": "data.srs[].fg.ibg",
+      "types": [
+        "boolean"
+      ],
+      "meaning": "原始免費狀態布林；前端欄位表未定義此鍵，本批false，精確語意待確認。",
+      "confidence": "待確認細節",
+      "frontend_alias": []
+    },
+    {
+      "path": "data.srs[].fg.idx",
+      "types": [
+        "number"
+      ],
+      "meaning": "index，所在連消／免費模式物件的序號；不同層可有不同起點，不當局號。",
+      "confidence": "已確認／實包對照",
+      "frontend_alias": [
+        "index"
+      ]
+    },
+    {
+      "path": "data.srs[].fg.spi",
+      "types": [
+        "number"
+      ],
+      "meaning": "spins，本層免費局數／剩餘狀態；本批最後 srs 免費局0。",
+      "confidence": "已確認／實包對照",
+      "frontend_alias": [
+        "spins"
+      ]
+    },
+    {
+      "path": "data.srs[].fg.csp",
+      "types": [
+        "number"
+      ],
+      "meaning": "currSpin，原始免費局目前進度數值。",
+      "confidence": "已確認／實包對照",
+      "frontend_alias": [
+        "currSpin"
+      ]
+    },
+    {
+      "path": "data.srs[].fg.mts",
+      "types": [
+        "number"
+      ],
+      "meaning": "multiples，免費模式倍率組態。",
+      "confidence": "已確認／實包對照",
+      "frontend_alias": [
+        "multiples"
+      ]
+    },
+    {
+      "path": "data.srs[].fg.cmt",
+      "types": [
+        "number"
+      ],
+      "meaning": "currMutiply，原始前端如此拼寫，當前免費倍率狀態。",
+      "confidence": "已確認／實包對照",
+      "frontend_alias": [
+        "currMutiply"
+      ]
+    },
+    {
+      "path": "data.srs[].fg.tw",
+      "types": [
+        "number"
+      ],
+      "meaning": "totalWin，這一層的贏分。頂層一般 SPIN 為該次總贏；購買局的免費總贏另包在 srs[].tw。lnw[].tw 已含在母層，不重複相加。",
+      "confidence": "已確認／實包對照",
+      "frontend_alias": [
+        "totalWin"
+      ]
+    },
+    {
+      "path": "data.srs[].fg.rmc",
+      "types": [
+        "number"
+      ],
+      "meaning": "remainingCount，原始剩餘次數狀態；完整作用域未驗證。",
+      "confidence": "可判讀",
+      "frontend_alias": [
+        "remainingCount"
+      ]
+    },
+    {
+      "path": "data.srs[].fm",
+      "types": [
+        "number"
+      ],
+      "meaning": "freeMultiple，該免費局倍率欄。",
+      "confidence": "已確認／實包對照",
+      "frontend_alias": [
+        "freeMultiple"
+      ]
+    },
+    {
+      "path": "data.srs[].ssb",
+      "types": [
+        "number"
+      ],
+      "meaning": "successBet，本層已接受本金；免費子局可為0。不把父子各層再累加扣款。",
+      "confidence": "已確認／實包對照",
+      "frontend_alias": [
+        "successBet"
+      ]
+    },
+    {
+      "path": "data.srs[].ste",
+      "types": [
+        "boolean"
+      ],
+      "meaning": "前端原始狀態布林，本批true；精確語意尚無直接欄位別名依據。",
+      "confidence": "待確認細節",
+      "frontend_alias": [
+        "scatExplode"
+      ]
+    },
+    {
+      "path": "data.srs[].lnw[].lpm[]",
+      "types": [
+        "object"
+      ],
+      "meaning": "logicParam，該子步邏輯資料，本批空；未捕獲內容不虛構。",
+      "confidence": "可判讀",
+      "frontend_alias": [
+        "logicParam"
+      ]
+    },
+    {
+      "path": "data.srs[].lnw[].lpm[].idx",
+      "types": [
+        "number"
+      ],
+      "meaning": "index，所在連消／免費模式物件的序號；不同層可有不同起點，不當局號。",
+      "confidence": "已確認／實包對照",
+      "frontend_alias": [
+        "index"
+      ]
+    },
+    {
+      "path": "data.srs[].lnw[].lpm[].tp",
+      "types": [
+        "number"
+      ],
+      "meaning": "type，中獎類型原碼，本批N；其他值未驗證。",
+      "confidence": "可判讀",
+      "frontend_alias": [
+        "type"
+      ]
+    },
+    {
+      "path": "data.srs[].lnw[].wws",
+      "types": [
+        "array"
+      ],
+      "meaning": "原始欄位；前端可見別名：wildWins。保留原值，完整作用域待確認。",
+      "confidence": "待確認細節",
+      "frontend_alias": [
+        "wildWins"
+      ]
+    },
+    {
+      "path": "data.srs[].lnw[].wws[]",
+      "types": [
+        "number"
+      ],
+      "meaning": "原始欄位；前端可見別名：wildWins。保留原值，完整作用域待確認。",
+      "confidence": "待確認細節",
+      "frontend_alias": [
+        "wildWins"
+      ]
+    },
+    {
+      "path": "data.srs[].lps[]",
+      "types": [
+        "object"
+      ],
+      "meaning": "免費子局的 logicParams，部分樣本含作用索引、符號與倍率，保留原始物件順序。",
+      "confidence": "可判讀",
+      "frontend_alias": [
+        "logicParams"
+      ]
+    },
+    {
+      "path": "data.srs[].lps[].idx",
+      "types": [
+        "number"
+      ],
+      "meaning": "index，所在連消／免費模式物件的序號；不同層可有不同起點，不當局號。",
+      "confidence": "已確認／實包對照",
+      "frontend_alias": [
+        "index"
+      ]
+    },
+    {
+      "path": "data.srs[].lps[].tp",
+      "types": [
+        "number"
+      ],
+      "meaning": "type，中獎類型原碼，本批N；其他值未驗證。",
+      "confidence": "可判讀",
+      "frontend_alias": [
+        "type"
+      ]
+    },
+    {
+      "path": "data.srs[].lps[].syb",
+      "types": [
+        "number"
+      ],
+      "meaning": "邏輯資料中的單一 symbol 代碼；不是48格盤面，依這一層前端 LogicParam 解讀。",
+      "confidence": "已確認／實包對照",
+      "frontend_alias": [
+        "symbol"
+      ]
+    },
+    {
+      "path": "data.srs[].lnw[].lpm[].syb",
+      "types": [
+        "number"
+      ],
+      "meaning": "邏輯資料中的單一 symbol 代碼；不是48格盤面，依這一層前端 LogicParam 解讀。",
+      "confidence": "已確認／實包對照",
+      "frontend_alias": [
+        "symbol"
+      ]
+    },
+    {
+      "path": "data.fg",
+      "types": [
+        "object"
+      ],
+      "meaning": "freeGame，本層免費局狀態；父層摘要與各子局的剩餘狀態不可混用。",
+      "confidence": "已確認／實包對照",
+      "frontend_alias": [
+        "freeGame"
+      ]
+    },
+    {
+      "path": "data.fg.idx",
+      "types": [
+        "number"
+      ],
+      "meaning": "index，所在連消／免費模式物件的序號；不同層可有不同起點，不當局號。",
+      "confidence": "已確認／實包對照",
+      "frontend_alias": [
+        "index"
+      ]
+    },
+    {
+      "path": "data.fg.spi",
+      "types": [
+        "number"
+      ],
+      "meaning": "spins，本層免費局數／剩餘狀態；本批最後 srs 免費局0。",
+      "confidence": "已確認／實包對照",
+      "frontend_alias": [
+        "spins"
+      ]
+    },
+    {
+      "path": "data.fg.csp",
+      "types": [
+        "number"
+      ],
+      "meaning": "currSpin，原始免費局目前進度數值。",
+      "confidence": "已確認／實包對照",
+      "frontend_alias": [
+        "currSpin"
+      ]
+    },
+    {
+      "path": "data.fg.mts",
+      "types": [
+        "number"
+      ],
+      "meaning": "multiples，免費模式倍率組態。",
+      "confidence": "已確認／實包對照",
+      "frontend_alias": [
+        "multiples"
+      ]
+    },
+    {
+      "path": "data.fg.cmt",
+      "types": [
+        "number"
+      ],
+      "meaning": "currMutiply，原始前端如此拼寫，當前免費倍率狀態。",
+      "confidence": "已確認／實包對照",
+      "frontend_alias": [
+        "currMutiply"
+      ]
+    },
+    {
+      "path": "data.fg.tw",
+      "types": [
+        "number"
+      ],
+      "meaning": "totalWin，這一層的贏分。頂層一般 SPIN 為該次總贏；購買局的免費總贏另包在 srs[].tw。lnw[].tw 已含在母層，不重複相加。",
+      "confidence": "已確認／實包對照",
+      "frontend_alias": [
+        "totalWin"
+      ]
+    },
+    {
+      "path": "data.fg.rmc",
+      "types": [
+        "number"
+      ],
+      "meaning": "remainingCount，原始剩餘次數狀態；完整作用域未驗證。",
+      "confidence": "可判讀",
+      "frontend_alias": [
+        "remainingCount"
+      ]
+    },
+    {
+      "path": "data.fg.acti",
+      "types": [
+        "array"
+      ],
+      "meaning": "activeIndex，免費模式作用位置索引清單。",
+      "confidence": "已確認／實包對照",
+      "frontend_alias": [
+        "activeIndex"
+      ]
+    },
+    {
+      "path": "data.fg.acti[]",
+      "types": [
+        "number"
+      ],
+      "meaning": "activeIndex，免費模式作用位置索引清單。",
+      "confidence": "已確認／實包對照",
+      "frontend_alias": [
+        "activeIndex"
+      ]
+    },
+    {
+      "path": "data.lnw[].lpm[]",
+      "types": [
+        "object"
+      ],
+      "meaning": "logicParam，該子步邏輯資料，本批空；未捕獲內容不虛構。",
+      "confidence": "可判讀",
+      "frontend_alias": [
+        "logicParam"
+      ]
+    },
+    {
+      "path": "data.lnw[].lpm[].idx",
+      "types": [
+        "number"
+      ],
+      "meaning": "index，所在連消／免費模式物件的序號；不同層可有不同起點，不當局號。",
+      "confidence": "已確認／實包對照",
+      "frontend_alias": [
+        "index"
+      ]
+    },
+    {
+      "path": "data.lnw[].lpm[].tp",
+      "types": [
+        "number"
+      ],
+      "meaning": "type，中獎類型原碼，本批N；其他值未驗證。",
+      "confidence": "可判讀",
+      "frontend_alias": [
+        "type"
+      ]
+    }
+  ],
+  "source": "archived v9common-4c48411628.js FiledMap plus paired HAR",
+  "new_online_rounds": 0,
+  "source_math_sha256": {
+    "math/14636247.json": "02f316a6daa9b6ed6b41f7663500e78b50c26a8d002bbeb1dfac21403fca50cb",
+    "math/14175693132.json": "a6b0b583c2df3f6c3a878668ddca98e3473afcbb6e2e92ba8220179e89a069a7",
+    "math/14175690499.json": "2de9d85b96f5bba5e8ac4cbe5c694d3243e5908fe790499e09a674b7d0c33935",
+    "math/14636292.json": "5bce19bed023503978d2d8e2cf2665d6e9e927e23f03ef2297272972bedc8816",
+    "math/14175691362.json": "1a21fef5212c3c8addd667801bfda15a4d3b18136b37378b0e118bcce53cc748",
+    "math/14636246.json": "99206d778dce1702f8064c767795fa6e61b1411eed6e42435cbe5953c337491f",
+    "math/14175691196.json": "46942fecb96a9db86d0048b5eb6fdb1c8af8ae5e13340a705d03a366de253444",
+    "math/14175693514.json": "5c2f3c80c30cbed3bf76d3763b9e147f4bbe12957cfd8bed551088f22a7c554b",
+    "math/14175693114.json": "b1e1a2a37aa8a5fa5d41c03daa0b08205520d29b9ad318bd199126be1c63e53a",
+    "math/14636261.json": "cf9f21bec72a8af7c2bef185c94f4d8d0b0b4ff8f7bab52614c270bd8d0db124",
+    "math/14175691484.json": "6068e9f0d1dc493e7682f60b5514fce5043e29308d6e188b3203a1e2cc0101e3",
+    "math/14175691684.json": "12f2364d9055cb3f453d6ed356cb19f982230324a3608a3fbbd8e18981226ff1",
+    "math/14175690650.json": "4f2945bd9ebc1c2b6a010b936aeb84901e6d300b83e882abe53947e3fb9835e3",
+    "math/14175690627.json": "5b5d11c457df2d695498285701b5eb81b52f5e3257d966d07ba1f66ab1a0a889",
+    "math/14636295.json": "ad1325a6fe805e2df218cfabdc63627cd6ff9cc24b9b590659e6a6753b15cf2f",
+    "math/14175690575.json": "dc91f758f23e9f85e4cd3ea385538659c1de130b54f5d93f8babba5869aef6f5",
+    "math/14175690389.json": "968f732310310c72deaae9655bcd23fc78e5b625cac047cd728334da3a58bcf9",
+    "math/14636243.json": "e766275271244df6c4bb6c268e1fe70127c9819fc98f88b218fdb847893f798e",
+    "math/14175690433.json": "47e76cdb5d7294d7dbec64493d1334f67e23981a848263cdb947e6638d3be199",
+    "math/14175690690.json": "013a3555bb31da4f4b81083a1a7b20c522e4f86027f15f71192805befbc41b2e",
+    "math/14636259.json": "2cfbb3acd32bcf8a6a6bd1a33a9856c21ccc77f1cf835bc24348e3a0297d8ce9",
+    "math/14175690346.json": "60f706aaf358578706aa8d15a7b22a1b7e346fa3948cf4f85e3cf2653833d57c",
+    "math/14175693101.json": "9a14238c7c0f3de89317c1af7b0a58efcf8637d0d6a3ffa1e31558cd39a93290",
+    "math/14636262.json": "a6592c60dd99e928b1f8b85159c36c7ff4f1fbb8e35b8980e723c4374bb04cd0",
+    "math/14175693265.json": "0e6fd001762c33521c20ed63165292cabe0c52e10176344f052cb6611d4d32aa",
+    "math/14175692202.json": "81065b5a8f73968b25317c1f404020705d4da718a5f0f2578f63c21ea7bfb46d",
+    "math/14636245.json": "f884cfcc28dbd950d44105a13fb20751fe075b0a2fec06edbe9aedb1bb3ebc4e",
+    "math/14636244.json": "fb3beaa17273bb712ca3935efa70d03c194d173315ecac3765f1b1587488cedd",
+    "math/14175690402.json": "4f9ac0861cfd2f9b696d081e2ab5cf52620022e1322450f03f34fafc22fe89eb",
+    "math/14175693054.json": "330c7b08e05c187f3b88b6af44f64e064cd6764cbeb6b8821708e441393a12bc",
+    "math/14175691252.json": "b7843c05df90e562da84697565d473354715e919bd707e9e46f43174c0acc08d"
+  }
+}

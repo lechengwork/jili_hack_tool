@@ -1,0 +1,65 @@
+
+sym_5.75c6e9ae.png
+size: 1024,256
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+sym_5/sym_5
+rotate: false
+xy: 784, 40
+size: 116, 82
+orig: 154, 105
+offset: 14, 4
+index: -1
+sym_5/sym_5_bg_1
+rotate: false
+xy: 662, 40
+size: 120, 82
+orig: 120, 82
+offset: 0, 0
+index: -1
+sym_5/sym_5_bg_2
+rotate: true
+xy: 826, 124
+size: 120, 164
+orig: 120, 164
+offset: 0, 0
+index: -1
+sym_5/sym_5_bg_3
+rotate: true
+xy: 414, 2
+size: 120, 246
+orig: 120, 246
+offset: 0, 0
+index: -1
+sym_5/sym_5_bg_4
+rotate: true
+xy: 496, 124
+size: 120, 328
+orig: 120, 328
+offset: 0, 0
+index: -1
+sym_5/sym_5_bg_5
+rotate: true
+xy: 2, 2
+size: 120, 410
+orig: 120, 410
+offset: 0, 0
+index: -1
+sym_5/sym_5_bg_6
+rotate: true
+xy: 2, 124
+size: 120, 492
+orig: 120, 492
+offset: 0, 0
+index: -1
+sym_5/sym_5_water
+rotate: true
+xy: 992, 128
+size: 116, 29
+orig: 220, 182
+offset: 50, 50
+index: -1
+sym_effect.b12d3f01.atlas
+sym_kuang.f4c4b196.atlas
+sym_5_a.9bbc2e87.atlas

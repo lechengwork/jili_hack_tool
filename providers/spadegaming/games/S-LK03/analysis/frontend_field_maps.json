@@ -1,0 +1,6011 @@
+{
+  "request": {
+    "10": {
+      "collect": [
+        "cl"
+      ]
+    },
+    "16": {
+      "promotionCode": [
+        "pc"
+      ],
+      "tranId": [
+        "tid"
+      ],
+      "gameCode": [
+        "gc"
+      ],
+      "roundId": [
+        "rid"
+      ],
+      "spinAll": [
+        "sa"
+      ],
+      "level": [
+        "lv"
+      ]
+    },
+    "26": {
+      "tranId": [
+        "tid"
+      ],
+      "roundId": [
+        "rid"
+      ],
+      "promotionCode": [
+        "pc"
+      ]
+    },
+    "32": {
+      "language": [
+        "lang"
+      ]
+    },
+    "33": {
+      "promotionCode": [
+        "pc"
+      ],
+      "tranId": [
+        "tid"
+      ],
+      "gameCode": [
+        "gc"
+      ]
+    },
+    "34": {
+      "promotionCode": [
+        "pc"
+      ],
+      "tranId": [
+        "tid"
+      ],
+      "level": [
+        "lv"
+      ]
+    },
+    "101": {
+      "promotionCode": [
+        "pc"
+      ],
+      "tranId": [
+        "tid"
+      ],
+      "gameCode": [
+        "gc"
+      ],
+      "roundId": [
+        "rid"
+      ],
+      "type": [
+        "tp"
+      ],
+      "level": [
+        "lv"
+      ],
+      "spinAll": [
+        "sa"
+      ]
+    },
+    "102": {
+      "promotionCode": [
+        "pc"
+      ],
+      "tranId": [
+        "tid"
+      ],
+      "gameCode": [
+        "gc"
+      ],
+      "pageSize": [
+        "ps"
+      ],
+      "pageNo": [
+        "pn"
+      ],
+      "language": [
+        "lang"
+      ]
+    },
+    "103": {
+      "promotionCode": [
+        "pc"
+      ],
+      "tranId": [
+        "tid"
+      ],
+      "gameCode": [
+        "gc"
+      ],
+      "roundId": [
+        "rid"
+      ],
+      "type": [
+        "tp"
+      ],
+      "level": [
+        "lv"
+      ],
+      "spinAll": [
+        "sa"
+      ]
+    },
+    "104": {
+      "promotionCode": [
+        "pc"
+      ],
+      "tranId": [
+        "tid"
+      ],
+      "gameCode": [
+        "gc"
+      ],
+      "pageSize": [
+        "ps"
+      ],
+      "pageNo": [
+        "pn"
+      ],
+      "language": [
+        "lang"
+      ]
+    },
+    "105": {
+      "promotionCode": [
+        "pc"
+      ],
+      "tranId": [
+        "tid"
+      ],
+      "gameCode": [
+        "gc"
+      ],
+      "roundId": [
+        "rid"
+      ],
+      "type": [
+        "tp"
+      ],
+      "level": [
+        "lv"
+      ],
+      "spinAll": [
+        "sa"
+      ]
+    },
+    "106": {
+      "promotionCode": [
+        "pc"
+      ],
+      "tranId": [
+        "tid"
+      ],
+      "gameCode": [
+        "gc"
+      ],
+      "roundId": [
+        "rid"
+      ],
+      "type": [
+        "tp"
+      ],
+      "level": [
+        "lv"
+      ],
+      "spinAll": [
+        "sa"
+      ]
+    },
+    "107": {
+      "promotionCode": [
+        "pc"
+      ],
+      "gameCode": [
+        "gc"
+      ],
+      "tranId": [
+        "tid"
+      ],
+      "roundId": [
+        "rid"
+      ],
+      "language": [
+        "lang"
+      ],
+      "level": [
+        "lv"
+      ]
+    },
+    "108": {
+      "promotionCode": [
+        "pc"
+      ],
+      "tranId": [
+        "tid"
+      ],
+      "gameCode": [
+        "gc"
+      ],
+      "pageSize": [
+        "ps"
+      ],
+      "pageNo": [
+        "pn"
+      ],
+      "language": [
+        "lang"
+      ]
+    },
+    "109": {
+      "merchantCode": [
+        "mc"
+      ],
+      "acctId": [
+        "ai"
+      ],
+      "currency": [
+        "cid"
+      ],
+      "language": [
+        "lang"
+      ],
+      "promotionCode": [
+        "pc"
+      ],
+      "status": [
+        "st"
+      ],
+      "beginDate": [
+        "bd"
+      ],
+      "endDate": [
+        "ed"
+      ],
+      "pageSize": [
+        "ps"
+      ],
+      "pageNo": [
+        "pn"
+      ]
+    },
+    "350": {
+      "gameCode": [
+        "gc"
+      ]
+    },
+    "351": {
+      "gameCode": [
+        "gc"
+      ]
+    },
+    "352": {
+      "gameCode": [
+        "gc"
+      ],
+      "type": [
+        "tp"
+      ],
+      "roundId": [
+        "rdid"
+      ],
+      "localBet": [
+        "lcb"
+      ],
+      "totalBet": [
+        "tb"
+      ]
+    },
+    "353": {
+      "gameCode": [
+        "gc"
+      ],
+      "roundId": [
+        "rdid"
+      ],
+      "settleOdd": [
+        "bod"
+      ],
+      "isHalf": [
+        "ihf"
+      ]
+    },
+    "355": {
+      "gameCode": [
+        "gc"
+      ],
+      "roundId": [
+        "rdid"
+      ],
+      "halfCashOutOdd": [
+        "hco"
+      ],
+      "allCashOutOdd": [
+        "aco"
+      ],
+      "type": [
+        "tp"
+      ]
+    },
+    "400": {
+      "gameCode": [
+        "gc"
+      ],
+      "configCode": [
+        "cfc"
+      ]
+    },
+    "401": {
+      "configCode": [
+        "cfc"
+      ],
+      "gameCode": [
+        "gc"
+      ],
+      "groupIndex": [
+        "gpi"
+      ],
+      "freeSpin": [
+        "fsp"
+      ],
+      "luckyId": [
+        "lki"
+      ],
+      "line": [
+        "line"
+      ],
+      "domination": [
+        "dmn"
+      ],
+      "unit": [
+        "ut"
+      ],
+      "credit": [
+        "crd"
+      ],
+      "tableId": [
+        "tid"
+      ],
+      "totalBet": [
+        "tb"
+      ]
+    },
+    "403": {
+      "configCode": [
+        "cfc"
+      ],
+      "gameCode": [
+        "gc"
+      ],
+      "freeSpin": [
+        "fsp"
+      ],
+      "luckyId": [
+        "lki"
+      ],
+      "line": [
+        "line"
+      ],
+      "domination": [
+        "dmn"
+      ],
+      "unit": [
+        "ut"
+      ],
+      "credit": [
+        "crd"
+      ],
+      "tableId": [
+        "tid"
+      ],
+      "totalBet": [
+        "tb"
+      ]
+    },
+    "405": {
+      "gameCode": [
+        "gc"
+      ],
+      "gambleId": [
+        "gbid"
+      ],
+      "totalBet": [
+        "tb"
+      ]
+    },
+    "406": {
+      "gameCode": [
+        "gc"
+      ],
+      "bankerCardId": [
+        "bcid"
+      ],
+      "cardDrawn": [
+        "cdd"
+      ],
+      "gambleId": [
+        "gbid"
+      ],
+      "domination": [
+        "dmn"
+      ],
+      "totalBet": [
+        "tb"
+      ]
+    },
+    "407": {
+      "gameCode": [
+        "gc"
+      ],
+      "cardDrawn": [
+        "cdd"
+      ]
+    },
+    "408": {
+      "gameCode": [
+        "gc"
+      ],
+      "gambleId": [
+        "gbid"
+      ],
+      "totalBet": [
+        "tb"
+      ]
+    },
+    "409": {
+      "gameCode": [
+        "gc"
+      ],
+      "level": [
+        "lvl"
+      ],
+      "configCode": [
+        "cfc"
+      ],
+      "domination": [
+        "dmn"
+      ],
+      "totalBet": [
+        "tb"
+      ]
+    },
+    "410": {
+      "gameCode": [
+        "gc"
+      ],
+      "configCode": [
+        "cfc"
+      ],
+      "domination": [
+        "dmn"
+      ],
+      "totalBet": [
+        "tb"
+      ]
+    },
+    "411": {
+      "gameCode": [
+        "gc"
+      ],
+      "freeSpinIndex": [
+        "fsi"
+      ],
+      "freeSpins": [
+        "fs"
+      ],
+      "luckyId": [
+        "lki"
+      ]
+    },
+    "412": {
+      "configCode": [
+        "cfc"
+      ],
+      "gameCode": [
+        "gc"
+      ],
+      "freeSpin": [
+        "fsp"
+      ],
+      "luckyId": [
+        "lki"
+      ],
+      "line": [
+        "line"
+      ],
+      "domination": [
+        "dmn"
+      ],
+      "unit": [
+        "ut"
+      ],
+      "credit": [
+        "crd"
+      ],
+      "totalBet": [
+        "tb"
+      ]
+    },
+    "413": {
+      "configCode": [
+        "cfc"
+      ],
+      "gameCode": [
+        "gc"
+      ],
+      "level": [
+        "lvl"
+      ],
+      "freeSpin": [
+        "fsp"
+      ],
+      "luckyId": [
+        "lki"
+      ],
+      "line": [
+        "line"
+      ],
+      "domination": [
+        "dmn"
+      ],
+      "unit": [
+        "ut"
+      ],
+      "lineBetAmt": [
+        "lba"
+      ],
+      "credit": [
+        "crd"
+      ],
+      "totalBet": [
+        "tb"
+      ]
+    },
+    "414": {
+      "gameCode": [
+        "gc"
+      ],
+      "configCode": [
+        "cfc"
+      ]
+    },
+    "415": {
+      "configCode": [
+        "cfc"
+      ],
+      "gameCode": [
+        "gc"
+      ],
+      "luckyId": [
+        "lki"
+      ],
+      "domination": [
+        "dmn"
+      ],
+      "lineBet": [
+        "lbt"
+      ],
+      "totalBet": [
+        "tb"
+      ]
+    },
+    "416": {
+      "gameCode": [
+        "gc"
+      ],
+      "domination": [
+        "dmn"
+      ],
+      "lineBet": [
+        "lbt"
+      ],
+      "totalBet": [
+        "tb"
+      ]
+    },
+    "417": {
+      "gameCode": [
+        "gc"
+      ],
+      "reelId": [
+        "reid"
+      ],
+      "retainResult": [
+        "rtr"
+      ],
+      "totalBet": [
+        "tb"
+      ]
+    },
+    "418": {
+      "gameCode": [
+        "gc"
+      ],
+      "configCode": [
+        "cfc"
+      ]
+    },
+    "419": {
+      "configCode": [
+        "cfc"
+      ],
+      "gameCode": [
+        "gc"
+      ],
+      "freeSpin": [
+        "fsp"
+      ],
+      "luckyId": [
+        "lki"
+      ],
+      "domination": [
+        "dmn"
+      ],
+      "unit": [
+        "ut"
+      ],
+      "credit": [
+        "crd"
+      ],
+      "totalBet": [
+        "tb"
+      ]
+    },
+    "424": {
+      "gameCode": [
+        "gc"
+      ],
+      "gambleId": [
+        "gbid"
+      ],
+      "totalBet": [
+        "tb"
+      ]
+    },
+    "425": {
+      "gameCode": [
+        "gc"
+      ]
+    },
+    "426": {
+      "gameCode": [
+        "gc"
+      ]
+    },
+    "427": {
+      "gameCode": [
+        "gc"
+      ],
+      "locBet": [
+        "lcb"
+      ],
+      "bptBet": [
+        "bptb"
+      ],
+      "jpBet": [
+        "jpb"
+      ],
+      "colorTableIndex": [
+        "cti"
+      ],
+      "wheelColors": [
+        "wcs"
+      ],
+      "totalBet": [
+        "tb"
+      ]
+    },
+    "428": {
+      "gameCode": [
+        "gc"
+      ],
+      "records": [
+        "rcd"
+      ]
+    },
+    "429": {
+      "gameCode": [
+        "gc"
+      ],
+      "index": [
+        "idx"
+      ],
+      "totalBet": [
+        "tb"
+      ]
+    },
+    "461": {
+      "configCode": [
+        "cfc"
+      ],
+      "gameCode": [
+        "gc"
+      ],
+      "groupIndex": [
+        "gpi"
+      ],
+      "freeSpin": [
+        "fsp"
+      ],
+      "luckyId": [
+        "lki"
+      ],
+      "domination": [
+        "dmn"
+      ],
+      "unit": [
+        "ut"
+      ],
+      "credit": [
+        "crd"
+      ],
+      "tableId": [
+        "tid"
+      ],
+      "totalBet": [
+        "tb"
+      ]
+    },
+    "462": {
+      "gameCode": [
+        "gc"
+      ],
+      "configCode": [
+        "cfc"
+      ]
+    },
+    "463": {
+      "configCode": [
+        "cfc"
+      ],
+      "gameCode": [
+        "gc"
+      ],
+      "freeSpin": [
+        "fsp"
+      ],
+      "luckyId": [
+        "lki"
+      ],
+      "domination": [
+        "dmn"
+      ],
+      "unit": [
+        "ut"
+      ],
+      "credit": [
+        "crd"
+      ],
+      "totalBet": [
+        "tb"
+      ]
+    },
+    "464": {
+      "gameCode": [
+        "gc"
+      ],
+      "configCode": [
+        "cfc"
+      ],
+      "domination": [
+        "dmn"
+      ],
+      "totalBet": [
+        "tb"
+      ]
+    },
+    "465": {
+      "gameCode": [
+        "gc"
+      ],
+      "miniIndex": [
+        "mni"
+      ],
+      "luckyId": [
+        "lki"
+      ],
+      "domination": [
+        "dmn"
+      ],
+      "unit": [
+        "ut"
+      ],
+      "credit": [
+        "crd"
+      ],
+      "totalBet": [
+        "tb"
+      ]
+    },
+    "500": {
+      "gameCode": [
+        "gc"
+      ],
+      "configCode": [
+        "cfc"
+      ]
+    },
+    "501": {
+      "configCode": [
+        "cfc"
+      ],
+      "gameCode": [
+        "gc"
+      ],
+      "logicValue": [
+        "lgv"
+      ],
+      "freeSpin": [
+        "fsp"
+      ],
+      "luckyId": [
+        "lki"
+      ],
+      "domination": [
+        "dmn"
+      ],
+      "level": [
+        "lvl"
+      ],
+      "unit": [
+        "ut"
+      ],
+      "lineBetAmt": [
+        "lba"
+      ],
+      "credit": [
+        "crd"
+      ],
+      "tableId": [
+        "tid"
+      ],
+      "totalBet": [
+        "tb"
+      ]
+    },
+    "502": {
+      "gameCode": [
+        "gc"
+      ],
+      "configCode": [
+        "cfc"
+      ],
+      "totalBet": [
+        "tb"
+      ]
+    },
+    "503": {
+      "gameCode": [
+        "gc"
+      ],
+      "freeSpinIndex": [
+        "fsi"
+      ],
+      "freeSpins": [
+        "fs"
+      ],
+      "luckyId": [
+        "lki"
+      ]
+    },
+    "504": {
+      "gameCode": [
+        "gc"
+      ],
+      "level": [
+        "lvl"
+      ],
+      "freeSpin": [
+        "fsp"
+      ],
+      "luckyId": [
+        "lki"
+      ],
+      "domination": [
+        "dmn"
+      ],
+      "lineBetAmt": [
+        "lba"
+      ],
+      "credit": [
+        "crd"
+      ],
+      "configCode": [
+        "cfc"
+      ],
+      "totalBet": [
+        "tb"
+      ]
+    },
+    "510": {
+      "configCode": [
+        "cfc"
+      ],
+      "gameCode": [
+        "gc"
+      ],
+      "logicValue": [
+        "lgv"
+      ],
+      "freeSpin": [
+        "fsp"
+      ],
+      "luckyId": [
+        "lki"
+      ],
+      "domination": [
+        "dmn"
+      ],
+      "level": [
+        "lvl"
+      ],
+      "unit": [
+        "ut"
+      ],
+      "lineBetAmt": [
+        "lba"
+      ],
+      "credit": [
+        "crd"
+      ],
+      "tableId": [
+        "tid"
+      ],
+      "totalBet": [
+        "tb"
+      ]
+    },
+    "521": {
+      "gameCode": [
+        "gc"
+      ],
+      "gambleId": [
+        "gbid"
+      ],
+      "totalBet": [
+        "tb"
+      ]
+    },
+    "522": {
+      "gameCode": [
+        "gc"
+      ],
+      "bankerCardId": [
+        "bcid"
+      ],
+      "cardDrawn": [
+        "cdd"
+      ],
+      "gambleId": [
+        "gbid"
+      ],
+      "domination": [
+        "dmn"
+      ],
+      "totalBet": [
+        "tb"
+      ]
+    },
+    "523": {
+      "gameCode": [
+        "gc"
+      ],
+      "cardDrawn": [
+        "cdd"
+      ]
+    },
+    "524": {
+      "gameCode": [
+        "gc"
+      ],
+      "gambleId": [
+        "gbid"
+      ],
+      "totalBet": [
+        "tb"
+      ]
+    },
+    "600": {
+      "gameCode": [
+        "gc"
+      ],
+      "configCode": [
+        "cfc"
+      ]
+    },
+    "601": {
+      "configCode": [
+        "cfc"
+      ],
+      "gameCode": [
+        "gc"
+      ],
+      "logicValue": [
+        "lgv"
+      ],
+      "freeSpin": [
+        "fsp"
+      ],
+      "luckyId": [
+        "lki"
+      ],
+      "domination": [
+        "dmn"
+      ],
+      "lineBetAmt": [
+        "lba"
+      ],
+      "credit": [
+        "crd"
+      ],
+      "tableId": [
+        "tid"
+      ],
+      "totalBet": [
+        "tb"
+      ]
+    },
+    "602": {
+      "gameCode": [
+        "gc"
+      ],
+      "configCode": [
+        "cfc"
+      ],
+      "totalBet": [
+        "tb"
+      ]
+    },
+    "603": {
+      "gameCode": [
+        "gc"
+      ],
+      "level": [
+        "lvl"
+      ],
+      "freeSpin": [
+        "fsp"
+      ],
+      "luckyId": [
+        "lki"
+      ],
+      "domination": [
+        "dmn"
+      ],
+      "lineBetAmt": [
+        "lba"
+      ],
+      "credit": [
+        "crd"
+      ],
+      "configCode": [
+        "cfc"
+      ],
+      "totalBet": [
+        "tb"
+      ]
+    },
+    "604": {
+      "gameCode": [
+        "gc"
+      ],
+      "level": [
+        "lvl"
+      ],
+      "logicValue": [
+        "lgv"
+      ],
+      "freeSpin": [
+        "fsp"
+      ],
+      "luckyId": [
+        "lki"
+      ],
+      "domination": [
+        "dmn"
+      ],
+      "lineBetAmt": [
+        "lba"
+      ],
+      "credit": [
+        "crd"
+      ],
+      "tableId": [
+        "tid"
+      ],
+      "configCode": [
+        "cfc"
+      ],
+      "totalBet": [
+        "tb"
+      ]
+    },
+    "605": {
+      "gameCode": [
+        "gc"
+      ],
+      "freeSpin": [
+        "fsp"
+      ],
+      "luckyId": [
+        "lki"
+      ],
+      "domination": [
+        "dmn"
+      ],
+      "lineBetAmt": [
+        "lba"
+      ],
+      "credit": [
+        "crd"
+      ],
+      "configCode": [
+        "cfc"
+      ],
+      "totalBet": [
+        "tb"
+      ]
+    },
+    "606": {
+      "gameCode": [
+        "gc"
+      ],
+      "level": [
+        "lvl"
+      ],
+      "bfs": [
+        "bfs"
+      ],
+      "freeSpin": [
+        "fsp"
+      ],
+      "luckyId": [
+        "lki"
+      ],
+      "domination": [
+        "dmn"
+      ],
+      "lineBetAmt": [
+        "lba"
+      ],
+      "credit": [
+        "crd"
+      ],
+      "configCode": [
+        "cfc"
+      ],
+      "totalBet": [
+        "tb"
+      ]
+    },
+    "607": {
+      "gameCode": [
+        "gc"
+      ],
+      "reqIdx": [
+        "ridx"
+      ],
+      "luckyId": [
+        "lki"
+      ],
+      "totalBet": [
+        "tb"
+      ]
+    }
+  },
+  "response": {
+    "1": {
+      "params": [
+        "params",
+        {
+          "bh": [
+            "backHome"
+          ],
+          "eoe": [
+            "exitOnError"
+          ],
+          "ccs": [
+            "closeCurrencySymbol"
+          ],
+          "chp": [
+            "closeHelpPage"
+          ]
+        }
+      ]
+    },
+    "11": {
+      "games": [
+        "games",
+        {
+          "gc": [
+            "gameCode"
+          ],
+          "gn": [
+            "gameName"
+          ],
+          "cnts": [
+            "collects"
+          ],
+          "sam": [
+            "salesMap"
+          ],
+          "lr": [
+            "lastRanking"
+          ]
+        }
+      ],
+      "tsm": [
+        "tagSeqMap"
+      ]
+    },
+    "32": {
+      "list": [
+        "list",
+        {
+          "gc": [
+            "gameCode"
+          ],
+          "gen": [
+            "gameName"
+          ],
+          "gcn": [
+            "cnGameName"
+          ]
+        }
+      ]
+    },
+    "33": {
+      "ali": [
+        "acctLevelInfo",
+        {
+          "ai": [
+            "acctId"
+          ],
+          "hl": [
+            "hitLevel",
+            {
+              "lv": [
+                "level"
+              ],
+              "st": [
+                "status"
+              ],
+              "rsi": [
+                "recieveSubId"
+              ]
+            }
+          ],
+          "chl": [
+            "currHitLevel"
+          ],
+          "lpi": [
+            "levelPointInfo",
+            {
+              "lv": [
+                "level"
+              ],
+              "p": [
+                "point"
+              ],
+              "np": [
+                "nextPoint"
+              ]
+            }
+          ],
+          "spi": [
+            "signPointInfo",
+            {
+              "lv": [
+                "level"
+              ],
+              "p": [
+                "point"
+              ],
+              "np": [
+                "nextPoint"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "101": {
+      "tid": [
+        "tranId"
+      ],
+      "la": [
+        "luckyAmt"
+      ],
+      "bal": [
+        "balance"
+      ],
+      "si": [
+        "spinIndex"
+      ],
+      "gid": [
+        "giftId"
+      ]
+    },
+    "102": {
+      "ls": [
+        "list",
+        {
+          "en": [
+            "name"
+          ],
+          "amt": [
+            "amount"
+          ]
+        }
+      ]
+    },
+    "103": {
+      "tid": [
+        "tranId"
+      ],
+      "la": [
+        "luckyAmt"
+      ],
+      "bal": [
+        "balance"
+      ],
+      "cp": [
+        "completed"
+      ]
+    },
+    "104": {
+      "list": [
+        "list",
+        {
+          "li": [
+            "loginId"
+          ],
+          "amt": [
+            "amount"
+          ]
+        }
+      ]
+    },
+    "105": {
+      "to": [
+        "turnover"
+      ],
+      "df": [
+        "diff"
+      ]
+    },
+    "106": {
+      "tid": [
+        "tranId"
+      ],
+      "la": [
+        "luckyAmt"
+      ],
+      "bal": [
+        "balance"
+      ],
+      "si": [
+        "spinIndex"
+      ],
+      "gn": [
+        "giftName"
+      ],
+      "gid": [
+        "giftId"
+      ],
+      "sr": [
+        "spinRemain"
+      ],
+      "rid": [
+        "roundId"
+      ],
+      "tw": [
+        "totalWin"
+      ],
+      "grid": [
+        "giftRoundId"
+      ]
+    },
+    "107": {
+      "tid": [
+        "tranId"
+      ],
+      "ib64": [
+        "imgBase64"
+      ],
+      "gid": [
+        "giftId"
+      ],
+      "gcn": [
+        "giftCnName"
+      ],
+      "gen": [
+        "giftEnName"
+      ],
+      "gn": [
+        "giftName"
+      ]
+    },
+    "108": {
+      "rks": [
+        "ranks",
+        {
+          "B-TN01": [
+            "B-TN01",
+            {
+              "ai": [
+                "acctId"
+              ],
+              "gc": [
+                "gameCode"
+              ],
+              "gn": [
+                "gameName"
+              ],
+              "rc": [
+                "rankCount"
+              ],
+              "rk": [
+                "rank"
+              ],
+              "amt": [
+                "amount"
+              ],
+              "mps": [
+                "minPoints"
+              ],
+              "mrc": [
+                "maxRankCount"
+              ],
+              "tr": [
+                "tournamentRank",
+                {
+                  "tc": [
+                    "tournamentCode"
+                  ],
+                  "tid": [
+                    "tranId"
+                  ],
+                  "cid": [
+                    "currency"
+                  ],
+                  "ls": [
+                    "list",
+                    {
+                      "rk": [
+                        "rank"
+                      ],
+                      "amt": [
+                        "amount"
+                      ],
+                      "ba": [
+                        "bonusAmt"
+                      ],
+                      "ai": [
+                        "acctId"
+                      ],
+                      "gc": [
+                        "gameCode"
+                      ],
+                      "gn": [
+                        "gameName"
+                      ]
+                    }
+                  ]
+                }
+              ],
+              "tbis": [
+                "tournamentBonusInfos",
+                {
+                  "en": [
+                    "name"
+                  ],
+                  "ba": [
+                    "bonusAmt"
+                  ]
+                }
+              ]
+            }
+          ],
+          "B-TN02": [
+            "B-TN02",
+            {
+              "ai": [
+                "acctId"
+              ],
+              "gc": [
+                "gameCode"
+              ],
+              "gn": [
+                "gameName"
+              ],
+              "rc": [
+                "rankCount"
+              ],
+              "rk": [
+                "rank"
+              ],
+              "amt": [
+                "amount"
+              ],
+              "mps": [
+                "minPoints"
+              ],
+              "mrc": [
+                "maxRankCount"
+              ],
+              "tr": [
+                "tournamentRank",
+                {
+                  "tc": [
+                    "tournamentCode"
+                  ],
+                  "tid": [
+                    "tranId"
+                  ],
+                  "cid": [
+                    "currency"
+                  ],
+                  "ls": [
+                    "list",
+                    {
+                      "rk": [
+                        "rank"
+                      ],
+                      "amt": [
+                        "amount"
+                      ],
+                      "ba": [
+                        "bonusAmt"
+                      ],
+                      "ai": [
+                        "acctId"
+                      ],
+                      "gc": [
+                        "gameCode"
+                      ],
+                      "gn": [
+                        "gameName"
+                      ]
+                    }
+                  ]
+                }
+              ],
+              "tbis": [
+                "tournamentBonusInfos",
+                {
+                  "en": [
+                    "name"
+                  ],
+                  "ba": [
+                    "bonusAmt"
+                  ]
+                }
+              ]
+            }
+          ],
+          "B-TN03": [
+            "B-TN03",
+            {
+              "ai": [
+                "acctId"
+              ],
+              "gc": [
+                "gameCode"
+              ],
+              "gn": [
+                "gameName"
+              ],
+              "rc": [
+                "rankCount"
+              ],
+              "rk": [
+                "rank"
+              ],
+              "amt": [
+                "amount"
+              ],
+              "mps": [
+                "minPoints"
+              ],
+              "mrc": [
+                "maxRankCount"
+              ],
+              "tr": [
+                "tournamentRank",
+                {
+                  "tc": [
+                    "tournamentCode"
+                  ],
+                  "tid": [
+                    "tranId"
+                  ],
+                  "cid": [
+                    "currency"
+                  ],
+                  "ls": [
+                    "list",
+                    {
+                      "rk": [
+                        "rank"
+                      ],
+                      "amt": [
+                        "amount"
+                      ],
+                      "ba": [
+                        "bonusAmt"
+                      ],
+                      "ai": [
+                        "acctId"
+                      ],
+                      "gc": [
+                        "gameCode"
+                      ],
+                      "gn": [
+                        "gameName"
+                      ]
+                    }
+                  ]
+                }
+              ],
+              "tbis": [
+                "tournamentBonusInfos",
+                {
+                  "en": [
+                    "name"
+                  ],
+                  "ba": [
+                    "bonusAmt"
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "109": {
+      "tz": [
+        "timeZone"
+      ],
+      "ls": [
+        "list",
+        {
+          "tcis": [
+            "tournamentCurrencyIntegrals",
+            {
+              "cid": [
+                "currId"
+              ],
+              "rt": [
+                "rate"
+              ],
+              "mb": [
+                "minBet"
+              ]
+            }
+          ],
+          "tis": [
+            "tournamentInfos",
+            {
+              "tid": [
+                "tranId"
+              ],
+              "tc": [
+                "tournamentCode"
+              ],
+              "bd": [
+                "beginDate"
+              ],
+              "ed": [
+                "endDate"
+              ],
+              "en": [
+                "name"
+              ],
+              "cn": [
+                "cnName"
+              ],
+              "st": [
+                "status"
+              ],
+              "mps": [
+                "minPoints"
+              ],
+              "gis": [
+                "gameInfos",
+                {
+                  "gc": [
+                    "gameCode"
+                  ],
+                  "gen": [
+                    "gameName"
+                  ],
+                  "gcn": [
+                    "cnGameName"
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "mrc": [
+        "maxRankCount"
+      ]
+    },
+    "350": {
+      "mps": [
+        "mpGameSetting",
+        "MpGameSetting"
+      ],
+      "gst": [
+        "setting",
+        "GameSetting"
+      ],
+      "bto": [
+        "betOdd"
+      ],
+      "dbo": [
+        "defaultBetOdd"
+      ],
+      "act": [
+        "act"
+      ],
+      "code": [
+        "code"
+      ]
+    },
+    "351": {
+      "cots": [
+        "cashOutOdds"
+      ],
+      "acots": [
+        "autoCashOutOdds"
+      ],
+      "ativ": [
+        "autoIsValid"
+      ],
+      "lcb": [
+        "localBet"
+      ],
+      "mpif": [
+        "mpGameInfo",
+        "MpGameInfo"
+      ],
+      "code": [
+        "code"
+      ],
+      "blc": [
+        "balance"
+      ]
+    },
+    "352": {
+      "ssb": [
+        "successBet"
+      ],
+      "code": [
+        "code"
+      ]
+    },
+    "353": {
+      "rdid": [
+        "roundId"
+      ],
+      "rk": [
+        "rank"
+      ],
+      "sbi": [
+        "symbolIndex"
+      ],
+      "tw": [
+        "totalWin"
+      ],
+      "blc": [
+        "balance"
+      ],
+      "ssb": [
+        "successBet"
+      ],
+      "nt": [
+        "serviceTime"
+      ],
+      "code": [
+        "code"
+      ]
+    },
+    "355": {
+      "code": [
+        "code"
+      ]
+    },
+    "400": {
+      "cfc": [
+        "configCode"
+      ],
+      "tb": [
+        "totalBet"
+      ],
+      "gc": [
+        "gameCode"
+      ],
+      "gst": [
+        "setting",
+        "SlotGameSetting"
+      ],
+      "fsu": [
+        "freeSpinUncompleted"
+      ],
+      "fgw": [
+        "freeGameWin"
+      ],
+      "bgw": [
+        "baseGameWin"
+      ],
+      "fsm": [
+        "freeSpinMultiply"
+      ],
+      "fgi": [
+        "freeGameIndex"
+      ],
+      "rmc": [
+        "remainingCount"
+      ],
+      "rwi": [
+        "retainWildIndex"
+      ],
+      "fst": [
+        "freeSourceType"
+      ],
+      "fgs": [
+        "freeGameSetting"
+      ],
+      "brn": [
+        "bonusRoundNo"
+      ],
+      "bru": [
+        "bonusRoundUncompleted"
+      ],
+      "brm": [
+        "bonusRoundMultiply"
+      ],
+      "rmd": [
+        "remainCode"
+      ],
+      "rmn": [
+        "remainName"
+      ],
+      "rmcn": [
+        "remainNameCN"
+      ],
+      "rsl": [
+        "resumeLine"
+      ],
+      "rsb": [
+        "resumeLineBet"
+      ],
+      "rsd": [
+        "resumeDomination"
+      ],
+      "rsc": [
+        "resumeCredit"
+      ],
+      "lpm": [
+        "logicParam",
+        "LogicParam"
+      ],
+      "lrsp": [
+        "lastRsp",
+        "LastRsp"
+      ],
+      "gcg": [
+        "gameConfig",
+        "GameConfig"
+      ],
+      "lki": [
+        "luckyId"
+      ],
+      "lks": [
+        "luckySpins"
+      ],
+      "rlks": [
+        "remainLuckySpin"
+      ],
+      "lkt": [
+        "luckyTranId"
+      ],
+      "lkc": [
+        "luckyCode"
+      ],
+      "lkg": [
+        "luckyGroup"
+      ],
+      "mtl": [
+        "maxTicketLimit"
+      ],
+      "sct": [
+        "scatter"
+      ],
+      "sgs": [
+        "spinGames"
+      ],
+      "lkw": [
+        "luckyWin"
+      ]
+    },
+    "401": {
+      "cfc": [
+        "configCode"
+      ],
+      "rid": [
+        "roundId"
+      ],
+      "syb": [
+        "symbol"
+      ],
+      "lnw": [
+        "lineWins",
+        "LineWin"
+      ],
+      "sbw": [
+        "symbolWins",
+        "SymbolWin"
+      ],
+      "wws": [
+        "wildWins"
+      ],
+      "srs": [
+        "spinResults",
+        "FreeSpinResult"
+      ],
+      "fg": [
+        "freeGame",
+        "FreeGame"
+      ],
+      "br": [
+        "bonusRound"
+      ],
+      "bng": [
+        "bonusGame",
+        "BonusGame"
+      ],
+      "lps": [
+        "logicParams",
+        "LogicParam"
+      ],
+      "jp": [
+        "jackpot",
+        "Jackpot"
+      ],
+      "etw": [
+        "extraWin"
+      ],
+      "lki": [
+        "luckyId"
+      ],
+      "lks": [
+        "luckySpins"
+      ],
+      "rlks": [
+        "remainLuckySpin"
+      ],
+      "lstw": [
+        "lstw"
+      ],
+      "tw": [
+        "totalWin"
+      ],
+      "ssb": [
+        "successBet"
+      ],
+      "blc": [
+        "balance"
+      ],
+      "lkw": [
+        "luckyWin"
+      ]
+    },
+    "403": {
+      "rid": [
+        "roundId"
+      ],
+      "syb": [
+        "symbol"
+      ],
+      "lnw": [
+        "lineWins",
+        "LineWin"
+      ],
+      "sbw": [
+        "symbolWins",
+        "SymbolWin"
+      ],
+      "wws": [
+        "wildWins"
+      ],
+      "lps": [
+        "logicParams",
+        "LogicParam"
+      ],
+      "lki": [
+        "luckyId"
+      ],
+      "lks": [
+        "luckySpins"
+      ],
+      "rlks": [
+        "remainLuckySpin"
+      ],
+      "lstw": [
+        "lstw"
+      ],
+      "tw": [
+        "totalWin"
+      ],
+      "ssb": [
+        "successBet"
+      ],
+      "blc": [
+        "balance"
+      ],
+      "lkw": [
+        "luckyWin"
+      ]
+    },
+    "405": {
+      "rno": [
+        "roundNo"
+      ],
+      "cid": [
+        "cardId"
+      ],
+      "tw": [
+        "totalWin"
+      ],
+      "blc": [
+        "balance"
+      ]
+    },
+    "406": {
+      "rs": [
+        "result"
+      ],
+      "cdp": [
+        "cardPoint"
+      ],
+      "cdd": [
+        "cardDrawn"
+      ],
+      "tw": [
+        "totalWin"
+      ],
+      "blc": [
+        "balance"
+      ]
+    },
+    "407": {
+      "bcid": [
+        "bankerCardId"
+      ],
+      "cid": [
+        "cardId"
+      ],
+      "cdp": [
+        "cardPoint"
+      ],
+      "cdd": [
+        "cardDrawn"
+      ],
+      "tw": [
+        "totalWin"
+      ]
+    },
+    "408": {
+      "rno": [
+        "roundNo"
+      ],
+      "rdc": [
+        "resultDice"
+      ],
+      "tw": [
+        "totalWin"
+      ],
+      "blc": [
+        "balance"
+      ]
+    },
+    "409": {
+      "rs": [
+        "result"
+      ],
+      "lps": [
+        "logicParams",
+        "LogicParam"
+      ],
+      "lki": [
+        "luckyId"
+      ],
+      "lks": [
+        "luckySpins"
+      ],
+      "rlks": [
+        "remainLuckySpin"
+      ],
+      "lstw": [
+        "lstw"
+      ],
+      "tw": [
+        "totalWin"
+      ],
+      "ssb": [
+        "successBet"
+      ],
+      "blc": [
+        "balance"
+      ],
+      "lkw": [
+        "luckyWin"
+      ]
+    },
+    "410": {
+      "rs": [
+        "result"
+      ],
+      "fg": [
+        "freeGame",
+        "FreeGame"
+      ],
+      "jp": [
+        "jackpot",
+        "Jackpot"
+      ],
+      "lps": [
+        "logicParams",
+        "LogicParam"
+      ],
+      "lki": [
+        "luckyId"
+      ],
+      "lks": [
+        "luckySpins"
+      ],
+      "rlks": [
+        "remainLuckySpin"
+      ],
+      "lstw": [
+        "lstw"
+      ],
+      "tw": [
+        "totalWin"
+      ],
+      "ssb": [
+        "successBet"
+      ],
+      "blc": [
+        "balance"
+      ],
+      "lkw": [
+        "luckyWin"
+      ]
+    },
+    "411": {
+      "fs": [
+        "freeSpins"
+      ],
+      "tw": [
+        "totalWin"
+      ]
+    },
+    "412": {
+      "rid": [
+        "roundId"
+      ],
+      "syb": [
+        "symbol"
+      ],
+      "bmt": [
+        "baseMultiple"
+      ],
+      "lnw": [
+        "lineWins",
+        "LineWin"
+      ],
+      "wws": [
+        "wildWins"
+      ],
+      "srs": [
+        "spinResults",
+        "FreeSpinResult"
+      ],
+      "fg": [
+        "freeGame",
+        "FreeGame"
+      ],
+      "fsp": [
+        "freeSpin"
+      ],
+      "lps": [
+        "logicParams",
+        "LogicParam"
+      ],
+      "lki": [
+        "luckyId"
+      ],
+      "lks": [
+        "luckySpins"
+      ],
+      "rlks": [
+        "remainLuckySpin"
+      ],
+      "lstw": [
+        "lstw"
+      ],
+      "tw": [
+        "totalWin"
+      ],
+      "ssb": [
+        "successBet"
+      ],
+      "blc": [
+        "balance"
+      ],
+      "lkw": [
+        "luckyWin"
+      ]
+    },
+    "413": {
+      "rid": [
+        "roundId"
+      ],
+      "syb": [
+        "symbol"
+      ],
+      "lnw": [
+        "lineWins",
+        "LineWin"
+      ],
+      "wws": [
+        "wildWins"
+      ],
+      "srs": [
+        "spinResults",
+        "FreeSpinResult"
+      ],
+      "br": [
+        "bonusRound"
+      ],
+      "lvl": [
+        "level"
+      ],
+      "lps": [
+        "logicParams",
+        "LogicParam"
+      ],
+      "lki": [
+        "luckyId"
+      ],
+      "lks": [
+        "luckySpins"
+      ],
+      "rlks": [
+        "remainLuckySpin"
+      ],
+      "lstw": [
+        "lstw"
+      ],
+      "tw": [
+        "totalWin"
+      ],
+      "ssb": [
+        "successBet"
+      ],
+      "blc": [
+        "balance"
+      ],
+      "lkw": [
+        "luckyWin"
+      ]
+    },
+    "414": {
+      "cfc": [
+        "configCode"
+      ],
+      "tb": [
+        "totalBet"
+      ],
+      "gc": [
+        "gameCode"
+      ],
+      "gst": [
+        "setting",
+        "SlotGameSetting"
+      ],
+      "fsu": [
+        "freeSpinUncompleted"
+      ],
+      "fgw": [
+        "freeGameWin"
+      ],
+      "bgw": [
+        "baseGameWin"
+      ],
+      "fsm": [
+        "freeSpinMultiply"
+      ],
+      "fgi": [
+        "freeGameIndex"
+      ],
+      "rmc": [
+        "remainingCount"
+      ],
+      "rwi": [
+        "retainWildIndex"
+      ],
+      "fst": [
+        "freeSourceType"
+      ],
+      "fgs": [
+        "freeGameSetting"
+      ],
+      "brn": [
+        "bonusRoundNo"
+      ],
+      "bru": [
+        "bonusRoundUncompleted"
+      ],
+      "brm": [
+        "bonusRoundMultiply"
+      ],
+      "rmd": [
+        "remainCode"
+      ],
+      "rmn": [
+        "remainName"
+      ],
+      "rmcn": [
+        "remainNameCN"
+      ],
+      "rsl": [
+        "resumeLine"
+      ],
+      "rsb": [
+        "resumeLineBet"
+      ],
+      "rsd": [
+        "resumeDomination"
+      ],
+      "rsc": [
+        "resumeCredit"
+      ],
+      "lpm": [
+        "logicParam",
+        "LogicParam"
+      ],
+      "lrsp": [
+        "lastRsp",
+        "LastRsp"
+      ],
+      "gcg": [
+        "gameConfig",
+        "GameConfig"
+      ],
+      "lki": [
+        "luckyId"
+      ],
+      "lks": [
+        "luckySpins"
+      ],
+      "rlks": [
+        "remainLuckySpin"
+      ],
+      "lkt": [
+        "luckyTranId"
+      ],
+      "lkc": [
+        "luckyCode"
+      ],
+      "lkg": [
+        "luckyGroup"
+      ],
+      "mtl": [
+        "maxTicketLimit"
+      ],
+      "sct": [
+        "scatter"
+      ],
+      "sgs": [
+        "spinGames"
+      ],
+      "lkw": [
+        "luckyWin"
+      ]
+    },
+    "415": {
+      "rid": [
+        "roundId"
+      ],
+      "syb": [
+        "symbol"
+      ],
+      "lnw": [
+        "lineWins",
+        "LineWin"
+      ],
+      "sbw": [
+        "symbolWins",
+        "SymbolWin"
+      ],
+      "wws": [
+        "wildWins"
+      ],
+      "lps": [
+        "logicParams",
+        "LogicParam"
+      ],
+      "lki": [
+        "luckyId"
+      ],
+      "lks": [
+        "luckySpins"
+      ],
+      "rlks": [
+        "remainLuckySpin"
+      ],
+      "lstw": [
+        "lstw"
+      ],
+      "tw": [
+        "totalWin"
+      ],
+      "ssb": [
+        "successBet"
+      ],
+      "blc": [
+        "balance"
+      ],
+      "lkw": [
+        "luckyWin"
+      ]
+    },
+    "416": {
+      "syb": [
+        "symbol"
+      ]
+    },
+    "417": {
+      "rid": [
+        "roundId"
+      ],
+      "drs": [
+        "dealerResult"
+      ],
+      "syb": [
+        "symbol"
+      ],
+      "lnw": [
+        "lineWins",
+        "LineWin"
+      ],
+      "sbw": [
+        "symbolWins",
+        "SymbolWin"
+      ],
+      "wws": [
+        "wildWins"
+      ],
+      "lps": [
+        "logicParams",
+        "LogicParam"
+      ],
+      "tw": [
+        "totalWin"
+      ],
+      "ssb": [
+        "successBet"
+      ],
+      "blc": [
+        "balance"
+      ]
+    },
+    "418": {
+      "cfc": [
+        "configCode"
+      ],
+      "gc": [
+        "gameCode"
+      ],
+      "gst": [
+        "setting",
+        "SlotGameSetting"
+      ],
+      "lvl": [
+        "level"
+      ],
+      "lgs": [
+        "logicSetting"
+      ],
+      "mcs": [
+        "markedCells"
+      ],
+      "fsu": [
+        "freeSpinUncompleted"
+      ],
+      "fsm": [
+        "freeSpinMultiply"
+      ],
+      "fst": [
+        "freeSourceType"
+      ],
+      "brn": [
+        "bonusRoundNo"
+      ],
+      "bru": [
+        "bonusRoundUncompleted"
+      ],
+      "brm": [
+        "bonusRoundMultiply"
+      ],
+      "rmc": [
+        "remainingCount"
+      ],
+      "rmd": [
+        "remainCode"
+      ],
+      "rmn": [
+        "remainName"
+      ],
+      "rmcn": [
+        "remainNameCN"
+      ],
+      "rsl": [
+        "resumeLine"
+      ],
+      "rsb": [
+        "resumeLineBet"
+      ],
+      "rsd": [
+        "resumeDomination"
+      ],
+      "rsc": [
+        "resumeCredit"
+      ],
+      "lpm": [
+        "logicParam",
+        "LogicParam"
+      ],
+      "lrsp": [
+        "lastRsp",
+        "LastRsp"
+      ],
+      "gcg": [
+        "gameConfig",
+        "GameConfig"
+      ],
+      "lki": [
+        "luckyId"
+      ],
+      "lks": [
+        "luckySpins"
+      ],
+      "rlks": [
+        "remainLuckySpin"
+      ],
+      "lkt": [
+        "luckyTranId"
+      ],
+      "lkc": [
+        "luckyCode"
+      ],
+      "lkg": [
+        "luckyGroup"
+      ],
+      "mtl": [
+        "maxTicketLimit"
+      ]
+    },
+    "419": {
+      "rid": [
+        "roundId"
+      ],
+      "syb": [
+        "symbol"
+      ],
+      "lnw": [
+        "lineWins",
+        "LineWin"
+      ],
+      "wws": [
+        "wildWins"
+      ],
+      "srs": [
+        "spinResults",
+        "FreeSpinResult"
+      ],
+      "fg": [
+        "freeGame",
+        "FreeGame"
+      ],
+      "lps": [
+        "logicParams",
+        "LogicParam"
+      ],
+      "lki": [
+        "luckyId"
+      ],
+      "lks": [
+        "luckySpins"
+      ],
+      "rlks": [
+        "remainLuckySpin"
+      ],
+      "lstw": [
+        "lstw"
+      ],
+      "tw": [
+        "totalWin"
+      ],
+      "ssb": [
+        "successBet"
+      ],
+      "blc": [
+        "balance"
+      ],
+      "lkw": [
+        "luckyWin"
+      ]
+    },
+    "424": {
+      "rno": [
+        "roundNo"
+      ],
+      "rid": [
+        "resultId"
+      ],
+      "ssb": [
+        "successBet"
+      ],
+      "tw": [
+        "totalWin"
+      ]
+    },
+    "425": {
+      "gc": [
+        "gameCode"
+      ],
+      "gst": [
+        "setting",
+        "ArcadeGameSetting"
+      ],
+      "bto": [
+        "betOdd"
+      ],
+      "dbo": [
+        "defaultBetOdd"
+      ],
+      "ato": [
+        "anteOdd"
+      ],
+      "idx": [
+        "index"
+      ],
+      "bat": [
+        "betAmount"
+      ],
+      "jpa": [
+        "jpAmt"
+      ],
+      "fb": [
+        "freeBet"
+      ],
+      "fg": [
+        "freeGame",
+        "FreeGame"
+      ],
+      "br": [
+        "bonusRound"
+      ],
+      "bgo": [
+        "bonusGameOdd"
+      ],
+      "bgbi": [
+        "bonusGameBetIndex"
+      ],
+      "bgb": [
+        "bonusGameBet"
+      ],
+      "bab": [
+        "bonusAnteBet"
+      ],
+      "bar": [
+        "bonusAnteResult"
+      ],
+      "eos": [
+        "extOdds"
+      ],
+      "rmd": [
+        "remainCode"
+      ],
+      "rmn": [
+        "remainName"
+      ],
+      "rmcn": [
+        "remainNameCN"
+      ]
+    },
+    "426": {
+      "idx": [
+        "index"
+      ],
+      "gmo": [
+        "gameOdd"
+      ],
+      "cos": [
+        "colors"
+      ],
+      "cti": [
+        "colorTableIndex"
+      ]
+    },
+    "427": {
+      "blc": [
+        "balance"
+      ],
+      "rk": [
+        "rank"
+      ],
+      "sbi": [
+        "symbolIndex"
+      ],
+      "cri": [
+        "colorIndex"
+      ],
+      "scs": [
+        "specialSymbol"
+      ],
+      "bptr": [
+        "bptResult"
+      ],
+      "srs": [
+        "spinResults",
+        "ArcadeSpinResult"
+      ],
+      "fg": [
+        "freeGame",
+        "FreeGame"
+      ],
+      "br": [
+        "bonusRound"
+      ],
+      "lpm": [
+        "logicParam"
+      ],
+      "jp": [
+        "jackpot",
+        "Jackpot"
+      ],
+      "ssb": [
+        "successBet"
+      ],
+      "tw": [
+        "totalWin"
+      ]
+    },
+    "428": {
+      "rs": [
+        "result",
+        "ArcadeHistroyResult"
+      ]
+    },
+    "429": {
+      "ext": [
+        "ext"
+      ],
+      "lps": [
+        "logicParams",
+        {
+          "bns": [
+            "bonus"
+          ],
+          "fts": [
+            "fightSymbol"
+          ],
+          "sbl": [
+            "symbolList",
+            "BonusGameArcade"
+          ],
+          "val": [
+            "value"
+          ]
+        }
+      ],
+      "tw": [
+        "totalWin"
+      ],
+      "blc": [
+        "balance"
+      ],
+      "ssb": [
+        "successBet"
+      ]
+    },
+    "461": {
+      "rid": [
+        "roundId"
+      ],
+      "syb": [
+        "symbol"
+      ],
+      "lnw": [
+        "lineWins",
+        "LineWin"
+      ],
+      "sbw": [
+        "symbolWins",
+        "SymbolWin"
+      ],
+      "wws": [
+        "wildWins"
+      ],
+      "lps": [
+        "logicParams",
+        "LogicParam"
+      ],
+      "lki": [
+        "luckyId"
+      ],
+      "lks": [
+        "luckySpins"
+      ],
+      "rlks": [
+        "remainLuckySpin"
+      ],
+      "tw": [
+        "totalWin"
+      ],
+      "ssb": [
+        "successBet"
+      ],
+      "blc": [
+        "balance"
+      ],
+      "lkw": [
+        "luckyWin"
+      ]
+    },
+    "462": {
+      "cfc": [
+        "configCode"
+      ],
+      "gc": [
+        "gameCode"
+      ],
+      "gst": [
+        "setting",
+        "SlotGameSetting"
+      ],
+      "fgi": [
+        "freeGameIndex"
+      ],
+      "fsu": [
+        "freeSpinUncompleted"
+      ],
+      "fsm": [
+        "freeSpinMultiply"
+      ],
+      "fsi": [
+        "freeSpinIndex"
+      ],
+      "fst": [
+        "freeSourceType"
+      ],
+      "brn": [
+        "bonusRoundNo"
+      ],
+      "bru": [
+        "bonusRoundUncompleted"
+      ],
+      "brm": [
+        "bonusRoundMultiply"
+      ],
+      "rmc": [
+        "remainingCount"
+      ],
+      "rmd": [
+        "remainCode"
+      ],
+      "rmn": [
+        "remainName"
+      ],
+      "rmcn": [
+        "remainNameCN"
+      ],
+      "rsl": [
+        "resumeLine"
+      ],
+      "rsb": [
+        "resumeLineBet"
+      ],
+      "rsd": [
+        "resumeDomination"
+      ],
+      "rsc": [
+        "resumeCredit"
+      ],
+      "lpm": [
+        "logicParam",
+        "LogicParam"
+      ],
+      "lrsp": [
+        "lastRsp",
+        "LastRsp2"
+      ],
+      "gcg": [
+        "gameConfig",
+        "GameConfig"
+      ],
+      "lki": [
+        "luckyId"
+      ],
+      "lks": [
+        "luckySpins"
+      ],
+      "rlks": [
+        "remainLuckySpin"
+      ],
+      "lkt": [
+        "luckyTranId"
+      ],
+      "lkc": [
+        "luckyCode"
+      ],
+      "lkg": [
+        "luckyGroup"
+      ],
+      "mtl": [
+        "maxTicketLimit"
+      ]
+    },
+    "463": {
+      "rid": [
+        "roundId"
+      ],
+      "rs": [
+        "result",
+        "ManyGameResult"
+      ],
+      "br": [
+        "bonusRound"
+      ],
+      "bgi": [
+        "bonusGameIndex"
+      ],
+      "mng": [
+        "miniGames",
+        "ManyMiniResult"
+      ],
+      "srs": [
+        "spinResults",
+        "FreeSpinResult"
+      ],
+      "fg": [
+        "freeGame",
+        "FreeGame"
+      ],
+      "lps": [
+        "logicParams",
+        "LogicParam"
+      ],
+      "stw": [
+        "scatterWin"
+      ],
+      "etw": [
+        "extraWin"
+      ],
+      "lki": [
+        "luckyId"
+      ],
+      "lks": [
+        "luckySpins"
+      ],
+      "rlks": [
+        "remainLuckySpin"
+      ],
+      "lstw": [
+        "lstw"
+      ],
+      "tw": [
+        "totalWin"
+      ],
+      "ssb": [
+        "successBet"
+      ],
+      "blc": [
+        "balance"
+      ],
+      "lkw": [
+        "luckyWin"
+      ]
+    },
+    "464": {
+      "rs": [
+        "result"
+      ],
+      "fg": [
+        "freeGame",
+        "FreeGame"
+      ],
+      "lps": [
+        "logicParams",
+        "LogicParam"
+      ],
+      "lki": [
+        "luckyId"
+      ],
+      "lks": [
+        "luckySpins"
+      ],
+      "rlks": [
+        "remainLuckySpin"
+      ],
+      "lstw": [
+        "lstw"
+      ],
+      "tw": [
+        "totalWin"
+      ],
+      "ssb": [
+        "successBet"
+      ],
+      "blc": [
+        "balance"
+      ],
+      "lkw": [
+        "luckyWin"
+      ]
+    },
+    "465": {
+      "rid": [
+        "roundId"
+      ],
+      "idx": [
+        "index"
+      ],
+      "rs": [
+        "result",
+        "ManyGameResult"
+      ],
+      "mng": [
+        "miniGames",
+        "ManyMiniResult"
+      ],
+      "fg": [
+        "freeGame",
+        "FreeGame"
+      ],
+      "lki": [
+        "luckyId"
+      ],
+      "lks": [
+        "luckySpins"
+      ],
+      "rlks": [
+        "remainLuckySpin"
+      ],
+      "lstw": [
+        "lstw"
+      ],
+      "tw": [
+        "totalWin"
+      ],
+      "ssb": [
+        "successBet"
+      ],
+      "blc": [
+        "balance"
+      ],
+      "lkw": [
+        "luckyWin"
+      ]
+    },
+    "500": {
+      "cfc": [
+        "configCode"
+      ],
+      "gc": [
+        "gameCode"
+      ],
+      "gst": [
+        "setting",
+        "SlotGameSetting"
+      ],
+      "fs": [
+        "freeSpins"
+      ],
+      "fgw": [
+        "freeGameWin"
+      ],
+      "bgw": [
+        "baseGameWin"
+      ],
+      "cps": [
+        "completedSpin"
+      ],
+      "sps": [
+        "sps"
+      ],
+      "fm": [
+        "freeMultiple"
+      ],
+      "ifg": [
+        "indexFG"
+      ],
+      "fst": [
+        "freeSourceType"
+      ],
+      "stc": [
+        "selectCount"
+      ],
+      "rti": [
+        "retainIndex"
+      ],
+      "rbw": [
+        "retainBoxWins"
+      ],
+      "stm": [
+        "selectMapping"
+      ],
+      "efg": [
+        "extraFG"
+      ],
+      "br": [
+        "bonusRound"
+      ],
+      "bm": [
+        "bonusMultiple"
+      ],
+      "jsn": [
+        "json"
+      ],
+      "lct": [
+        "location"
+      ],
+      "cts": [
+        "collects"
+      ],
+      "mcl": [
+        "maxCollectLimit"
+      ],
+      "lvl": [
+        "level"
+      ],
+      "lup": [
+        "levelUp"
+      ],
+      "rmd": [
+        "remainCode"
+      ],
+      "rmn": [
+        "remainName"
+      ],
+      "rmcn": [
+        "remainNameCN"
+      ],
+      "rsl": [
+        "resumeLine"
+      ],
+      "rsb": [
+        "resumeLineBet"
+      ],
+      "rsd": [
+        "resumeDomination"
+      ],
+      "rsc": [
+        "resumeCredit"
+      ],
+      "lpm": [
+        "logicParam",
+        "LogicParam"
+      ],
+      "lrsp": [
+        "lastRsp",
+        "LastRsp"
+      ],
+      "gcg": [
+        "gameConfig",
+        "GameConfig"
+      ],
+      "lki": [
+        "luckyId"
+      ],
+      "lks": [
+        "luckySpins"
+      ],
+      "rlks": [
+        "remainLuckySpin"
+      ],
+      "lkt": [
+        "luckyTranId"
+      ],
+      "lkc": [
+        "luckyCode"
+      ],
+      "lkg": [
+        "luckyGroup"
+      ],
+      "mtl": [
+        "maxTicketLimit"
+      ],
+      "sgs": [
+        "spinGames"
+      ],
+      "lkw": [
+        "luckyWin"
+      ]
+    },
+    "501": {
+      "rid": [
+        "roundId"
+      ],
+      "syb": [
+        "symbol"
+      ],
+      "bmt": [
+        "baseMultiple"
+      ],
+      "lnw": [
+        "lineWins",
+        "LineWin"
+      ],
+      "sbw": [
+        "symbolWins",
+        "SymbolWin"
+      ],
+      "wws": [
+        "wildWins"
+      ],
+      "srs": [
+        "spinResults",
+        "FreeSpinResult2"
+      ],
+      "fg": [
+        "freeGame",
+        "FreeGame"
+      ],
+      "bng": [
+        "bonusGame",
+        "BonusGame"
+      ],
+      "lps": [
+        "logicParams",
+        "LogicParam"
+      ],
+      "jp": [
+        "jackpot",
+        "Jackpot"
+      ],
+      "cts": [
+        "collects"
+      ],
+      "etw": [
+        "extraWin"
+      ],
+      "lki": [
+        "luckyId"
+      ],
+      "lks": [
+        "luckySpins"
+      ],
+      "rlks": [
+        "remainLuckySpin"
+      ],
+      "tw": [
+        "totalWin"
+      ],
+      "ssb": [
+        "successBet"
+      ],
+      "blc": [
+        "balance"
+      ],
+      "lkw": [
+        "luckyWin"
+      ]
+    },
+    "502": {
+      "idx": [
+        "index"
+      ],
+      "sws": [
+        "spinWins",
+        "BonusWin"
+      ],
+      "jp": [
+        "jackpot",
+        "Jackpot"
+      ],
+      "fg": [
+        "freeGame",
+        "FreeGame"
+      ],
+      "lps": [
+        "logicParams",
+        "LogicParam2"
+      ],
+      "lki": [
+        "luckyId"
+      ],
+      "lks": [
+        "luckySpins"
+      ],
+      "rlks": [
+        "remainLuckySpin"
+      ],
+      "lstw": [
+        "lstw"
+      ],
+      "tw": [
+        "totalWin"
+      ],
+      "ssb": [
+        "successBet"
+      ],
+      "blc": [
+        "balance"
+      ],
+      "lkw": [
+        "luckyWin"
+      ]
+    },
+    "503": {
+      "fs": [
+        "freeSpins"
+      ],
+      "tw": [
+        "totalWin"
+      ]
+    },
+    "504": {
+      "rid": [
+        "roundId"
+      ],
+      "syb": [
+        "symbol"
+      ],
+      "bmt": [
+        "baseMultiple"
+      ],
+      "lnw": [
+        "lineWins",
+        "LineWin"
+      ],
+      "sbw": [
+        "symbolWins",
+        "SymbolWin"
+      ],
+      "srs": [
+        "spinResults",
+        "FreeSpinResult"
+      ],
+      "fg": [
+        "freeGame",
+        "FreeGame"
+      ],
+      "lps": [
+        "logicParams",
+        "LogicParam"
+      ],
+      "tw": [
+        "totalWin"
+      ],
+      "ssb": [
+        "successBet"
+      ],
+      "blc": [
+        "balance"
+      ],
+      "bng": [
+        "bonusGame",
+        "BonusGame"
+      ]
+    },
+    "510": {
+      "rid": [
+        "roundId"
+      ],
+      "syb": [
+        "symbol"
+      ],
+      "bmt": [
+        "baseMultiple"
+      ],
+      "lnw": [
+        "lineWins",
+        "LineWin"
+      ],
+      "sbw": [
+        "symbolWins",
+        "SymbolWin"
+      ],
+      "wws": [
+        "wildWins"
+      ],
+      "srs": [
+        "spinResults",
+        "FreeSpinResult2"
+      ],
+      "fg": [
+        "freeGame",
+        "FreeGame"
+      ],
+      "bng": [
+        "bonusGame",
+        "BonusGame"
+      ],
+      "lps": [
+        "logicParams",
+        "LogicParam"
+      ],
+      "jp": [
+        "jackpot",
+        "Jackpot"
+      ],
+      "cts": [
+        "collects"
+      ],
+      "etw": [
+        "extraWin"
+      ],
+      "lki": [
+        "luckyId"
+      ],
+      "lks": [
+        "luckySpins"
+      ],
+      "rlks": [
+        "remainLuckySpin"
+      ],
+      "tw": [
+        "totalWin"
+      ],
+      "ssb": [
+        "successBet"
+      ],
+      "blc": [
+        "balance"
+      ],
+      "lkw": [
+        "luckyWin"
+      ]
+    },
+    "521": {
+      "rno": [
+        "roundNo"
+      ],
+      "cid": [
+        "cardId"
+      ],
+      "tw": [
+        "totalWin"
+      ],
+      "blc": [
+        "balance"
+      ]
+    },
+    "522": {
+      "rs": [
+        "result"
+      ],
+      "cdp": [
+        "cardPoint"
+      ],
+      "cdd": [
+        "cardDrawn"
+      ],
+      "tw": [
+        "totalWin"
+      ],
+      "blc": [
+        "balance"
+      ]
+    },
+    "523": {
+      "bcid": [
+        "bankerCardId"
+      ],
+      "cid": [
+        "cardId"
+      ],
+      "cdp": [
+        "cardPoint"
+      ],
+      "cdd": [
+        "cardDrawn"
+      ],
+      "tw": [
+        "totalWin"
+      ]
+    },
+    "524": {
+      "rno": [
+        "roundNo"
+      ],
+      "rdc": [
+        "resultDice"
+      ],
+      "tw": [
+        "totalWin"
+      ],
+      "blc": [
+        "balance"
+      ]
+    },
+    "600": {
+      "cfc": [
+        "configCode"
+      ],
+      "gc": [
+        "gameCode"
+      ],
+      "gst": [
+        "setting",
+        "SlotGameSetting"
+      ],
+      "fs": [
+        "freeSpins"
+      ],
+      "fgw": [
+        "freeGameWin"
+      ],
+      "bgw": [
+        "baseGameWin"
+      ],
+      "cps": [
+        "completedSpin"
+      ],
+      "sps": [
+        "sps"
+      ],
+      "fm": [
+        "freeMultiple"
+      ],
+      "ifg": [
+        "indexFG"
+      ],
+      "fst": [
+        "freeSourceType"
+      ],
+      "stc": [
+        "selectCount"
+      ],
+      "rti": [
+        "retainIndex"
+      ],
+      "rbw": [
+        "retainBoxWins"
+      ],
+      "stm": [
+        "selectMapping"
+      ],
+      "efg": [
+        "extraFG"
+      ],
+      "br": [
+        "bonusRound"
+      ],
+      "bm": [
+        "bonusMultiple"
+      ],
+      "jsn": [
+        "json"
+      ],
+      "lct": [
+        "location"
+      ],
+      "cts": [
+        "collects"
+      ],
+      "mcl": [
+        "maxCollectLimit"
+      ],
+      "lvl": [
+        "level"
+      ],
+      "lup": [
+        "levelUp"
+      ],
+      "rmd": [
+        "remainCode"
+      ],
+      "rmn": [
+        "remainName"
+      ],
+      "rmcn": [
+        "remainNameCN"
+      ],
+      "rsl": [
+        "resumeLine"
+      ],
+      "rsb": [
+        "resumeLineBet"
+      ],
+      "rsd": [
+        "resumeDomination"
+      ],
+      "rsc": [
+        "resumeCredit"
+      ],
+      "lpm": [
+        "logicParam",
+        "LogicParam"
+      ],
+      "lrsp": [
+        "lastRsp",
+        "LastRsp"
+      ],
+      "gcg": [
+        "gameConfig",
+        "GameConfig"
+      ],
+      "lki": [
+        "luckyId"
+      ],
+      "lks": [
+        "luckySpins"
+      ],
+      "rlks": [
+        "remainLuckySpin"
+      ],
+      "lkt": [
+        "luckyTranId"
+      ],
+      "lkc": [
+        "luckyCode"
+      ],
+      "lkg": [
+        "luckyGroup"
+      ],
+      "mtl": [
+        "maxTicketLimit"
+      ],
+      "sgs": [
+        "spinGames"
+      ],
+      "lkw": [
+        "luckyWin"
+      ]
+    },
+    "601": {
+      "rid": [
+        "roundId"
+      ],
+      "syb": [
+        "symbol"
+      ],
+      "lnw": [
+        "lineWins",
+        "LineWin"
+      ],
+      "sbw": [
+        "symbolWins",
+        "SymbolWin"
+      ],
+      "wws": [
+        "wildWins"
+      ],
+      "srs": [
+        "spinResults",
+        "FreeSpinResult"
+      ],
+      "fg": [
+        "freeGame",
+        "FreeGame"
+      ],
+      "bng": [
+        "bonusGame",
+        "BonusGame"
+      ],
+      "lps": [
+        "logicParams",
+        "LogicParam"
+      ],
+      "jp": [
+        "jackpot",
+        "Jackpot"
+      ],
+      "cts": [
+        "collects"
+      ],
+      "etw": [
+        "extraWin"
+      ],
+      "lki": [
+        "luckyId"
+      ],
+      "lks": [
+        "luckySpins"
+      ],
+      "rlks": [
+        "remainLuckySpin"
+      ],
+      "lstw": [
+        "lstw"
+      ],
+      "tw": [
+        "totalWin"
+      ],
+      "ssb": [
+        "successBet"
+      ],
+      "blc": [
+        "balance"
+      ],
+      "lkw": [
+        "luckyWin"
+      ]
+    },
+    "602": {
+      "idx": [
+        "index"
+      ],
+      "sws": [
+        "spinWins",
+        "BonusWin"
+      ],
+      "jp": [
+        "jackpot",
+        "Jackpot"
+      ],
+      "fg": [
+        "freeGame",
+        "FreeGame"
+      ],
+      "lps": [
+        "logicParams",
+        "LogicParam"
+      ],
+      "lki": [
+        "luckyId"
+      ],
+      "lks": [
+        "luckySpins"
+      ],
+      "rlks": [
+        "remainLuckySpin"
+      ],
+      "lstw": [
+        "lstw"
+      ],
+      "tw": [
+        "totalWin"
+      ],
+      "ssb": [
+        "successBet"
+      ],
+      "blc": [
+        "balance"
+      ],
+      "lkw": [
+        "luckyWin"
+      ]
+    },
+    "603": {
+      "rid": [
+        "roundId"
+      ],
+      "syb": [
+        "symbol"
+      ],
+      "lnw": [
+        "lineWins",
+        "LineWin"
+      ],
+      "sbw": [
+        "symbolWins",
+        "SymbolWin"
+      ],
+      "srs": [
+        "spinResults",
+        "FreeSpinResult"
+      ],
+      "fg": [
+        "freeGame",
+        "FreeGame"
+      ],
+      "lps": [
+        "logicParams",
+        "LogicParam"
+      ],
+      "tw": [
+        "totalWin"
+      ],
+      "ssb": [
+        "successBet"
+      ],
+      "blc": [
+        "balance"
+      ]
+    },
+    "604": {
+      "rid": [
+        "roundId"
+      ],
+      "syb": [
+        "symbol"
+      ],
+      "bmt": [
+        "baseMultiple"
+      ],
+      "lpm": [
+        "logicParam",
+        "LogicParam"
+      ],
+      "lnw": [
+        "lineWins",
+        "LineWin"
+      ],
+      "sbw": [
+        "symbolWins",
+        "SymbolWin"
+      ],
+      "wws": [
+        "wildWins"
+      ],
+      "srs": [
+        "spinResults",
+        "FreeSpinResult"
+      ],
+      "fg": [
+        "freeGame",
+        "FreeGame"
+      ],
+      "bng": [
+        "bonusGame",
+        "BonusGame"
+      ],
+      "lps": [
+        "logicParams",
+        "LogicParam"
+      ],
+      "lvl": [
+        "level"
+      ],
+      "jp": [
+        "jackpot",
+        "Jackpot"
+      ],
+      "lki": [
+        "luckyId"
+      ],
+      "lks": [
+        "luckySpins"
+      ],
+      "rlks": [
+        "remainLuckySpin"
+      ],
+      "lstw": [
+        "lstw"
+      ],
+      "tw": [
+        "totalWin"
+      ],
+      "ssb": [
+        "successBet"
+      ],
+      "blc": [
+        "balance"
+      ],
+      "lkw": [
+        "luckyWin"
+      ]
+    },
+    "605": {
+      "rid": [
+        "roundId"
+      ],
+      "syb": [
+        "symbol"
+      ],
+      "lnw": [
+        "lineWins",
+        "LineWin"
+      ],
+      "sbw": [
+        "symbolWins",
+        "SymbolWin"
+      ],
+      "wws": [
+        "wildWins"
+      ],
+      "lps": [
+        "logicParams",
+        "LogicParam"
+      ],
+      "jp": [
+        "jackpot",
+        "Jackpot"
+      ],
+      "cts": [
+        "collects"
+      ],
+      "etw": [
+        "extraWin"
+      ],
+      "lki": [
+        "luckyId"
+      ],
+      "lks": [
+        "luckySpins"
+      ],
+      "rlks": [
+        "remainLuckySpin"
+      ],
+      "lstw": [
+        "lstw"
+      ],
+      "tw": [
+        "totalWin"
+      ],
+      "ssb": [
+        "successBet"
+      ],
+      "blc": [
+        "balance"
+      ],
+      "lkw": [
+        "luckyWin"
+      ]
+    },
+    "606": {
+      "rid": [
+        "roundId"
+      ],
+      "syb": [
+        "symbol"
+      ],
+      "lnw": [
+        "lineWins",
+        "LineWin"
+      ],
+      "srs": [
+        "spinResults",
+        "FreeSpinResult"
+      ],
+      "fg": [
+        "freeGame",
+        "FreeGame"
+      ],
+      "bng": [
+        "bonusGame",
+        "BonusGame"
+      ],
+      "lps": [
+        "logicParams",
+        "LogicParam"
+      ],
+      "tw": [
+        "totalWin"
+      ],
+      "ssb": [
+        "successBet"
+      ],
+      "blc": [
+        "balance"
+      ]
+    },
+    "607": {
+      "fg": [
+        "freeGame",
+        "FreeGame"
+      ],
+      "lki": [
+        "luckyId"
+      ],
+      "lks": [
+        "luckySpins"
+      ],
+      "rlks": [
+        "remainLuckySpin"
+      ],
+      "tw": [
+        "totalWin"
+      ],
+      "blc": [
+        "balance"
+      ],
+      "lkw": [
+        "luckyWin"
+      ]
+    },
+    "-13": {
+      "tid": [
+        "tranId"
+      ],
+      "st": [
+        "serverTime"
+      ],
+      "rt": [
+        "resultedTime"
+      ],
+      "at": [
+        "accumulateTime"
+      ],
+      "bt": [
+        "bufferTime"
+      ],
+      "to": [
+        "turnover"
+      ],
+      "as": [
+        "access"
+      ],
+      "langs": [
+        "languages"
+      ],
+      "fp": [
+        "fixedPlayer"
+      ],
+      "cnt": [
+        "count"
+      ],
+      "pst": [
+        "processStatus"
+      ],
+      "lu": [
+        "logoUrl"
+      ],
+      "dt": [
+        "designType"
+      ]
+    },
+    "-18": {
+      "tid": [
+        "tranId"
+      ],
+      "st": [
+        "serverTime"
+      ],
+      "rt": [
+        "resultedTime"
+      ],
+      "at": [
+        "accumulateTime"
+      ],
+      "bt": [
+        "bufferTime"
+      ],
+      "to": [
+        "turnover"
+      ],
+      "as": [
+        "access"
+      ],
+      "langs": [
+        "languages"
+      ],
+      "fp": [
+        "fixedPlayer"
+      ],
+      "cnt": [
+        "count"
+      ],
+      "pst": [
+        "processStatus"
+      ],
+      "lu": [
+        "logoUrl"
+      ],
+      "dt": [
+        "designType"
+      ]
+    },
+    "-14": {
+      "tid": [
+        "tranId"
+      ],
+      "ai": [
+        "acctId"
+      ],
+      "gc": [
+        "gameCode"
+      ],
+      "fp": [
+        "fixedPlayer"
+      ]
+    },
+    "-38": {
+      "pi": [
+        "packetInfo",
+        {
+          "tid": [
+            "tranId"
+          ],
+          "rt": [
+            "resultedTime"
+          ],
+          "at": [
+            "accumulateTime"
+          ],
+          "bt": [
+            "bufferTime"
+          ],
+          "tos": [
+            "turnovers"
+          ],
+          "cl": [
+            "controlLevel"
+          ],
+          "dt": [
+            "designType"
+          ]
+        }
+      ],
+      "pai": [
+        "packetAcctInfo",
+        {
+          "tid": [
+            "tranId"
+          ],
+          "to": [
+            "turnover"
+          ],
+          "cr": [
+            "canReceive",
+            {
+              "lv": [
+                "level"
+              ],
+              "ha": [
+                "hitAmt"
+              ]
+            }
+          ],
+          "lv": [
+            "level"
+          ]
+        }
+      ],
+      "st": [
+        "serverTime"
+      ],
+      "langs": [
+        "languages"
+      ],
+      "lu": [
+        "logoUrl"
+      ]
+    },
+    "-39": {
+      "tid": [
+        "tranId"
+      ]
+    },
+    "-40": {
+      "tid": [
+        "tranId"
+      ],
+      "pai": [
+        "packetAcctInfo",
+        {
+          "tid": [
+            "tranId"
+          ],
+          "to": [
+            "turnover"
+          ],
+          "cr": [
+            "canReceive",
+            {
+              "lv": [
+                "level"
+              ],
+              "ha": [
+                "hitAmt"
+              ]
+            }
+          ],
+          "lv": [
+            "level"
+          ]
+        }
+      ],
+      "langs": [
+        "languages"
+      ],
+      "lu": [
+        "logoUrl"
+      ]
+    },
+    "-25": {
+      "if": [
+        "info",
+        {
+          "tid": [
+            "tranId"
+          ],
+          "bt": [
+            "beginTime"
+          ],
+          "et": [
+            "endTime"
+          ],
+          "ps": [
+            "prizes"
+          ],
+          "gf": [
+            "gift"
+          ],
+          "to": [
+            "turnover"
+          ],
+          "mc": [
+            "merchantCode"
+          ],
+          "cid": [
+            "currId"
+          ]
+        }
+      ],
+      "sr": [
+        "spinRemain"
+      ],
+      "ai": [
+        "acctId"
+      ],
+      "st": [
+        "serverTime"
+      ],
+      "langs": [
+        "languages"
+      ],
+      "lu": [
+        "logoUrl"
+      ]
+    },
+    "-26": {
+      "tid": [
+        "tranId"
+      ]
+    },
+    "-33": {
+      "tid": [
+        "tranId"
+      ],
+      "pc": [
+        "promotionCode"
+      ],
+      "pg": [
+        "promotionGroup"
+      ],
+      "bd": [
+        "beginDate"
+      ],
+      "ed": [
+        "endDate"
+      ],
+      "fd": [
+        "forfeitDate"
+      ],
+      "st": [
+        "serverTime"
+      ],
+      "to": [
+        "turnover"
+      ],
+      "en": [
+        "name"
+      ],
+      "cn": [
+        "cnName"
+      ],
+      "lu": [
+        "logoUrl"
+      ],
+      "fs": [
+        "freeSpin",
+        {
+          "gc": [
+            "gameCode"
+          ],
+          "gen": [
+            "gameName"
+          ],
+          "gcn": [
+            "cnGameName"
+          ],
+          "sc": [
+            "spinCount"
+          ],
+          "rid": [
+            "roundId"
+          ],
+          "ai": [
+            "acctId"
+          ],
+          "st": [
+            "sourceType"
+          ],
+          "tba": [
+            "totalBetAmt"
+          ]
+        }
+      ],
+      "sgs": [
+        "spinGames",
+        {
+          "gc": [
+            "gameCode"
+          ],
+          "gen": [
+            "gameName"
+          ],
+          "gcn": [
+            "cnGameName"
+          ]
+        }
+      ],
+      "langs": [
+        "languages"
+      ]
+    },
+    "-34": {
+      "tid": [
+        "tranId"
+      ],
+      "pc": [
+        "promotionCode"
+      ],
+      "pg": [
+        "promotionGroup"
+      ],
+      "st": [
+        "sourceType"
+      ],
+      "fd": [
+        "forfeitDate"
+      ],
+      "if": [
+        "info",
+        {
+          "ai": [
+            "acctId"
+          ],
+          "ls": [
+            "luckySpins"
+          ],
+          "rls": [
+            "remainLuckySpin"
+          ],
+          "gw": [
+            "gameWin"
+          ]
+        }
+      ],
+      "lu": [
+        "logoUrl"
+      ]
+    },
+    "-35": {
+      "tid": [
+        "tranId"
+      ],
+      "pc": [
+        "promotionCode"
+      ],
+      "pg": [
+        "promotionGroup"
+      ],
+      "bd": [
+        "beginDate"
+      ],
+      "ed": [
+        "endDate"
+      ],
+      "fd": [
+        "forfeitDate"
+      ],
+      "st": [
+        "serverTime"
+      ],
+      "to": [
+        "turnover"
+      ],
+      "en": [
+        "name"
+      ],
+      "cn": [
+        "cnName"
+      ],
+      "sgs": [
+        "spinGames",
+        {
+          "gc": [
+            "gameCode"
+          ],
+          "gen": [
+            "gameName"
+          ],
+          "gcn": [
+            "cnGameName"
+          ]
+        }
+      ],
+      "langs": [
+        "languages"
+      ],
+      "lu": [
+        "logoUrl"
+      ]
+    },
+    "-31": {
+      "tid": [
+        "tranId"
+      ],
+      "bd": [
+        "beginDate"
+      ],
+      "ed": [
+        "endDate"
+      ],
+      "bz": [
+        "bufferZone"
+      ],
+      "cd": [
+        "countDown"
+      ],
+      "tz": [
+        "timeZone"
+      ],
+      "en": [
+        "name"
+      ],
+      "cn": [
+        "cnName"
+      ],
+      "st": [
+        "serverTime"
+      ],
+      "lu": [
+        "logoUrl"
+      ],
+      "tis": [
+        "tournamentInfos",
+        {
+          "tid": [
+            "tranId"
+          ],
+          "tc": [
+            "tournamentCode"
+          ],
+          "bd": [
+            "beginDate"
+          ],
+          "ed": [
+            "endDate"
+          ],
+          "en": [
+            "name"
+          ],
+          "cn": [
+            "cnName"
+          ],
+          "mps": [
+            "minPoints"
+          ],
+          "st": [
+            "status"
+          ],
+          "gis": [
+            "gameInfos",
+            {
+              "gc": [
+                "gameCode"
+              ],
+              "gen": [
+                "gameName"
+              ],
+              "gcn": [
+                "cnGameName"
+              ]
+            }
+          ]
+        }
+      ],
+      "tcis": [
+        "tournamentCurrencyIntegrals",
+        {
+          "cid": [
+            "currId"
+          ],
+          "rt": [
+            "rate"
+          ],
+          "mb": [
+            "minBet"
+          ]
+        }
+      ],
+      "langs": [
+        "languages"
+      ]
+    },
+    "-32": {
+      "tid": [
+        "tranId"
+      ],
+      "tcs": [
+        "tournamentCodes"
+      ]
+    },
+    "-52": {
+      "bi": [
+        "baseInfo",
+        {
+          "tid": [
+            "tranId"
+          ],
+          "cd": [
+            "countdownDate"
+          ],
+          "bd": [
+            "beginDate"
+          ],
+          "ed": [
+            "endDate"
+          ],
+          "tz": [
+            "timeZone"
+          ],
+          "en": [
+            "name"
+          ],
+          "cn": [
+            "cnName"
+          ],
+          "cris": [
+            "currencyRateInfo",
+            {
+              "cid": [
+                "currencyId"
+              ]
+            }
+          ],
+          "rl": [
+            "resetLevel"
+          ],
+          "rp": [
+            "resetPoint"
+          ]
+        }
+      ],
+      "bm": [
+        "bonusMap",
+        {
+          "B-ML01": [
+            "B-ML01",
+            {
+              "lv": [
+                "level"
+              ],
+              "rd": [
+                "roundId"
+              ],
+              "gc": [
+                "gameCode"
+              ],
+              "tba": [
+                "totalBetAmt"
+              ],
+              "sc": [
+                "spinCount"
+              ],
+              "st": [
+                "sourceType"
+              ],
+              "pc": [
+                "promotionCode"
+              ]
+            }
+          ],
+          "B-ML02": [
+            "B-ML02",
+            {
+              "lv": [
+                "level"
+              ],
+              "ma": [
+                "maxAmt"
+              ],
+              "rd": [
+                "roundId"
+              ],
+              "pc": [
+                "promotionCode"
+              ]
+            }
+          ],
+          "B-ML03": [
+            "B-ML03",
+            {
+              "lv": [
+                "level"
+              ],
+              "pc": [
+                "promotionCode"
+              ],
+              "sr": [
+                "spinRemain"
+              ]
+            }
+          ]
+        }
+      ],
+      "sbi": [
+        "subBaseInfo",
+        {
+          "bid": [
+            "baseId"
+          ],
+          "tid": [
+            "tranId"
+          ],
+          "bd": [
+            "beginDate"
+          ],
+          "ed": [
+            "endDate"
+          ],
+          "en": [
+            "name"
+          ],
+          "cn": [
+            "cnName"
+          ],
+          "wps": [
+            "wheelPrizes",
+            {
+              "1": [
+                "1",
+                "WheelPrizeInfo"
+              ],
+              "2": [
+                "2",
+                "WheelPrizeInfo"
+              ],
+              "3": [
+                "3",
+                "WheelPrizeInfo"
+              ],
+              "4": [
+                "4",
+                "WheelPrizeInfo"
+              ],
+              "5": [
+                "5",
+                "WheelPrizeInfo"
+              ],
+              "6": [
+                "6",
+                "WheelPrizeInfo"
+              ],
+              "7": [
+                "7",
+                "WheelPrizeInfo"
+              ],
+              "8": [
+                "8",
+                "WheelPrizeInfo"
+              ],
+              "9": [
+                "9",
+                "WheelPrizeInfo"
+              ],
+              "10": [
+                "10",
+                "WheelPrizeInfo"
+              ]
+            }
+          ]
+        }
+      ],
+      "ali": [
+        "acctLevelInfo",
+        {
+          "ai": [
+            "acctId"
+          ],
+          "hl": [
+            "hitLevel",
+            {
+              "lv": [
+                "level"
+              ],
+              "st": [
+                "status"
+              ],
+              "rsi": [
+                "recieveSubId"
+              ]
+            }
+          ],
+          "chl": [
+            "currHitLevel"
+          ],
+          "lpi": [
+            "levelPointInfo",
+            {
+              "lv": [
+                "level"
+              ],
+              "p": [
+                "point"
+              ],
+              "np": [
+                "nextPoint"
+              ]
+            }
+          ],
+          "spi": [
+            "signPointInfo",
+            {
+              "lv": [
+                "level"
+              ],
+              "p": [
+                "point"
+              ],
+              "np": [
+                "nextPoint"
+              ]
+            }
+          ]
+        }
+      ],
+      "si": [
+        "settingInfo",
+        {
+          "lv": [
+            "level"
+          ],
+          "lp": [
+            "levelPoint"
+          ],
+          "sp": [
+            "signPoint"
+          ],
+          "blp": [
+            "baseLevelPoint"
+          ],
+          "bsp": [
+            "baseSignPoint"
+          ]
+        }
+      ],
+      "pdis": [
+        "packetDetailInfo",
+        {
+          "lv": [
+            "level"
+          ],
+          "rd": [
+            "roundId"
+          ],
+          "ma": [
+            "maxAmt"
+          ]
+        }
+      ],
+      "fsdis": [
+        "freeSpinDetailInfo",
+        {
+          "lv": [
+            "level"
+          ],
+          "rd": [
+            "roundId"
+          ],
+          "gc": [
+            "gameCode"
+          ],
+          "tba": [
+            "totalBetAmt"
+          ],
+          "sc": [
+            "spinCount"
+          ],
+          "st": [
+            "sourceType"
+          ]
+        }
+      ],
+      "langs": [
+        "languages"
+      ],
+      "pst": [
+        "processStatus"
+      ],
+      "st": [
+        "serverTime"
+      ],
+      "lu": [
+        "logoUrl"
+      ]
+    },
+    "-53": {
+      "tid": [
+        "tranId"
+      ]
+    },
+    "-55": {
+      "cmd": [
+        "command"
+      ],
+      "model": [
+        "model",
+        {
+          "bm": [
+            "bonusMap",
+            {
+              "B-PD01": [
+                "B-PD01",
+                {
+                  "pc": [
+                    "promotionCode"
+                  ],
+                  "la": [
+                    "luckyAmt"
+                  ]
+                }
+              ],
+              "B-PD02": [
+                "B-PD02",
+                {
+                  "pc": [
+                    "promotionCode"
+                  ],
+                  "la": [
+                    "luckyAmt"
+                  ]
+                }
+              ],
+              "B-PD03": [
+                "B-PD03",
+                {
+                  "rid": [
+                    "roundId"
+                  ],
+                  "gc": [
+                    "gameCode"
+                  ],
+                  "pc": [
+                    "promotionCode"
+                  ],
+                  "tba": [
+                    "totalBetAmt"
+                  ],
+                  "sc": [
+                    "spinCount"
+                  ],
+                  "st": [
+                    "sourceType"
+                  ]
+                }
+              ]
+            }
+          ],
+          "bi": [
+            "baseInfo",
+            {
+              "tid": [
+                "tranId"
+              ],
+              "sr": [
+                "spinRound"
+              ],
+              "cd": [
+                "countdownDate"
+              ],
+              "bd": [
+                "beginDate"
+              ],
+              "ed": [
+                "endDate"
+              ],
+              "st": [
+                "serverTime"
+              ],
+              "tz": [
+                "timeZone"
+              ],
+              "en": [
+                "name"
+              ],
+              "cn": [
+                "cnName"
+              ],
+              "gl": [
+                "gameList"
+              ],
+              "cm": [
+                "currMap"
+              ],
+              "cb": [
+                "countdownBanner"
+              ],
+              "seq": [
+                "sequence"
+              ],
+              "tu": [
+                "totalUnit"
+              ],
+              "tr": [
+                "totalReward"
+              ],
+              "tp": [
+                "topPrize"
+              ],
+              "lu": [
+                "logoUrl"
+              ]
+            }
+          ],
+          "ti": [
+            "turnoverInfo",
+            {
+              "aid": [
+                "acctId"
+              ],
+              "asr": [
+                "accessSpinRound"
+              ],
+              "tid": [
+                "tranId"
+              ],
+              "lid": [
+                "loginId"
+              ],
+              "cid": [
+                "currId"
+              ],
+              "mc": [
+                "merchantCode"
+              ],
+              "lbt": [
+                "lastBetTime"
+              ]
+            }
+          ],
+          "langs": [
+            "languages"
+          ],
+          "bst": [
+            "blacklistStatus"
+          ],
+          "tid": [
+            "tranId"
+          ],
+          "ed": [
+            "endDate"
+          ],
+          "fr": [
+            "forfeitRemind"
+          ],
+          "fd": [
+            "forfeitDate"
+          ],
+          "rid": [
+            "roundId"
+          ],
+          "pc": [
+            "promotionCode"
+          ]
+        }
+      ],
+      "tid": [
+        "tranId"
+      ]
+    },
+    "-54": {
+      "tid": [
+        "tranId"
+      ],
+      "st": [
+        "serverTime"
+      ],
+      "ed": [
+        "endDate"
+      ],
+      "cns": [
+        "countdownSecond"
+      ]
+    },
+    "-300": {
+      "gc": [
+        "gameCode"
+      ],
+      "rdid": [
+        "roundId"
+      ],
+      "mti": [
+        "multipliy"
+      ],
+      "dwid": [
+        "drawId"
+      ],
+      "slt": [
+        "settleTime"
+      ],
+      "cpt": [
+        "completedTime"
+      ],
+      "crt": [
+        "currentTime"
+      ]
+    },
+    "-301": {
+      "bsif": [
+        "baseInfo",
+        "MpSettlementBase"
+      ],
+      "tw": [
+        "totalWin"
+      ],
+      "blc": [
+        "balance"
+      ]
+    },
+    "-302": {
+      "gc": [
+        "gameCode"
+      ],
+      "rdid": [
+        "roundId"
+      ],
+      "dwid": [
+        "drawId"
+      ],
+      "sta": [
+        "status"
+      ],
+      "bts": [
+        "betSeconds"
+      ],
+      "stt": [
+        "startTime"
+      ],
+      "sbt": [
+        "stopbetTime"
+      ],
+      "crt": [
+        "currentTime"
+      ]
+    },
+    "-303": {
+      "acid": [
+        "acctId"
+      ],
+      "gc": [
+        "gameCode"
+      ],
+      "rdid": [
+        "roundId"
+      ],
+      "dwid": [
+        "drawId"
+      ],
+      "ssb": [
+        "successBet"
+      ],
+      "tw": [
+        "totalWin"
+      ],
+      "tp": [
+        "type"
+      ]
+    },
+    "-304": {
+      "acid": [
+        "acctId"
+      ],
+      "gc": [
+        "gameCode"
+      ],
+      "rdid": [
+        "roundId"
+      ],
+      "dwid": [
+        "drawId"
+      ],
+      "cot": [
+        "cashOutOdd"
+      ],
+      "tw": [
+        "totalWin"
+      ],
+      "ssb": [
+        "successBet"
+      ],
+      "tp": [
+        "type"
+      ]
+    },
+    "-305": {
+      "gc": [
+        "gameCode"
+      ],
+      "rdid": [
+        "roundId"
+      ],
+      "dwid": [
+        "drawId"
+      ],
+      "sta": [
+        "status"
+      ],
+      "crt": [
+        "currentTime"
+      ]
+    },
+    "-306": {
+      "act": [
+        "act"
+      ]
+    },
+    "-307": {
+      "code": [
+        "code"
+      ],
+      "rbs": [
+        "robotSettlement",
+        "RobotSettlement"
+      ],
+      "rdid": [
+        "roundId"
+      ],
+      "gc": [
+        "gameCode"
+      ],
+      "tw": [
+        "totalWin"
+      ],
+      "tp": [
+        "type"
+      ]
+    }
+  },
+  "objects": {
+    "SlotGameSetting": {
+      "lb": [
+        "lineBet"
+      ],
+      "dmn": [
+        "domination"
+      ],
+      "dlb": [
+        "defaultLineBet"
+      ],
+      "ddmn": [
+        "defaultDomination"
+      ],
+      "wcd": [
+        "waysCredit"
+      ],
+      "bmti": [
+        "buyfeatureMul"
+      ]
+    },
+    "MpGameSetting": {
+      "gc": [
+        "gameCode"
+      ],
+      "rds": [
+        "roundSeconds"
+      ],
+      "bts": [
+        "betSeconds"
+      ],
+      "sts": [
+        "settleSeconds"
+      ],
+      "rss": [
+        "resultSeconds"
+      ],
+      "sps": [
+        "specialSeconds"
+      ],
+      "spd": [
+        "speed"
+      ]
+    },
+    "GameSetting": {
+      "gc": [
+        "gameCode"
+      ],
+      "mib": [
+        "minBet"
+      ],
+      "mxb": [
+        "maxBet"
+      ],
+      "msb": [
+        "maxSpotBet"
+      ]
+    },
+    "MpGameInfo": {
+      "rdid": [
+        "roundId"
+      ],
+      "dwid": [
+        "drawId"
+      ],
+      "mti": [
+        "multipliy"
+      ],
+      "sta": [
+        "status"
+      ],
+      "stt": [
+        "startTime"
+      ],
+      "sbt": [
+        "stopbetTime"
+      ],
+      "slt": [
+        "settleTime"
+      ],
+      "cpt": [
+        "completedTime"
+      ],
+      "crt": [
+        "currentTime"
+      ],
+      "rst": [
+        "resultTime"
+      ]
+    },
+    "MpSettlementInfo": {
+      "acctId": [
+        "acctId"
+      ],
+      "rdid": [
+        "roundId"
+      ],
+      "ssb": [
+        "successBet"
+      ]
+    },
+    "MpSettlementBase": {
+      "rdid": [
+        "roundId"
+      ],
+      "mti": [
+        "multipliy"
+      ],
+      "rs": [
+        "results",
+        "MpSettlementInfo"
+      ],
+      "slt": [
+        "settleTime"
+      ],
+      "cpt": [
+        "completedTime"
+      ],
+      "crt": [
+        "currentTime"
+      ]
+    },
+    "RobotSettlement": {
+      "code": [
+        "code"
+      ],
+      "cot": [
+        "cashOutOdd"
+      ],
+      "acid": [
+        "acctId"
+      ],
+      "tw": [
+        "totalWin"
+      ],
+      "ssb": [
+        "successBet"
+      ]
+    },
+    "GameConfig": {
+      "jp": [
+        "jackpot"
+      ],
+      "bf": [
+        "buyFeature"
+      ],
+      "sfs": [
+        "sfs"
+      ],
+      "fav": [
+        "fav"
+      ],
+      "rmx": [
+        "rtpMax"
+      ]
+    },
+    "LineWin": {
+      "ln": [
+        "line"
+      ],
+      "idx": [
+        "index"
+      ],
+      "sd": [
+        "side"
+      ],
+      "sb": [
+        "symbol"
+      ],
+      "ht": [
+        "hits"
+      ],
+      "wn": [
+        "win"
+      ],
+      "ew": [
+        "extraWin"
+      ],
+      "tp": [
+        "type"
+      ],
+      "bx": [
+        "box"
+      ],
+      "ws": [
+        "wilds"
+      ],
+      "mg": [
+        "matchGroup"
+      ],
+      "rs": [
+        "result"
+      ],
+      "tkr": [
+        "ticketResult"
+      ],
+      "rsr": [
+        "resultRule"
+      ],
+      "sbw": [
+        "symbolWins",
+        "SymbolWin"
+      ],
+      "mty": [
+        "multiply"
+      ],
+      "tw": [
+        "totalWin"
+      ],
+      "wws": [
+        "wildWins"
+      ],
+      "lpm": [
+        "logicParam",
+        "LogicParam"
+      ]
+    },
+    "SymbolWin": {
+      "sb": [
+        "symbol"
+      ],
+      "ht": [
+        "hits"
+      ],
+      "ln": [
+        "line"
+      ],
+      "sd": [
+        "side"
+      ],
+      "wn": [
+        "win"
+      ],
+      "ew": [
+        "extraWin"
+      ],
+      "tp": [
+        "type"
+      ],
+      "bx": [
+        "box"
+      ],
+      "ws": [
+        "wilds"
+      ],
+      "mg": [
+        "matchGroup"
+      ]
+    },
+    "FreeSpinResult": {
+      "rid": [
+        "roundId"
+      ],
+      "idx": [
+        "index"
+      ],
+      "tw": [
+        "totalWin"
+      ],
+      "etw": [
+        "extraWin"
+      ],
+      "syb": [
+        "symbol"
+      ],
+      "lnw": [
+        "lineWins",
+        "LineWin"
+      ],
+      "sbw": [
+        "symbolWins",
+        "SymbolWin"
+      ],
+      "rs": [
+        "result",
+        "ManyGameResult"
+      ],
+      "wws": [
+        "wildWins"
+      ],
+      "lps": [
+        "logicParams",
+        "LogicParam"
+      ],
+      "spct": [
+        "specialType"
+      ],
+      "fg": [
+        "freeGame",
+        "FreeGame"
+      ],
+      "mng": [
+        "miniGames",
+        "ManyMiniResult"
+      ],
+      "mns": [
+        "miniSequence"
+      ],
+      "bng": [
+        "bonusGame",
+        "BonusGame"
+      ],
+      "fm": [
+        "freeMultiple"
+      ],
+      "jp": [
+        "jackpot",
+        "Jackpot"
+      ],
+      "tkr": [
+        "ticketResult"
+      ],
+      "rsr": [
+        "resultRule"
+      ],
+      "lgc": [
+        "logicCode"
+      ],
+      "ssb": [
+        "successBet"
+      ],
+      "ste": [
+        "scatExplode"
+      ],
+      "lki": [
+        "luckyId"
+      ],
+      "lks": [
+        "luckySpins"
+      ],
+      "rlks": [
+        "remainLuckySpin"
+      ],
+      "sws": [
+        "spinWins",
+        "BonusWin"
+      ],
+      "fab": [
+        "freeActiveBonus"
+      ],
+      "abc": [
+        "activeBonusCount"
+      ],
+      "rsi": [
+        "resultIndex"
+      ],
+      "bmt": [
+        "baseMultiple"
+      ]
+    },
+    "FreeSpinResult2": {
+      "rid": [
+        "roundId"
+      ],
+      "idx": [
+        "index"
+      ],
+      "tw": [
+        "totalWin"
+      ],
+      "etw": [
+        "extraWin"
+      ],
+      "syb": [
+        "symbol"
+      ],
+      "lnw": [
+        "lineWins",
+        "LineWin"
+      ],
+      "sbw": [
+        "symbolWins",
+        "SymbolWin"
+      ],
+      "rs": [
+        "result",
+        "ManyGameResult"
+      ],
+      "wws": [
+        "wildWins"
+      ],
+      "lps": [
+        "logicParams",
+        "LogicParam2"
+      ],
+      "spct": [
+        "specialType"
+      ],
+      "fg": [
+        "freeGame",
+        "FreeGame"
+      ],
+      "mng": [
+        "miniGames",
+        "ManyMiniResult"
+      ],
+      "mns": [
+        "miniSequence"
+      ],
+      "bng": [
+        "bonusGame",
+        "BonusGame"
+      ],
+      "fm": [
+        "freeMultiple"
+      ],
+      "jp": [
+        "jackpot",
+        "Jackpot"
+      ],
+      "tkr": [
+        "ticketResult"
+      ],
+      "rsr": [
+        "resultRule"
+      ],
+      "lgc": [
+        "logicCode"
+      ],
+      "ssb": [
+        "successBet"
+      ],
+      "ste": [
+        "scatExplode"
+      ],
+      "lki": [
+        "luckyId"
+      ],
+      "lks": [
+        "luckySpins"
+      ],
+      "rlks": [
+        "remainLuckySpin"
+      ],
+      "sws": [
+        "spinWins",
+        "BonusWin"
+      ],
+      "fab": [
+        "freeActiveBonus"
+      ],
+      "abc": [
+        "activeBonusCount"
+      ],
+      "rsi": [
+        "resultIndex"
+      ]
+    },
+    "FreeGame": {
+      "idx": [
+        "index"
+      ],
+      "spi": [
+        "spins"
+      ],
+      "csp": [
+        "currSpin"
+      ],
+      "mts": [
+        "multiples"
+      ],
+      "cmt": [
+        "currMutiply"
+      ],
+      "tw": [
+        "totalWin"
+      ],
+      "rmc": [
+        "remainingCount"
+      ],
+      "acti": [
+        "activeIndex"
+      ],
+      "efg": [
+        "extraFG",
+        "ExtraFG"
+      ],
+      "lpm": [
+        "logicParam",
+        "LogicParam"
+      ]
+    },
+    "BonusGame": {
+      "br": [
+        "bonusRound"
+      ],
+      "brm": [
+        "bonusRoundMultiply"
+      ],
+      "acti": [
+        "activeIndex"
+      ]
+    },
+    "BonusGameArcade": {
+      "rs": [
+        "result"
+      ],
+      "sbi": [
+        "symbolIndex"
+      ],
+      "cri": [
+        "colorIndex"
+      ],
+      "pki": [
+        "payKeyIndex"
+      ],
+      "mpo": [
+        "mappingOdds"
+      ],
+      "widx": [
+        "wheelIndex"
+      ]
+    },
+    "BonusWin": {
+      "mts": [
+        "multiples"
+      ],
+      "jpb": [
+        "jackpotBox"
+      ],
+      "jps": [
+        "jackpotSequences"
+      ],
+      "spi": [
+        "spins"
+      ],
+      "reno": [
+        "reelNo"
+      ],
+      "sbw": [
+        "symbolWins",
+        "SymbolWin"
+      ]
+    },
+    "Jackpot": {
+      "seq": [
+        "sequence"
+      ]
+    },
+    "ManyGameResult": {
+      "syb": [
+        "symbol"
+      ],
+      "lnw": [
+        "lineWins",
+        "LineWin"
+      ],
+      "sbw": [
+        "symbolWins",
+        "SymbolWin"
+      ],
+      "wws": [
+        "wildWins"
+      ],
+      "br": [
+        "bonusRound"
+      ],
+      "lps": [
+        "logicParams",
+        "LogicParam"
+      ],
+      "tw": [
+        "totalWin"
+      ]
+    },
+    "ManyMiniResult": {
+      "syb": [
+        "symbol"
+      ],
+      "rsi": [
+        "resultIndex"
+      ]
+    },
+    "LastRsp": {
+      "lps": [
+        "logicParams",
+        "LogicParam"
+      ],
+      "bmt": [
+        "baseMultiple"
+      ],
+      "tw": [
+        "totalWin"
+      ],
+      "ssb": [
+        "successBet"
+      ],
+      "blc": [
+        "balance"
+      ],
+      "rid": [
+        "roundId"
+      ],
+      "syb": [
+        "symbol"
+      ],
+      "wws": [
+        "wildWins"
+      ],
+      "lnw": [
+        "lineWins",
+        "LineWin"
+      ],
+      "fg": [
+        "freeGame",
+        "FreeGame"
+      ],
+      "sbw": [
+        "symbolWins",
+        "SymbolWin"
+      ],
+      "sws": [
+        "spinWins",
+        "BonusWin"
+      ],
+      "rs": [
+        "result"
+      ],
+      "idx": [
+        "index"
+      ],
+      "etw": [
+        "extraWin"
+      ],
+      "stw": [
+        "scatterWin"
+      ],
+      "jp": [
+        "jackpot",
+        "Jackpot"
+      ]
+    },
+    "LastRsp2": {
+      "lps": [
+        "logicParams",
+        "LogicParam"
+      ],
+      "bmt": [
+        "baseMultiple"
+      ],
+      "tw": [
+        "totalWin"
+      ],
+      "ssb": [
+        "successBet"
+      ],
+      "blc": [
+        "balance"
+      ],
+      "rid": [
+        "roundId"
+      ],
+      "syb": [
+        "symbol"
+      ],
+      "wws": [
+        "wildWins"
+      ],
+      "lnw": [
+        "lineWins",
+        "LineWin"
+      ],
+      "fg": [
+        "freeGame",
+        "FreeGame"
+      ],
+      "sbw": [
+        "symbolWins",
+        "SymbolWin"
+      ],
+      "sws": [
+        "spinWins",
+        "BonusWin"
+      ],
+      "rs": [
+        "result",
+        "ManyGameResult"
+      ],
+      "idx": [
+        "index"
+      ],
+      "etw": [
+        "extraWin"
+      ],
+      "stw": [
+        "scatterWin"
+      ],
+      "jp": [
+        "jackpot",
+        "Jackpot"
+      ]
+    },
+    "ExtraFG": {},
+    "LogicParam": {},
+    "LogicParam2": {
+      "sb": [
+        "symbol"
+      ],
+      "ht": [
+        "hits"
+      ],
+      "wn": [
+        "win"
+      ],
+      "tp": [
+        "type"
+      ],
+      "bx": [
+        "box"
+      ],
+      "ws": [
+        "wilds"
+      ],
+      "ln": [
+        "line"
+      ],
+      "sd": [
+        "side"
+      ]
+    },
+    "ArcadeGameSetting": {
+      "gc": [
+        "gameCode"
+      ],
+      "mib": [
+        "minBet"
+      ],
+      "mxb": [
+        "maxBet"
+      ],
+      "msb": [
+        "maxSpotBet"
+      ]
+    },
+    "ArcadeSpinResult": {
+      "idx": [
+        "index"
+      ],
+      "rk": [
+        "rank"
+      ],
+      "sbi": [
+        "symbolIndex"
+      ],
+      "cri": [
+        "colorIndex"
+      ],
+      "bptr": [
+        "bptResult"
+      ],
+      "scs": [
+        "specialSymbol"
+      ],
+      "gmo": [
+        "gameOdd"
+      ],
+      "rdi": [
+        "roundId"
+      ],
+      "spct": [
+        "specialType"
+      ],
+      "fg": [
+        "freeGame",
+        "FreeGame"
+      ],
+      "fso": [
+        "freeSpinOdd"
+      ],
+      "br": [
+        "bonusRound"
+      ],
+      "lpm": [
+        "logicParam"
+      ],
+      "tkr": [
+        "ticketResult"
+      ],
+      "jp": [
+        "jackpot"
+      ],
+      "mns": [
+        "miniSequence"
+      ],
+      "fm": [
+        "freeMultiple"
+      ],
+      "etw": [
+        "extraWin"
+      ],
+      "ssb": [
+        "successBet"
+      ],
+      "tw": [
+        "totalWin"
+      ]
+    },
+    "ArcadeHistroyResult": {
+      "rs": [
+        "result"
+      ],
+      "sbi": [
+        "symbolIndex"
+      ],
+      "cri": [
+        "colorIndex"
+      ],
+      "bptr": [
+        "bptResult"
+      ],
+      "brs": [
+        "bonusResult"
+      ],
+      "wat": [
+        "winAmount"
+      ],
+      "jpi": [
+        "jackpotInt"
+      ],
+      "gdh": [
+        "goldenHorse"
+      ],
+      "hct": [
+        "hitCount"
+      ]
+    },
+    "WheelPrizeInfo": {
+      "gi": [
+        "giftId"
+      ],
+      "ps": [
+        "prizes"
+      ],
+      "gn": [
+        "giftName"
+      ]
+    }
+  }
+}

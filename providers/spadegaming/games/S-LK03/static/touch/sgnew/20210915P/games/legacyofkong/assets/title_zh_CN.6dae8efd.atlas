@@ -1,0 +1,76 @@
+
+title_zh_CN.bb49c2f0.png
+size: 2048,512
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+color
+rotate: false
+xy: 788, 224
+size: 394, 275
+orig: 406, 275
+offset: 4, 0
+index: -1
+flare
+rotate: false
+xy: 1184, 271
+size: 282, 138
+orig: 290, 138
+offset: 3, 0
+index: -1
+glow
+rotate: false
+xy: 2, 99
+size: 406, 400
+orig: 406, 400
+offset: 0, 0
+index: -1
+title
+rotate: false
+xy: 410, 157
+size: 376, 342
+orig: 406, 400
+offset: 15, 37
+index: -1
+title_text1
+rotate: false
+xy: 788, 163
+size: 263, 59
+orig: 269, 119
+offset: 3, 29
+index: -1
+title_text1_p
+rotate: false
+xy: 1184, 465
+size: 545, 34
+orig: 607, 70
+offset: 31, 18
+index: -1
+title_text2
+rotate: false
+xy: 2, 2
+size: 191, 59
+orig: 269, 119
+offset: 39, 29
+index: -1
+title_text2_p
+rotate: false
+xy: 2, 63
+size: 386, 34
+orig: 607, 70
+offset: 110, 18
+index: -1
+title_text3
+rotate: false
+xy: 410, 76
+size: 198, 79
+orig: 269, 119
+offset: 36, 19
+index: -1
+title_text3_p
+rotate: false
+xy: 1184, 411
+size: 426, 52
+orig: 607, 70
+offset: 96, 9
+index: -1

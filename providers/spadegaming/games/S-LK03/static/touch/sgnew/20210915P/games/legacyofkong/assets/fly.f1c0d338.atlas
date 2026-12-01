@@ -1,0 +1,34 @@
+
+fly.8ee2958f.png
+size: 512,256
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+sym_13/jibi_000
+rotate: false
+xy: 330, 171
+size: 69, 67
+orig: 192, 355
+offset: 62, 146
+index: -1
+sym_13/jibi_fa_000
+rotate: false
+xy: 2, 46
+size: 192, 192
+orig: 192, 355
+offset: 0, 88
+index: -1
+sym_13/text
+rotate: false
+xy: 2, 2
+size: 43, 42
+orig: 132, 355
+offset: 45, 143
+index: -1
+sym_13/text_000
+rotate: false
+xy: 196, 52
+size: 132, 186
+orig: 132, 355
+offset: 0, 84
+index: -1

@@ -1,0 +1,42 @@
+
+select_lan_ko_KR.16ff6217.png
+size: 1024,512
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+4scatter_4_2
+rotate: false
+xy: 2, 2
+size: 98, 39
+orig: 474, 269
+offset: 188, 197
+index: -1
+4scatter_4_5
+rotate: false
+xy: 681, 317
+size: 303, 128
+orig: 474, 269
+offset: 108, 43
+index: -1
+4scatter_4_5_000
+rotate: false
+xy: 2, 246
+size: 371, 199
+orig: 474, 269
+offset: 71, 11
+index: -1
+freespin1
+rotate: false
+xy: 375, 315
+size: 304, 130
+orig: 474, 252
+offset: 108, 54
+index: -1
+freespin1_000
+rotate: false
+xy: 2, 43
+size: 367, 201
+orig: 474, 252
+offset: 75, 22
+index: -1
+select_common.ee44303c.atlas

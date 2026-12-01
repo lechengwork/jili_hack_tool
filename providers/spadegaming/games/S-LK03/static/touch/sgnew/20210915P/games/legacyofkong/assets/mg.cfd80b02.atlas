@@ -1,0 +1,398 @@
+
+mg.16aa3f57.png
+size: 1024,1024
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+main/mg_11_p
+rotate: false
+xy: 2, 435
+size: 600, 586
+orig: 600, 1248
+offset: 0, 662
+index: -1
+main/mg_12_p
+rotate: false
+xy: 424, 13
+size: 58, 249
+orig: 600, 1248
+offset: 55, 999
+index: -1
+main/mg_13_p
+rotate: true
+xy: 2, 6
+size: 256, 249
+orig: 600, 1248
+offset: 186, 999
+index: -1
+main/mg_14_p
+rotate: false
+xy: 604, 266
+size: 333, 162
+orig: 600, 1248
+offset: 267, 1086
+index: -1
+main/mg_7_p
+rotate: true
+xy: 604, 749
+size: 272, 387
+orig: 600, 1248
+offset: 0, 243
+index: -1
+main/mg_8_p
+rotate: false
+xy: 976, 632
+size: 39, 80
+orig: 600, 1248
+offset: 430, 814
+index: -1
+main/mgb_fg_leaf_08
+rotate: true
+xy: 939, 308
+size: 120, 83
+orig: 1249, 600
+offset: 791, 0
+index: -1
+main/mgb_fg_leaf_18
+rotate: false
+xy: 976, 714
+size: 40, 33
+orig: 1249, 600
+offset: 998, 567
+index: -1
+main/mgb_fg_leaf_21
+rotate: true
+xy: 2, 264
+size: 169, 600
+orig: 1249, 600
+offset: 0, 0
+index: -1
+main/mgb_palm_04
+rotate: true
+xy: 651, 2
+size: 262, 336
+orig: 1249, 600
+offset: 632, 25
+index: -1
+main/mgb_tree
+rotate: true
+xy: 484, 16
+size: 246, 165
+orig: 1249, 600
+offset: 906, 237
+index: -1
+main/mgb_water_01
+rotate: true
+xy: 253, 7
+size: 255, 169
+orig: 1249, 600
+offset: 994, 198
+index: -1
+main/mgb_water_05
+rotate: true
+xy: 604, 430
+size: 317, 370
+orig: 1249, 600
+offset: 932, 230
+index: -1
+
+mg2.45d9214d.png
+size: 1024,1024
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+main/mg_10_p
+rotate: false
+xy: 920, 213
+size: 101, 128
+orig: 600, 1248
+offset: 0, 306
+index: -1
+main/mg_15_p
+rotate: false
+xy: 687, 55
+size: 231, 189
+orig: 600, 1248
+offset: 0, 1059
+index: -1
+main/mg_20_p
+rotate: false
+xy: 920, 343
+size: 102, 128
+orig: 600, 1248
+offset: 0, 250
+index: -1
+main/mg_21_p
+rotate: false
+xy: 2, 456
+size: 600, 564
+orig: 600, 1248
+offset: 0, 0
+index: -1
+main/mg_p1
+rotate: false
+xy: 604, 800
+size: 339, 220
+orig: 600, 1248
+offset: 261, 622
+index: -1
+main/mgb_far_ground_plant_01
+rotate: false
+xy: 920, 67
+size: 98, 144
+orig: 1249, 600
+offset: 512, 196
+index: -1
+main/mgb_far_ground_plant_02
+rotate: false
+xy: 468, 183
+size: 133, 135
+orig: 1249, 600
+offset: 566, 222
+index: -1
+main/mgb_fg_leaf_03
+rotate: true
+xy: 927, 490
+size: 131, 95
+orig: 1249, 600
+offset: 1117, 104
+index: -1
+main/mgb_fg_leaf_06
+rotate: true
+xy: 945, 735
+size: 103, 63
+orig: 1249, 600
+offset: 442, 0
+index: -1
+main/mgb_fg_leaf_07
+rotate: false
+xy: 604, 709
+size: 325, 89
+orig: 1249, 600
+offset: 440, 0
+index: -1
+main/mgb_fg_leaf_09
+rotate: true
+xy: 931, 623
+size: 110, 54
+orig: 1249, 600
+offset: 709, 0
+index: -1
+main/mgb_fg_leaf_11
+rotate: true
+xy: 468, 3
+size: 178, 217
+orig: 1249, 600
+offset: 0, 0
+index: -1
+main/mgb_fg_leaf_12
+rotate: false
+xy: 420, 320
+size: 182, 134
+orig: 1249, 600
+offset: 89, 0
+index: -1
+main/mgb_fg_leaf_16
+rotate: true
+xy: 945, 840
+size: 180, 66
+orig: 1249, 600
+offset: 181, 0
+index: -1
+main/mgb_fg_leaf_19
+rotate: true
+xy: 604, 473
+size: 234, 321
+orig: 1249, 600
+offset: 1014, 279
+index: -1
+main/mgb_fg_plant_01
+rotate: true
+xy: 199, 246
+size: 208, 219
+orig: 1249, 600
+offset: 635, 6
+index: -1
+main/mgb_palm_01
+rotate: true
+xy: 604, 246
+size: 225, 314
+orig: 1249, 600
+offset: 375, 54
+index: -1
+main/mgb_right_rock
+rotate: false
+xy: 2, 21
+size: 195, 433
+orig: 1249, 600
+offset: 1054, 167
+index: -1
+main/mgb_skull2
+rotate: false
+xy: 199, 2
+size: 267, 242
+orig: 1249, 600
+offset: 819, 60
+index: -1
+
+mg3.da3c80e1.png
+size: 1024,1024
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+main/mg_16_p
+rotate: true
+xy: 775, 347
+size: 122, 166
+orig: 600, 1248
+offset: 0, 1082
+index: -1
+main/mg_17_p
+rotate: true
+xy: 336, 66
+size: 133, 128
+orig: 600, 1248
+offset: 207, 1120
+index: -1
+main/mg_19_p
+rotate: true
+xy: 725, 93
+size: 118, 130
+orig: 600, 1248
+offset: 482, 900
+index: -1
+main/mg_6_p
+rotate: false
+xy: 593, 489
+size: 204, 306
+orig: 600, 1248
+offset: 396, 417
+index: -1
+main/mg_9_p
+rotate: true
+xy: 742, 213
+size: 132, 139
+orig: 600, 1248
+offset: 0, 388
+index: -1
+main/mgb_fg_leaf_01
+rotate: false
+xy: 466, 5
+size: 140, 109
+orig: 1249, 600
+offset: 1108, 162
+index: -1
+main/mgb_fg_leaf_02
+rotate: true
+xy: 582, 231
+size: 125, 158
+orig: 1249, 600
+offset: 1123, 0
+index: -1
+main/mgb_fg_leaf_04
+rotate: true
+xy: 169, 126
+size: 229, 137
+orig: 1249, 600
+offset: 1015, 0
+index: -1
+main/mgb_fg_leaf_05
+rotate: false
+xy: 152, 2
+size: 182, 122
+orig: 1249, 600
+offset: 877, 0
+index: -1
+main/mgb_fg_leaf_10
+rotate: false
+xy: 582, 358
+size: 191, 129
+orig: 1249, 600
+offset: 715, 0
+index: -1
+main/mgb_fg_leaf_13
+rotate: true
+xy: 883, 200
+size: 145, 106
+orig: 1249, 600
+offset: 266, 46
+index: -1
+main/mgb_fg_leaf_14
+rotate: true
+xy: 395, 356
+size: 199, 185
+orig: 1249, 600
+offset: 374, 0
+index: -1
+main/mgb_fg_leaf_15
+rotate: false
+xy: 562, 116
+size: 161, 113
+orig: 1249, 600
+offset: 293, 0
+index: -1
+main/mgb_fg_leaf_17
+rotate: true
+xy: 308, 201
+size: 153, 127
+orig: 1249, 600
+offset: 498, 0
+index: -1
+main/mgb_fg_leaf_20
+rotate: false
+xy: 2, 557
+size: 589, 462
+orig: 1249, 600
+offset: 457, 138
+index: -1
+main/mgb_palm_02
+rotate: true
+xy: 593, 797
+size: 222, 293
+orig: 1249, 600
+offset: 282, 84
+index: -1
+main/mgb_palm_03
+rotate: false
+xy: 169, 357
+size: 224, 198
+orig: 1249, 600
+offset: 502, 0
+index: -1
+main/mgb_palm_05
+rotate: true
+xy: 799, 471
+size: 236, 221
+orig: 1249, 600
+offset: 375, 10
+index: -1
+main/mgb_skull
+rotate: true
+xy: 2, 246
+size: 309, 165
+orig: 1249, 600
+offset: 130, 96
+index: -1
+main/mgb_water_02
+rotate: true
+xy: 888, 709
+size: 310, 130
+orig: 1249, 600
+offset: 890, 178
+index: -1
+main/mgb_water_03
+rotate: true
+xy: 437, 201
+size: 153, 123
+orig: 1249, 600
+offset: 1023, 238
+index: -1
+main/mgb_water_04
+rotate: false
+xy: 2, 67
+size: 148, 177
+orig: 1249, 600
+offset: 1034, 198
+index: -1
+mg_b.9c3634d3.atlas
+mg_c.0db3255e.atlas

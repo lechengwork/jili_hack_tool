@@ -1,0 +1,64 @@
+
+sym_13.aae253da.png
+size: 1024,512
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+sym_13/sym_13_bg_1
+rotate: false
+xy: 590, 164
+size: 120, 82
+orig: 120, 82
+offset: 0, 0
+index: -1
+sym_13/sym_13_bg_2
+rotate: false
+xy: 124, 17
+size: 120, 164
+orig: 120, 164
+offset: 0, 0
+index: -1
+sym_13/sym_13_bg_3
+rotate: false
+xy: 590, 248
+size: 120, 246
+orig: 120, 246
+offset: 0, 0
+index: -1
+sym_13/sym_13_bg_4
+rotate: false
+xy: 346, 166
+size: 120, 328
+orig: 120, 328
+offset: 0, 0
+index: -1
+sym_13/sym_13_bg_5
+rotate: false
+xy: 468, 84
+size: 120, 410
+orig: 120, 410
+offset: 0, 0
+index: -1
+sym_13/sym_13_bg_6
+rotate: false
+xy: 2, 2
+size: 120, 492
+orig: 120, 492
+offset: 0, 0
+index: -1
+sym_13/text
+rotate: false
+xy: 712, 423
+size: 71, 71
+orig: 220, 592
+offset: 75, 238
+index: -1
+sym_13/text_000
+rotate: false
+xy: 124, 183
+size: 220, 311
+orig: 220, 592
+offset: 0, 140
+index: -1
+sym_effect.b12d3f01.atlas
+sym_13_a.b1e50c58.atlas

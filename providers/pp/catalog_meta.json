@@ -1,0 +1,11 @@
+{
+  "platform": "PP",
+  "source_url": "https://gamejar.cc/tools/system",
+  "source_filter": "game_platform=PP; all statuses",
+  "source_file": "game-list-2026_11_16 09_40_10.csv",
+  "source_sha256": "3880c30b41eabc33eb1dce78fde9302077fa38decbd9f92e6fa0e2cc3b059e21",
+  "imported_at": "2026-11-16T09:43:28+08:00",
+  "count": 749,
+  "enabled_count": 745,
+  "mapping_note": "PP code is CMS game_no; not yet checked against a launched game."
+}

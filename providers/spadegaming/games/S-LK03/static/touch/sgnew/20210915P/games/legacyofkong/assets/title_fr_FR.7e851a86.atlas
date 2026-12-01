@@ -1,0 +1,76 @@
+
+title_fr_FR.afe8e6a9.png
+size: 2048,512
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+color
+rotate: false
+xy: 410, 235
+size: 394, 275
+orig: 406, 275
+offset: 4, 0
+index: -1
+flare
+rotate: false
+xy: 806, 249
+size: 282, 138
+orig: 290, 138
+offset: 3, 0
+index: -1
+glow
+rotate: false
+xy: 2, 110
+size: 406, 400
+orig: 406, 400
+offset: 0, 0
+index: -1
+title
+rotate: true
+xy: 806, 2
+size: 245, 195
+orig: 245, 195
+offset: 0, 0
+index: -1
+title_text1
+rotate: true
+xy: 1003, 12
+size: 235, 72
+orig: 269, 119
+offset: 17, 25
+index: -1
+title_text1_p
+rotate: false
+xy: 806, 389
+size: 516, 58
+orig: 576, 120
+offset: 29, 32
+index: -1
+title_text2
+rotate: false
+xy: 410, 152
+size: 246, 81
+orig: 269, 119
+offset: 12, 17
+index: -1
+title_text2_p
+rotate: false
+xy: 806, 449
+size: 556, 61
+orig: 576, 120
+offset: 10, 29
+index: -1
+title_text3
+rotate: false
+xy: 1090, 284
+size: 216, 103
+orig: 269, 119
+offset: 31, 10
+index: -1
+title_text3_p
+rotate: false
+xy: 2, 35
+size: 397, 73
+orig: 576, 120
+offset: 91, 23
+index: -1

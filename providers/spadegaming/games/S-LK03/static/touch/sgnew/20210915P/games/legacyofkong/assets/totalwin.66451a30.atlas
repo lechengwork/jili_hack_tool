@@ -1,0 +1,45 @@
+
+totalwin.62a29ec0.png
+size: 1024,1024
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+light
+rotate: false
+xy: 2, 146
+size: 551, 442
+orig: 1456, 700
+offset: 468, 117
+index: -1
+number
+rotate: false
+xy: 2, 2
+size: 1, 1
+orig: 1156, 78
+offset: 540, 45
+index: -1
+totalwin4
+rotate: false
+xy: 2, 5
+size: 697, 139
+orig: 697, 139
+offset: 0, 0
+index: -1
+[locale block]
+zh_CN totalwin_lan_zh_CN.fd959e01.atlas
+en_US totalwin_lan_en_US.02ed4bf9.atlas
+th_TH totalwin_lan_th_TH.2e90df60.atlas
+id_ID totalwin_lan_id_ID.2e4d2b35.atlas
+vi_VN totalwin_lan_vi_VN.a6542123.atlas
+ja_JP totalwin_lan_ja_JP.af2aaa7b.atlas
+ko_KR totalwin_lan_ko_KR.936de2ac.atlas
+ru_RU totalwin_lan_ru_RU.97ab1694.atlas
+tr_TR totalwin_lan_tr_TR.f1b28605.atlas
+es_ES totalwin_lan_es_ES.88cbc463.atlas
+fr_FR totalwin_lan_fr_FR.26079a78.atlas
+pt_PT totalwin_lan_pt_PT.51cc8395.atlas
+hi_HI totalwin_lan_hi_HI.e9b67ac7.atlas
+bn_BN totalwin_lan_bn_BN.38d4d36b.atlas
+ro_RO totalwin_lan_ro_RO.58a430c2.atlas
+it_IT totalwin_lan_it_IT.1f36168b.atlas
+[/locale block]

@@ -1,0 +1,722 @@
+{
+  "game": "PP 瞬击行者+",
+  "source_scope": "All existing gameplay math fields, including tool metadata and containers; excludes credentials and unrelated lobby/telemetry API fields.",
+  "rounds": 10,
+  "field_paths": 50,
+  "documented_paths": 50,
+  "confidence_counts": {
+    "已確認": 34,
+    "可判讀": 15,
+    "待確認細節": 1
+  },
+  "unmapped_paths": [],
+  "new_online_rounds": 0,
+  "source_math_sha256": {
+    "math/929777424000.json": "2b17f395e7361d39622bc444b32f94428adb3b4098e8ab580f909165eccc388c",
+    "math/929777464000.json": "cef68dc0904718c867333f63a8749019895bff03a544c3610e1251b68c60fb97",
+    "math/929777481000.json": "3bc0bd2130b679eda4c1af119257f3c9de69c9226b3435c7158204da396c4db4",
+    "math/929777490000.json": "8550c246f79a0636bdf6847e6c4e0f16e069af9cadbaa8d9f0c19e6864ffa6b0",
+    "math/929777498000.json": "e560e96e8258954adf3c6bd590294a863edc5fded8419fff6b15884a03d3b634",
+    "math/929777506000.json": "9b38dab4fbb0a60f5d36642b1ee44097167250873f01c1d4b65c0dfadf7090b7",
+    "math/929777512000.json": "30de63e498dd240e8718265adb6d2d031528cc97f3657bfefda26fc014c028f8",
+    "math/929777522000.json": "c3651c7f5421b5ac8f7ec23cc1fd3ebb32c611771465438df6f5710587f35496",
+    "math/929777531000.json": "ec0792aaf4679d7759a66a43bb0dd6cf33cf5637006905bf63a4511712968e91",
+    "math/929777540000.json": "8605689c4320c47f62b31d1ddf03761d6cfa0eab490db884e93e314eb16b16f9"
+  },
+  "fields": [
+    {
+      "path": "schema_version",
+      "types": [
+        "integer"
+      ],
+      "examples": [
+        "1"
+      ],
+      "observed_in_rounds": 10,
+      "meaning": "本機 math 介面格式版本；不是遊戲服務端版本。",
+      "confidence": "已確認",
+      "evidence": "本款 adapter/capture 建立的外層欄位；與原始包對照"
+    },
+    {
+      "path": "round_id",
+      "types": [
+        "string"
+      ],
+      "examples": [
+        "識別／種子文字（例值省略）"
+      ],
+      "observed_in_rounds": 10,
+      "meaning": "本回合識別字串；PP 是 rid，INOUT 是已對回歷史的原始 UUID。不可轉浮點數。",
+      "confidence": "已確認",
+      "evidence": "本款 adapter/capture 建立的外層欄位；與原始包對照"
+    },
+    {
+      "path": "currency",
+      "types": [
+        "string"
+      ],
+      "examples": [
+        "\"IDR\""
+      ],
+      "observed_in_rounds": 10,
+      "meaning": "本檔來源幣別；所有金額以該幣別解讀，不能混幣別加總。",
+      "confidence": "已確認",
+      "evidence": "本款 adapter/capture 建立的外層欄位；與原始包對照"
+    },
+    {
+      "path": "spinReq",
+      "types": [
+        "object"
+      ],
+      "examples": [
+        "{}／[]"
+      ],
+      "observed_in_rounds": 10,
+      "meaning": "原始輸入物件；欄位依這個動作解讀。",
+      "confidence": "已確認",
+      "evidence": "INTERFACE.md／原始實包與 adapter"
+    },
+    {
+      "path": "spinReq.action",
+      "types": [
+        "string"
+      ],
+      "examples": [
+        "\"doBet\""
+      ],
+      "observed_in_rounds": 10,
+      "meaning": "協定動作：doBet 開局下注；doCollect 領取待收款。",
+      "confidence": "已確認",
+      "evidence": "INTERFACE.md／原始實包與 adapter"
+    },
+    {
+      "path": "spinReq.symbol",
+      "types": [
+        "string"
+      ],
+      "examples": [
+        "\"ar1limboplus\""
+      ],
+      "observed_in_rounds": 10,
+      "meaning": "原始遊戲代碼 ar1limboplus。",
+      "confidence": "已確認",
+      "evidence": "INTERFACE.md／原始實包與 adapter"
+    },
+    {
+      "path": "spinReq.c",
+      "types": [
+        "integer"
+      ],
+      "examples": [
+        "2000"
+      ],
+      "observed_in_rounds": 10,
+      "meaning": "本次單位下注金額，來源 IDR；樣本 l=1 時實扣 2000。不要任意套小數位縮放。",
+      "confidence": "已確認",
+      "evidence": "INTERFACE.md／原始實包與 adapter"
+    },
+    {
+      "path": "spinReq.l",
+      "types": [
+        "integer"
+      ],
+      "examples": [
+        "1"
+      ],
+      "observed_in_rounds": 10,
+      "meaning": "原始下注組態參數；本批固定 1，和 c 共同構成已抓取輸入。完整值域未驗證。",
+      "confidence": "可判讀",
+      "evidence": "INTERFACE.md／原始實包與 adapter"
+    },
+    {
+      "path": "spinReq.inp",
+      "types": [
+        "integer"
+      ],
+      "examples": [
+        "200"
+      ],
+      "observed_in_rounds": 10,
+      "meaning": "選定目標倍率 ×100；200 表示 2.00 倍。",
+      "confidence": "已確認",
+      "evidence": "原始 build.js：Limbo_BetManager.SendBetRequest"
+    },
+    {
+      "path": "spinReq.index",
+      "types": [
+        "integer"
+      ],
+      "examples": [
+        "11",
+        "13",
+        "14"
+      ],
+      "observed_in_rounds": 10,
+      "meaning": "請求／回應的通訊序列欄，不能作局號或機率結果；回放要維持當前連線序列。",
+      "confidence": "已確認",
+      "evidence": "INTERFACE.md／原始實包與 adapter"
+    },
+    {
+      "path": "spinReq.counter",
+      "types": [
+        "integer"
+      ],
+      "examples": [
+        "13",
+        "17",
+        "21"
+      ],
+      "observed_in_rounds": 10,
+      "meaning": "通訊／狀態計數，請求與回應不保證相等；不是下注額、倍率或局號。",
+      "confidence": "可判讀",
+      "evidence": "INTERFACE.md／原始實包與 adapter"
+    },
+    {
+      "path": "spinReq.repeat",
+      "types": [
+        "integer"
+      ],
+      "examples": [
+        "0"
+      ],
+      "observed_in_rounds": 10,
+      "meaning": "重複／重送控制欄，本批正常請求皆 0，非 0 流程未驗證。",
+      "confidence": "可判讀",
+      "evidence": "INTERFACE.md／原始實包與 adapter"
+    },
+    {
+      "path": "data",
+      "types": [
+        "object"
+      ],
+      "examples": [
+        "{}／[]"
+      ],
+      "observed_in_rounds": 10,
+      "meaning": "該訊息的原始應用層結果；逐欄位說明見子路徑。",
+      "confidence": "已確認",
+      "evidence": "INTERFACE.md／原始實包與 adapter"
+    },
+    {
+      "path": "data.tw",
+      "types": [
+        "integer"
+      ],
+      "examples": [
+        "0",
+        "4000"
+      ],
+      "observed_in_rounds": 10,
+      "meaning": "本回合總回收／贏分（含本金）；中獎樣本 4000，未中獎 0，入帳仍需看 doCollect。",
+      "confidence": "已確認",
+      "evidence": "INTERFACE.md／原始實包與 adapter"
+    },
+    {
+      "path": "data.rid",
+      "types": [
+        "string"
+      ],
+      "examples": [
+        "\"929777424000\"",
+        "\"929777464000\"",
+        "\"929777481000\""
+      ],
+      "observed_in_rounds": 10,
+      "meaning": "伺服器原始回合單號，字串；對應檔名與 round_id。",
+      "confidence": "已確認",
+      "evidence": "INTERFACE.md／原始實包與 adapter"
+    },
+    {
+      "path": "data.trail",
+      "types": [
+        "object"
+      ],
+      "examples": [
+        "{}／[]"
+      ],
+      "observed_in_rounds": 10,
+      "meaning": "PP trail 原字串拆出的具名結果資料；原始詞法仍在 wire。",
+      "confidence": "已確認",
+      "evidence": "INTERFACE.md／原始實包與 adapter"
+    },
+    {
+      "path": "data.trail.rm",
+      "types": [
+        "number"
+      ],
+      "examples": [
+        "1.14",
+        "1.22",
+        "1.25"
+      ],
+      "observed_in_rounds": 10,
+      "meaning": "本局伺服器結果倍率，前端用於顯示與結果演出；不是玩家設定的目標倍率。",
+      "confidence": "已確認",
+      "evidence": "原始 build.js：Limbo_BetManager.OnSpinResponseReceived"
+    },
+    {
+      "path": "data.trail.tr_rtp",
+      "types": [
+        "number"
+      ],
+      "examples": [
+        "97.5"
+      ],
+      "observed_in_rounds": 10,
+      "meaning": "來源配置的 RTP 標記值，本版 97.5；不是本批樣本計算結果，不用它反推開獎。",
+      "confidence": "可判讀",
+      "evidence": "INTERFACE.md／原始實包與 adapter"
+    },
+    {
+      "path": "data.balance",
+      "types": [
+        "integer"
+      ],
+      "examples": [
+        "3174380",
+        "3176380",
+        "3178380"
+      ],
+      "observed_in_rounds": 10,
+      "meaning": "回應當下的錢包餘額；中獎 doBet 時尚未加待領派彩，doCollect 後才入帳。",
+      "confidence": "已確認",
+      "evidence": "INTERFACE.md／原始實包與 adapter"
+    },
+    {
+      "path": "data.index",
+      "types": [
+        "integer"
+      ],
+      "examples": [
+        "11",
+        "13",
+        "14"
+      ],
+      "observed_in_rounds": 10,
+      "meaning": "請求／回應的通訊序列欄，不能作局號或機率結果；回放要維持當前連線序列。",
+      "confidence": "已確認",
+      "evidence": "INTERFACE.md／原始實包與 adapter"
+    },
+    {
+      "path": "data.balance_cash",
+      "types": [
+        "integer"
+      ],
+      "examples": [
+        "3174380",
+        "3176380",
+        "3178380"
+      ],
+      "observed_in_rounds": 10,
+      "meaning": "現金餘額分項，本批等於 balance；不要再與 balance 相加。",
+      "confidence": "已確認",
+      "evidence": "INTERFACE.md／原始實包與 adapter"
+    },
+    {
+      "path": "data.balance_bonus",
+      "types": [
+        "integer"
+      ],
+      "examples": [
+        "0"
+      ],
+      "observed_in_rounds": 10,
+      "meaning": "獎勵／紅利餘額分項，本批均 0；非 0 規則未實測。",
+      "confidence": "可判讀",
+      "evidence": "INTERFACE.md／原始實包與 adapter"
+    },
+    {
+      "path": "data.na",
+      "types": [
+        "string"
+      ],
+      "examples": [
+        "\"bt\"",
+        "\"c\""
+      ],
+      "observed_in_rounds": 10,
+      "meaning": "下一步協定動作：bt 可再下注，c 表示須 doCollect。",
+      "confidence": "已確認",
+      "evidence": "INTERFACE.md／原始實包與 adapter"
+    },
+    {
+      "path": "data.stime",
+      "types": [
+        "integer"
+      ],
+      "examples": [
+        "1794794447540",
+        "1794794456741",
+        "1794794461025"
+      ],
+      "observed_in_rounds": 10,
+      "meaning": "服務端回應時間戳，Unix 毫秒；非開獎倍率。",
+      "confidence": "已確認",
+      "evidence": "INTERFACE.md／原始實包與 adapter"
+    },
+    {
+      "path": "data.c",
+      "types": [
+        "integer"
+      ],
+      "examples": [
+        "2000"
+      ],
+      "observed_in_rounds": 10,
+      "meaning": "本次單位下注金額，來源 IDR；樣本 l=1 時實扣 2000。不要任意套小數位縮放。",
+      "confidence": "已確認",
+      "evidence": "INTERFACE.md／原始實包與 adapter"
+    },
+    {
+      "path": "data.sver",
+      "types": [
+        "integer"
+      ],
+      "examples": [
+        "5"
+      ],
+      "observed_in_rounds": 10,
+      "meaning": "服務端回應／協定版本標記，本批 5；不是倍數或派彩。",
+      "confidence": "可判讀",
+      "evidence": "INTERFACE.md／原始實包與 adapter"
+    },
+    {
+      "path": "data.counter",
+      "types": [
+        "integer"
+      ],
+      "examples": [
+        "10",
+        "14",
+        "18"
+      ],
+      "observed_in_rounds": 10,
+      "meaning": "通訊／狀態計數，請求與回應不保證相等；不是下注額、倍率或局號。",
+      "confidence": "可判讀",
+      "evidence": "INTERFACE.md／原始實包與 adapter"
+    },
+    {
+      "path": "data.ntp",
+      "types": [
+        "integer"
+      ],
+      "examples": [
+        "-2000",
+        "-4000",
+        "0"
+      ],
+      "observed_in_rounds": 10,
+      "meaning": "Net Position：遊戲工作階段累計淨輸贏的顯示值；下注扣本金、領款加回收，可為負。不是本局派彩。",
+      "confidence": "已確認",
+      "evidence": "logo_info.js：NetPositionFOX；15 筆有序 bet/collect 帳本差額"
+    },
+    {
+      "path": "data.l",
+      "types": [
+        "integer"
+      ],
+      "examples": [
+        "1"
+      ],
+      "observed_in_rounds": 10,
+      "meaning": "原始下注組態參數；本批固定 1，和 c 共同構成已抓取輸入。完整值域未驗證。",
+      "confidence": "可判讀",
+      "evidence": "INTERFACE.md／原始實包與 adapter"
+    },
+    {
+      "path": "data.w",
+      "types": [
+        "integer"
+      ],
+      "examples": [
+        "0",
+        "4000"
+      ],
+      "observed_in_rounds": 10,
+      "meaning": "本次回應的贏分欄；此款樣本等於 tw，不是額外再派一次。",
+      "confidence": "已確認",
+      "evidence": "INTERFACE.md／原始實包與 adapter"
+    },
+    {
+      "path": "data.dp_mu",
+      "types": [
+        "integer"
+      ],
+      "examples": [
+        "2"
+      ],
+      "observed_in_rounds": 5,
+      "meaning": "中獎附帶的倍率資料；本批為 2，與 inp/100 相符。是否對所有玩法都等於目標倍率未確認。",
+      "confidence": "可判讀",
+      "evidence": "INTERFACE.md／原始實包與 adapter"
+    },
+    {
+      "path": "data.dp_w",
+      "types": [
+        "integer"
+      ],
+      "examples": [
+        "4000"
+      ],
+      "observed_in_rounds": 5,
+      "meaning": "中獎附帶的派彩金額資料；本批等於 tw/w=4000，沒有另一筆額外派彩。",
+      "confidence": "可判讀",
+      "evidence": "INTERFACE.md／原始實包與 adapter"
+    },
+    {
+      "path": "data.dp_c",
+      "types": [
+        "integer"
+      ],
+      "examples": [
+        "1"
+      ],
+      "observed_in_rounds": 5,
+      "meaning": "與 dp_mu/dp_w 同時出現的附加派彩標記／計數候選；本批恆為 1。可原樣帶回，但無法只靠目前資料區分旗標或次數。",
+      "confidence": "待確認細節",
+      "evidence": "INTERFACE.md／原始實包與 adapter"
+    },
+    {
+      "path": "settlement",
+      "types": [
+        "object"
+      ],
+      "examples": [
+        "{}／[]"
+      ],
+      "observed_in_rounds": 5,
+      "meaning": "PP 中獎後的獨立 doCollect 交換，不是新局。",
+      "confidence": "已確認",
+      "evidence": "INTERFACE.md／原始實包與 adapter"
+    },
+    {
+      "path": "settlement.spinReq",
+      "types": [
+        "object"
+      ],
+      "examples": [
+        "{}／[]"
+      ],
+      "observed_in_rounds": 5,
+      "meaning": "原始輸入物件；欄位依這個動作解讀。",
+      "confidence": "已確認",
+      "evidence": "INTERFACE.md／原始實包與 adapter"
+    },
+    {
+      "path": "settlement.spinReq.symbol",
+      "types": [
+        "string"
+      ],
+      "examples": [
+        "\"ar1limboplus\""
+      ],
+      "observed_in_rounds": 5,
+      "meaning": "原始遊戲代碼 ar1limboplus。",
+      "confidence": "已確認",
+      "evidence": "INTERFACE.md／原始實包與 adapter"
+    },
+    {
+      "path": "settlement.spinReq.action",
+      "types": [
+        "string"
+      ],
+      "examples": [
+        "\"doCollect\""
+      ],
+      "observed_in_rounds": 5,
+      "meaning": "協定動作：doBet 開局下注；doCollect 領取待收款。",
+      "confidence": "已確認",
+      "evidence": "INTERFACE.md／原始實包與 adapter"
+    },
+    {
+      "path": "settlement.spinReq.index",
+      "types": [
+        "integer"
+      ],
+      "examples": [
+        "10",
+        "12",
+        "4"
+      ],
+      "observed_in_rounds": 5,
+      "meaning": "請求／回應的通訊序列欄，不能作局號或機率結果；回放要維持當前連線序列。",
+      "confidence": "已確認",
+      "evidence": "INTERFACE.md／原始實包與 adapter"
+    },
+    {
+      "path": "settlement.spinReq.counter",
+      "types": [
+        "integer"
+      ],
+      "examples": [
+        "11",
+        "15",
+        "19"
+      ],
+      "observed_in_rounds": 5,
+      "meaning": "通訊／狀態計數，請求與回應不保證相等；不是下注額、倍率或局號。",
+      "confidence": "可判讀",
+      "evidence": "INTERFACE.md／原始實包與 adapter"
+    },
+    {
+      "path": "settlement.spinReq.repeat",
+      "types": [
+        "integer"
+      ],
+      "examples": [
+        "0"
+      ],
+      "observed_in_rounds": 5,
+      "meaning": "重複／重送控制欄，本批正常請求皆 0，非 0 流程未驗證。",
+      "confidence": "可判讀",
+      "evidence": "INTERFACE.md／原始實包與 adapter"
+    },
+    {
+      "path": "settlement.data",
+      "types": [
+        "object"
+      ],
+      "examples": [
+        "{}／[]"
+      ],
+      "observed_in_rounds": 5,
+      "meaning": "該訊息的原始應用層結果；逐欄位說明見子路徑。",
+      "confidence": "已確認",
+      "evidence": "INTERFACE.md／原始實包與 adapter"
+    },
+    {
+      "path": "settlement.data.balance",
+      "types": [
+        "integer"
+      ],
+      "examples": [
+        "3178380",
+        "3180380",
+        "3182380"
+      ],
+      "observed_in_rounds": 5,
+      "meaning": "回應當下的錢包餘額；中獎 doBet 時尚未加待領派彩，doCollect 後才入帳。",
+      "confidence": "已確認",
+      "evidence": "INTERFACE.md／原始實包與 adapter"
+    },
+    {
+      "path": "settlement.data.index",
+      "types": [
+        "integer"
+      ],
+      "examples": [
+        "10",
+        "12",
+        "4"
+      ],
+      "observed_in_rounds": 5,
+      "meaning": "請求／回應的通訊序列欄，不能作局號或機率結果；回放要維持當前連線序列。",
+      "confidence": "已確認",
+      "evidence": "INTERFACE.md／原始實包與 adapter"
+    },
+    {
+      "path": "settlement.data.balance_cash",
+      "types": [
+        "integer"
+      ],
+      "examples": [
+        "3178380",
+        "3180380",
+        "3182380"
+      ],
+      "observed_in_rounds": 5,
+      "meaning": "現金餘額分項，本批等於 balance；不要再與 balance 相加。",
+      "confidence": "已確認",
+      "evidence": "INTERFACE.md／原始實包與 adapter"
+    },
+    {
+      "path": "settlement.data.balance_bonus",
+      "types": [
+        "integer"
+      ],
+      "examples": [
+        "0"
+      ],
+      "observed_in_rounds": 5,
+      "meaning": "獎勵／紅利餘額分項，本批均 0；非 0 規則未實測。",
+      "confidence": "可判讀",
+      "evidence": "INTERFACE.md／原始實包與 adapter"
+    },
+    {
+      "path": "settlement.data.na",
+      "types": [
+        "string"
+      ],
+      "examples": [
+        "\"bt\""
+      ],
+      "observed_in_rounds": 5,
+      "meaning": "下一步協定動作：bt 可再下注，c 表示須 doCollect。",
+      "confidence": "已確認",
+      "evidence": "INTERFACE.md／原始實包與 adapter"
+    },
+    {
+      "path": "settlement.data.stime",
+      "types": [
+        "integer"
+      ],
+      "examples": [
+        "1794794457804",
+        "1794794461715",
+        "1794794464332"
+      ],
+      "observed_in_rounds": 5,
+      "meaning": "服務端回應時間戳，Unix 毫秒；非開獎倍率。",
+      "confidence": "已確認",
+      "evidence": "INTERFACE.md／原始實包與 adapter"
+    },
+    {
+      "path": "settlement.data.sver",
+      "types": [
+        "integer"
+      ],
+      "examples": [
+        "5"
+      ],
+      "observed_in_rounds": 5,
+      "meaning": "服務端回應／協定版本標記，本批 5；不是倍數或派彩。",
+      "confidence": "可判讀",
+      "evidence": "INTERFACE.md／原始實包與 adapter"
+    },
+    {
+      "path": "settlement.data.counter",
+      "types": [
+        "integer"
+      ],
+      "examples": [
+        "12",
+        "16",
+        "20"
+      ],
+      "observed_in_rounds": 5,
+      "meaning": "通訊／狀態計數，請求與回應不保證相等；不是下注額、倍率或局號。",
+      "confidence": "可判讀",
+      "evidence": "INTERFACE.md／原始實包與 adapter"
+    },
+    {
+      "path": "settlement.data.ntp",
+      "types": [
+        "integer"
+      ],
+      "examples": [
+        "0",
+        "2000",
+        "4000"
+      ],
+      "observed_in_rounds": 5,
+      "meaning": "Net Position：遊戲工作階段累計淨輸贏的顯示值；下注扣本金、領款加回收，可為負。不是本局派彩。",
+      "confidence": "已確認",
+      "evidence": "logo_info.js：NetPositionFOX；15 筆有序 bet/collect 帳本差額"
+    }
+  ],
+  "checks": {
+    "source_math_hashes_unchanged": 10,
+    "unmapped_paths": 0,
+    "winning_dp_relationship_matches": 5
+  }
+}

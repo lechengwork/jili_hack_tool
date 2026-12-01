@@ -1,0 +1,58 @@
+{
+  "schema_version": 1,
+  "round_id": "929777490000",
+  "currency": "IDR",
+  "spinReq": {
+    "action": "doBet",
+    "symbol": "ar1limboplus",
+    "c": 2000,
+    "l": 1,
+    "inp": 200,
+    "index": 7,
+    "counter": 13,
+    "repeat": 0
+  },
+  "data": {
+    "tw": 4000,
+    "rid": "929777490000",
+    "dp_mu": 2,
+    "trail": {
+      "rm": 14.96,
+      "tr_rtp": 97.5
+    },
+    "balance": 3178380,
+    "index": 7,
+    "balance_cash": 3178380,
+    "dp_w": 4000,
+    "balance_bonus": 0,
+    "na": "c",
+    "stime": 1794794463601,
+    "dp_c": 1,
+    "c": 2000,
+    "sver": 5,
+    "counter": 14,
+    "ntp": 0,
+    "l": 1,
+    "w": 4000
+  },
+  "settlement": {
+    "spinReq": {
+      "symbol": "ar1limboplus",
+      "action": "doCollect",
+      "index": 8,
+      "counter": 15,
+      "repeat": 0
+    },
+    "data": {
+      "balance": 3182380,
+      "index": 8,
+      "balance_cash": 3182380,
+      "balance_bonus": 0,
+      "na": "bt",
+      "stime": 1794794464332,
+      "sver": 5,
+      "counter": 16,
+      "ntp": 4000
+    }
+  }
+}

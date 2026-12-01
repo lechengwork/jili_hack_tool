@@ -1,0 +1,26 @@
+
+mg_b.90e11990.jpg
+size: 1000,2080
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+main/mg_p
+rotate: false
+xy: 0, 0
+size: 1000, 2080
+orig: 1000, 2080
+offset: 0, 0
+index: -1
+
+mg_b2.e4c9c218.jpg
+size: 1000,2080
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+main/mgb_bg
+rotate: true
+xy: 0, 0
+size: 2080, 1000
+orig: 2080, 1000
+offset: 0, 0
+index: -1

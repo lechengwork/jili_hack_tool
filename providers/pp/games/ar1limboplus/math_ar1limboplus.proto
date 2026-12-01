@@ -1,0 +1,52 @@
+syntax = "proto3";
+package pp.ar1limboplus;
+
+// Captured interface v1. Monetary values are IDR, not integer minor units.
+// Full JSON fidelity (including unknown fields and lexical form) is maintained
+// by math_adapter.py and wire templates, not by protobuf serialization alone.
+message SpinRequest {
+  string action = 1;
+  string symbol = 2;
+  optional double c = 3;
+  optional uint32 l = 4;
+  optional uint32 inp = 5;
+  uint32 index = 6;
+  uint32 counter = 7;
+  uint32 repeat = 8;
+}
+message Trail {
+  double rm = 1;
+  double tr_rtp = 2 [json_name = "tr_rtp"];
+}
+message Result {
+  optional double tw = 1;
+  optional string rid = 2;
+  optional double dp_mu = 3 [json_name = "dp_mu"];
+  Trail trail = 4;
+  double balance = 5;
+  uint32 index = 6;
+  double balance_cash = 7 [json_name = "balance_cash"];
+  optional double dp_w = 8 [json_name = "dp_w"];
+  double balance_bonus = 9 [json_name = "balance_bonus"];
+  string na = 10;
+  uint64 stime = 11;
+  optional uint32 dp_c = 12 [json_name = "dp_c"];
+  optional double c = 13;
+  uint32 sver = 14;
+  uint32 counter = 15;
+  double ntp = 16;
+  optional uint32 l = 17;
+  optional double w = 18;
+}
+message Settlement {
+  SpinRequest spin_req = 1 [json_name = "spinReq"];
+  Result data = 2;
+}
+message MathRound {
+  uint32 schema_version = 1 [json_name = "schema_version"];
+  string round_id = 2 [json_name = "round_id"];
+  string currency = 3;
+  SpinRequest spin_req = 4 [json_name = "spinReq"];
+  Result data = 5;
+  Settlement settlement = 6;
+}

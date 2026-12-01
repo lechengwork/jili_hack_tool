@@ -1,0 +1,42 @@
+
+select_lan_vi_VN.1d1fd838.png
+size: 1024,512
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+4scatter_4_2
+rotate: false
+xy: 755, 361
+size: 158, 33
+orig: 474, 269
+offset: 157, 201
+index: -1
+4scatter_4_5
+rotate: false
+xy: 377, 81
+size: 310, 118
+orig: 474, 269
+offset: 78, 56
+index: -1
+4scatter_4_5_000
+rotate: false
+xy: 377, 201
+size: 376, 193
+orig: 474, 269
+offset: 42, 16
+index: -1
+freespin1
+rotate: false
+xy: 2, 2
+size: 314, 177
+orig: 474, 252
+offset: 72, 75
+index: -1
+freespin1_000
+rotate: false
+xy: 2, 181
+size: 373, 213
+orig: 474, 252
+offset: 43, 39
+index: -1
+select_common.ee44303c.atlas

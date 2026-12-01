@@ -1,0 +1,76 @@
+
+title_ru_RU.3b6ec08b.png
+size: 1024,512
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+color
+rotate: false
+xy: 359, 266
+size: 345, 241
+orig: 356, 241
+offset: 4, 0
+index: -1
+flare
+rotate: false
+xy: 706, 214
+size: 246, 120
+orig: 253, 120
+offset: 3, 0
+index: -1
+glow
+rotate: false
+xy: 2, 157
+size: 355, 350
+orig: 355, 350
+offset: 0, 0
+index: -1
+title
+rotate: false
+xy: 706, 336
+size: 214, 171
+orig: 214, 171
+offset: 0, 0
+index: -1
+title_text1
+rotate: false
+xy: 459, 2
+size: 225, 85
+orig: 225, 104
+offset: 0, 9
+index: -1
+title_text1_p
+rotate: false
+xy: 2, 33
+size: 455, 54
+orig: 455, 75
+offset: 0, 5
+index: -1
+title_text2
+rotate: true
+xy: 922, 337
+size: 170, 68
+orig: 170, 104
+offset: 0, 16
+index: -1
+title_text2_p
+rotate: false
+xy: 359, 211
+size: 335, 53
+orig: 335, 75
+offset: 0, 5
+index: -1
+title_text3
+rotate: false
+xy: 696, 110
+size: 235, 102
+orig: 235, 104
+offset: 0, 0
+index: -1
+title_text3_p
+rotate: false
+xy: 2, 89
+size: 517, 66
+orig: 517, 75
+offset: 0, 2
+index: -1

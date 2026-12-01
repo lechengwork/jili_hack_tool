@@ -1,0 +1,282 @@
+{
+  "https://common-static.prerelease-env.biz/gs2c/common/js/html5-script-external.js": {
+    "sha256": "b7592ed6b6b8e1c80eb5ca42b297c4cccfdfb1d0d8b7520b54acc38a0c4e23ab",
+    "size": 4357,
+    "content_type": "text/javascript"
+  },
+  "https://common-static.prerelease-env.biz/gs2c/common/v1/games-html5/operator_logos/logo_info.js": {
+    "sha256": "3cf117cb3ce016efaea135f12b54a07e8a6b5ba0265d1ef093d002684ac0a0f6",
+    "size": 2403036,
+    "content_type": "text/javascript"
+  },
+  "https://common-static.prerelease-env.biz/gs2c/common/v1/games-html5/games/ar/ar1limboplus/desktop/bootstrap.js?key=817d0": {
+    "sha256": "024debb38580b7a04d23d891d7da6f7a7cefcab2b278eeeefe01c1f0ffe0d334",
+    "size": 101849,
+    "content_type": "text/javascript; charset=utf-8"
+  },
+  "https://common-static.prerelease-env.biz/gs2c/common/v1/games-html5/games/ar/ar1limboplus/desktop/customizations.info?key=817d0": {
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "size": 0,
+    "content_type": "binary/octet-stream"
+  },
+  "https://common-static.prerelease-env.biz/gs2c/common/v1/games-html5/games/ar/ar1limboplus/desktop/style.css?key=817d0": {
+    "sha256": "d339e98f7b517291c347df66ecd331087f7195757149c73c12384c2c6d493100",
+    "size": 19631,
+    "content_type": "text/css"
+  },
+  "https://common-static.prerelease-env.biz/gs2c/common/v1/games-html5/games/ar/ar1limboplus/desktop/packages/zh_desktop.json?key=817d0": {
+    "sha256": "c10d983e5f9108e3a653b08fb8c75eb0025e1fc4606cd4d7851151270f5734b3",
+    "size": 205049,
+    "content_type": "application/json"
+  },
+  "https://common-static.prerelease-env.biz/gs2c/common/v1/games-html5/games/ar/ar1limboplus/desktop/libraries/ui/styles.css?key=817d0": {
+    "sha256": "236ccf0ed47f07bb214e323a7f3920774fa9811d4f0bf9beae82e572a4a0ecfc",
+    "size": 71240,
+    "content_type": "text/css; charset=utf-8"
+  },
+  "https://common-static.prerelease-env.biz/gs2c/common/v1/games-html5/games/ar/ar1limboplus/desktop/packages/zh_GUI_desktop.json?key=817d0": {
+    "sha256": "70d965bb93102bd0ecc5489e5a6ada0bc04bc9665b620c0db63011e5df6f3ce0",
+    "size": 2102481,
+    "content_type": "application/json"
+  },
+  "https://common-static.prerelease-env.biz/gs2c/common/v1/games-html5/games/ar/ar1limboplus/desktop/build.js?key=a1efc9302d41b6ebd25dc4c13d802bf3": {
+    "sha256": "5b8726c904c0d37a24bace0178916e3d1703dd7847ff395eb368a6b568c86066",
+    "size": 3174395,
+    "content_type": "text/javascript; charset=utf-8"
+  },
+  "https://common-static.prerelease-env.biz/gs2c/common/v1/games-html5/games/ar/ar1limboplus/desktop/libraries/ui/specific-ui-hooks.css?key=817d0": {
+    "sha256": "2fb37ebe431df37c4679f71182f0dcd08aab0ad7c231ef387c0fdec1c143c731",
+    "size": 4846,
+    "content_type": "text/css; charset=utf-8"
+  },
+  "https://common-static.prerelease-env.biz/gs2c/common/v1/games-html5/games/ar/ar1limboplus/desktop/libraries/ui/ui-data.js?key=817d0": {
+    "sha256": "e12e71596785c61301d073e6681817147689b2b8384d233ab48e49581023dc38",
+    "size": 39996,
+    "content_type": "text/javascript; charset=utf-8"
+  },
+  "https://common-static.prerelease-env.biz/gs2c/common/v1/games-html5/games/ar/ar1limboplus/desktop/libraries/ui/i18n/fonts/zh.css?key=817d0": {
+    "sha256": "7dee7be55c73d6739135df8a5936707e02edb331449fde4843113a49d06a8cc3",
+    "size": 32388,
+    "content_type": "text/css; charset=utf-8"
+  },
+  "https://common-static.prerelease-env.biz/gs2c/common/v1/games-html5/games/ar/ar1limboplus/desktop/libraries/ui/main.js?key=817d0": {
+    "sha256": "4d89b5da201987bd15071c20146ae77bf9804b5b674185071621e62212b3b595",
+    "size": 1061730,
+    "content_type": "text/javascript; charset=utf-8"
+  },
+  "https://common-static.prerelease-env.biz/gs2c/common/v1/games-html5/games/ar/ar1limboplus/desktop/libraries/ui/ui-hooks.js?key=817d0": {
+    "sha256": "49e72f0b11312bb45ecf57793e7283ce7a29cadea02ce6f55e16697f73671132",
+    "size": 34535,
+    "content_type": "text/javascript; charset=utf-8"
+  },
+  "https://common-static.prerelease-env.biz/gs2c/common/v1/games-html5/games/ar/ar1limboplus/desktop/libraries/ui/specific-ui-hooks.js?key=817d0": {
+    "sha256": "4fa37b6d28d7a21146d691849d7b041594de635c415a326cc9e97e0d91575691",
+    "size": 63392,
+    "content_type": "text/javascript; charset=utf-8"
+  },
+  "https://common-static.prerelease-env.biz/gs2c/common/v1/games-html5/games/ar/ar1limboplus/desktop/client/resources.json?key=6cceed2c3df17f5d15339c6e65bcb650": {
+    "sha256": "314e1e368b6f8d853a331771879d2189e5413f96faba6aaed8cd472c6065ee51",
+    "size": 385557,
+    "content_type": "application/json"
+  },
+  "https://common-static.prerelease-env.biz/gs2c/common/v1/games-html5/games/ar/ar1limboplus/desktop/client/game.json?key=90f34832da5cc218bd0961873e228d83": {
+    "sha256": "49352720f0bedcfe77db338fdf3d7b815b9d67bf6ac4320de647d405c6f27ee8",
+    "size": 37312,
+    "content_type": "application/json"
+  },
+  "https://common-static.prerelease-env.biz/gs2c/common/v1/games-html5/games/ar/ar1limboplus/desktop/game/GUI005.json?key=11ae5bed954ab21754f0c0fcbdc6fc1a": {
+    "sha256": "7b099103feccda2a62b4cf4f57ee872c94dcdf7f3c72445498b15db6eeb4954d",
+    "size": 626325,
+    "content_type": "application/json"
+  },
+  "https://common-static.prerelease-env.biz/gs2c/common/v1/games-html5/games/ar/ar1limboplus/desktop/game/GUI004.json?key=35243aebb079cc7f7765a5526309a8fb": {
+    "sha256": "a832dc54896f41931e25341d50acbeffcba82d4cfd81b89b358afaaf85a21e21",
+    "size": 583783,
+    "content_type": "application/json"
+  },
+  "https://common-static.prerelease-env.biz/gs2c/common/v1/games-html5/games/ar/ar1limboplus/desktop/game/GUI002.json?key=b53f37c08d4e2727ee694bf9c156150d": {
+    "sha256": "b13d727b4c73ad72f9d600eb5337304a9bba5bf9a97c0b9e1785f1cc593dd82c",
+    "size": 1237767,
+    "content_type": "application/json"
+  },
+  "https://common-static.prerelease-env.biz/gs2c/common/v1/games-html5/games/ar/ar1limboplus/desktop/game/GUI000.json?key=1e1b254094e115707ba6738a3d171521": {
+    "sha256": "7bec026d2aee7599f2c5ce2dd11f16ff0cb996aefb434a34a7b5ba05da1a752c",
+    "size": 892448,
+    "content_type": "application/json"
+  },
+  "https://common-static.prerelease-env.biz/gs2c/common/v1/games-html5/games/ar/ar1limboplus/desktop/game/GUI003.json?key=d5866ec0c0fc0f8e10c2f84e316efd4f": {
+    "sha256": "834a68c45ea7a5946c2b7371cab3b50abdd51a82cb3893512a509f405f518ae5",
+    "size": 1191085,
+    "content_type": "application/json"
+  },
+  "https://common-static.prerelease-env.biz/gs2c/common/v1/games-html5/games/ar/ar1limboplus/desktop/game/GUI001.json?key=c06a97d63d59eb59d85f72556c753eba": {
+    "sha256": "1fd85c14277ddba452bf6f67f0bcd78c7151a14be61d3e8f941ab26b90717c97",
+    "size": 1169237,
+    "content_type": "application/json"
+  },
+  "https://common-static.prerelease-env.biz/gs2c/common/v1/games-html5/games/ar/ar1limboplus/desktop/game/GUI006.json?key=348fa8b27fbb493c150363f1b7e9d06d": {
+    "sha256": "366081602512df9b20c7caf1456bda495c8c70b3a996094c46f28c25062ebb62",
+    "size": 589670,
+    "content_type": "application/json"
+  },
+  "https://common-static.prerelease-env.biz/gs2c/common/v1/games-html5/games/ar/ar1limboplus/desktop/game/GUI007.json?key=fd8510e67286f2e2a05ebe18ef848d60": {
+    "sha256": "f3fe61fc0ff1e840f6f4f86ebcbd2e36817065a5d8288706271e2e9480588639",
+    "size": 595545,
+    "content_type": "application/json"
+  },
+  "https://common-static.prerelease-env.biz/gs2c/common/v1/games-html5/games/ar/ar1limboplus/desktop/game/GUI008.json?key=144cc0d9d31d2e44ee75ecdd1e79a291": {
+    "sha256": "c1f9b983da2b1d4263bf025d8863eff43d23327996f8c04efd7ed766725a06a8",
+    "size": 619622,
+    "content_type": "application/json"
+  },
+  "https://common-static.prerelease-env.biz/gs2c/common/v1/games-html5/games/ar/ar1limboplus/desktop/game/GUI009.json?key=38e76fa4c8f336e3181023e532cd1825": {
+    "sha256": "809462b818501eeb169e5f227945d24f73038325277213f5a5f53c7ecf2ad801",
+    "size": 875663,
+    "content_type": "application/json"
+  },
+  "https://common-static.prerelease-env.biz/gs2c/common/v1/games-html5/games/ar/ar1limboplus/desktop/game/GUI011.json?key=ba092643636683d4d56ab8efd649e8ad": {
+    "sha256": "4d631e36a8f27477e8e358a315383f1ec6a9dba4dcdea355acc0c92c1f1bdd5c",
+    "size": 934717,
+    "content_type": "application/json"
+  },
+  "https://common-static.prerelease-env.biz/gs2c/common/v1/games-html5/games/ar/ar1limboplus/desktop/game/GUI010.json?key=2187f61ef6adaf98b4133f794fdbbeaf": {
+    "sha256": "980ba27bea44148ec5306b5873d0c58bbeede2b02344b1edd3d551eb8b448f13",
+    "size": 1177352,
+    "content_type": "application/json"
+  },
+  "https://common-static.prerelease-env.biz/gs2c/common/v1/games-html5/games/ar/ar1limboplus/desktop/game/GUI_resources003.json?key=79270aba57da793fc9d36111a2a6c370": {
+    "sha256": "6d79ab0307d7ec11aedb9b55da069428cc33a65fd0cd9923940751d4ae6d9308",
+    "size": 604879,
+    "content_type": "application/json"
+  },
+  "https://common-static.prerelease-env.biz/gs2c/common/v1/games-html5/games/ar/ar1limboplus/desktop/game/GUI_resources002.json?key=39ed315be781c999e43b44c6791021f9": {
+    "sha256": "4504cbf462b8f178f50fcf5936e9b659c30243d59981cc28c1411fafe2db8212",
+    "size": 614841,
+    "content_type": "application/json"
+  },
+  "https://common-static.prerelease-env.biz/gs2c/common/v1/games-html5/games/ar/ar1limboplus/desktop/game/GUI_resources001.json?key=fbce9681babdfcb046e63018bcade3c0": {
+    "sha256": "df372d28b4cce24d6c4b825489e11fc0f3c8f5ce1e12edbbaf8a8ed59e9a780c",
+    "size": 534721,
+    "content_type": "application/json"
+  },
+  "https://common-static.prerelease-env.biz/gs2c/common/v1/games-html5/games/ar/ar1limboplus/desktop/game/GUI_resources005.json?key=6012f8ba19c6939882e0bca3aef941ee": {
+    "sha256": "a4abbd4214c8903ddcf2728ecf7e10f76193ced1cf2f6e5e0072fddcf6d1a6f8",
+    "size": 782013,
+    "content_type": "application/json"
+  },
+  "https://common-static.prerelease-env.biz/gs2c/common/v1/games-html5/games/ar/ar1limboplus/desktop/game/GUI_resources000.json?key=45d76f29826d8fb8cde7f7e4ed4b3c39": {
+    "sha256": "78a9046020b58a92612f3fdf1a7f1eba520e4a645fb5989c5b687580c9888d1e",
+    "size": 537284,
+    "content_type": "application/json"
+  },
+  "https://common-static.prerelease-env.biz/gs2c/common/v1/games-html5/games/ar/ar1limboplus/desktop/game/GUI_resources004.json?key=74fe7791b659f0d6facc277d2be0a0f6": {
+    "sha256": "c93e917a57c9645929b72722e9d802ed7a417fb3c62a5ab542317897e8c6cf2c",
+    "size": 844681,
+    "content_type": "application/json"
+  },
+  "https://common-static.prerelease-env.biz/gs2c/common/v1/games-html5/games/ar/ar1limboplus/desktop/game/GUI_resources009.json?key=444b7022376820469c0734aa6d5967d1": {
+    "sha256": "75a6ea2214b5a846302e4f76ae4963c411c49f683be5ce89043a3284ab79c2c6",
+    "size": 347740,
+    "content_type": "application/json"
+  },
+  "https://common-static.prerelease-env.biz/gs2c/common/v1/games-html5/games/ar/ar1limboplus/desktop/game/GUI_resources007.json?key=775813b0270f4879848b457a92242941": {
+    "sha256": "acdce46aa7c8eeb246ed60f08f31df36e3a56e10f5b281a704ec7bca29832150",
+    "size": 537403,
+    "content_type": "application/json"
+  },
+  "https://common-static.prerelease-env.biz/gs2c/common/v1/games-html5/games/ar/ar1limboplus/desktop/game/GUI_resources006.json?key=b65b3883f2bb403451e0126ac1b63c09": {
+    "sha256": "fce9898da1d7f19f79913b348e0e7d42857c82568a9b4449c688ef59fbbe8347",
+    "size": 625803,
+    "content_type": "application/json"
+  },
+  "https://common-static.prerelease-env.biz/gs2c/common/v1/games-html5/games/ar/ar1limboplus/desktop/game/GUI_resources008.json?key=10dd8e7aaff795bd09f0602c56aa79e7": {
+    "sha256": "c7840f675c51fe24a204f00bb406557b076c612637e5db6ffd443b3d2ca48c43",
+    "size": 708077,
+    "content_type": "application/json"
+  },
+  "https://common-static.prerelease-env.biz/gs2c/common/v1/games-html5/games/ar/ar1limboplus/desktop/game/game002.json?key=0b3000bdbb6c38f83f1ae62645bd826c": {
+    "sha256": "8116320a86147cbdddfac855ffac08894a6648f59f05e50329b3ea81b971e03d",
+    "size": 19901,
+    "content_type": "application/json"
+  },
+  "https://common-static.prerelease-env.biz/gs2c/common/v1/games-html5/games/ar/ar1limboplus/desktop/game/game000.json?key=24011eee9f7b90b7062bec6cd4619e16": {
+    "sha256": "e2cf181867613662cd3826c33d9718d1aee5ce544a90c4062aee69f316c9cc95",
+    "size": 988874,
+    "content_type": "application/json"
+  },
+  "https://common-static.prerelease-env.biz/gs2c/common/v1/games-html5/games/ar/ar1limboplus/desktop/game/game001.json?key=0f13277e7a94475e562db49916f4e45f": {
+    "sha256": "5d51d724a37b09d6bb8fdf2bdd9e7e53b87434e4765fc600e4ef54cf66e5e1ae",
+    "size": 912444,
+    "content_type": "application/json"
+  },
+  "https://common-static.prerelease-env.biz/gs2c/common/v1/games-html5/games/ar/ar1limboplus/desktop/game/main_resources002.json?key=f0d643a9878cd013b93726a59d2629b2": {
+    "sha256": "d9b674b9921f83b4572ff4c212158b13b55a974556d1edae36590646af869f55",
+    "size": 636585,
+    "content_type": "application/json"
+  },
+  "https://common-static.prerelease-env.biz/gs2c/common/v1/games-html5/games/ar/ar1limboplus/desktop/game/main_resources005.json?key=ac2f23b55b46ff394565286f81620e76": {
+    "sha256": "393892dfb8f364ca210e7387721c0c3e258b98b94214fe87e943b33f0357ee14",
+    "size": 639794,
+    "content_type": "application/json"
+  },
+  "https://common-static.prerelease-env.biz/gs2c/common/v1/games-html5/games/ar/ar1limboplus/desktop/game/main_resources003.json?key=7e9f0da54f2e31d14488bd63c293cce4": {
+    "sha256": "6465b4d7504efe30f8ccbfda90d7a4a1fa0f92e72446ced40bdbf1c534d0d276",
+    "size": 690465,
+    "content_type": "application/json"
+  },
+  "https://common-static.prerelease-env.biz/gs2c/common/v1/games-html5/games/ar/ar1limboplus/desktop/game/main_resources001.json?key=196c5007df8db593e311bdbff593ff77": {
+    "sha256": "c1ce9c8ad97ea3eaa6616f35957f7a20867da89550e69f86dfffe3e965f0b559",
+    "size": 543279,
+    "content_type": "application/json"
+  },
+  "https://common-static.prerelease-env.biz/gs2c/common/v1/games-html5/games/ar/ar1limboplus/desktop/game/main_resources000.json?key=0e4c4004b4c1440abce1585e41b4f0d2": {
+    "sha256": "7cf615a9c2509316f72b67245197ad24105ea06cae5526c880cdbd51273a68c1",
+    "size": 883158,
+    "content_type": "application/json"
+  },
+  "https://common-static.prerelease-env.biz/gs2c/common/v1/games-html5/games/ar/ar1limboplus/desktop/game/main_resources004.json?key=d8bb350b3eaeb74ab53b67b2f3cdccc5": {
+    "sha256": "67deceddedb1e41a8d6c4db6dc6bf144f046aaa5877ed0af5b5a5365d616840b",
+    "size": 1008343,
+    "content_type": "application/json"
+  },
+  "https://common-static.prerelease-env.biz/gs2c/common/v1/games-html5/games/ar/ar1limboplus/desktop/game/main_resources006.json?key=445cb82a4c1b518db637cc69f30fd4fb": {
+    "sha256": "9edc9cf19ded5bba8dbc374f543421e0a4be6daa6bac9f45c9cfd17f231e6caf",
+    "size": 274843,
+    "content_type": "application/json"
+  },
+  "https://common-static.prerelease-env.biz/gs2c/common/v1/games-html5/games/ar/ar1limboplus/desktop/game/other_resources001.json?key=3fa154311c428e3b047ecc15391ef95e": {
+    "sha256": "a979897518e466af25f65b394751d27cf084abf6fed8bf9d75b9f447db2dc036",
+    "size": 67098,
+    "content_type": "application/json"
+  },
+  "https://common-static.prerelease-env.biz/gs2c/common/v1/games-html5/games/ar/ar1limboplus/desktop/game/other_resources000.json?key=367242aa8117989099269daf2393789b": {
+    "sha256": "4d4577b740f381c276ffdf0cdbc7bcbdf5e5509afa15c72e62b4be4cb61b459a",
+    "size": 535472,
+    "content_type": "application/json"
+  },
+  "https://common-static.prerelease-env.biz/gs2c/common/v1/games-html5/games/ar/ar1limboplus/desktop/libraries/ui/i18n/gs/en.json?key=817d0": {
+    "sha256": "ad971badc104a088a099aced82d618c97bbbd661f24938da099e8467c718ff6b",
+    "size": 2483,
+    "content_type": "application/json"
+  },
+  "https://common-static.prerelease-env.biz/gs2c/common/v1/games-html5/games/ar/ar1limboplus/desktop/libraries/ui/i18n/gs/zh.json?key=817d0": {
+    "sha256": "a697d223fe36c29f3a7d7b6def10aaca01df0baa79bf1fafd2b79ad1c3623a6d",
+    "size": 2485,
+    "content_type": "application/json"
+  },
+  "https://common-static.prerelease-env.biz/gs2c/common/v1/games-html5/games/ar/ar1limboplus/desktop/game/res/9f365729dbd66974897a98b0751adad4.png?key=817d0": {
+    "sha256": "d9aef12b2f2b2cbae4c20fcd2ecb9842e18588d7ab605babb60d8b63fa33a2ea",
+    "size": 17874,
+    "content_type": "image/png"
+  },
+  "https://common-static.prerelease-env.biz/gs2c/common/v1/games-html5/games/ar/ar1limboplus/desktop/game/GUI_sounds.ogg.json?key=4b86f900651cc37e146ea1297b34fd08": {
+    "sha256": "87084ca2d453de562b53083b21f7598d1c8c4ac55ca98198a8bbdd939c9d0dfa",
+    "size": 570489,
+    "content_type": "application/json"
+  },
+  "https://common-static.prerelease-env.biz/gs2c/common/v1/games-html5/games/ar/ar1limboplus/desktop/game/sounds.ogg.json?key=8fd2a25ab0648bed0be629da65be16c5": {
+    "sha256": "11ceccfc1e5362fc2af8d44ba889ac03e27f99b1cc8883ef4ffcbdb193b6f599",
+    "size": 2986221,
+    "content_type": "application/json"
+  }
+}

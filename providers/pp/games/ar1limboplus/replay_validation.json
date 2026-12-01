@@ -1,0 +1,31 @@
+{
+  "browser_verified": true,
+  "verified_at": "2026-11-16",
+  "mode": "offline",
+  "sample_rounds": 10,
+  "request_signatures": [
+    {
+      "action": "doBet",
+      "c": 2000,
+      "l": 1,
+      "inp": 200
+    }
+  ],
+  "browser_checks": {
+    "entry": true,
+    "loss_rm_1_27": true,
+    "win_rm_4_44": true,
+    "modified_math_rm_3_33": true
+  },
+  "mutation_screenshot": "analysis/mock_math_3_33.jpg",
+  "limitations": [
+    "IDR only; c=2000, l=1, inp=200 captured",
+    "Windows and mobile not tested",
+    "Sample replay; not a probability generator"
+  ],
+  "tests": "python3 -m unittest test_replay -v",
+  "automated_tests_passed": 5,
+  "proto_compiled": true,
+  "google_protobuf_rounds_verified": 10,
+  "assets_sha256_verified": 56
+}

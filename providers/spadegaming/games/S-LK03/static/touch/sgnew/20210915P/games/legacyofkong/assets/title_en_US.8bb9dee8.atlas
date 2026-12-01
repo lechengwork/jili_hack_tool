@@ -1,0 +1,76 @@
+
+title_en_US.e7ac0560.png
+size: 2048,512
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+color
+rotate: false
+xy: 410, 235
+size: 394, 275
+orig: 406, 275
+offset: 4, 0
+index: -1
+flare
+rotate: false
+xy: 806, 239
+size: 282, 138
+orig: 290, 138
+offset: 3, 0
+index: -1
+glow
+rotate: false
+xy: 2, 110
+size: 406, 400
+orig: 406, 400
+offset: 0, 0
+index: -1
+title
+rotate: false
+xy: 410, 38
+size: 245, 195
+orig: 245, 195
+offset: 0, 0
+index: -1
+title_text1
+rotate: false
+xy: 1257, 371
+size: 239, 78
+orig: 269, 119
+offset: 15, 20
+index: -1
+title_text1_p
+rotate: false
+xy: 806, 451
+size: 526, 59
+orig: 607, 70
+offset: 41, 3
+index: -1
+title_text2
+rotate: false
+xy: 1498, 370
+size: 204, 79
+orig: 269, 119
+offset: 32, 20
+index: -1
+title_text2_p
+rotate: false
+xy: 1334, 451
+size: 453, 59
+orig: 607, 70
+offset: 77, 1
+index: -1
+title_text3
+rotate: false
+xy: 2, 2
+size: 220, 106
+orig: 269, 119
+offset: 25, 6
+index: -1
+title_text3_p
+rotate: false
+xy: 806, 379
+size: 449, 70
+orig: 607, 70
+offset: 86, 0
+index: -1

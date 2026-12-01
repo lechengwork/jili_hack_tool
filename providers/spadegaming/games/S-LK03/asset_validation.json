@@ -1,0 +1,2040 @@
+{
+  "required": 727,
+  "present": 727,
+  "missing": [],
+  "format_invalid": [],
+  "file_type_counts": {
+    ".js": 2,
+    ".atlas": 104,
+    ".json": 167,
+    ".png": 374,
+    ".mp3": 42,
+    ".xml": 4,
+    ".jpg": 29,
+    ".ogg": 3,
+    ".css": 1,
+    ".jsp": 1
+  },
+  "images": {
+    "touch/sgnew/20210915P/games/legacyofkong/assets/bgbanner.76629fef.png": {
+      "format": "PNG",
+      "width": 25,
+      "height": 500
+    },
+    "touch/sgnew/20210915P/games/legacyofkong/assets/bigwin_coin.cfc58c78.png": {
+      "format": "PNG",
+      "width": 1024,
+      "height": 1024
+    },
+    "touch/sgnew/20210915P/games/legacyofkong/assets/bigwin_common.459b595a.png": {
+      "format": "PNG",
+      "width": 1024,
+      "height": 256
+    },
+    "touch/sgnew/20210915P/games/legacyofkong/assets/bigwin_lan2_bn_BN.b47f276d.png": {
+      "format": "PNG",
+      "width": 1024,
+      "height": 1024
+    },
+    "touch/sgnew/20210915P/games/legacyofkong/assets/bigwin_lan2_es_ES.a9c119f4.png": {
+      "format": "PNG",
+      "width": 1024,
+      "height": 1024
+    },
+    "touch/sgnew/20210915P/games/legacyofkong/assets/bigwin_lan2_fr_FR.b48d4320.png": {
+      "format": "PNG",
+      "width": 1024,
+      "height": 1024
+    },
+    "touch/sgnew/20210915P/games/legacyofkong/assets/bigwin_lan2_hi_HI.b55bdf63.png": {
+      "format": "PNG",
+      "width": 1024,
+      "height": 1024
+    },
+    "touch/sgnew/20210915P/games/legacyofkong/assets/bigwin_lan2_id_ID.f4a9f38a.png": {
+      "format": "PNG",
+      "width": 1024,
+      "height": 256
+    },
+    "touch/sgnew/20210915P/games/legacyofkong/assets/bigwin_lan2_it_IT.ee448518.png": {
+      "format": "PNG",
+      "width": 1024,
+      "height": 1024
+    },
+    "touch/sgnew/20210915P/games/legacyofkong/assets/bigwin_lan2_ja_JP.96d0c2fa.png": {
+      "format": "PNG",
+      "width": 1024,
+      "height": 256
+    },
+    "touch/sgnew/20210915P/games/legacyofkong/assets/bigwin_lan2_ko_KR.a8a78d53.png": {
+      "format": "PNG",
+      "width": 1024,
+      "height": 256
+    },
+    "touch/sgnew/20210915P/games/legacyofkong/assets/bigwin_lan2_pt_PT.39e5bd8f.png": {
+      "format": "PNG",
+      "width": 1024,
+      "height": 1024
+    },
+    "touch/sgnew/20210915P/games/legacyofkong/assets/bigwin_lan2_ro_RO.16bac6ab.png": {
+      "format": "PNG",
+      "width": 1024,
+      "height": 1024
+    },
+    "touch/sgnew/20210915P/games/legacyofkong/assets/bigwin_lan2_ru_RU.f28c758d.png": {
+      "format": "PNG",
+      "width": 1024,
+      "height": 256
+    },
+    "touch/sgnew/20210915P/games/legacyofkong/assets/bigwin_lan2_th_TH.0aa4dbda.png": {
+      "format": "PNG",
+      "width": 1024,
+      "height": 256
+    },
+    "touch/sgnew/20210915P/games/legacyofkong/assets/bigwin_lan2_tr_TR.1bf94ae9.png": {
+      "format": "PNG",
+      "width": 1024,
+      "height": 1024
+    },
+    "touch/sgnew/20210915P/games/legacyofkong/assets/bigwin_lan2_vi_VN.9c7696a5.png": {
+      "format": "PNG",
+      "width": 1024,
+      "height": 1024
+    },
+    "touch/sgnew/20210915P/games/legacyofkong/assets/bigwin_lan3_fr_FR.312ce552.png": {
+      "format": "PNG",
+      "width": 1024,
+      "height": 256
+    },
+    "touch/sgnew/20210915P/games/legacyofkong/assets/bigwin_lan_bn_BN.9324d374.png": {
+      "format": "PNG",
+      "width": 1024,
+      "height": 1024
+    },
+    "touch/sgnew/20210915P/games/legacyofkong/assets/bigwin_lan_en_US.3cd16d1b.png": {
+      "format": "PNG",
+      "width": 1024,
+      "height": 1024
+    },
+    "touch/sgnew/20210915P/games/legacyofkong/assets/bigwin_lan_es_ES.2081e957.png": {
+      "format": "PNG",
+      "width": 1024,
+      "height": 1024
+    },
+    "touch/sgnew/20210915P/games/legacyofkong/assets/bigwin_lan_fr_FR.380b5011.png": {
+      "format": "PNG",
+      "width": 1024,
+      "height": 1024
+    },
+    "touch/sgnew/20210915P/games/legacyofkong/assets/bigwin_lan_hi_HI.dcfe8017.png": {
+      "format": "PNG",
+      "width": 1024,
+      "height": 1024
+    },
+    "touch/sgnew/20210915P/games/legacyofkong/assets/bigwin_lan_id_ID.143db116.png": {
+      "format": "PNG",
+      "width": 1024,
+      "height": 1024
+    },
+    "touch/sgnew/20210915P/games/legacyofkong/assets/bigwin_lan_it_IT.8fdb6650.png": {
+      "format": "PNG",
+      "width": 1024,
+      "height": 1024
+    },
+    "touch/sgnew/20210915P/games/legacyofkong/assets/bigwin_lan_ja_JP.d61ef4ba.png": {
+      "format": "PNG",
+      "width": 1024,
+      "height": 1024
+    },
+    "touch/sgnew/20210915P/games/legacyofkong/assets/bigwin_lan_ko_KR.bbd762af.png": {
+      "format": "PNG",
+      "width": 1024,
+      "height": 1024
+    },
+    "touch/sgnew/20210915P/games/legacyofkong/assets/bigwin_lan_pt_PT.e664304c.png": {
+      "format": "PNG",
+      "width": 1024,
+      "height": 1024
+    },
+    "touch/sgnew/20210915P/games/legacyofkong/assets/bigwin_lan_ro_RO.c40525ac.png": {
+      "format": "PNG",
+      "width": 1024,
+      "height": 1024
+    },
+    "touch/sgnew/20210915P/games/legacyofkong/assets/bigwin_lan_ru_RU.6ab14d5e.png": {
+      "format": "PNG",
+      "width": 1024,
+      "height": 1024
+    },
+    "touch/sgnew/20210915P/games/legacyofkong/assets/bigwin_lan_th_TH.9fafb567.png": {
+      "format": "PNG",
+      "width": 1024,
+      "height": 1024
+    },
+    "touch/sgnew/20210915P/games/legacyofkong/assets/bigwin_lan_tr_TR.3d5db931.png": {
+      "format": "PNG",
+      "width": 1024,
+      "height": 1024
+    },
+    "touch/sgnew/20210915P/games/legacyofkong/assets/bigwin_lan_vi_VN.2ddebc85.png": {
+      "format": "PNG",
+      "width": 1024,
+      "height": 1024
+    },
+    "touch/sgnew/20210915P/games/legacyofkong/assets/bigwin_lan_zh_CN.ef061e07.png": {
+      "format": "PNG",
+      "width": 1024,
+      "height": 1024
+    },
+    "touch/sgnew/20210915P/games/legacyofkong/assets/bigwin_num.5dd66523.png": {
+      "format": "PNG",
+      "width": 363,
+      "height": 347
+    },
+    "touch/sgnew/20210915P/games/legacyofkong/assets/buyfeature_common.6b53c496.png": {
+      "format": "PNG",
+      "width": 1024,
+      "height": 1024
+    },
+    "touch/sgnew/20210915P/games/legacyofkong/assets/buyfeature_lan_bn_BN.3cdf5ec2.png": {
+      "format": "PNG",
+      "width": 512,
+      "height": 1024
+    },
+    "touch/sgnew/20210915P/games/legacyofkong/assets/buyfeature_lan_en_US.5acee395.png": {
+      "format": "PNG",
+      "width": 256,
+      "height": 1024
+    },
+    "touch/sgnew/20210915P/games/legacyofkong/assets/buyfeature_lan_es_ES.78cf5573.png": {
+      "format": "PNG",
+      "width": 256,
+      "height": 1024
+    },
+    "touch/sgnew/20210915P/games/legacyofkong/assets/buyfeature_lan_fr_FR.600ff982.png": {
+      "format": "PNG",
+      "width": 256,
+      "height": 1024
+    },
+    "touch/sgnew/20210915P/games/legacyofkong/assets/buyfeature_lan_hi_HI.58bcfe2e.png": {
+      "format": "PNG",
+      "width": 512,
+      "height": 1024
+    },
+    "touch/sgnew/20210915P/games/legacyofkong/assets/buyfeature_lan_id_ID.1a9e64e5.png": {
+      "format": "PNG",
+      "width": 256,
+      "height": 1024
+    },
+    "touch/sgnew/20210915P/games/legacyofkong/assets/buyfeature_lan_it_IT.69f07ee1.png": {
+      "format": "PNG",
+      "width": 256,
+      "height": 1024
+    },
+    "touch/sgnew/20210915P/games/legacyofkong/assets/buyfeature_lan_ja_JP.11b2be9d.png": {
+      "format": "PNG",
+      "width": 512,
+      "height": 512
+    },
+    "touch/sgnew/20210915P/games/legacyofkong/assets/buyfeature_lan_ko_KR.790dfdf0.png": {
+      "format": "PNG",
+      "width": 512,
+      "height": 512
+    },
+    "touch/sgnew/20210915P/games/legacyofkong/assets/buyfeature_lan_pt_PT.b40817f3.png": {
+      "format": "PNG",
+      "width": 256,
+      "height": 1024
+    },
+    "touch/sgnew/20210915P/games/legacyofkong/assets/buyfeature_lan_ro_RO.6a458ee9.png": {
+      "format": "PNG",
+      "width": 256,
+      "height": 1024
+    },
+    "touch/sgnew/20210915P/games/legacyofkong/assets/buyfeature_lan_ru_RU.f35c4568.png": {
+      "format": "PNG",
+      "width": 256,
+      "height": 1024
+    },
+    "touch/sgnew/20210915P/games/legacyofkong/assets/buyfeature_lan_th_TH.7fad6cc4.png": {
+      "format": "PNG",
+      "width": 512,
+      "height": 512
+    },
+    "touch/sgnew/20210915P/games/legacyofkong/assets/buyfeature_lan_tr_TR.eba8eb24.png": {
+      "format": "PNG",
+      "width": 256,
+      "height": 1024
+    },
+    "touch/sgnew/20210915P/games/legacyofkong/assets/buyfeature_lan_vi_VN.3953b974.png": {
+      "format": "PNG",
+      "width": 256,
+      "height": 1024
+    },
+    "touch/sgnew/20210915P/games/legacyofkong/assets/buyfeature_lan_zh_CN.335d7cb1.png": {
+      "format": "PNG",
+      "width": 512,
+      "height": 512
+    },
+    "touch/sgnew/20210915P/games/legacyofkong/assets/buyfeature_num.98946783.png": {
+      "format": "PNG",
+      "width": 199,
+      "height": 185
+    },
+    "touch/sgnew/20210915P/games/legacyofkong/assets/coin.53805646.png": {
+      "format": "PNG",
+      "width": 1024,
+      "height": 2048
+    },
+    "touch/sgnew/20210915P/games/legacyofkong/assets/controlbar_frame.c1a26e1f.png": {
+      "format": "PNG",
+      "width": 2010,
+      "height": 2010
+    },
+    "touch/sgnew/20210915P/games/legacyofkong/assets/controlbar_frame2.001c6739.png": {
+      "format": "PNG",
+      "width": 2010,
+      "height": 2010
+    },
+    "touch/sgnew/20210915P/games/legacyofkong/assets/controlbar_main.afdc26c4.png": {
+      "format": "PNG",
+      "width": 1444,
+      "height": 734
+    },
+    "touch/sgnew/20210915P/games/legacyofkong/assets/fg.43b1d86b.png": {
+      "format": "PNG",
+      "width": 1024,
+      "height": 1024
+    },
+    "touch/sgnew/20210915P/games/legacyofkong/assets/fg_b.3fc05daa.jpg": {
+      "format": "JPEG",
+      "width": 1000,
+      "height": 2080
+    },
+    "touch/sgnew/20210915P/games/legacyofkong/assets/fg_b2.354b199f.jpg": {
+      "format": "JPEG",
+      "width": 1000,
+      "height": 2080
+    },
+    "touch/sgnew/20210915P/games/legacyofkong/assets/fg_effect.2ac7bf38.png": {
+      "format": "PNG",
+      "width": 1024,
+      "height": 1024
+    },
+    "touch/sgnew/20210915P/games/legacyofkong/assets/fly.8ee2958f.png": {
+      "format": "PNG",
+      "width": 512,
+      "height": 256
+    },
+    "touch/sgnew/20210915P/games/legacyofkong/assets/free_common.5afb2cec.png": {
+      "format": "PNG",
+      "width": 1024,
+      "height": 2048
+    },
+    "touch/sgnew/20210915P/games/legacyofkong/assets/free_common2.494da923.png": {
+      "format": "PNG",
+      "width": 1024,
+      "height": 2048
+    },
+    "touch/sgnew/20210915P/games/legacyofkong/assets/free_lan_bn_BN.37adef39.png": {
+      "format": "PNG",
+      "width": 512,
+      "height": 1024
+    },
+    "touch/sgnew/20210915P/games/legacyofkong/assets/free_lan_en_US.9c6006a4.png": {
+      "format": "PNG",
+      "width": 512,
+      "height": 1024
+    },
+    "touch/sgnew/20210915P/games/legacyofkong/assets/free_lan_es_ES.e03fe0e2.png": {
+      "format": "PNG",
+      "width": 512,
+      "height": 1024
+    },
+    "touch/sgnew/20210915P/games/legacyofkong/assets/free_lan_fr_FR.74932041.png": {
+      "format": "PNG",
+      "width": 512,
+      "height": 1024
+    },
+    "touch/sgnew/20210915P/games/legacyofkong/assets/free_lan_hi_HI.b15b0737.png": {
+      "format": "PNG",
+      "width": 512,
+      "height": 1024
+    },
+    "touch/sgnew/20210915P/games/legacyofkong/assets/free_lan_id_ID.72ea58e1.png": {
+      "format": "PNG",
+      "width": 512,
+      "height": 1024
+    },
+    "touch/sgnew/20210915P/games/legacyofkong/assets/free_lan_it_IT.aa0693fd.png": {
+      "format": "PNG",
+      "width": 512,
+      "height": 1024
+    },
+    "touch/sgnew/20210915P/games/legacyofkong/assets/free_lan_ja_JP.1d0b18be.png": {
+      "format": "PNG",
+      "width": 512,
+      "height": 1024
+    },
+    "touch/sgnew/20210915P/games/legacyofkong/assets/free_lan_ko_KR.8836c678.png": {
+      "format": "PNG",
+      "width": 512,
+      "height": 1024
+    },
+    "touch/sgnew/20210915P/games/legacyofkong/assets/free_lan_pt_PT.20029735.png": {
+      "format": "PNG",
+      "width": 512,
+      "height": 1024
+    },
+    "touch/sgnew/20210915P/games/legacyofkong/assets/free_lan_ro_RO.0865f9e3.png": {
+      "format": "PNG",
+      "width": 512,
+      "height": 1024
+    },
+    "touch/sgnew/20210915P/games/legacyofkong/assets/free_lan_ru_RU.3e02af1f.png": {
+      "format": "PNG",
+      "width": 512,
+      "height": 1024
+    },
+    "touch/sgnew/20210915P/games/legacyofkong/assets/free_lan_th_TH.cf4d833a.png": {
+      "format": "PNG",
+      "width": 512,
+      "height": 1024
+    },
+    "touch/sgnew/20210915P/games/legacyofkong/assets/free_lan_tr_TR.6545d2e4.png": {
+      "format": "PNG",
+      "width": 512,
+      "height": 1024
+    },
+    "touch/sgnew/20210915P/games/legacyofkong/assets/free_lan_vi_VN.121b39d9.png": {
+      "format": "PNG",
+      "width": 512,
+      "height": 1024
+    },
+    "touch/sgnew/20210915P/games/legacyofkong/assets/free_lan_zh_CN.eb9b89e1.png": {
+      "format": "PNG",
+      "width": 512,
+      "height": 1024
+    },
+    "touch/sgnew/20210915P/games/legacyofkong/assets/free_number.8c5ef5af.png": {
+      "format": "PNG",
+      "width": 96,
+      "height": 100
+    },
+    "touch/sgnew/20210915P/games/legacyofkong/assets/help_base.b7ae38ea.png": {
+      "format": "PNG",
+      "width": 1374,
+      "height": 229
+    },
+    "touch/sgnew/20210915P/games/legacyofkong/assets/help_lan_en_US.8e08c139.png": {
+      "format": "PNG",
+      "width": 856,
+      "height": 377
+    },
+    "touch/sgnew/20210915P/games/legacyofkong/assets/help_lan_pt_PT.47300668.png": {
+      "format": "PNG",
+      "width": 856,
+      "height": 377
+    },
+    "touch/sgnew/20210915P/games/legacyofkong/assets/help_lan_ru_RU.83dc0a51.png": {
+      "format": "PNG",
+      "width": 856,
+      "height": 377
+    },
+    "touch/sgnew/20210915P/games/legacyofkong/assets/help_lan_zh_CN.0c250636.png": {
+      "format": "PNG",
+      "width": 856,
+      "height": 377
+    },
+    "touch/sgnew/20210915P/games/legacyofkong/assets/kong.bc88dfd7.png": {
+      "format": "PNG",
+      "width": 1024,
+      "height": 1024
+    },
+    "touch/sgnew/20210915P/games/legacyofkong/assets/kong2.8985e1f1.png": {
+      "format": "PNG",
+      "width": 512,
+      "height": 256
+    },
+    "touch/sgnew/20210915P/games/legacyofkong/assets/line_num.00e63baf.png": {
+      "format": "PNG",
+      "width": 409,
+      "height": 368
+    },
+    "touch/sgnew/20210915P/games/legacyofkong/assets/mg.16aa3f57.png": {
+      "format": "PNG",
+      "width": 1024,
+      "height": 1024
+    },
+    "touch/sgnew/20210915P/games/legacyofkong/assets/mg2.45d9214d.png": {
+      "format": "PNG",
+      "width": 1024,
+      "height": 1024
+    },
+    "touch/sgnew/20210915P/games/legacyofkong/assets/mg3.da3c80e1.png": {
+      "format": "PNG",
+      "width": 1024,
+      "height": 1024
+    },
+    "touch/sgnew/20210915P/games/legacyofkong/assets/mg_b.90e11990.jpg": {
+      "format": "JPEG",
+      "width": 1000,
+      "height": 2080
+    },
+    "touch/sgnew/20210915P/games/legacyofkong/assets/mg_b2.e4c9c218.jpg": {
+      "format": "JPEG",
+      "width": 1000,
+      "height": 2080
+    },
+    "touch/sgnew/20210915P/games/legacyofkong/assets/mg_c.9c139f56.png": {
+      "format": "PNG",
+      "width": 1024,
+      "height": 1024
+    },
+    "touch/sgnew/20210915P/games/legacyofkong/assets/payout.8fcaee9a.png": {
+      "format": "PNG",
+      "width": 1024,
+      "height": 1024
+    },
+    "touch/sgnew/20210915P/games/legacyofkong/assets/paytable_base.47cab38a.png": {
+      "format": "PNG",
+      "width": 1278,
+      "height": 986
+    },
+    "touch/sgnew/20210915P/games/legacyofkong/assets/paytable_lan_bn_BN.b5a30df7.png": {
+      "format": "PNG",
+      "width": 1757,
+      "height": 861
+    },
+    "touch/sgnew/20210915P/games/legacyofkong/assets/paytable_lan_en_US.5bb62ee2.png": {
+      "format": "PNG",
+      "width": 1757,
+      "height": 861
+    },
+    "touch/sgnew/20210915P/games/legacyofkong/assets/paytable_lan_es_ES.3c3c0959.png": {
+      "format": "PNG",
+      "width": 1757,
+      "height": 861
+    },
+    "touch/sgnew/20210915P/games/legacyofkong/assets/paytable_lan_fr_FR.38936bd2.png": {
+      "format": "PNG",
+      "width": 1757,
+      "height": 861
+    },
+    "touch/sgnew/20210915P/games/legacyofkong/assets/paytable_lan_hi_HI.4c5a7c58.png": {
+      "format": "PNG",
+      "width": 1757,
+      "height": 861
+    },
+    "touch/sgnew/20210915P/games/legacyofkong/assets/paytable_lan_id_ID.d8cdb86b.png": {
+      "format": "PNG",
+      "width": 1757,
+      "height": 861
+    },
+    "touch/sgnew/20210915P/games/legacyofkong/assets/paytable_lan_it_IT.55b932c1.png": {
+      "format": "PNG",
+      "width": 1757,
+      "height": 861
+    },
+    "touch/sgnew/20210915P/games/legacyofkong/assets/paytable_lan_ja_JP.aec951cb.png": {
+      "format": "PNG",
+      "width": 1757,
+      "height": 861
+    },
+    "touch/sgnew/20210915P/games/legacyofkong/assets/paytable_lan_ko_KR.4edccfc2.png": {
+      "format": "PNG",
+      "width": 1757,
+      "height": 861
+    },
+    "touch/sgnew/20210915P/games/legacyofkong/assets/paytable_lan_pt_PT.0058b51b.png": {
+      "format": "PNG",
+      "width": 1757,
+      "height": 861
+    },
+    "touch/sgnew/20210915P/games/legacyofkong/assets/paytable_lan_ro_RO.3c978fe1.png": {
+      "format": "PNG",
+      "width": 1757,
+      "height": 861
+    },
+    "touch/sgnew/20210915P/games/legacyofkong/assets/paytable_lan_ru_RU.1f512465.png": {
+      "format": "PNG",
+      "width": 1757,
+      "height": 861
+    },
+    "touch/sgnew/20210915P/games/legacyofkong/assets/paytable_lan_th_TH.9453bb6b.png": {
+      "format": "PNG",
+      "width": 1757,
+      "height": 861
+    },
+    "touch/sgnew/20210915P/games/legacyofkong/assets/paytable_lan_tr_TR.316ad9af.png": {
+      "format": "PNG",
+      "width": 1757,
+      "height": 861
+    },
+    "touch/sgnew/20210915P/games/legacyofkong/assets/paytable_lan_vi_VN.22d19620.png": {
+      "format": "PNG",
+      "width": 1757,
+      "height": 861
+    },
+    "touch/sgnew/20210915P/games/legacyofkong/assets/paytable_lan_zh_CN.f19879f3.png": {
+      "format": "PNG",
+      "width": 1757,
+      "height": 861
+    },
+    "touch/sgnew/20210915P/games/legacyofkong/assets/reelback_fg.3cd38679.png": {
+      "format": "PNG",
+      "width": 787,
+      "height": 736
+    },
+    "touch/sgnew/20210915P/games/legacyofkong/assets/reelback_front_fg.b4b4409d.png": {
+      "format": "PNG",
+      "width": 787,
+      "height": 736
+    },
+    "touch/sgnew/20210915P/games/legacyofkong/assets/reelback_front_mg.f4a248b8.png": {
+      "format": "PNG",
+      "width": 792,
+      "height": 745
+    },
+    "touch/sgnew/20210915P/games/legacyofkong/assets/reelback_mg.fdcf499f.png": {
+      "format": "PNG",
+      "width": 792,
+      "height": 745
+    },
+    "touch/sgnew/20210915P/games/legacyofkong/assets/select_common.d88351c6.png": {
+      "format": "PNG",
+      "width": 1024,
+      "height": 512
+    },
+    "touch/sgnew/20210915P/games/legacyofkong/assets/select_lan_bn_BN.9736daf7.png": {
+      "format": "PNG",
+      "width": 1024,
+      "height": 512
+    },
+    "touch/sgnew/20210915P/games/legacyofkong/assets/select_lan_en_US.99a65d26.png": {
+      "format": "PNG",
+      "width": 512,
+      "height": 512
+    },
+    "touch/sgnew/20210915P/games/legacyofkong/assets/select_lan_es_ES.dca925b1.png": {
+      "format": "PNG",
+      "width": 512,
+      "height": 512
+    },
+    "touch/sgnew/20210915P/games/legacyofkong/assets/select_lan_fr_FR.bd851be5.png": {
+      "format": "PNG",
+      "width": 512,
+      "height": 512
+    },
+    "touch/sgnew/20210915P/games/legacyofkong/assets/select_lan_hi_HI.04d3604b.png": {
+      "format": "PNG",
+      "width": 1024,
+      "height": 512
+    },
+    "touch/sgnew/20210915P/games/legacyofkong/assets/select_lan_id_ID.aac67687.png": {
+      "format": "PNG",
+      "width": 512,
+      "height": 512
+    },
+    "touch/sgnew/20210915P/games/legacyofkong/assets/select_lan_it_IT.9d2d2d35.png": {
+      "format": "PNG",
+      "width": 512,
+      "height": 512
+    },
+    "touch/sgnew/20210915P/games/legacyofkong/assets/select_lan_ja_JP.38b3fc93.png": {
+      "format": "PNG",
+      "width": 1024,
+      "height": 512
+    },
+    "touch/sgnew/20210915P/games/legacyofkong/assets/select_lan_ko_KR.16ff6217.png": {
+      "format": "PNG",
+      "width": 1024,
+      "height": 512
+    },
+    "touch/sgnew/20210915P/games/legacyofkong/assets/select_lan_pt_PT.9c3f448d.png": {
+      "format": "PNG",
+      "width": 1024,
+      "height": 512
+    },
+    "touch/sgnew/20210915P/games/legacyofkong/assets/select_lan_ro_RO.21900a96.png": {
+      "format": "PNG",
+      "width": 512,
+      "height": 512
+    },
+    "touch/sgnew/20210915P/games/legacyofkong/assets/select_lan_ru_RU.aaf9ea1d.png": {
+      "format": "PNG",
+      "width": 512,
+      "height": 512
+    },
+    "touch/sgnew/20210915P/games/legacyofkong/assets/select_lan_th_TH.0c4adb5f.png": {
+      "format": "PNG",
+      "width": 1024,
+      "height": 512
+    },
+    "touch/sgnew/20210915P/games/legacyofkong/assets/select_lan_tr_TR.d2af65b8.png": {
+      "format": "PNG",
+      "width": 1024,
+      "height": 512
+    },
+    "touch/sgnew/20210915P/games/legacyofkong/assets/select_lan_vi_VN.1d1fd838.png": {
+      "format": "PNG",
+      "width": 1024,
+      "height": 512
+    },
+    "touch/sgnew/20210915P/games/legacyofkong/assets/select_lan_zh_CN.c720356a.png": {
+      "format": "PNG",
+      "width": 1024,
+      "height": 256
+    },
+    "touch/sgnew/20210915P/games/legacyofkong/assets/social_lan_en_US_social.045e5e84.png": {
+      "format": "PNG",
+      "width": 256,
+      "height": 1024
+    },
+    "touch/sgnew/20210915P/games/legacyofkong/assets/speedup.89002e2a.png": {
+      "format": "PNG",
+      "width": 1024,
+      "height": 1024
+    },
+    "touch/sgnew/20210915P/games/legacyofkong/assets/sym_0.776ea8aa.png": {
+      "format": "PNG",
+      "width": 1024,
+      "height": 1024
+    },
+    "touch/sgnew/20210915P/games/legacyofkong/assets/sym_02.19e04275.png": {
+      "format": "PNG",
+      "width": 1024,
+      "height": 512
+    },
+    "touch/sgnew/20210915P/games/legacyofkong/assets/sym_0_a.6418f121.png": {
+      "format": "PNG",
+      "width": 1024,
+      "height": 512
+    },
+    "touch/sgnew/20210915P/games/legacyofkong/assets/sym_1.d351eebc.png": {
+      "format": "PNG",
+      "width": 1024,
+      "height": 1024
+    },
+    "touch/sgnew/20210915P/games/legacyofkong/assets/sym_10.31401ddd.png": {
+      "format": "PNG",
+      "width": 256,
+      "height": 256
+    },
+    "touch/sgnew/20210915P/games/legacyofkong/assets/sym_11.af12ec4e.png": {
+      "format": "PNG",
+      "width": 512,
+      "height": 256
+    },
+    "touch/sgnew/20210915P/games/legacyofkong/assets/sym_12.28360a58.png": {
+      "format": "PNG",
+      "width": 1024,
+      "height": 1024
+    },
+    "touch/sgnew/20210915P/games/legacyofkong/assets/sym_13.aae253da.png": {
+      "format": "PNG",
+      "width": 1024,
+      "height": 512
+    },
+    "touch/sgnew/20210915P/games/legacyofkong/assets/sym_13_a.3676a164.png": {
+      "format": "PNG",
+      "width": 1024,
+      "height": 1024
+    },
+    "touch/sgnew/20210915P/games/legacyofkong/assets/sym_13_a2.553a4855.png": {
+      "format": "PNG",
+      "width": 512,
+      "height": 256
+    },
+    "touch/sgnew/20210915P/games/legacyofkong/assets/sym_1_a.4538c367.png": {
+      "format": "PNG",
+      "width": 1024,
+      "height": 512
+    },
+    "touch/sgnew/20210915P/games/legacyofkong/assets/sym_2.eaafd25e.png": {
+      "format": "PNG",
+      "width": 1024,
+      "height": 512
+    },
+    "touch/sgnew/20210915P/games/legacyofkong/assets/sym_2_a.0c2f5074.png": {
+      "format": "PNG",
+      "width": 1024,
+      "height": 256
+    },
+    "touch/sgnew/20210915P/games/legacyofkong/assets/sym_3.479a9c68.png": {
+      "format": "PNG",
+      "width": 512,
+      "height": 512
+    },
+    "touch/sgnew/20210915P/games/legacyofkong/assets/sym_4.52a8b666.png": {
+      "format": "PNG",
+      "width": 1024,
+      "height": 512
+    },
+    "touch/sgnew/20210915P/games/legacyofkong/assets/sym_5.75c6e9ae.png": {
+      "format": "PNG",
+      "width": 1024,
+      "height": 256
+    },
+    "touch/sgnew/20210915P/games/legacyofkong/assets/sym_5_a.12e38731.png": {
+      "format": "PNG",
+      "width": 128,
+      "height": 128
+    },
+    "touch/sgnew/20210915P/games/legacyofkong/assets/sym_6.2f0fe6ca.png": {
+      "format": "PNG",
+      "width": 1024,
+      "height": 256
+    },
+    "touch/sgnew/20210915P/games/legacyofkong/assets/sym_7.7d06d959.png": {
+      "format": "PNG",
+      "width": 256,
+      "height": 256
+    },
+    "touch/sgnew/20210915P/games/legacyofkong/assets/sym_8.91430ffd.png": {
+      "format": "PNG",
+      "width": 256,
+      "height": 256
+    },
+    "touch/sgnew/20210915P/games/legacyofkong/assets/sym_9.b8c0ec01.png": {
+      "format": "PNG",
+      "width": 256,
+      "height": 256
+    },
+    "touch/sgnew/20210915P/games/legacyofkong/assets/sym_effect.f9d94e70.png": {
+      "format": "PNG",
+      "width": 1024,
+      "height": 1024
+    },
+    "touch/sgnew/20210915P/games/legacyofkong/assets/sym_effect2.c6678112.png": {
+      "format": "PNG",
+      "width": 1024,
+      "height": 1024
+    },
+    "touch/sgnew/20210915P/games/legacyofkong/assets/sym_effect3.07c02455.png": {
+      "format": "PNG",
+      "width": 1024,
+      "height": 1024
+    },
+    "touch/sgnew/20210915P/games/legacyofkong/assets/sym_effect4.109c8780.png": {
+      "format": "PNG",
+      "width": 1024,
+      "height": 1024
+    },
+    "touch/sgnew/20210915P/games/legacyofkong/assets/sym_effect5.d7416004.png": {
+      "format": "PNG",
+      "width": 1024,
+      "height": 1024
+    },
+    "touch/sgnew/20210915P/games/legacyofkong/assets/sym_effect6.68f8715e.png": {
+      "format": "PNG",
+      "width": 1024,
+      "height": 1024
+    },
+    "touch/sgnew/20210915P/games/legacyofkong/assets/sym_kuang.aab401a0.png": {
+      "format": "PNG",
+      "width": 1024,
+      "height": 1024
+    },
+    "touch/sgnew/20210915P/games/legacyofkong/assets/symbols.5574571f.png": {
+      "format": "PNG",
+      "width": 1024,
+      "height": 1024
+    },
+    "touch/sgnew/20210915P/games/legacyofkong/assets/symbols2.683f1831.png": {
+      "format": "PNG",
+      "width": 1024,
+      "height": 1024
+    },
+    "touch/sgnew/20210915P/games/legacyofkong/assets/symbols3.e1916630.png": {
+      "format": "PNG",
+      "width": 1024,
+      "height": 1024
+    },
+    "touch/sgnew/20210915P/games/legacyofkong/assets/symbols4.16eda15d.png": {
+      "format": "PNG",
+      "width": 512,
+      "height": 1024
+    },
+    "touch/sgnew/20210915P/games/legacyofkong/assets/symbols_rect.0003f757.png": {
+      "format": "PNG",
+      "width": 512,
+      "height": 512
+    },
+    "touch/sgnew/20210915P/games/legacyofkong/assets/title_bn_BN.6ecbae61.png": {
+      "format": "PNG",
+      "width": 1024,
+      "height": 1024
+    },
+    "touch/sgnew/20210915P/games/legacyofkong/assets/title_en_US.e7ac0560.png": {
+      "format": "PNG",
+      "width": 2048,
+      "height": 512
+    },
+    "touch/sgnew/20210915P/games/legacyofkong/assets/title_es_ES.045bcb48.png": {
+      "format": "PNG",
+      "width": 2048,
+      "height": 512
+    },
+    "touch/sgnew/20210915P/games/legacyofkong/assets/title_fr_FR.afe8e6a9.png": {
+      "format": "PNG",
+      "width": 2048,
+      "height": 512
+    },
+    "touch/sgnew/20210915P/games/legacyofkong/assets/title_hi_HI.4aa13719.png": {
+      "format": "PNG",
+      "width": 1024,
+      "height": 512
+    },
+    "touch/sgnew/20210915P/games/legacyofkong/assets/title_id_ID.a33821ad.png": {
+      "format": "PNG",
+      "width": 1024,
+      "height": 512
+    },
+    "touch/sgnew/20210915P/games/legacyofkong/assets/title_it_IT.d855f3d1.png": {
+      "format": "PNG",
+      "width": 2048,
+      "height": 512
+    },
+    "touch/sgnew/20210915P/games/legacyofkong/assets/title_ja_JP.4291136a.png": {
+      "format": "PNG",
+      "width": 1024,
+      "height": 512
+    },
+    "touch/sgnew/20210915P/games/legacyofkong/assets/title_ko_KR.ba0747a3.png": {
+      "format": "PNG",
+      "width": 1024,
+      "height": 512
+    },
+    "touch/sgnew/20210915P/games/legacyofkong/assets/title_pt_PT.5266c6b8.png": {
+      "format": "PNG",
+      "width": 2048,
+      "height": 512
+    },
+    "touch/sgnew/20210915P/games/legacyofkong/assets/title_ro_RO.d4876d6d.png": {
+      "format": "PNG",
+      "width": 2048,
+      "height": 512
+    },
+    "touch/sgnew/20210915P/games/legacyofkong/assets/title_ru_RU.3b6ec08b.png": {
+      "format": "PNG",
+      "width": 1024,
+      "height": 512
+    },
+    "touch/sgnew/20210915P/games/legacyofkong/assets/title_th_TH.a1daacf7.png": {
+      "format": "PNG",
+      "width": 1024,
+      "height": 1024
+    },
+    "touch/sgnew/20210915P/games/legacyofkong/assets/title_tr_TR.229dba1e.png": {
+      "format": "PNG",
+      "width": 1024,
+      "height": 512
+    },
+    "touch/sgnew/20210915P/games/legacyofkong/assets/title_vi_VN.51368971.png": {
+      "format": "PNG",
+      "width": 1024,
+      "height": 512
+    },
+    "touch/sgnew/20210915P/games/legacyofkong/assets/title_zh_CN.bb49c2f0.png": {
+      "format": "PNG",
+      "width": 2048,
+      "height": 512
+    },
+    "touch/sgnew/20210915P/games/legacyofkong/assets/totalwin.62a29ec0.png": {
+      "format": "PNG",
+      "width": 1024,
+      "height": 1024
+    },
+    "touch/sgnew/20210915P/games/legacyofkong/assets/tutorial_bg.158da00b.jpg": {
+      "format": "JPEG",
+      "width": 2080,
+      "height": 1000
+    },
+    "touch/sgnew/20210915P/games/legacyofkong/assets/tutorial_bg_p.503a702f.jpg": {
+      "format": "JPEG",
+      "width": 1000,
+      "height": 2080
+    },
+    "touch/sgnew/20210915P/games/legacyofkong/assets/tutorial_com.ed794d12.png": {
+      "format": "PNG",
+      "width": 512,
+      "height": 2048
+    },
+    "touch/sgnew/20210915P/games/legacyofkong/assets/tutorial_lan_bn_BN.0ee68f38.png": {
+      "format": "PNG",
+      "width": 1024,
+      "height": 1024
+    },
+    "touch/sgnew/20210915P/games/legacyofkong/assets/tutorial_lan_en_US.e34588e5.png": {
+      "format": "PNG",
+      "width": 1024,
+      "height": 1024
+    },
+    "touch/sgnew/20210915P/games/legacyofkong/assets/tutorial_lan_es_ES.8eae3a17.png": {
+      "format": "PNG",
+      "width": 512,
+      "height": 2048
+    },
+    "touch/sgnew/20210915P/games/legacyofkong/assets/tutorial_lan_fr_FR.019531ed.png": {
+      "format": "PNG",
+      "width": 512,
+      "height": 2048
+    },
+    "touch/sgnew/20210915P/games/legacyofkong/assets/tutorial_lan_hi_HI.ab4b3896.png": {
+      "format": "PNG",
+      "width": 1024,
+      "height": 1024
+    },
+    "touch/sgnew/20210915P/games/legacyofkong/assets/tutorial_lan_id_ID.acf9646f.png": {
+      "format": "PNG",
+      "width": 512,
+      "height": 2048
+    },
+    "touch/sgnew/20210915P/games/legacyofkong/assets/tutorial_lan_it_IT.bb26a792.png": {
+      "format": "PNG",
+      "width": 512,
+      "height": 2048
+    },
+    "touch/sgnew/20210915P/games/legacyofkong/assets/tutorial_lan_ja_JP.86db9c29.png": {
+      "format": "PNG",
+      "width": 1024,
+      "height": 1024
+    },
+    "touch/sgnew/20210915P/games/legacyofkong/assets/tutorial_lan_ko_KR.d849074d.png": {
+      "format": "PNG",
+      "width": 1024,
+      "height": 1024
+    },
+    "touch/sgnew/20210915P/games/legacyofkong/assets/tutorial_lan_pt_PT.cfdc4539.png": {
+      "format": "PNG",
+      "width": 512,
+      "height": 2048
+    },
+    "touch/sgnew/20210915P/games/legacyofkong/assets/tutorial_lan_ro_RO.3133433c.png": {
+      "format": "PNG",
+      "width": 512,
+      "height": 2048
+    },
+    "touch/sgnew/20210915P/games/legacyofkong/assets/tutorial_lan_ru_RU.5451c4b5.png": {
+      "format": "PNG",
+      "width": 512,
+      "height": 2048
+    },
+    "touch/sgnew/20210915P/games/legacyofkong/assets/tutorial_lan_th_TH.667c9f47.png": {
+      "format": "PNG",
+      "width": 1024,
+      "height": 1024
+    },
+    "touch/sgnew/20210915P/games/legacyofkong/assets/tutorial_lan_tr_TR.82d61b27.png": {
+      "format": "PNG",
+      "width": 1024,
+      "height": 1024
+    },
+    "touch/sgnew/20210915P/games/legacyofkong/assets/tutorial_lan_vi_VN.5b902770.png": {
+      "format": "PNG",
+      "width": 512,
+      "height": 2048
+    },
+    "touch/sgnew/20210915P/games/legacyofkong/assets/tutorial_lan_zh_CN.f25b4f68.png": {
+      "format": "PNG",
+      "width": 1024,
+      "height": 1024
+    },
+    "touch/sgnew/common/componentsnew/assets/controlbar_autospin.0b9cd924.png": {
+      "format": "PNG",
+      "width": 1354,
+      "height": 1939
+    },
+    "touch/sgnew/common/componentsnew/assets/controlbar_autospin_lan_bn_BN.ad39c947.png": {
+      "format": "PNG",
+      "width": 1616,
+      "height": 108
+    },
+    "touch/sgnew/common/componentsnew/assets/controlbar_autospin_lan_en_US.cfabb34f.png": {
+      "format": "PNG",
+      "width": 1727,
+      "height": 113
+    },
+    "touch/sgnew/common/componentsnew/assets/controlbar_autospin_lan_es_ES.5b838ad4.png": {
+      "format": "PNG",
+      "width": 1543,
+      "height": 123
+    },
+    "touch/sgnew/common/componentsnew/assets/controlbar_autospin_lan_fr_FR.59952956.png": {
+      "format": "PNG",
+      "width": 1594,
+      "height": 123
+    },
+    "touch/sgnew/common/componentsnew/assets/controlbar_autospin_lan_hi_HI.6eb94b3f.png": {
+      "format": "PNG",
+      "width": 1518,
+      "height": 116
+    },
+    "touch/sgnew/common/componentsnew/assets/controlbar_autospin_lan_id_ID.3d387fbc.png": {
+      "format": "PNG",
+      "width": 1191,
+      "height": 123
+    },
+    "touch/sgnew/common/componentsnew/assets/controlbar_autospin_lan_it_IT.8244dc5d.png": {
+      "format": "PNG",
+      "width": 1779,
+      "height": 113
+    },
+    "touch/sgnew/common/componentsnew/assets/controlbar_autospin_lan_ja_JP.9de67cfc.png": {
+      "format": "PNG",
+      "width": 1671,
+      "height": 123
+    },
+    "touch/sgnew/common/componentsnew/assets/controlbar_autospin_lan_ko_KR.8e0137e7.png": {
+      "format": "PNG",
+      "width": 1008,
+      "height": 123
+    },
+    "touch/sgnew/common/componentsnew/assets/controlbar_autospin_lan_pt_PT.ec93b9ec.png": {
+      "format": "PNG",
+      "width": 1658,
+      "height": 113
+    },
+    "touch/sgnew/common/componentsnew/assets/controlbar_autospin_lan_ro_RO.1ba860ab.png": {
+      "format": "PNG",
+      "width": 1695,
+      "height": 113
+    },
+    "touch/sgnew/common/componentsnew/assets/controlbar_autospin_lan_ru_RU.9065f88c.png": {
+      "format": "PNG",
+      "width": 1930,
+      "height": 123
+    },
+    "touch/sgnew/common/componentsnew/assets/controlbar_autospin_lan_th_TH.e337c26d.png": {
+      "format": "PNG",
+      "width": 1463,
+      "height": 123
+    },
+    "touch/sgnew/common/componentsnew/assets/controlbar_autospin_lan_tr_TR.20fd4bdc.png": {
+      "format": "PNG",
+      "width": 1406,
+      "height": 123
+    },
+    "touch/sgnew/common/componentsnew/assets/controlbar_autospin_lan_vi_VN.2fd9a506.png": {
+      "format": "PNG",
+      "width": 1679,
+      "height": 123
+    },
+    "touch/sgnew/common/componentsnew/assets/controlbar_autospin_lan_zh_CN.ee1e6c4c.png": {
+      "format": "PNG",
+      "width": 942,
+      "height": 123
+    },
+    "touch/sgnew/common/componentsnew/assets/controlbar_bottom.c0bc7562.png": {
+      "format": "PNG",
+      "width": 255,
+      "height": 117
+    },
+    "touch/sgnew/common/componentsnew/assets/controlbar_coin.63a56678.png": {
+      "format": "PNG",
+      "width": 1522,
+      "height": 458
+    },
+    "touch/sgnew/common/componentsnew/assets/freespinpromotion.677ea1d8.png": {
+      "format": "PNG",
+      "width": 1434,
+      "height": 1980
+    },
+    "touch/sgnew/common/componentsnew/assets/freespinpromotion.80d254b6.png": {
+      "format": "PNG",
+      "width": 2037,
+      "height": 220
+    },
+    "touch/sgnew/common/componentsnew/assets/freespinpromotion_lan_bn_BN.d99e0626.png": {
+      "format": "PNG",
+      "width": 1668,
+      "height": 476
+    },
+    "touch/sgnew/common/componentsnew/assets/freespinpromotion_lan_bn_BN.f20f4c52.png": {
+      "format": "PNG",
+      "width": 1481,
+      "height": 504
+    },
+    "touch/sgnew/common/componentsnew/assets/freespinpromotion_lan_en_US.6a0725ee.png": {
+      "format": "PNG",
+      "width": 2025,
+      "height": 354
+    },
+    "touch/sgnew/common/componentsnew/assets/freespinpromotion_lan_en_US.f94aa4eb.png": {
+      "format": "PNG",
+      "width": 1257,
+      "height": 502
+    },
+    "touch/sgnew/common/componentsnew/assets/freespinpromotion_lan_es_ES.03ee2e61.png": {
+      "format": "PNG",
+      "width": 1947,
+      "height": 352
+    },
+    "touch/sgnew/common/componentsnew/assets/freespinpromotion_lan_es_ES.63550b9d.png": {
+      "format": "PNG",
+      "width": 1880,
+      "height": 411
+    },
+    "touch/sgnew/common/componentsnew/assets/freespinpromotion_lan_fr_FR.3c0e274f.png": {
+      "format": "PNG",
+      "width": 1584,
+      "height": 495
+    },
+    "touch/sgnew/common/componentsnew/assets/freespinpromotion_lan_fr_FR.8315c8d7.png": {
+      "format": "PNG",
+      "width": 1945,
+      "height": 367
+    },
+    "touch/sgnew/common/componentsnew/assets/freespinpromotion_lan_hi_HI.41de0a07.png": {
+      "format": "PNG",
+      "width": 2029,
+      "height": 394
+    },
+    "touch/sgnew/common/componentsnew/assets/freespinpromotion_lan_hi_HI.ac46c0fc.png": {
+      "format": "PNG",
+      "width": 1438,
+      "height": 506
+    },
+    "touch/sgnew/common/componentsnew/assets/freespinpromotion_lan_id_ID.822615ae.png": {
+      "format": "PNG",
+      "width": 2048,
+      "height": 381
+    },
+    "touch/sgnew/common/componentsnew/assets/freespinpromotion_lan_id_ID.f9cc1266.png": {
+      "format": "PNG",
+      "width": 2048,
+      "height": 351
+    },
+    "touch/sgnew/common/componentsnew/assets/freespinpromotion_lan_ja_JP.1ac67868.png": {
+      "format": "PNG",
+      "width": 1998,
+      "height": 338
+    },
+    "touch/sgnew/common/componentsnew/assets/freespinpromotion_lan_ja_JP.6e2ae6ed.png": {
+      "format": "PNG",
+      "width": 1945,
+      "height": 396
+    },
+    "touch/sgnew/common/componentsnew/assets/freespinpromotion_lan_ko_KR.2c1b69b1.png": {
+      "format": "PNG",
+      "width": 2034,
+      "height": 392
+    },
+    "touch/sgnew/common/componentsnew/assets/freespinpromotion_lan_ko_KR.d2b75ea4.png": {
+      "format": "PNG",
+      "width": 1364,
+      "height": 494
+    },
+    "touch/sgnew/common/componentsnew/assets/freespinpromotion_lan_pt_PT.3f60f3e5.png": {
+      "format": "PNG",
+      "width": 2020,
+      "height": 386
+    },
+    "touch/sgnew/common/componentsnew/assets/freespinpromotion_lan_pt_PT.a08ae837.png": {
+      "format": "PNG",
+      "width": 1988,
+      "height": 405
+    },
+    "touch/sgnew/common/componentsnew/assets/freespinpromotion_lan_ru_RU.46de32ae.png": {
+      "format": "PNG",
+      "width": 1994,
+      "height": 450
+    },
+    "touch/sgnew/common/componentsnew/assets/freespinpromotion_lan_ru_RU.9922dc35.png": {
+      "format": "PNG",
+      "width": 1714,
+      "height": 499
+    },
+    "touch/sgnew/common/componentsnew/assets/freespinpromotion_lan_th_TH.0da410fe.png": {
+      "format": "PNG",
+      "width": 1453,
+      "height": 502
+    },
+    "touch/sgnew/common/componentsnew/assets/freespinpromotion_lan_th_TH.6cd17ee2.png": {
+      "format": "PNG",
+      "width": 1596,
+      "height": 495
+    },
+    "touch/sgnew/common/componentsnew/assets/freespinpromotion_lan_tr_TR.31f43320.png": {
+      "format": "PNG",
+      "width": 1513,
+      "height": 510
+    },
+    "touch/sgnew/common/componentsnew/assets/freespinpromotion_lan_tr_TR.d2f8b20f.png": {
+      "format": "PNG",
+      "width": 2044,
+      "height": 374
+    },
+    "touch/sgnew/common/componentsnew/assets/freespinpromotion_lan_vi_VN.213624f0.png": {
+      "format": "PNG",
+      "width": 1626,
+      "height": 509
+    },
+    "touch/sgnew/common/componentsnew/assets/freespinpromotion_lan_vi_VN.8ac0a28f.png": {
+      "format": "PNG",
+      "width": 1982,
+      "height": 395
+    },
+    "touch/sgnew/common/componentsnew/assets/freespinpromotion_lan_zh_CN.4e4594ca.png": {
+      "format": "PNG",
+      "width": 1316,
+      "height": 508
+    },
+    "touch/sgnew/common/componentsnew/assets/freespinpromotion_lan_zh_CN.cbbfc9bf.png": {
+      "format": "PNG",
+      "width": 1315,
+      "height": 501
+    },
+    "touch/sgnew/common/componentsnew/assets/fsvip.7e164074.png": {
+      "format": "PNG",
+      "width": 1395,
+      "height": 1024
+    },
+    "touch/sgnew/common/componentsnew/assets/fsvip_lan_bn_BN.0f11a3fc.png": {
+      "format": "PNG",
+      "width": 1415,
+      "height": 491
+    },
+    "touch/sgnew/common/componentsnew/assets/fsvip_lan_en_US.a6c1b1f9.png": {
+      "format": "PNG",
+      "width": 1895,
+      "height": 310
+    },
+    "touch/sgnew/common/componentsnew/assets/fsvip_lan_es_ES.75676249.png": {
+      "format": "PNG",
+      "width": 1846,
+      "height": 354
+    },
+    "touch/sgnew/common/componentsnew/assets/fsvip_lan_fr_FR.27f4827d.png": {
+      "format": "PNG",
+      "width": 1241,
+      "height": 501
+    },
+    "touch/sgnew/common/componentsnew/assets/fsvip_lan_hi_HI.4697eeef.png": {
+      "format": "PNG",
+      "width": 1347,
+      "height": 505
+    },
+    "touch/sgnew/common/componentsnew/assets/fsvip_lan_id_ID.21073d96.png": {
+      "format": "PNG",
+      "width": 1322,
+      "height": 507
+    },
+    "touch/sgnew/common/componentsnew/assets/fsvip_lan_ja_JP.932ab986.png": {
+      "format": "PNG",
+      "width": 1813,
+      "height": 361
+    },
+    "touch/sgnew/common/componentsnew/assets/fsvip_lan_ko_KR.549c5e25.png": {
+      "format": "PNG",
+      "width": 2015,
+      "height": 354
+    },
+    "touch/sgnew/common/componentsnew/assets/fsvip_lan_pt_PT.fc3d8a69.png": {
+      "format": "PNG",
+      "width": 1846,
+      "height": 354
+    },
+    "touch/sgnew/common/componentsnew/assets/fsvip_lan_ru_RU.f44b882b.png": {
+      "format": "PNG",
+      "width": 1366,
+      "height": 507
+    },
+    "touch/sgnew/common/componentsnew/assets/fsvip_lan_th_TH.38d7bd9a.png": {
+      "format": "PNG",
+      "width": 1241,
+      "height": 501
+    },
+    "touch/sgnew/common/componentsnew/assets/fsvip_lan_tr_TR.560a4b45.png": {
+      "format": "PNG",
+      "width": 1322,
+      "height": 507
+    },
+    "touch/sgnew/common/componentsnew/assets/fsvip_lan_vi_VN.a86935d6.png": {
+      "format": "PNG",
+      "width": 1858,
+      "height": 367
+    },
+    "touch/sgnew/common/componentsnew/assets/fsvip_lan_zh_CN.24a0f741.png": {
+      "format": "PNG",
+      "width": 1121,
+      "height": 497
+    },
+    "touch/sgnew/common/componentsnew/assets/luckywheel.71c6cf37.png": {
+      "format": "PNG",
+      "width": 2048,
+      "height": 779
+    },
+    "touch/sgnew/common/componentsnew/assets/luckywheel_lan_bn_BN.62f076ec.png": {
+      "format": "PNG",
+      "width": 1180,
+      "height": 989
+    },
+    "touch/sgnew/common/componentsnew/assets/luckywheel_lan_en_US.86ff140e.png": {
+      "format": "PNG",
+      "width": 2030,
+      "height": 627
+    },
+    "touch/sgnew/common/componentsnew/assets/luckywheel_lan_es_ES.6772dea3.png": {
+      "format": "PNG",
+      "width": 1347,
+      "height": 1004
+    },
+    "touch/sgnew/common/componentsnew/assets/luckywheel_lan_fr_FR.5f821ce4.png": {
+      "format": "PNG",
+      "width": 1994,
+      "height": 685
+    },
+    "touch/sgnew/common/componentsnew/assets/luckywheel_lan_hi_HI.b99e6adf.png": {
+      "format": "PNG",
+      "width": 1125,
+      "height": 999
+    },
+    "touch/sgnew/common/componentsnew/assets/luckywheel_lan_id_ID.146665eb.png": {
+      "format": "PNG",
+      "width": 1323,
+      "height": 1024
+    },
+    "touch/sgnew/common/componentsnew/assets/luckywheel_lan_it_IT.86ff140e.png": {
+      "format": "PNG",
+      "width": 2030,
+      "height": 627
+    },
+    "touch/sgnew/common/componentsnew/assets/luckywheel_lan_ja_JP.25af1949.png": {
+      "format": "PNG",
+      "width": 1148,
+      "height": 1024
+    },
+    "touch/sgnew/common/componentsnew/assets/luckywheel_lan_ko_KR.aeb8b700.png": {
+      "format": "PNG",
+      "width": 2001,
+      "height": 648
+    },
+    "touch/sgnew/common/componentsnew/assets/luckywheel_lan_pt_PT.fdf99a48.png": {
+      "format": "PNG",
+      "width": 2043,
+      "height": 660
+    },
+    "touch/sgnew/common/componentsnew/assets/luckywheel_lan_ro_RO.86ff140e.png": {
+      "format": "PNG",
+      "width": 2030,
+      "height": 627
+    },
+    "touch/sgnew/common/componentsnew/assets/luckywheel_lan_ru_RU.9b4f820c.png": {
+      "format": "PNG",
+      "width": 1365,
+      "height": 989
+    },
+    "touch/sgnew/common/componentsnew/assets/luckywheel_lan_th_TH.1155e7fc.png": {
+      "format": "PNG",
+      "width": 1224,
+      "height": 1007
+    },
+    "touch/sgnew/common/componentsnew/assets/luckywheel_lan_tr_TR.a9779b93.png": {
+      "format": "PNG",
+      "width": 1983,
+      "height": 678
+    },
+    "touch/sgnew/common/componentsnew/assets/luckywheel_lan_vi_VN.de3734dc.png": {
+      "format": "PNG",
+      "width": 1365,
+      "height": 991
+    },
+    "touch/sgnew/common/componentsnew/assets/luckywheel_lan_zh_CN.f1851c8e.png": {
+      "format": "PNG",
+      "width": 2026,
+      "height": 574
+    },
+    "touch/sgnew/common/componentsnew/assets/prizedrop.3643d8be.png": {
+      "format": "PNG",
+      "width": 118,
+      "height": 1620
+    },
+    "touch/sgnew/common/componentsnew/assets/prizedrop_lan_bn_BN.7a08d124.png": {
+      "format": "PNG",
+      "width": 1272,
+      "height": 997
+    },
+    "touch/sgnew/common/componentsnew/assets/prizedrop_lan_en_US.5c87dd97.png": {
+      "format": "PNG",
+      "width": 1231,
+      "height": 1018
+    },
+    "touch/sgnew/common/componentsnew/assets/prizedrop_lan_es_ES.ede0de81.png": {
+      "format": "PNG",
+      "width": 2038,
+      "height": 605
+    },
+    "touch/sgnew/common/componentsnew/assets/prizedrop_lan_fr_FR.6f7141a2.png": {
+      "format": "PNG",
+      "width": 1251,
+      "height": 1002
+    },
+    "touch/sgnew/common/componentsnew/assets/prizedrop_lan_hi_HI.a7990665.png": {
+      "format": "PNG",
+      "width": 2014,
+      "height": 632
+    },
+    "touch/sgnew/common/componentsnew/assets/prizedrop_lan_id_ID.fe355c49.png": {
+      "format": "PNG",
+      "width": 2045,
+      "height": 615
+    },
+    "touch/sgnew/common/componentsnew/assets/prizedrop_lan_it_IT.5c87dd97.png": {
+      "format": "PNG",
+      "width": 1231,
+      "height": 1018
+    },
+    "touch/sgnew/common/componentsnew/assets/prizedrop_lan_ja_JP.28364929.png": {
+      "format": "PNG",
+      "width": 1251,
+      "height": 1012
+    },
+    "touch/sgnew/common/componentsnew/assets/prizedrop_lan_ko_KR.8081f265.png": {
+      "format": "PNG",
+      "width": 1251,
+      "height": 989
+    },
+    "touch/sgnew/common/componentsnew/assets/prizedrop_lan_pt_PT.b10d251b.png": {
+      "format": "PNG",
+      "width": 2021,
+      "height": 601
+    },
+    "touch/sgnew/common/componentsnew/assets/prizedrop_lan_ro_RO.5c87dd97.png": {
+      "format": "PNG",
+      "width": 1231,
+      "height": 1018
+    },
+    "touch/sgnew/common/componentsnew/assets/prizedrop_lan_ru_RU.21559175.png": {
+      "format": "PNG",
+      "width": 2033,
+      "height": 615
+    },
+    "touch/sgnew/common/componentsnew/assets/prizedrop_lan_th_TH.25b4c493.png": {
+      "format": "PNG",
+      "width": 2045,
+      "height": 621
+    },
+    "touch/sgnew/common/componentsnew/assets/prizedrop_lan_tr_TR.9d142455.png": {
+      "format": "PNG",
+      "width": 1251,
+      "height": 1022
+    },
+    "touch/sgnew/common/componentsnew/assets/prizedrop_lan_vi_VN.b667b058.png": {
+      "format": "PNG",
+      "width": 2022,
+      "height": 616
+    },
+    "touch/sgnew/common/componentsnew/assets/prizedrop_lan_zh_CN.4bc90064.png": {
+      "format": "PNG",
+      "width": 1197,
+      "height": 1019
+    },
+    "touch/sgnew/common/componentsnew/assets/prizedrop_redeem_amount_bg.729eafb2.jpg": {
+      "format": "JPEG",
+      "width": 1279,
+      "height": 730
+    },
+    "touch/sgnew/common/componentsnew/assets/prizedrop_redeem_amount_bg_p.34e070e9.jpg": {
+      "format": "JPEG",
+      "width": 700,
+      "height": 1109
+    },
+    "touch/sgnew/common/componentsnew/assets/prizedrop_redeem_free_bg.42fc9c80.jpg": {
+      "format": "JPEG",
+      "width": 1279,
+      "height": 730
+    },
+    "touch/sgnew/common/componentsnew/assets/prizedrop_redeem_free_bg_p.7a1c589b.jpg": {
+      "format": "JPEG",
+      "width": 700,
+      "height": 1109
+    },
+    "touch/sgnew/common/componentsnew/assets/promotion_bg.11b74a2a.jpg": {
+      "format": "JPEG",
+      "width": 1279,
+      "height": 730
+    },
+    "touch/sgnew/common/componentsnew/assets/promotion_bg.24f17363.jpg": {
+      "format": "JPEG",
+      "width": 1279,
+      "height": 730
+    },
+    "touch/sgnew/common/componentsnew/assets/promotion_bg.2db3a4b7.jpg": {
+      "format": "JPEG",
+      "width": 1280,
+      "height": 730
+    },
+    "touch/sgnew/common/componentsnew/assets/promotion_bg.3b74cc29.jpg": {
+      "format": "JPEG",
+      "width": 1280,
+      "height": 730
+    },
+    "touch/sgnew/common/componentsnew/assets/promotion_bg.620f92f0.jpg": {
+      "format": "JPEG",
+      "width": 1280,
+      "height": 730
+    },
+    "touch/sgnew/common/componentsnew/assets/promotion_bg.65b7043c.jpg": {
+      "format": "JPEG",
+      "width": 1279,
+      "height": 730
+    },
+    "touch/sgnew/common/componentsnew/assets/promotion_bg.90c3ff61.jpg": {
+      "format": "JPEG",
+      "width": 1279,
+      "height": 730
+    },
+    "touch/sgnew/common/componentsnew/assets/promotion_bg.ce20623b.jpg": {
+      "format": "JPEG",
+      "width": 1280,
+      "height": 730
+    },
+    "touch/sgnew/common/componentsnew/assets/promotion_bg.d3af4698.jpg": {
+      "format": "JPEG",
+      "width": 1279,
+      "height": 730
+    },
+    "touch/sgnew/common/componentsnew/assets/promotion_bg.d7f3f400.jpg": {
+      "format": "JPEG",
+      "width": 1280,
+      "height": 730
+    },
+    "touch/sgnew/common/componentsnew/assets/promotion_bg_p.265eca17.jpg": {
+      "format": "JPEG",
+      "width": 700,
+      "height": 1110
+    },
+    "touch/sgnew/common/componentsnew/assets/promotion_bg_p.46f292d9.jpg": {
+      "format": "JPEG",
+      "width": 700,
+      "height": 1110
+    },
+    "touch/sgnew/common/componentsnew/assets/promotion_bg_p.6d8985b6.jpg": {
+      "format": "JPEG",
+      "width": 700,
+      "height": 1110
+    },
+    "touch/sgnew/common/componentsnew/assets/promotion_bg_p.7a55dcb3.jpg": {
+      "format": "JPEG",
+      "width": 700,
+      "height": 1110
+    },
+    "touch/sgnew/common/componentsnew/assets/promotion_bg_p.82fae20d.jpg": {
+      "format": "JPEG",
+      "width": 700,
+      "height": 1110
+    },
+    "touch/sgnew/common/componentsnew/assets/promotion_bg_p.83780c90.jpg": {
+      "format": "JPEG",
+      "width": 700,
+      "height": 1109
+    },
+    "touch/sgnew/common/componentsnew/assets/promotion_bg_p.8a21ea94.jpg": {
+      "format": "JPEG",
+      "width": 700,
+      "height": 1110
+    },
+    "touch/sgnew/common/componentsnew/assets/promotion_bg_p.9a224e85.jpg": {
+      "format": "JPEG",
+      "width": 700,
+      "height": 1110
+    },
+    "touch/sgnew/common/componentsnew/assets/promotion_bg_p.9e04ef0d.jpg": {
+      "format": "JPEG",
+      "width": 702,
+      "height": 1113
+    },
+    "touch/sgnew/common/componentsnew/assets/redpacket.6f044959.png": {
+      "format": "PNG",
+      "width": 2958,
+      "height": 966
+    },
+    "touch/sgnew/common/componentsnew/assets/redpacket.af74e496.png": {
+      "format": "PNG",
+      "width": 508,
+      "height": 996
+    },
+    "touch/sgnew/common/componentsnew/assets/redpacket_lan_bn_BN.819524d1.png": {
+      "format": "PNG",
+      "width": 2017,
+      "height": 423
+    },
+    "touch/sgnew/common/componentsnew/assets/redpacket_lan_bn_BN.82a2cbb3.png": {
+      "format": "PNG",
+      "width": 2034,
+      "height": 345
+    },
+    "touch/sgnew/common/componentsnew/assets/redpacket_lan_en_US.93292475.png": {
+      "format": "PNG",
+      "width": 1713,
+      "height": 495
+    },
+    "touch/sgnew/common/componentsnew/assets/redpacket_lan_en_US.a61f66fa.png": {
+      "format": "PNG",
+      "width": 1402,
+      "height": 484
+    },
+    "touch/sgnew/common/componentsnew/assets/redpacket_lan_es_ES.3b6c1126.png": {
+      "format": "PNG",
+      "width": 1916,
+      "height": 397
+    },
+    "touch/sgnew/common/componentsnew/assets/redpacket_lan_es_ES.89b9d397.png": {
+      "format": "PNG",
+      "width": 1928,
+      "height": 474
+    },
+    "touch/sgnew/common/componentsnew/assets/redpacket_lan_fr_FR.864136aa.png": {
+      "format": "PNG",
+      "width": 1875,
+      "height": 496
+    },
+    "touch/sgnew/common/componentsnew/assets/redpacket_lan_fr_FR.97dcc9b9.png": {
+      "format": "PNG",
+      "width": 2027,
+      "height": 363
+    },
+    "touch/sgnew/common/componentsnew/assets/redpacket_lan_hi_HI.1591465b.png": {
+      "format": "PNG",
+      "width": 2047,
+      "height": 423
+    },
+    "touch/sgnew/common/componentsnew/assets/redpacket_lan_hi_HI.a7f49432.png": {
+      "format": "PNG",
+      "width": 2038,
+      "height": 328
+    },
+    "touch/sgnew/common/componentsnew/assets/redpacket_lan_id_ID.2651ff1f.png": {
+      "format": "PNG",
+      "width": 1402,
+      "height": 508
+    },
+    "touch/sgnew/common/componentsnew/assets/redpacket_lan_id_ID.5aef00da.png": {
+      "format": "PNG",
+      "width": 1960,
+      "height": 477
+    },
+    "touch/sgnew/common/componentsnew/assets/redpacket_lan_ja_JP.3764936c.png": {
+      "format": "PNG",
+      "width": 1994,
+      "height": 474
+    },
+    "touch/sgnew/common/componentsnew/assets/redpacket_lan_ja_JP.561a7493.png": {
+      "format": "PNG",
+      "width": 1401,
+      "height": 492
+    },
+    "touch/sgnew/common/componentsnew/assets/redpacket_lan_ko_KR.b0151a93.png": {
+      "format": "PNG",
+      "width": 1966,
+      "height": 489
+    },
+    "touch/sgnew/common/componentsnew/assets/redpacket_lan_ko_KR.cbc9cec9.png": {
+      "format": "PNG",
+      "width": 2029,
+      "height": 346
+    },
+    "touch/sgnew/common/componentsnew/assets/redpacket_lan_pt_PT.6d0d9c90.png": {
+      "format": "PNG",
+      "width": 1660,
+      "height": 468
+    },
+    "touch/sgnew/common/componentsnew/assets/redpacket_lan_pt_PT.8fc2a9c6.png": {
+      "format": "PNG",
+      "width": 2028,
+      "height": 467
+    },
+    "touch/sgnew/common/componentsnew/assets/redpacket_lan_ru_RU.5cf9f0e9.png": {
+      "format": "PNG",
+      "width": 2005,
+      "height": 397
+    },
+    "touch/sgnew/common/componentsnew/assets/redpacket_lan_ru_RU.84bcb89e.png": {
+      "format": "PNG",
+      "width": 1949,
+      "height": 495
+    },
+    "touch/sgnew/common/componentsnew/assets/redpacket_lan_th_TH.5f0b8553.png": {
+      "format": "PNG",
+      "width": 1851,
+      "height": 495
+    },
+    "touch/sgnew/common/componentsnew/assets/redpacket_lan_th_TH.66ea2a04.png": {
+      "format": "PNG",
+      "width": 1584,
+      "height": 500
+    },
+    "touch/sgnew/common/componentsnew/assets/redpacket_lan_tr_TR.9a8c7acb.png": {
+      "format": "PNG",
+      "width": 1917,
+      "height": 495
+    },
+    "touch/sgnew/common/componentsnew/assets/redpacket_lan_tr_TR.d51bc41d.png": {
+      "format": "PNG",
+      "width": 1439,
+      "height": 500
+    },
+    "touch/sgnew/common/componentsnew/assets/redpacket_lan_vi_VN.29228f93.png": {
+      "format": "PNG",
+      "width": 1904,
+      "height": 510
+    },
+    "touch/sgnew/common/componentsnew/assets/redpacket_lan_vi_VN.f7f53170.png": {
+      "format": "PNG",
+      "width": 1526,
+      "height": 488
+    },
+    "touch/sgnew/common/componentsnew/assets/redpacket_lan_zh_CN.119b80f1.png": {
+      "format": "PNG",
+      "width": 1826,
+      "height": 329
+    },
+    "touch/sgnew/common/componentsnew/assets/redpacket_lan_zh_CN.b2c12899.png": {
+      "format": "PNG",
+      "width": 1345,
+      "height": 456
+    },
+    "touch/sgnew/common/componentsnew/assets/redpacketnew.abef345a.png": {
+      "format": "PNG",
+      "width": 2717,
+      "height": 980
+    },
+    "touch/sgnew/common/componentsnew/assets/redpacketnew.f2bb7711.png": {
+      "format": "PNG",
+      "width": 1024,
+      "height": 760
+    },
+    "touch/sgnew/common/componentsnew/assets/redpacketnew2.439dfad0.png": {
+      "format": "PNG",
+      "width": 1423,
+      "height": 970
+    },
+    "touch/sgnew/common/componentsnew/assets/redpacketnew2.8079f249.png": {
+      "format": "PNG",
+      "width": 1284,
+      "height": 1010
+    },
+    "touch/sgnew/common/componentsnew/assets/redpacketnew_lan_bn_BN.43a95fe0.png": {
+      "format": "PNG",
+      "width": 1687,
+      "height": 502
+    },
+    "touch/sgnew/common/componentsnew/assets/redpacketnew_lan_bn_BN.7a9d1f52.png": {
+      "format": "PNG",
+      "width": 1766,
+      "height": 468
+    },
+    "touch/sgnew/common/componentsnew/assets/redpacketnew_lan_en_US.82340536.png": {
+      "format": "PNG",
+      "width": 1991,
+      "height": 417
+    },
+    "touch/sgnew/common/componentsnew/assets/redpacketnew_lan_en_US.e209fede.png": {
+      "format": "PNG",
+      "width": 1685,
+      "height": 502
+    },
+    "touch/sgnew/common/componentsnew/assets/redpacketnew_lan_es_ES.d7c43f02.png": {
+      "format": "PNG",
+      "width": 1801,
+      "height": 508
+    },
+    "touch/sgnew/common/componentsnew/assets/redpacketnew_lan_es_ES.e6ed4419.png": {
+      "format": "PNG",
+      "width": 1813,
+      "height": 508
+    },
+    "touch/sgnew/common/componentsnew/assets/redpacketnew_lan_fr_FR.5ddf798e.png": {
+      "format": "PNG",
+      "width": 1996,
+      "height": 434
+    },
+    "touch/sgnew/common/componentsnew/assets/redpacketnew_lan_fr_FR.8926549b.png": {
+      "format": "PNG",
+      "width": 2001,
+      "height": 435
+    },
+    "touch/sgnew/common/componentsnew/assets/redpacketnew_lan_hi_HI.7aedbe98.png": {
+      "format": "PNG",
+      "width": 2011,
+      "height": 393
+    },
+    "touch/sgnew/common/componentsnew/assets/redpacketnew_lan_hi_HI.8bb2856a.png": {
+      "format": "PNG",
+      "width": 2029,
+      "height": 370
+    },
+    "touch/sgnew/common/componentsnew/assets/redpacketnew_lan_id_ID.58ee12af.png": {
+      "format": "PNG",
+      "width": 1945,
+      "height": 460
+    },
+    "touch/sgnew/common/componentsnew/assets/redpacketnew_lan_id_ID.7a3292f6.png": {
+      "format": "PNG",
+      "width": 1753,
+      "height": 508
+    },
+    "touch/sgnew/common/componentsnew/assets/redpacketnew_lan_ja_JP.31f0e1c5.png": {
+      "format": "PNG",
+      "width": 1734,
+      "height": 498
+    },
+    "touch/sgnew/common/componentsnew/assets/redpacketnew_lan_ja_JP.7ec9180c.png": {
+      "format": "PNG",
+      "width": 1735,
+      "height": 490
+    },
+    "touch/sgnew/common/componentsnew/assets/redpacketnew_lan_ko_KR.3dd5cbc8.png": {
+      "format": "PNG",
+      "width": 1983,
+      "height": 427
+    },
+    "touch/sgnew/common/componentsnew/assets/redpacketnew_lan_ko_KR.d2d82327.png": {
+      "format": "PNG",
+      "width": 2002,
+      "height": 399
+    },
+    "touch/sgnew/common/componentsnew/assets/redpacketnew_lan_pt_PT.17186993.png": {
+      "format": "PNG",
+      "width": 1784,
+      "height": 472
+    },
+    "touch/sgnew/common/componentsnew/assets/redpacketnew_lan_pt_PT.6c074aaf.png": {
+      "format": "PNG",
+      "width": 1796,
+      "height": 496
+    },
+    "touch/sgnew/common/componentsnew/assets/redpacketnew_lan_ru_RU.6b0840b0.png": {
+      "format": "PNG",
+      "width": 1993,
+      "height": 472
+    },
+    "touch/sgnew/common/componentsnew/assets/redpacketnew_lan_ru_RU.e4d8829f.png": {
+      "format": "PNG",
+      "width": 1990,
+      "height": 472
+    },
+    "touch/sgnew/common/componentsnew/assets/redpacketnew_lan_th_TH.07f349a7.png": {
+      "format": "PNG",
+      "width": 1921,
+      "height": 474
+    },
+    "touch/sgnew/common/componentsnew/assets/redpacketnew_lan_th_TH.f2f3d024.png": {
+      "format": "PNG",
+      "width": 1978,
+      "height": 450
+    },
+    "touch/sgnew/common/componentsnew/assets/redpacketnew_lan_tr_TR.09ae2c98.png": {
+      "format": "PNG",
+      "width": 1897,
+      "height": 464
+    },
+    "touch/sgnew/common/componentsnew/assets/redpacketnew_lan_tr_TR.6bf42150.png": {
+      "format": "PNG",
+      "width": 2015,
+      "height": 416
+    },
+    "touch/sgnew/common/componentsnew/assets/redpacketnew_lan_vi_VN.78ef124b.png": {
+      "format": "PNG",
+      "width": 1929,
+      "height": 469
+    },
+    "touch/sgnew/common/componentsnew/assets/redpacketnew_lan_vi_VN.beae9d57.png": {
+      "format": "PNG",
+      "width": 1931,
+      "height": 449
+    },
+    "touch/sgnew/common/componentsnew/assets/redpacketnew_lan_zh_CN.a6e464fe.png": {
+      "format": "PNG",
+      "width": 2018,
+      "height": 380
+    },
+    "touch/sgnew/common/componentsnew/assets/redpacketnew_lan_zh_CN.f9326898.png": {
+      "format": "PNG",
+      "width": 1541,
+      "height": 503
+    },
+    "touch/sgnew/common/componentsnew/assets/tournament.0eab51fa.png": {
+      "format": "PNG",
+      "width": 1019,
+      "height": 506
+    },
+    "touch/sgnew/common/componentsnew/assets/tournament_lan_bn_BN.9381f041.png": {
+      "format": "PNG",
+      "width": 1962,
+      "height": 456
+    },
+    "touch/sgnew/common/componentsnew/assets/tournament_lan_en_US.7deba3cc.png": {
+      "format": "PNG",
+      "width": 1535,
+      "height": 511
+    },
+    "touch/sgnew/common/componentsnew/assets/tournament_lan_es_ES.dabb2778.png": {
+      "format": "PNG",
+      "width": 1704,
+      "height": 498
+    },
+    "touch/sgnew/common/componentsnew/assets/tournament_lan_fr_FR.1c08a716.png": {
+      "format": "PNG",
+      "width": 1889,
+      "height": 473
+    },
+    "touch/sgnew/common/componentsnew/assets/tournament_lan_hi_HI.c2af7737.png": {
+      "format": "PNG",
+      "width": 2015,
+      "height": 445
+    },
+    "touch/sgnew/common/componentsnew/assets/tournament_lan_id_ID.6ca2c75d.png": {
+      "format": "PNG",
+      "width": 1687,
+      "height": 494
+    },
+    "touch/sgnew/common/componentsnew/assets/tournament_lan_ja_JP.f5878db3.png": {
+      "format": "PNG",
+      "width": 2040,
+      "height": 398
+    },
+    "touch/sgnew/common/componentsnew/assets/tournament_lan_ko_KR.9697ea15.png": {
+      "format": "PNG",
+      "width": 1659,
+      "height": 512
+    },
+    "touch/sgnew/common/componentsnew/assets/tournament_lan_pt_PT.701f12ce.png": {
+      "format": "PNG",
+      "width": 2013,
+      "height": 448
+    },
+    "touch/sgnew/common/componentsnew/assets/tournament_lan_ru_RU.b86de004.png": {
+      "format": "PNG",
+      "width": 2045,
+      "height": 449
+    },
+    "touch/sgnew/common/componentsnew/assets/tournament_lan_th_TH.2915061c.png": {
+      "format": "PNG",
+      "width": 2043,
+      "height": 425
+    },
+    "touch/sgnew/common/componentsnew/assets/tournament_lan_tr_TR.d3252ff8.png": {
+      "format": "PNG",
+      "width": 1642,
+      "height": 511
+    },
+    "touch/sgnew/common/componentsnew/assets/tournament_lan_vi_VN.a88feaca.png": {
+      "format": "PNG",
+      "width": 1983,
+      "height": 453
+    },
+    "touch/sgnew/common/componentsnew/assets/tournament_lan_zh_CN.12b92886.png": {
+      "format": "PNG",
+      "width": 1622,
+      "height": 502
+    }
+  },
+  "source_version": "20210915P original game and referenced common bundles",
+  "http_verified_files": 727,
+  "dynamic_dependency_graph_exhaustively_verified": false,
+  "all_locale_browser_verified": false,
+  "windows_verified": false
+}

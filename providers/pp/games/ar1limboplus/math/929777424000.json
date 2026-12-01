@@ -1,0 +1,35 @@
+{
+  "schema_version": 1,
+  "round_id": "929777424000",
+  "currency": "IDR",
+  "spinReq": {
+    "action": "doBet",
+    "symbol": "ar1limboplus",
+    "c": 2000,
+    "l": 1,
+    "inp": 200,
+    "index": 2,
+    "counter": 3,
+    "repeat": 0
+  },
+  "data": {
+    "tw": 0,
+    "rid": "929777424000",
+    "trail": {
+      "rm": 1.27,
+      "tr_rtp": 97.5
+    },
+    "balance": 3176380,
+    "index": 2,
+    "balance_cash": 3176380,
+    "balance_bonus": 0,
+    "na": "bt",
+    "stime": 1794794447540,
+    "c": 2000,
+    "sver": 5,
+    "counter": 4,
+    "ntp": -2000,
+    "l": 1,
+    "w": 0
+  }
+}

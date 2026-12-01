@@ -1,0 +1,12 @@
+{
+  "platform_id": "129092943",
+  "code": "ar1limboplus",
+  "verified": true,
+  "verified_at": "2026-11-16",
+  "evidence": [
+    "LoginGame requested platform game_id 129092943",
+    "original front-end datapath ends /games/ar/ar1limboplus/",
+    "captured successful doInit request symbol=ar1limboplus"
+  ],
+  "source_session": "20261116T095940+0800"
+}

@@ -1,0 +1,76 @@
+
+title_pt_PT.5266c6b8.png
+size: 2048,512
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+color
+rotate: false
+xy: 460, 187
+size: 443, 310
+orig: 457, 310
+offset: 5, 0
+index: -1
+flare
+rotate: false
+xy: 1182, 269
+size: 318, 155
+orig: 326, 155
+offset: 3, 0
+index: -1
+glow
+rotate: false
+xy: 2, 47
+size: 456, 450
+orig: 456, 450
+offset: 0, 0
+index: -1
+title
+rotate: false
+xy: 905, 204
+size: 275, 220
+orig: 275, 220
+offset: 0, 0
+index: -1
+title_text1
+rotate: false
+xy: 1182, 177
+size: 297, 90
+orig: 302, 134
+offset: 2, 14
+index: -1
+title_text1_p
+rotate: false
+xy: 905, 426
+size: 543, 71
+orig: 683, 96
+offset: 70, 7
+index: -1
+title_text2
+rotate: false
+xy: 460, 2
+size: 215, 95
+orig: 302, 134
+offset: 43, 18
+index: -1
+title_text2_p
+rotate: false
+xy: 1450, 426
+size: 385, 71
+orig: 683, 96
+offset: 148, 7
+index: -1
+title_text3
+rotate: false
+xy: 1502, 313
+size: 284, 111
+orig: 302, 134
+offset: 9, 15
+index: -1
+title_text3_p
+rotate: false
+xy: 460, 99
+size: 401, 86
+orig: 683, 96
+offset: 143, 2
+index: -1

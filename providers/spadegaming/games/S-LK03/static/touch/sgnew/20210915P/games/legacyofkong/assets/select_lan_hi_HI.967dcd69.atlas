@@ -1,0 +1,43 @@
+
+select_lan_hi_HI.04d3604b.png
+size: 1024,512
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+4scatter_4_2
+rotate: false
+xy: 2, 2
+size: 112, 35
+orig: 474, 269
+offset: 182, 201
+index: -1
+4scatter_4_5
+rotate: false
+xy: 684, 325
+size: 302, 143
+orig: 474, 269
+offset: 107, 34
+index: -1
+4scatter_4_5_000
+rotate: false
+xy: 2, 39
+size: 370, 209
+orig: 474, 269
+offset: 71, 5
+index: -1
+freespin1
+rotate: false
+xy: 376, 316
+size: 306, 152
+orig: 474, 252
+offset: 108, 41
+index: -1
+freespin1_000
+rotate: false
+xy: 2, 250
+size: 372, 218
+orig: 474, 252
+offset: 74, 12
+index: -1
+
+select_common.ee44303c.atlas

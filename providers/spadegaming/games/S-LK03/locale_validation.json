@@ -1,0 +1,90 @@
+{
+  "source": "Original Loader_Resource.CDC0QTgq.bundle.iife.js and game/common resource tables",
+  "locales": [
+    {
+      "language": "zh_CN",
+      "listed_dependency_files_present": true,
+      "browser_verified": true
+    },
+    {
+      "language": "en_US",
+      "listed_dependency_files_present": true,
+      "browser_verified": false
+    },
+    {
+      "language": "th_TH",
+      "listed_dependency_files_present": true,
+      "browser_verified": false
+    },
+    {
+      "language": "id_ID",
+      "listed_dependency_files_present": true,
+      "browser_verified": false
+    },
+    {
+      "language": "vi_VN",
+      "listed_dependency_files_present": true,
+      "browser_verified": false
+    },
+    {
+      "language": "ja_JP",
+      "listed_dependency_files_present": true,
+      "browser_verified": false
+    },
+    {
+      "language": "ko_KR",
+      "listed_dependency_files_present": true,
+      "browser_verified": false
+    },
+    {
+      "language": "ru_RU",
+      "listed_dependency_files_present": true,
+      "browser_verified": false
+    },
+    {
+      "language": "tr_TR",
+      "listed_dependency_files_present": true,
+      "browser_verified": false
+    },
+    {
+      "language": "es_ES",
+      "listed_dependency_files_present": true,
+      "browser_verified": false
+    },
+    {
+      "language": "fr_FR",
+      "listed_dependency_files_present": true,
+      "browser_verified": false
+    },
+    {
+      "language": "pt_PT",
+      "listed_dependency_files_present": true,
+      "browser_verified": false
+    },
+    {
+      "language": "hi_HI",
+      "listed_dependency_files_present": true,
+      "browser_verified": false
+    },
+    {
+      "language": "bn_BN",
+      "listed_dependency_files_present": true,
+      "browser_verified": false
+    },
+    {
+      "language": "ro_RO",
+      "listed_dependency_files_present": true,
+      "browser_verified": false
+    },
+    {
+      "language": "it_IT",
+      "listed_dependency_files_present": true,
+      "browser_verified": false
+    }
+  ],
+  "notes": [
+    "All literal language resources were checked as part of 675 referenced files.",
+    "Only zh_CN end-to-end graphics/modified payout/free-game settlement verified. en_US startup had earlier missing assets; assets now restored, graphical verification not claimed.",
+    "No new official login/capture or production-platform language mapping verified."
+  ]
+}

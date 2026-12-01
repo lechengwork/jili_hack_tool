@@ -1,0 +1,76 @@
+
+title_ko_KR.ba0747a3.png
+size: 1024,512
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+color
+rotate: false
+xy: 359, 239
+size: 345, 241
+orig: 356, 241
+offset: 4, 0
+index: -1
+flare
+rotate: false
+xy: 359, 117
+size: 246, 120
+orig: 253, 120
+offset: 3, 0
+index: -1
+glow
+rotate: false
+xy: 2, 130
+size: 355, 350
+orig: 355, 350
+offset: 0, 0
+index: -1
+title
+rotate: false
+xy: 706, 309
+size: 214, 171
+orig: 214, 171
+offset: 0, 0
+index: -1
+title_text1
+rotate: false
+xy: 706, 228
+size: 193, 79
+orig: 193, 104
+offset: 0, 12
+index: -1
+title_text1_p
+rotate: false
+xy: 2, 74
+size: 324, 54
+orig: 324, 75
+offset: 0, 7
+index: -1
+title_text2
+rotate: true
+xy: 607, 92
+size: 145, 79
+orig: 145, 104
+offset: 0, 12
+index: -1
+title_text2_p
+rotate: true
+xy: 922, 280
+size: 200, 54
+orig: 200, 75
+offset: 0, 7
+index: -1
+title_text3
+rotate: false
+xy: 688, 124
+size: 176, 102
+orig: 176, 104
+offset: 0, 2
+index: -1
+title_text3_p
+rotate: false
+xy: 2, 2
+size: 249, 70
+orig: 249, 75
+offset: 0, 4
+index: -1

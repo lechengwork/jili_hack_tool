@@ -1,0 +1,152 @@
+
+kong.bc88dfd7.png
+size: 1024,1024
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+king_kong_arm_left
+rotate: true
+xy: 756, 2
+size: 155, 253
+orig: 175, 275
+offset: 10, 11
+index: -1
+king_kong_arm_right
+rotate: true
+xy: 756, 159
+size: 242, 259
+orig: 250, 275
+offset: 4, 8
+index: -1
+king_kong_body
+rotate: true
+xy: 2, 79
+size: 300, 425
+orig: 300, 425
+offset: 0, 0
+index: -1
+king_kong_forearm_left
+rotate: false
+xy: 474, 857
+size: 168, 163
+orig: 175, 175
+offset: 3, 6
+index: -1
+king_kong_forearm_right
+rotate: false
+xy: 696, 403
+size: 222, 193
+orig: 250, 200
+offset: 14, 4
+index: -1
+king_kong_hair
+rotate: true
+xy: 920, 423
+size: 173, 96
+orig: 175, 100
+offset: 2, 2
+index: -1
+king_kong_hair_back
+rotate: true
+xy: 474, 396
+size: 200, 220
+orig: 200, 225
+offset: 0, 1
+index: -1
+king_kong_in_mouth
+rotate: false
+xy: 2, 16
+size: 42, 61
+orig: 42, 61
+offset: 0, 0
+index: -1
+king_kong_jaw_lower
+rotate: false
+xy: 474, 691
+size: 157, 164
+orig: 200, 200
+offset: 13, 20
+index: -1
+king_kong_leg_left
+rotate: false
+xy: 429, 5
+size: 325, 374
+orig: 325, 375
+offset: 0, 1
+index: -1
+king_kong_leg_right
+rotate: false
+xy: 756, 598
+size: 225, 422
+orig: 225, 425
+offset: 0, 0
+index: -1
+king_kong_pupil_left
+rotate: false
+xy: 13, 7
+size: 7, 7
+orig: 7, 7
+offset: 0, 0
+index: -1
+king_kong_pupil_right
+rotate: false
+xy: 2, 2
+size: 9, 12
+orig: 9, 12
+offset: 0, 0
+index: -1
+king_kong_tangue
+rotate: false
+xy: 46, 37
+size: 36, 40
+orig: 50, 50
+offset: 7, 5
+index: -1
+king_kong_teeth_lower
+rotate: true
+xy: 84, 37
+size: 40, 20
+orig: 40, 20
+offset: 0, 0
+index: -1
+king_kong_teeth_upper
+rotate: false
+xy: 46, 10
+size: 42, 25
+orig: 42, 25
+offset: 0, 0
+index: -1
+kong
+rotate: false
+xy: 2, 381
+size: 470, 639
+orig: 720, 1000
+offset: 130, 0
+index: -1
+
+kong2.8985e1f1.png
+size: 512,256
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+king_kong_jaw_upper
+rotate: true
+xy: 165, 2
+size: 133, 143
+orig: 175, 175
+offset: 21, 16
+index: -1
+king_kong_palm_left
+rotate: true
+xy: 310, 10
+size: 125, 134
+orig: 150, 150
+offset: 12, 8
+index: -1
+king_kong_palm_right
+rotate: false
+xy: 2, 7
+size: 161, 128
+orig: 175, 150
+offset: 7, 11
+index: -1

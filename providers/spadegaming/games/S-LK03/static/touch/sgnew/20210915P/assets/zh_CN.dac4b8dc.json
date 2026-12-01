@@ -1,0 +1,55 @@
+﻿{
+  "TXT_INTRO_TIPS_S-CP02": "升级及扩展至更大游戏格式。%dSCATTER符号出现即送出免费旋转！%d收集特殊符号让游戏升级。%d崩塌堆叠可在同一次旋转中多次赢奖。",
+  "TXT_INTRO_TIPS_S-TD01": "无尽崩塌堆叠让您同一个旋转赢奖多次%d金甲变形WILD让您从崩塌堆叠里获得更多WILD%d越多SCATTER符号出现就可赢得越多免费旋转%d在32,400路线中赢大奖！",
+  "TXT_INTRO_TIPS_S-CS02": "无尽崩塌堆叠让您同一个旋转多次赢奖。%d金甲变形WILD把黄金符号变成WILD。%d免费游戏里每次赢将就让奖励倍数增加！%d上横卷轴被财神填满就送出额外WILD符号。",
+  "TXT_INTRO_TIPS_S-GP03": "极限路线 200,704种方式让您赢奖%d金甲变形WILD特色让您获得更多WILD符号%d购买免费旋转让您马上进入免费游戏模式%d崩塌堆叠令同一个旋转多次赢奖",
+  "TXT_INTRO_TIPS_S-JW01": "终极百搭会停留在卷轴并在下一个旋转移动一格%d奖励倍数随终极百搭移动时送出%d购买免费旋转让您直接进入免费游戏%dSCATTER覆盖符号送您额外免费旋转",
+  "TXT_INTRO_TIPS_S-CG01": "堆叠WILD助您赢取更多奖励%d进入奖励游戏赢大奖%d免费旋转可以不停重复被触发%d堆叠WILD更高机率出现于免费游戏中",
+  "TXT_INTRO_TIPS_S-SP04": "崩塌堆叠让一次旋转变成多次赢奖%d即使符号没相连也可让您赢奖%d免费游戏里WILD奖励倍数送您巨额奖励%d神秘免费游戏将随机触发",
+  "TXT_INTRO_TIPS_S-LK03": "崩塌堆叠不间断送出奖励%d金甲变形WILD送您额外WILD%d高达200,704赢奖路线让您疯狂赢奖%d惊人奖励倍数及免费旋转等待领取",
+  "TXT_INTRO_TIPS_S-LK04": "崩塌堆叠不间断送出奖励%d金甲变形WILD送您额外WILD%d高达200,704赢奖路线让您疯狂赢奖%d惊人奖励倍数及免费旋转等待领取",
+  "TXT_INTRO_TIPS_S-HV01": "堆叠WILD助您赢得更多%d3个或以上SCATTER符号触发免费游戏%d扩展WILD奖励倍数送更高奖励%dWILD符号在免费游戏中停顿赏大奖",
+  "TXT_INTRO_TIPS_S-PO02": "当6个或以上红灯笼出现即触发增值功能%d积宝奖励在幸运轮盘中等待您%d从免费游戏模式中赢额外旋转%d超大积宝奖励待赢取",
+  "TXT_INTRO_TIPS_S-CM02": "3个SCATTER符号触发免费游戏%d获得花环符号可触发定点旋转功能%d幸运大礼特色将随机触发%d免费游戏中赢取翻倍奖励",
+  "TXT_INTRO_TIPS_S-CS03": "高达86,436赢奖路线让您疯狂赢奖%d金甲变形WILD把黄金符号变成WILD。%d免费游戏与累积奖励倍数待赢取%d崩塌堆叠不间断送丰厚奖励",
+  "TXT_INTRO_TIPS_S-CP03": "4个或以上SCATTER符号触发免费游戏%d奖励倍数由x1开始并且随连赢增加%d神秘免费游戏可随机被触发%d免费旋转可于免费游戏里被触发",
+  "TXT_INTRO_TIPS_S-RR01": "3个或以上SCATTER符号将触发免费游戏%d越多WILD符号出现，越高奖励倍数%d超凡奖励在免费游戏中待赢取%d免费旋转可于免费游戏里被触发",
+  "TXT_INTRO_TIPS_S-FF01": "崩塌堆叠不间断送出奖励%d高达1,016,064 赢奖路线的丰收时刻%d收集SCATTER符号触发免费游戏%d惊人奖励倍数及免费旋转待领取",
+  "TXT_INTRO_TIPS_S-HT02": "6x6格式游戏与无休止的崩塌堆叠%d雷神之锤符号化作粘附WILD和触发重新旋转%dSCATTER触发免费游戏并送出10次免费旋转%d雷神之锤于免费游戏中送随机倍数",
+
+
+  "TXT_SLOT_TD01_WILD": "只出现在卷轴\n2，3，4，5和6，\n并可取代除了\nSCATTER符号\n以外的所有符号。",
+  "TXT_SLOT_TD01_SCATTER": "4个或以上\nSCATTER符号\n出现在卷轴\n任何位置将触发\n免费游戏功能。",
+  "TXT_SLOT_CS02_WILD": "只出现在卷轴\n2，3，4 ，5 和 6，\n可取代除了SCATTER\n以外的所有符号。",
+  "TXT_SLOT_CS02_SCATTER": "4个或以上\nSCATTER符号\n会触发\n免费游戏功能。",
+  "TXT_SLOT_GP03_WILD": "只出现在卷轴2，\n3，4，5和6，并可\n取代除了SCATTER符\n号以外的所有符号。",
+  "TXT_SLOT_GP03_SCATTER": "4个或以上\nSCATTER符号出现\n在卷轴任何位置\n将触发免费游戏。",
+  "TXT_SLOT_JW01_WILD": "终极百搭符号能\n取代所有其他符\n号，除了SCATTER\n以外，并只出现在\n卷轴2，3，4和5。",
+
+  "TXT_SLOT_CG01_WILD": "可取代所有其他符号，除了\nSCATTER以外。WILD符号\n于任何旋转里有机会以\n堆叠WILD形式出现。只出现\n在卷轴2，3，4 和 5。",
+  "TXT_SLOT_CG01_BONUS": "只出现在卷轴1，2 和 3。",
+  "TXT_SLOT_SP04_WILD": "可取代SCATTER\n以外的任何符号。",
+
+  "TXT_SLOT_PO02_WILD": "可取代所有符号，\n除了SCATTER、红灯笼\n和BONUS符号。仅\n出现于卷轴2，3和4。",
+  "TXT_SLOT_PO02_SCATTER": "SCATTER符号可出现\n于主游戏和免费游戏\n中任何卷轴。3个或\n以上SCATTER符号触发\n免费游戏，并由\n左至右进行赔付。",
+  "TXT_SLOT_PO02_BONUS": "BONUS符号仅出现于\n主游戏中卷轴2，3和4。\n3个BONUS符号出现\n可触发幸运轮盘。",
+  "TXT_SLOT_PO02_RED": "红灯笼符号仅出现于\n主游戏中任何卷轴。\n6个或以上红灯笼符号\n触发增值功能。",
+
+  "TXT_SLOT_LK03_WILD": "WILD 符号出现于\n卷轴2，3，4，5和6\n可取代所有其他符号，\n除了SCATTER以外。",
+  "TXT_SLOT_LK03_SCATTER": "4个或以上SCATTER\n符号出现将触发\n免费旋转功能。\n随机出现在所有卷轴。",
+  "TXT_SLOT_LK04_WILD": "WILD 符号出现于\n卷轴2，3，4，5和6\n可取代所有其他符号，\n除了SCATTER以外。",
+  "TXT_SLOT_LK04_SCATTER": "4个或以上SCATTER\n符号出现将触发\n免费旋转功能。\n随机出现在所有卷轴。",
+
+  "TXT_SLOT_HV01_WILD": "可取代所有其他符号，\n除了SCATTER以外。\n主游戏中，WILD符号\n仅出现于卷轴3，4和5。\n堆叠WILD只出现于主游戏中。",
+
+  "TXT_SLOT_CM02_WILD": "可取代所有符号，\n除了SCATTER和\n花环符号以外。\nWILD符号仅出现\n于卷轴2，3和4。",
+  "TXT_SLOT_CM02_BONUS": "出现于所有卷轴。\n6个或以上花环符\n号出现将触发一触\n即发功能，并送\n出5次免费旋转。",
+
+  "TXT_SLOT_CS03_WILD": "只出现在卷轴\n2，3，4，5 和 6，\n可取代除了SCATTER\n以外的所有符号。",
+  "TXT_SLOT_CS03_SCATTER": "4个或以上\nSCATTER符号\n会触发\n免费游戏功能。",
+
+  "TXT_SLOT_RR01_WILD": "仅出现于卷\n轴2，3和4。\n可取代所有\n符号，除了\nSCATTER符号。",
+
+  "TXT_SLOT_HT02_WILD": "可取代所有符\n号，除了雷神之\n锤和SCATTER。",
+  "TXT_SLOT_HT02_SCATTER": "4个或以上\nSCATTER符号出现\n于格式任何位置即\n触发免费游戏功能。"
+}

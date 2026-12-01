@@ -1,0 +1,25 @@
+<font>
+	<info face="bigwin_num" size="108"/>
+	<common lineHeight="108" scaleW="363" scaleH="347" pages="1"/>
+	<pages>
+		<page id="0" file="bigwin_num.5dd66523.png"/>
+	</pages>
+	<chars count="14">
+		<char id="48" x="0" y="119" width="104" height="113" xoffset="0" yoffset="-5" xadvance="86"/><!-- 0 -->
+		<char id="49" x="293" y="114" width="69" height="113" xoffset="0" yoffset="-5" xadvance="51"/><!-- 1 -->
+		<char id="50" x="208" y="0" width="93" height="113" xoffset="0" yoffset="-5" xadvance="75"/><!-- 2 -->
+		<char id="51" x="105" y="114" width="93" height="113" xoffset="0" yoffset="-5" xadvance="75"/><!-- 3 -->
+		<char id="52" x="0" y="0" width="104" height="118" xoffset="0" yoffset="-10" xadvance="86"/><!-- 4 -->
+		<char id="53" x="199" y="114" width="93" height="113" xoffset="0" yoffset="-5" xadvance="75"/><!-- 5 -->
+		<char id="54" x="105" y="0" width="102" height="113" xoffset="0" yoffset="-5" xadvance="84"/><!-- 6 -->
+		<char id="55" x="207" y="228" width="89" height="113" xoffset="0" yoffset="-5" xadvance="71"/><!-- 7 -->
+		<char id="56" x="104" y="233" width="102" height="113" xoffset="0" yoffset="-5" xadvance="84"/><!-- 8 -->
+		<char id="57" x="0" y="233" width="103" height="113" xoffset="0" yoffset="-5" xadvance="85"/><!-- 9 -->
+		<char id="44" x="297" y="282" width="51" height="62" xoffset="0" yoffset="55" xadvance="33"/><!-- , -->
+		<char id="46" x="297" y="228" width="51" height="53" xoffset="0" yoffset="55" xadvance="33"/><!-- . -->
+		<char id="32" x="0" y="0" width="0" height="0" xoffset="0" yoffset="0" xadvance="61"/><!--   -->
+		<char id="9" x="0" y="0" width="0" height="0" xoffset="0" yoffset="0" xadvance="488"/><!-- 	 -->
+	</chars>
+	<kernings count="0">
+	</kernings>
+</font>

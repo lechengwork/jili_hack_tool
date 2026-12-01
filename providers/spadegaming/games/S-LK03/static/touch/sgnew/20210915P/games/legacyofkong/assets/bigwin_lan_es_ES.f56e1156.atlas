@@ -1,0 +1,356 @@
+
+bigwin_lan_es_ES.2081e957.png
+size: 1024,1024
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+bigwin
+rotate: false
+xy: 2, 16
+size: 688, 195
+orig: 2080, 1000
+offset: 693, 386
+index: -1
+bigwin_003
+rotate: true
+xy: 953, 432
+size: 115, 67
+orig: 1040, 500
+offset: 361, 208
+index: -1
+bigwin_005
+rotate: false
+xy: 873, 3
+size: 118, 81
+orig: 1040, 500
+offset: 417, 194
+index: -1
+bigwin_007
+rotate: true
+xy: 953, 213
+size: 100, 67
+orig: 1040, 500
+offset: 490, 208
+index: -1
+bigwin_008
+rotate: true
+xy: 953, 315
+size: 115, 67
+orig: 1040, 500
+offset: 501, 208
+index: -1
+bigwin_009
+rotate: true
+xy: 953, 549
+size: 117, 67
+orig: 1040, 500
+offset: 529, 208
+index: -1
+bigwin_011
+rotate: false
+xy: 425, 220
+size: 102, 84
+orig: 1040, 500
+offset: 585, 207
+index: -1
+bigwin_012
+rotate: false
+xy: 794, 2
+size: 77, 82
+orig: 1040, 500
+offset: 613, 209
+index: -1
+megawin_00
+rotate: false
+xy: 2, 668
+size: 988, 354
+orig: 2080, 1000
+offset: 554, 350
+index: -1
+megawin_001
+rotate: true
+xy: 529, 220
+size: 84, 82
+orig: 1040, 500
+offset: 294, 204
+index: -1
+megawin_002
+rotate: true
+xy: 880, 87
+size: 124, 99
+orig: 1040, 500
+offset: 301, 188
+index: -1
+megawin_003
+rotate: true
+xy: 692, 86
+size: 125, 101
+orig: 1040, 500
+offset: 327, 186
+index: -1
+megawin_007
+rotate: false
+xy: 320, 219
+size: 103, 85
+orig: 1040, 500
+offset: 499, 204
+index: -1
+megawin_008
+rotate: false
+xy: 193, 218
+size: 125, 86
+orig: 1040, 500
+offset: 514, 203
+index: -1
+megawin_009
+rotate: true
+xy: 795, 86
+size: 125, 83
+orig: 1040, 500
+offset: 551, 204
+index: -1
+megawin_010
+rotate: false
+xy: 613, 221
+size: 126, 83
+orig: 1040, 500
+offset: 589, 204
+index: -1
+megawin_012
+rotate: true
+xy: 692, 2
+size: 82, 100
+orig: 1040, 500
+offset: 664, 206
+index: -1
+superwin_00
+rotate: false
+xy: 2, 306
+size: 949, 360
+orig: 2080, 1000
+offset: 574, 325
+index: -1
+superwin_001
+rotate: false
+xy: 98, 215
+size: 93, 89
+orig: 1040, 500
+offset: 306, 188
+index: -1
+superwin_007
+rotate: false
+xy: 741, 221
+size: 122, 83
+orig: 1040, 500
+offset: 473, 195
+index: -1
+superwin_012
+rotate: true
+xy: 2, 214
+size: 90, 94
+orig: 1040, 500
+offset: 645, 202
+index: -1
+superwin_013
+rotate: true
+xy: 865, 238
+size: 66, 83
+orig: 1040, 500
+offset: 670, 212
+index: -1
+
+bigwin_lan2_es_ES.a9c119f4.png
+size: 1024,1024
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+bigwin_00
+rotate: false
+xy: 2, 440
+size: 782, 337
+orig: 2080, 1000
+offset: 655, 337
+index: -1
+bigwin_000
+rotate: false
+xy: 325, 39
+size: 47, 81
+orig: 1040, 500
+offset: 347, 193
+index: -1
+bigwin_001
+rotate: false
+xy: 853, 133
+size: 76, 81
+orig: 1040, 500
+offset: 347, 194
+index: -1
+bigwin_002
+rotate: false
+xy: 374, 44
+size: 100, 74
+orig: 1040, 500
+offset: 351, 201
+index: -1
+bigwin_004
+rotate: false
+xy: 492, 134
+size: 120, 80
+orig: 1040, 500
+offset: 389, 195
+index: -1
+bigwin_006
+rotate: false
+xy: 614, 135
+size: 118, 79
+orig: 1040, 500
+offset: 445, 196
+index: -1
+bigwin_010
+rotate: false
+xy: 734, 134
+size: 117, 80
+orig: 1040, 500
+offset: 557, 208
+index: -1
+bigwin_013
+rotate: false
+xy: 572, 58
+size: 56, 74
+orig: 1040, 500
+offset: 634, 217
+index: -1
+megawin
+rotate: false
+xy: 2, 779
+size: 907, 243
+orig: 2080, 1000
+offset: 586, 371
+index: -1
+megawin_000
+rotate: true
+xy: 492, 86
+size: 46, 78
+orig: 1040, 500
+offset: 293, 204
+index: -1
+megawin_004
+rotate: false
+xy: 786, 579
+size: 118, 97
+orig: 1040, 500
+offset: 369, 190
+index: -1
+megawin_005
+rotate: false
+xy: 786, 678
+size: 121, 99
+orig: 1040, 500
+offset: 407, 187
+index: -1
+megawin_006
+rotate: false
+xy: 2, 115
+size: 124, 99
+orig: 1040, 500
+offset: 439, 188
+index: -1
+megawin_011
+rotate: true
+xy: 911, 785
+size: 114, 102
+orig: 1040, 500
+offset: 626, 203
+index: -1
+megawin_013
+rotate: true
+xy: 476, 28
+size: 56, 77
+orig: 1040, 500
+offset: 689, 228
+index: -1
+shine_000
+rotate: false
+xy: 630, 2
+size: 55, 55
+orig: 56, 56
+offset: 1, 0
+index: -1
+superwin
+rotate: false
+xy: 2, 216
+size: 866, 222
+orig: 2080, 1000
+offset: 607, 371
+index: -1
+superwin_000
+rotate: false
+xy: 630, 59
+size: 50, 74
+orig: 1040, 500
+offset: 304, 201
+index: -1
+superwin_002
+rotate: false
+xy: 2, 4
+size: 109, 109
+orig: 1040, 500
+offset: 313, 185
+index: -1
+superwin_003
+rotate: true
+xy: 911, 901
+size: 121, 107
+orig: 1040, 500
+offset: 337, 188
+index: -1
+superwin_004
+rotate: true
+xy: 786, 456
+size: 121, 93
+orig: 1040, 500
+offset: 365, 201
+index: -1
+superwin_005
+rotate: false
+xy: 128, 122
+size: 124, 92
+orig: 1040, 500
+offset: 405, 186
+index: -1
+superwin_006
+rotate: false
+xy: 254, 122
+size: 120, 92
+orig: 1040, 500
+offset: 440, 186
+index: -1
+superwin_008
+rotate: true
+xy: 128, 2
+size: 118, 76
+orig: 1040, 500
+offset: 509, 201
+index: -1
+superwin_009
+rotate: true
+xy: 881, 462
+size: 115, 76
+orig: 1040, 500
+offset: 548, 202
+index: -1
+superwin_010
+rotate: false
+xy: 206, 44
+size: 117, 76
+orig: 1040, 500
+offset: 579, 202
+index: -1
+superwin_011
+rotate: false
+xy: 376, 120
+size: 114, 94
+orig: 1040, 500
+offset: 611, 201
+index: -1
+bigwin_common.0ac0e8e1.atlas

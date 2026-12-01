@@ -1,0 +1,27 @@
+
+bigwin_common.459b595a.png
+size: 1024,256
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+bigwin3
+rotate: false
+xy: 2, 43
+size: 830, 193
+orig: 830, 210
+offset: 0, 0
+index: -1
+number
+rotate: false
+xy: 834, 235
+size: 2, 1
+orig: 1313, 89
+offset: 600, 42
+index: -1
+shine_000
+rotate: false
+xy: 2, 2
+size: 39, 39
+orig: 39, 39
+offset: 0, 0
+index: -1

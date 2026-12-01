@@ -1,7 +1,7 @@
 {
-  "version": 1,
+  "version": 2,
   "archived_on": "2026-12-01",
-  "scope": "User-selected INOUT and SPRIBE deliveries only; JILI catalog remains unchanged.",
+  "scope": "User-selected INOUT, SPRIBE, PP and SpadeGaming deliveries; JILI catalog unchanged.",
   "games": [
     {
       "provider": "inout",
@@ -102,6 +102,61 @@
         "capture_round_id 是本機編號，不是原始伺服器單號",
         "手動有歷史圖形驗證；autoPlay 僅協定回放驗證",
         "未全面驗證所有語系、動態資源、Windows、其他下注／最高派彩／斷線恢復"
+      ]
+    },
+    {
+      "provider": "pp",
+      "game_code": "ar1limboplus",
+      "name": "瞬击行者+",
+      "platform_id": "129092943",
+      "rounds": 10,
+      "currency": "IDR",
+      "bet": "2000",
+      "math": "providers/pp/games/ar1limboplus/math",
+      "interface": "providers/pp/games/ar1limboplus/math/INTERFACE.md",
+      "field_guide": "providers/pp/games/ar1limboplus/math/FIELD_GUIDE.md",
+      "schema": null,
+      "proto": "providers/pp/games/ar1limboplus/math_ar1limboplus.proto",
+      "adapter": "providers/pp/games/ar1limboplus/math_adapter.py",
+      "capture": "providers/pp/capture.py",
+      "finish": "providers/pp/finish_capture.py",
+      "replay": "python3 providers/pp/replay.py",
+      "url": "http://127.0.0.1:9094/game",
+      "historical_browser_validation": "providers/pp/games/ar1limboplus/replay_validation.json",
+      "limitations": [
+        "IDR c=2000、l=1、inp=200 的10局",
+        "dp_c 精確旗標／次數定義仍待確認",
+        "Windows／mobile／其他下注模式未驗證"
+      ]
+    },
+    {
+      "provider": "spadegaming",
+      "game_code": "S-LK03",
+      "name": "金刚传奇 极限路线 / Legacy Of Kong Maxways",
+      "platform_id": null,
+      "rounds": 31,
+      "currency": [
+        "PTS",
+        "THB"
+      ],
+      "bet": "604: PTS 4/80, THB 2; 606: PTS 200, THB 100",
+      "math": "providers/spadegaming/games/S-LK03/math",
+      "interface": "providers/spadegaming/games/S-LK03/math/INTERFACE.md",
+      "field_guide": "providers/spadegaming/games/S-LK03/math/FIELD_GUIDE.md",
+      "schema": "providers/spadegaming/games/S-LK03/math/schema.json",
+      "proto": null,
+      "adapter": "providers/spadegaming/games/S-LK03/math_adapter.py",
+      "capture": null,
+      "capture_source_workspace": "/Users/dyson/Downloads/spadegaming/sg_capture.py",
+      "finish": "providers/spadegaming/import_capture.py",
+      "replay": "python3 providers/spadegaming/replay.py",
+      "url": "http://127.0.0.1:9098/launch",
+      "historical_browser_validation": "providers/spadegaming/games/S-LK03/browser_validation.json",
+      "limitations": [
+        "27 SPIN＋4 BUY_FEATURE，PTS21／THB10 分開回放",
+        "300筆只有結果的舊樣本未列入完整回放數",
+        "727個明確素材依賴已補齊；完整動態圖與全語系 UI 尚未驗收",
+        "Windows／mobile／正式平台／斷線恢復／其他輸入未驗證"
       ]
     }
   ]

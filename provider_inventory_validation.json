@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-01T01:55:38.429968+00:00",
+  "checked_at": "2026-12-01T03:20:17.407424+00:00",
   "scope": "Relocated files, schemas, original byte roundtrip, loopback protocol replay, modified-math replay, archived static HTTP. No upstream capture or new browser/Windows/all-locale validation.",
   "games": [
     {
@@ -51,6 +51,31 @@
       "math_and_wire_each_mode_two_cycles": true,
       "archived_static_http_files": 36,
       "loopback_websocket": true,
+      "passed": true
+    },
+    {
+      "provider": "pp",
+      "game_code": "ar1limboplus",
+      "complete_rounds": 10,
+      "wire_rounds": 10,
+      "byte_roundtrip_payloads": 30,
+      "modified_math_hot_reload": true,
+      "math_and_wire_two_cycles": true,
+      "archived_static_hashes": 56,
+      "loopback_http": true,
+      "passed": true
+    },
+    {
+      "provider": "spadegaming",
+      "game_code": "S-LK03",
+      "complete_rounds": 31,
+      "wire_rounds": 31,
+      "byte_roundtrip_pairs": 31,
+      "modified_math_hot_reload": true,
+      "math_and_wire_each_currency_two_cycles": true,
+      "archived_static_http_files": 727,
+      "loopback_encrypted_websocket": true,
+      "edited_math_overwrite_prevented": true,
       "passed": true
     }
   ],

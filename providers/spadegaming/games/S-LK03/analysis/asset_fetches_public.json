@@ -1,0 +1,16 @@
+[
+  {
+    "path": "/touch/sgnew/20210915P/assets/zh_CN.dac4b8dc.json",
+    "url": "https://lobby0.sgplayfun.com/touch/sgnew/20210915P/assets/zh_CN.dac4b8dc.json",
+    "sha256": "dac4b8dc770a2565fb864f5369dad1cbb404af25f3427eed21cde609520acb7f",
+    "bytes": 6786,
+    "mime": "application/json; charset=utf-8"
+  },
+  {
+    "path": "/touch/sgnew/common/componentsnew/assets/zh_CN.ec900e84.json",
+    "url": "https://lobby0.sgplayfun.com/touch/sgnew/common/componentsnew/assets/zh_CN.ec900e84.json",
+    "sha256": "ec900e84b3929fc90cc0af11e18a15d1e10fd00283aabfa7f52c05724919ecc5",
+    "bytes": 42685,
+    "mime": "application/json; charset=utf-8"
+  }
+]

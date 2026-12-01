@@ -1,0 +1,36 @@
+{
+  "verified_at": "2026-12-01",
+  "browser": "IAB on macOS",
+  "source": "offline loopback only",
+  "language": "zh_CN",
+  "normal_original": {
+    "round_id": "14175690650",
+    "stake": 80,
+    "payout": 96,
+    "balance_after": 10016,
+    "cascade_animation": true
+  },
+  "modified_math": {
+    "independent_copy": "validation/modified_math/14175690650.json",
+    "payout": 192,
+    "balance_after": 10112,
+    "consistent_cascade_tw_and_symbol_wn_doubled": true
+  },
+  "buy_feature": {
+    "round_id": "14175693265",
+    "base_bet": 4,
+    "purchase_fee": 200,
+    "selected_free_spins": 5,
+    "initial_multiplier": 10,
+    "free_remaining_end": 0,
+    "free_total_win": 0,
+    "balance_after": 9800,
+    "summary_seen": true
+  },
+  "evidence": "CUA AX state and screenshots observed in task; loopback ledger checked independently",
+  "limitations": [
+    "Other 15 client locales not visually verified",
+    "THB, 10/15-free-spin variants tested in protocol replay; not individually rendered in browser",
+    "No Windows/mobile/production/reconnect/full dynamic asset graph verification"
+  ]
+}

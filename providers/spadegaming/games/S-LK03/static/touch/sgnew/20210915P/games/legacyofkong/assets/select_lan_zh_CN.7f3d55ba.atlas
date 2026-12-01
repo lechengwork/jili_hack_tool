@@ -1,0 +1,42 @@
+
+select_lan_zh_CN.c720356a.png
+size: 1024,256
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+4scatter_4_2
+rotate: false
+xy: 2, 15
+size: 129, 29
+orig: 474, 269
+offset: 173, 202
+index: -1
+4scatter_4_5
+rotate: false
+xy: 711, 122
+size: 287, 130
+orig: 474, 269
+offset: 104, 50
+index: -1
+4scatter_4_5_000
+rotate: false
+xy: 2, 46
+size: 353, 206
+orig: 474, 269
+offset: 69, 11
+index: -1
+freespin1
+rotate: false
+xy: 711, 2
+size: 289, 118
+orig: 474, 252
+offset: 104, 72
+index: -1
+freespin1_000
+rotate: false
+xy: 357, 63
+size: 352, 189
+orig: 474, 252
+offset: 72, 38
+index: -1
+select_common.ee44303c.atlas

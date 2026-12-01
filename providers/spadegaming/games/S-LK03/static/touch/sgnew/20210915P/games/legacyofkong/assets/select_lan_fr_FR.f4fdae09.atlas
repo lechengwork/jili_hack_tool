@@ -1,0 +1,42 @@
+
+select_lan_fr_FR.bd851be5.png
+size: 512,512
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+4scatter_4_2
+rotate: false
+xy: 324, 88
+size: 137, 32
+orig: 474, 269
+offset: 167, 199
+index: -1
+4scatter_4_5
+rotate: false
+xy: 2, 2
+size: 320, 118
+orig: 474, 269
+offset: 91, 52
+index: -1
+4scatter_4_5_000
+rotate: false
+xy: 2, 304
+size: 387, 194
+orig: 474, 269
+offset: 54, 13
+index: -1
+freespin1
+rotate: true
+xy: 391, 179
+size: 319, 109
+orig: 474, 252
+offset: 90, 78
+index: -1
+freespin1_000
+rotate: false
+xy: 2, 122
+size: 382, 180
+orig: 474, 252
+offset: 57, 44
+index: -1
+select_common.ee44303c.atlas

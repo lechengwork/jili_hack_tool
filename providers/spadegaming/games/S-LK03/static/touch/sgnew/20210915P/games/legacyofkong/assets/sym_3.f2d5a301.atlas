@@ -1,0 +1,99 @@
+
+sym_3.479a9c68.png
+size: 512,512
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+sym_3/sym_3_bg_1
+rotate: false
+xy: 198, 142
+size: 96, 66
+orig: 96, 66
+offset: 0, 0
+index: -1
+sym_3/sym_3_bg_2
+rotate: false
+xy: 394, 341
+size: 96, 131
+orig: 96, 131
+offset: 0, 0
+index: -1
+sym_3/sym_3_bg_3
+rotate: false
+xy: 296, 275
+size: 96, 197
+orig: 96, 197
+offset: 0, 0
+index: -1
+sym_3/sym_3_bg_4
+rotate: false
+xy: 198, 210
+size: 96, 262
+orig: 96, 262
+offset: 0, 0
+index: -1
+sym_3/sym_3_bg_5
+rotate: false
+xy: 100, 144
+size: 96, 328
+orig: 96, 328
+offset: 0, 0
+index: -1
+sym_3/sym_3_bg_6
+rotate: false
+xy: 2, 78
+size: 96, 394
+orig: 96, 394
+offset: 0, 0
+index: -1
+sym_3/sym_3_body1
+rotate: false
+xy: 238, 18
+size: 232, 71
+orig: 269, 231
+offset: 16, 28
+index: -1
+sym_3/sym_3_body2
+rotate: false
+xy: 296, 210
+size: 185, 63
+orig: 269, 231
+offset: 40, 96
+index: -1
+sym_3/sym_3_canon
+rotate: false
+xy: 346, 115
+size: 43, 93
+orig: 269, 231
+offset: 124, 103
+index: -1
+sym_3/sym_3_gun
+rotate: false
+xy: 296, 149
+size: 48, 59
+orig: 269, 231
+offset: 78, 129
+index: -1
+sym_3/sym_3_light
+rotate: false
+xy: 394, 302
+size: 116, 37
+orig: 269, 231
+offset: 74, 44
+index: -1
+sym_3/sym_3_shadow
+rotate: false
+xy: 2, 2
+size: 234, 74
+orig: 269, 231
+offset: 13, 0
+index: -1
+sym_3/sym_3_tyre
+rotate: false
+xy: 100, 91
+size: 219, 49
+orig: 269, 231
+offset: 23, 19
+index: -1
+sym_kuang.f4c4b196.atlas
+sym_effect.b12d3f01.atlas

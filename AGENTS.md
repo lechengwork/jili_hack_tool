@@ -52,3 +52,10 @@
 - 保留各款原生協定及金額單位；INOUT 使用 JSON schema，SPRIBE 使用 SFS typed wire／math proto。不得強套 JILI ID、加密、schema 或 VPN 流程。平台 ID 未核對填 null，不猜測。
 - 本次是已授權四款的歸檔，不代表新遊戲／新回合擷取授權。來源工作區保留，倉庫副本不含私人 sessions、憑證、虛擬環境或執行 log；不連上游、不部署。後續機率修改以倉庫指定工作檔為準，不以來源重新複製覆蓋。
 - 歷史素材／瀏覽器報告保留原日期與限制。本次歸檔驗證不等於全語系、完整動態素材或 Windows 驗收；缺口列在交付清單及各款報告。新增／擴充驗收仍應按本款原始 metadata 與實包確認。
+
+## PP／SpadeGaming 倉庫補充（2026-12-01）
+
+- 使用者指定PP ar1limboplus及SpadeGaming S-LK03一起歸檔，分別在 providers/pp、providers/spadegaming；來源保留，其他款不啟動。
+- PP沿用原10局及adapter/mock；SG以兩份HAR補成31個完整成對動作（27 SPIN、4 BUY_FEATURE），不把300筆只有結果的資料冒充完整逐局樣本。
+- SG PTS／THB分開，604／606及內嵌連消／免費局使用自己的JSON schema。其原始HAR、token、sessionId、AES key/IV不交付。
+- 修改及重播以各款INTERFACE與FIELD_GUIDE為準，依清單執行整合驗證。這次歸檔本身不代表新增官網擷取或發布授權。

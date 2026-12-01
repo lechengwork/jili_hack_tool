@@ -1,0 +1,8 @@
+{
+  "assets": 56,
+  "total_bytes": 37152258,
+  "sha256_verified": 56,
+  "scope": "Captured desktop path; mobile and Windows not verified",
+  "public_replay_auth_marker_scan": "passed",
+  "browser_entry_and_modified_math": "passed"
+}

@@ -1,0 +1,76 @@
+
+title_th_TH.a1daacf7.png
+size: 1024,1024
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+color
+rotate: false
+xy: 2, 232
+size: 443, 310
+orig: 457, 310
+offset: 5, 0
+index: -1
+flare
+rotate: false
+xy: 2, 2
+size: 318, 155
+orig: 326, 155
+offset: 3, 0
+index: -1
+glow
+rotate: false
+xy: 2, 544
+size: 456, 450
+orig: 456, 450
+offset: 0, 0
+index: -1
+title
+rotate: false
+xy: 460, 774
+size: 275, 220
+orig: 275, 220
+offset: 0, 0
+index: -1
+title_text1
+rotate: false
+xy: 460, 679
+size: 274, 93
+orig: 274, 134
+offset: 0, 23
+index: -1
+title_text1_p
+rotate: false
+xy: 2, 159
+size: 405, 71
+orig: 405, 96
+offset: 0, 12
+index: -1
+title_text2
+rotate: false
+xy: 737, 798
+size: 216, 98
+orig: 216, 134
+offset: 0, 18
+index: -1
+title_text2_p
+rotate: false
+xy: 460, 607
+size: 363, 70
+orig: 363, 96
+offset: 0, 8
+index: -1
+title_text3
+rotate: false
+xy: 737, 898
+size: 257, 96
+orig: 257, 134
+offset: 0, 35
+index: -1
+title_text3_p
+rotate: false
+xy: 460, 547
+size: 401, 58
+orig: 401, 96
+offset: 0, 30
+index: -1

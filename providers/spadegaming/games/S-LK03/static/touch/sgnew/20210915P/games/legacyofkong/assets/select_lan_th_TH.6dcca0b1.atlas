@@ -1,0 +1,42 @@
+
+select_lan_th_TH.0c4adb5f.png
+size: 1024,512
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+4scatter_4_2
+rotate: false
+xy: 2, 2
+size: 48, 39
+orig: 474, 269
+offset: 212, 195
+index: -1
+4scatter_4_5
+rotate: false
+xy: 678, 320
+size: 296, 129
+orig: 474, 269
+offset: 111, 48
+index: -1
+4scatter_4_5_000
+rotate: false
+xy: 2, 43
+size: 362, 197
+orig: 474, 269
+offset: 76, 15
+index: -1
+freespin1
+rotate: false
+xy: 373, 310
+size: 303, 139
+orig: 474, 252
+offset: 110, 53
+index: -1
+freespin1_000
+rotate: false
+xy: 2, 242
+size: 369, 207
+orig: 474, 252
+offset: 77, 20
+index: -1
+select_common.ee44303c.atlas

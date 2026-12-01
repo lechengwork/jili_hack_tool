@@ -1,0 +1,55 @@
+﻿{
+  "TXT_INTRO_TIPS_S-CP02": "Level up and expand the grid.%dWin Free Spins every time SCATTER symbols appear!%dCollect Special Symbols to level up.%dCascading action allows for multiple wins in a spin.",
+  "TXT_INTRO_TIPS_S-TD01": "Nonstop cascading action lets you win multiple times in a spin%dTransforming Gold to WILD gives you extra WILD from cascading wins%dMore SCATTER symbols mean more Free Spins to be won%dEnjoy winning in 32,400 Ways!",
+  "TXT_INTRO_TIPS_S-GP03": "200,704 ways to win with MAXWAYS%dTransforming Gold To WILD feature gives you extra WILD symbols%dEnter Free Game mode instantly with Buy Free Spins%dCascading feature turns a single spin into multiple wins",
+  "TXT_INTRO_TIPS_S-CS02": "Nonstop cascading action lets you win multiple times in a single spin.%dTransforming Gold to WILD turns Gold Frame symbols to WILD.%dEach win during Free Game increases the bonus multiplier!%dAdditional WILDs appear when Caishen fills the Top Cart Reel.",
+  "TXT_INTRO_TIPS_S-JW01": "Supreme WILD stays on the reel and shifts one position on the next spin%dGet bonus multipliers when Supreme WILD shifts positions%dEnter Free Game instantly with Buy Free Spins%dSCATTER Overlay symbols give you additional Free Spins",
+  "TXT_INTRO_TIPS_S-CG01": "Stacked WILD helps you win better rewards%dEnter Bonus Game to win big%dFree Spins can be won again and again%dStacked WILD symbol appears more frequently in Free Game",
+  "TXT_INTRO_TIPS_S-SP04": "Cascading feature that turns a single spin into multiple wins%dWin anywhere on the reels even without connected symbols%dWILD multipliers in Free Game lets you win huge rewards%dMystery Free Game to be triggered randomly",
+  "TXT_INTRO_TIPS_S-LK03": "Nonstop cascading action with big rewards%dTransforming Gold to WILD awards additional WILDs%dWin amazing rewards in up to 200,704 ways%dFree Spins with exciting rewards awaiting to be claimed",
+  "TXT_INTRO_TIPS_S-LK04": "Nonstop cascading action with big rewards%dTransforming Gold to WILD awards additional WILDs%dWin amazing rewards in up to 200,704 ways%dFree Spins with exciting rewards awaiting to be claimed",
+  "TXT_INTRO_TIPS_S-HV01": "Stacked WILD helps you to win more%d3 or more SCATTER symbols trigger Free Game%dExpanding WILD with multiplier offers better rewards%dWILD symbol standstill in Free Game for big win",
+  "TXT_INTRO_TIPS_S-PO02": "Trigger Booster Feature when 6 or more Red Lanterns appear%dJackpot prizes awaiting you in Wheel of Fortune%dWin extra number of spins in Free Game mode%dJackpot prize awaiting to be won",
+  "TXT_INTRO_TIPS_S-CM02": "Trigger Free Game with 3 SCATTER symbols%dGet more WREATH to trigger Stick N Win Feature%dLucky Pot Feature triggers randomly%dWin multiplied prizes from Free Game",
+  "TXT_INTRO_TIPS_S-CS03": "Win amazing rewards up to 86,436 ways%dTransforming Gold to WILD turns Gold Frame symbols to WILD.%dFree Game with accumulative multiplier awaiting%dNonstop cascading action with great rewards",
+  "TXT_INTRO_TIPS_S-CP03": "Trigger Free Game with 4 SCATTER symbols or more%dMultiplier starts from x1 and increases on every win%dMystery Free Game can trigger randomly%dFree Spins can be retriggered during Free Game",
+  "TXT_INTRO_TIPS_S-RR01": "3 or more SCATTER symbols trigger Free Game%dHigher multiplier when more WILD symbols appear%dExtraordinary rewards awaiting in Free Game%dFree Spins can be retriggered during Free Game",
+  "TXT_INTRO_TIPS_S-FF01": "Nonstop cascading action for continuous rewards%dGreat harvest season with up to 1,016,064 Ways%dCollect SCATTER symbols to trigger Free Game%dFree Spins with exciting multipliers await to be unlocked",
+  "TXT_INTRO_TIPS_S-HT02": "6x6 Grid Game with non-stop cascading action%dHammer of Thunder symbols act as Sticky WILD and trigger Respin%dSCATTER trigger Free Game Feature and reward 10 Free Spins%dHammer of Thunder rewards random multiplier in Free Game",
+
+
+  "TXT_SLOT_TD01_WILD": "Substitutes \nall other symbols \nexcept SCATTER \nand only appear on \nreels 2, 3, 4, 5 and 6.",
+  "TXT_SLOT_TD01_SCATTER": "4 or more \nSCATTER Symbols \nappearing anywhere \nwill trigger the \nFree Game Feature.",
+  "TXT_SLOT_CS02_WILD": "Substitutes \nall symbols \nexcept SCATTER \nand only appears on \nreels 2, 3, 4, 5 and 6.",
+  "TXT_SLOT_CS02_SCATTER": "4 or more \nSCATTER Symbols \ntrigger the \nFree Game Feature.",
+  "TXT_SLOT_GP03_WILD": "Substitutes \nall other symbols \nexcept SCATTER \nand only appear on \nreels 2, 3, 4, 5 and 6.",
+  "TXT_SLOT_GP03_SCATTER": "4 or more Scatter \nSymbols appearing \nanywhere trigger \nFree Game Feature.",
+  "TXT_SLOT_JW01_WILD": "Supreme WILD symbol \nsubstitutes all other \nsymbols except SCATTER, \nand only appears on \nreel 2, 3, 4 and 5.",
+
+  "TXT_SLOT_CG01_WILD": "Substitutes all symbols except \nSCATTER Symbol. WILD \nsymbols might appear as \nStacked WILD during any \nspin. Only appears \non reel 2, 3, 4 and 5.",
+  "TXT_SLOT_CG01_BONUS": "Only appears on reel \n1, 2 and 3.",
+  "TXT_SLOT_SP04_WILD": "Substitutes all\nsymbols except\nSCATTER.",
+  
+  "TXT_SLOT_PO02_WILD": "Substitutes all symbols \nexcept SCATTER, Red \nLantern and BONUS symbols. \nOnly appears on \nReel 2, 3 and 4.",
+  "TXT_SLOT_PO02_SCATTER": "SCATTER symbols appear \non all reels in main \ngame and free game. \n3 or more SCATTER symbols \ntrigger Free Game \nand pay from left to right.",
+  "TXT_SLOT_PO02_BONUS": "BONUS symbols only \nappear on Reel 2, 3 and 4 \nin main game. 3 BONUS \nsymbols appear will \ntrigger Wheel of Fortune.",
+  "TXT_SLOT_PO02_RED": "Red Lantern symbols \nappear on all reels in \nmain game. 6 or more \nRed Lantern symbols \ntrigger Booster Feature.",
+
+  "TXT_SLOT_LK03_WILD": "WILD symbols \nappear on Reel \n2, 3, 4, 5 and 6 \nsubstitute all symbols \nexcept SCATTER symbol.",
+  "TXT_SLOT_LK03_SCATTER": "4 or more SCATTER \nSymbols trigger the \nFree Game Feature. Appear \nrandomly on all reels.",
+  "TXT_SLOT_LK04_WILD": "WILD symbols \nappear on Reel \n2, 3, 4, 5 and 6 \nsubstitute all symbols \nexcept SCATTER symbol.",
+  "TXT_SLOT_LK04_SCATTER": "4 or more SCATTER \nSymbols trigger the \nFree Game Feature. Appear \nrandomly on all reels.",
+
+  "TXT_SLOT_HV01_WILD": "Substitutes all symbols except \nSCATTER Symbol. During \nmain game, WILD symbol \nappears on Reel 3, 4 and \n5 only. Stacked WILD \nappears in main game only.",
+
+  "TXT_SLOT_CM02_WILD": "Substitutes all symbols \nexcept SCATTER and \nWREATH symbol. WILD \nsymbol appears on \nReel 2, 3 and 4 only. ",
+  "TXT_SLOT_CM02_BONUS": "Appears on all reels. \n6 or more WREATH symbols \nappearing will trigger the \nStick N Win Feature \nand award 5 Free Spins.",
+
+  "TXT_SLOT_CS03_WILD": "Substitutes \nall symbols \nexcept SCATTER \nand only appears on \nReel 2, 3, 4, 5 and 6.",
+  "TXT_SLOT_CS03_SCATTER": "4 or more \nSCATTER Symbols \ntrigger the \nFree Game Feature.",
+
+  "TXT_SLOT_RR01_WILD": "Appears on Reel \n2, 3 and 4 only.\nSubstitutes all\n symbols except \nSCATTER symbols.",
+
+  "TXT_SLOT_HT02_WILD": "Substitutes all \nsymbols except \nHammer of Thunder \nand SCATTER.",
+  "TXT_SLOT_HT02_SCATTER": "4 or more SCATTER \nsymbols appear \nanywhere on the \ngrid trigger the \nFree Game Feature."
+}

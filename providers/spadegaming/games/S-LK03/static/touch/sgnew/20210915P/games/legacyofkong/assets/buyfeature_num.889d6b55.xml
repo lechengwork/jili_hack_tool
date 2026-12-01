@@ -1,0 +1,25 @@
+<font>
+	<info face="buyfeature_num" size="82"/>
+	<common lineHeight="82" scaleW="199" scaleH="185" pages="1"/>
+	<pages>
+		<page id="0" file="buyfeature_num.98946783.png"/>
+	</pages>
+	<chars count="14">
+		<char id="48" x="57" y="124" width="56" height="60" xoffset="0" yoffset="22" xadvance="50"/><!-- 0 -->
+		<char id="49" x="161" y="0" width="37" height="60" xoffset="0" yoffset="22" xadvance="31"/><!-- 1 -->
+		<char id="50" x="114" y="61" width="50" height="60" xoffset="0" yoffset="22" xadvance="44"/><!-- 2 -->
+		<char id="51" x="110" y="0" width="50" height="60" xoffset="0" yoffset="22" xadvance="44"/><!-- 3 -->
+		<char id="52" x="0" y="0" width="57" height="62" xoffset="0" yoffset="20" xadvance="51"/><!-- 4 -->
+		<char id="53" x="58" y="0" width="51" height="60" xoffset="0" yoffset="22" xadvance="45"/><!-- 5 -->
+		<char id="54" x="0" y="63" width="56" height="60" xoffset="0" yoffset="22" xadvance="50"/><!-- 6 -->
+		<char id="55" x="114" y="122" width="48" height="60" xoffset="0" yoffset="22" xadvance="42"/><!-- 7 -->
+		<char id="56" x="57" y="63" width="56" height="60" xoffset="0" yoffset="22" xadvance="50"/><!-- 8 -->
+		<char id="57" x="0" y="124" width="56" height="60" xoffset="0" yoffset="22" xadvance="50"/><!-- 9 -->
+		<char id="44" x="163" y="150" width="28" height="32" xoffset="0" yoffset="55" xadvance="22"/><!-- , -->
+		<char id="46" x="163" y="122" width="28" height="27" xoffset="0" yoffset="55" xadvance="22"/><!-- . -->
+		<char id="32" x="0" y="0" width="0" height="0" xoffset="0" yoffset="0" xadvance="33"/><!--   -->
+		<char id="9" x="0" y="0" width="0" height="0" xoffset="0" yoffset="0" xadvance="264"/><!-- 	 -->
+	</chars>
+	<kernings count="0">
+	</kernings>
+</font>

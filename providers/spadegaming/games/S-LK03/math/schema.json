@@ -1,0 +1,565 @@
+{
+  "type": "object",
+  "properties": {
+    "capture_session": {
+      "type": "string"
+    },
+    "command": {
+      "type": "number"
+    },
+    "complete": {
+      "type": "boolean"
+    },
+    "currency": {
+      "type": "string"
+    },
+    "data": {
+      "type": "object",
+      "properties": {
+        "blc": {
+          "type": "number"
+        },
+        "bmt": {
+          "type": "number"
+        },
+        "code": {
+          "type": "number"
+        },
+        "fg": {
+          "type": "object",
+          "properties": {
+            "acti": {
+              "type": "array",
+              "items": {
+                "type": "number"
+              }
+            },
+            "cmt": {
+              "type": "number"
+            },
+            "csp": {
+              "type": "number"
+            },
+            "idx": {
+              "type": "number"
+            },
+            "mts": {
+              "type": "number"
+            },
+            "rmc": {
+              "type": "number"
+            },
+            "spi": {
+              "type": "number"
+            },
+            "tw": {
+              "type": "number"
+            }
+          },
+          "required": [
+            "acti",
+            "cmt",
+            "csp",
+            "idx",
+            "mts",
+            "rmc",
+            "spi",
+            "tw"
+          ],
+          "additionalProperties": true
+        },
+        "lnw": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "idx": {
+                "type": "number"
+              },
+              "lpm": {
+                "type": "array",
+                "items": {
+                  "type": "object",
+                  "properties": {
+                    "idx": {
+                      "type": "number"
+                    },
+                    "tp": {
+                      "type": "number"
+                    }
+                  },
+                  "required": [
+                    "idx",
+                    "tp"
+                  ],
+                  "additionalProperties": true
+                }
+              },
+              "mty": {
+                "type": "number"
+              },
+              "rs": {
+                "type": "array",
+                "items": {
+                  "type": "number"
+                }
+              },
+              "rsr": {
+                "type": "string"
+              },
+              "sbw": {
+                "type": "array",
+                "items": {
+                  "type": "object",
+                  "properties": {
+                    "bx": {
+                      "type": "array",
+                      "items": {
+                        "type": "number"
+                      }
+                    },
+                    "ht": {
+                      "type": "number"
+                    },
+                    "sb": {
+                      "type": "number"
+                    },
+                    "sd": {
+                      "type": "string"
+                    },
+                    "tp": {
+                      "type": "string"
+                    },
+                    "wn": {
+                      "type": "number"
+                    },
+                    "ws": {
+                      "type": "number"
+                    }
+                  },
+                  "required": [
+                    "bx",
+                    "ht",
+                    "sb",
+                    "sd",
+                    "tp",
+                    "wn",
+                    "ws"
+                  ],
+                  "additionalProperties": true
+                }
+              },
+              "tkr": {
+                "type": "string"
+              },
+              "tnum": {
+                "type": "number"
+              },
+              "tw": {
+                "type": "number"
+              },
+              "wws": {
+                "type": "array",
+                "items": {
+                  "type": "number"
+                }
+              }
+            },
+            "required": [
+              "idx",
+              "mty",
+              "rs",
+              "rsr",
+              "sbw",
+              "tnum",
+              "tw"
+            ],
+            "additionalProperties": true
+          }
+        },
+        "lps": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "idx": {
+                "type": "number"
+              },
+              "tp": {
+                "type": "number"
+              }
+            },
+            "required": [
+              "idx",
+              "tp"
+            ],
+            "additionalProperties": true
+          }
+        },
+        "rid": {
+          "type": "number"
+        },
+        "sbw": {
+          "type": "array",
+          "items": {}
+        },
+        "serialNo": {
+          "type": "string"
+        },
+        "srs": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "etw": {
+                "type": "number"
+              },
+              "fg": {
+                "type": "object",
+                "properties": {
+                  "cmt": {
+                    "type": "number"
+                  },
+                  "csp": {
+                    "type": "number"
+                  },
+                  "ibg": {
+                    "type": "boolean"
+                  },
+                  "idx": {
+                    "type": "number"
+                  },
+                  "mts": {
+                    "type": "number"
+                  },
+                  "rmc": {
+                    "type": "number"
+                  },
+                  "spi": {
+                    "type": "number"
+                  },
+                  "tw": {
+                    "type": "number"
+                  }
+                },
+                "required": [
+                  "cmt",
+                  "csp",
+                  "ibg",
+                  "idx",
+                  "mts",
+                  "rmc",
+                  "spi",
+                  "tw"
+                ],
+                "additionalProperties": true
+              },
+              "fm": {
+                "type": "number"
+              },
+              "idx": {
+                "type": "number"
+              },
+              "lnw": {
+                "type": "array",
+                "items": {
+                  "type": "object",
+                  "properties": {
+                    "idx": {
+                      "type": "number"
+                    },
+                    "lpm": {
+                      "type": "array",
+                      "items": {
+                        "type": "object",
+                        "properties": {
+                          "idx": {
+                            "type": "number"
+                          },
+                          "syb": {
+                            "type": "number"
+                          },
+                          "tp": {
+                            "type": "number"
+                          }
+                        },
+                        "required": [
+                          "idx",
+                          "tp"
+                        ],
+                        "additionalProperties": true
+                      }
+                    },
+                    "mty": {
+                      "type": "number"
+                    },
+                    "rs": {
+                      "type": "array",
+                      "items": {
+                        "type": "number"
+                      }
+                    },
+                    "rsr": {
+                      "type": "string"
+                    },
+                    "sbw": {
+                      "type": "array",
+                      "items": {
+                        "type": "object",
+                        "properties": {
+                          "bx": {
+                            "type": "array",
+                            "items": {
+                              "type": "number"
+                            }
+                          },
+                          "ht": {
+                            "type": "number"
+                          },
+                          "sb": {
+                            "type": "number"
+                          },
+                          "sd": {
+                            "type": "string"
+                          },
+                          "tp": {
+                            "type": "string"
+                          },
+                          "wn": {
+                            "type": "number"
+                          },
+                          "ws": {
+                            "type": "number"
+                          }
+                        },
+                        "required": [
+                          "bx",
+                          "ht",
+                          "sb",
+                          "tp",
+                          "wn",
+                          "ws"
+                        ],
+                        "additionalProperties": true
+                      }
+                    },
+                    "tkr": {
+                      "type": "string"
+                    },
+                    "tnum": {
+                      "type": "number"
+                    },
+                    "tw": {
+                      "type": "number"
+                    },
+                    "wws": {
+                      "type": "array",
+                      "items": {
+                        "type": "number"
+                      }
+                    }
+                  },
+                  "required": [
+                    "idx",
+                    "lpm",
+                    "mty",
+                    "rs",
+                    "rsr",
+                    "sbw",
+                    "tkr",
+                    "tnum",
+                    "tw"
+                  ],
+                  "additionalProperties": true
+                }
+              },
+              "lps": {
+                "type": "array",
+                "items": {
+                  "type": "object",
+                  "properties": {
+                    "idx": {
+                      "type": "number"
+                    },
+                    "syb": {
+                      "type": "number"
+                    },
+                    "tp": {
+                      "type": "number"
+                    }
+                  },
+                  "required": [
+                    "idx",
+                    "tp"
+                  ],
+                  "additionalProperties": true
+                }
+              },
+              "rid": {
+                "type": "number"
+              },
+              "sbw": {
+                "type": "array",
+                "items": {}
+              },
+              "spct": {
+                "type": "string"
+              },
+              "ssb": {
+                "type": "number"
+              },
+              "ste": {
+                "type": "boolean"
+              },
+              "syb": {
+                "type": "array",
+                "items": {
+                  "type": "number"
+                }
+              },
+              "tnum": {
+                "type": "number"
+              },
+              "tw": {
+                "type": "number"
+              }
+            },
+            "required": [
+              "etw",
+              "fg",
+              "fm",
+              "idx",
+              "lnw",
+              "lps",
+              "rid",
+              "sbw",
+              "spct",
+              "ssb",
+              "ste",
+              "syb",
+              "tnum",
+              "tw"
+            ],
+            "additionalProperties": true
+          }
+        },
+        "ssb": {
+          "type": "number"
+        },
+        "syb": {
+          "type": "array",
+          "items": {
+            "type": "number"
+          }
+        },
+        "tm": {
+          "type": "number"
+        },
+        "tnum": {
+          "type": "number"
+        },
+        "tw": {
+          "type": "number"
+        }
+      },
+      "required": [
+        "blc",
+        "code",
+        "lnw",
+        "rid",
+        "serialNo",
+        "ssb",
+        "syb",
+        "tm",
+        "tnum",
+        "tw"
+      ],
+      "additionalProperties": true
+    },
+    "game_code": {
+      "type": "string"
+    },
+    "provider": {
+      "type": "string"
+    },
+    "round_id": {
+      "type": "string"
+    },
+    "round_id_source": {
+      "type": "string"
+    },
+    "schema_version": {
+      "type": "number"
+    },
+    "spinReq": {
+      "type": "object",
+      "properties": {
+        "bfs": {
+          "type": "number"
+        },
+        "crd": {
+          "type": "number"
+        },
+        "dmn": {
+          "type": "number"
+        },
+        "fsp": {
+          "type": "number"
+        },
+        "gc": {
+          "type": "string"
+        },
+        "lba": {
+          "type": "number"
+        },
+        "line": {
+          "type": "number"
+        },
+        "lvl": {
+          "type": "number"
+        },
+        "serialNo": {
+          "type": "string"
+        },
+        "sessionId": {
+          "type": "string"
+        },
+        "tb": {
+          "type": "number"
+        },
+        "token": {
+          "type": "string"
+        }
+      },
+      "required": [
+        "crd",
+        "dmn",
+        "fsp",
+        "gc",
+        "lba",
+        "line",
+        "serialNo",
+        "sessionId",
+        "tb",
+        "token"
+      ],
+      "additionalProperties": true
+    }
+  },
+  "required": [
+    "capture_session",
+    "command",
+    "complete",
+    "currency",
+    "data",
+    "game_code",
+    "provider",
+    "round_id",
+    "round_id_source",
+    "schema_version",
+    "spinReq"
+  ],
+  "additionalProperties": true,
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "S-LK03 observed numeric math, original keys retained"
+}

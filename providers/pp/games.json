@@ -1,0 +1,14 @@
+[
+  {
+    "platform_id": "129092943",
+    "code": "ar1limboplus",
+    "name": "瞬击行者+",
+    "name_en": "Limbo+",
+    "type": "SLOT",
+    "enabled": true,
+    "disabled_currencies": "",
+    "icon_url": "https://storage.googleapis.com/assets_jf/icons/en-us/129092943.png",
+    "mapping_source": "CMS game_no",
+    "runtime_verified": true
+  }
+]

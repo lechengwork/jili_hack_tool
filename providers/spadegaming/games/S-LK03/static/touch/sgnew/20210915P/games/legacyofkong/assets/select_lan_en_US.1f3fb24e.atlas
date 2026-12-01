@@ -1,0 +1,42 @@
+
+select_lan_en_US.99a65d26.png
+size: 512,512
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+4scatter_4_2
+rotate: true
+xy: 478, 348
+size: 146, 30
+orig: 474, 269
+offset: 163, 200
+index: -1
+4scatter_4_5
+rotate: false
+xy: 2, 2
+size: 300, 114
+orig: 474, 269
+offset: 91, 56
+index: -1
+4scatter_4_5_000
+rotate: false
+xy: 2, 300
+size: 369, 194
+orig: 474, 269
+offset: 54, 15
+index: -1
+freespin1
+rotate: true
+xy: 373, 193
+size: 301, 103
+orig: 474, 252
+offset: 89, 79
+index: -1
+freespin1_000
+rotate: false
+xy: 2, 118
+size: 367, 180
+orig: 474, 252
+offset: 55, 41
+index: -1
+select_common.ee44303c.atlas
