@@ -1,0 +1,376 @@
+{
+  "schema_version": 1,
+  "capture_round_id": "20261116T102254+0800-0002",
+  "currency": "IDR",
+  "complete": true,
+  "mode": "bet",
+  "spinReq": {
+    "clientSeed": "2a11a11fbd87d63b3839",
+    "bet": 4500.0,
+    "minesAmount": 3.0
+  },
+  "data": {
+    "code": 200,
+    "winAmount": 4500.0,
+    "balance": 3169380.0,
+    "multiplier": 1.0,
+    "nextTile": 1.1,
+    "currency": "IDR",
+    "win": false,
+    "cashout": 4500.0
+  },
+  "steps": [
+    {
+      "command": "openCell",
+      "spinReq": {
+        "row": 4.0,
+        "column": 4.0
+      },
+      "data": {
+        "code": 200,
+        "nextTile": 1.25,
+        "win": true,
+        "cashout": 4960.22,
+        "openCell": {
+          "columns": 4,
+          "rows": 4,
+          "cellNumber": 19
+        }
+      }
+    },
+    {
+      "command": "openCell",
+      "spinReq": {
+        "row": 3.0,
+        "column": 1.0
+      },
+      "data": {
+        "code": 200,
+        "nextTile": 1.44,
+        "win": true,
+        "cashout": 5668.83,
+        "openCell": {
+          "columns": 1,
+          "rows": 3,
+          "cellNumber": 11
+        }
+      }
+    },
+    {
+      "command": "openCell",
+      "spinReq": {
+        "row": 2.0,
+        "column": 4.0
+      },
+      "data": {
+        "code": 200,
+        "nextTile": 1.67,
+        "win": true,
+        "cashout": 6519.15,
+        "openCell": {
+          "columns": 4,
+          "rows": 2,
+          "cellNumber": 9
+        }
+      }
+    },
+    {
+      "command": "openCell",
+      "spinReq": {
+        "row": 5.0,
+        "column": 5.0
+      },
+      "data": {
+        "code": 200,
+        "nextTile": 1.95,
+        "win": true,
+        "cashout": 7548.49,
+        "openCell": {
+          "columns": 5,
+          "rows": 5,
+          "cellNumber": 25
+        }
+      }
+    },
+    {
+      "command": "openCell",
+      "spinReq": {
+        "row": 4.0,
+        "column": 2.0
+      },
+      "data": {
+        "code": 200,
+        "nextTile": 2.3,
+        "win": true,
+        "cashout": 8806.57,
+        "openCell": {
+          "columns": 2,
+          "rows": 4,
+          "cellNumber": 17
+        }
+      }
+    },
+    {
+      "command": "openCell",
+      "spinReq": {
+        "row": 1.0,
+        "column": 5.0
+      },
+      "data": {
+        "code": 200,
+        "nextTile": 2.73,
+        "win": true,
+        "cashout": 10360.68,
+        "openCell": {
+          "columns": 5,
+          "rows": 1,
+          "cellNumber": 5
+        }
+      }
+    },
+    {
+      "command": "openCell",
+      "spinReq": {
+        "row": 5.0,
+        "column": 3.0
+      },
+      "data": {
+        "code": 200,
+        "nextTile": 3.28,
+        "win": true,
+        "cashout": 12303.3,
+        "openCell": {
+          "columns": 3,
+          "rows": 5,
+          "cellNumber": 23
+        }
+      }
+    },
+    {
+      "command": "openCell",
+      "spinReq": {
+        "row": 1.0,
+        "column": 2.0
+      },
+      "data": {
+        "code": 200,
+        "nextTile": 3.98,
+        "win": true,
+        "cashout": 14763.97,
+        "openCell": {
+          "columns": 2,
+          "rows": 1,
+          "cellNumber": 2
+        }
+      }
+    },
+    {
+      "command": "openCell",
+      "spinReq": {
+        "row": 3.0,
+        "column": 3.0
+      },
+      "data": {
+        "code": 200,
+        "nextTile": 4.9,
+        "win": true,
+        "cashout": 17927.67,
+        "openCell": {
+          "columns": 3,
+          "rows": 3,
+          "cellNumber": 13
+        }
+      }
+    },
+    {
+      "command": "openCell",
+      "spinReq": {
+        "row": 3.0,
+        "column": 5.0
+      },
+      "data": {
+        "code": 200,
+        "nextTile": 6.12,
+        "win": true,
+        "cashout": 22064.83,
+        "openCell": {
+          "columns": 5,
+          "rows": 3,
+          "cellNumber": 15
+        }
+      }
+    },
+    {
+      "command": "openCell",
+      "spinReq": {
+        "row": 5.0,
+        "column": 1.0
+      },
+      "data": {
+        "code": 200,
+        "nextTile": 7.8,
+        "win": true,
+        "cashout": 27581.04,
+        "openCell": {
+          "columns": 1,
+          "rows": 5,
+          "cellNumber": 21
+        }
+      }
+    },
+    {
+      "command": "openCell",
+      "spinReq": {
+        "row": 1.0,
+        "column": 3.0
+      },
+      "data": {
+        "code": 200,
+        "nextTile": 10.14,
+        "win": true,
+        "cashout": 35103.14,
+        "openCell": {
+          "columns": 3,
+          "rows": 1,
+          "cellNumber": 3
+        }
+      }
+    },
+    {
+      "command": "openCell",
+      "spinReq": {
+        "row": 1.0,
+        "column": 4.0
+      },
+      "data": {
+        "code": 200,
+        "nextTile": 13.52,
+        "win": true,
+        "cashout": 45634.09,
+        "openCell": {
+          "columns": 4,
+          "rows": 1,
+          "cellNumber": 4
+        }
+      }
+    },
+    {
+      "command": "openCell",
+      "spinReq": {
+        "row": 4.0,
+        "column": 3.0
+      },
+      "data": {
+        "code": 200,
+        "nextTile": 18.59,
+        "win": true,
+        "cashout": 60845.45,
+        "openCell": {
+          "columns": 3,
+          "rows": 4,
+          "cellNumber": 18
+        }
+      }
+    },
+    {
+      "command": "openCell",
+      "spinReq": {
+        "row": 5.0,
+        "column": 4.0
+      },
+      "data": {
+        "code": 200,
+        "nextTile": 26.55,
+        "win": true,
+        "cashout": 83662.5,
+        "openCell": {
+          "columns": 4,
+          "rows": 5,
+          "cellNumber": 24
+        }
+      }
+    },
+    {
+      "command": "openCell",
+      "spinReq": {
+        "row": 5.0,
+        "column": 2.0
+      },
+      "data": {
+        "code": 200,
+        "nextTile": 39.83,
+        "win": true,
+        "cashout": 119517.85,
+        "openCell": {
+          "columns": 2,
+          "rows": 5,
+          "cellNumber": 22
+        }
+      }
+    },
+    {
+      "command": "openCell",
+      "spinReq": {
+        "row": 3.0,
+        "column": 2.0
+      },
+      "data": {
+        "code": 200,
+        "nextTile": 63.74,
+        "win": true,
+        "cashout": 179276.78,
+        "openCell": {
+          "columns": 2,
+          "rows": 3,
+          "cellNumber": 12
+        }
+      }
+    },
+    {
+      "command": "openCell",
+      "spinReq": {
+        "row": 1.0,
+        "column": 1.0
+      },
+      "data": {
+        "endGame": {
+          "mines": [
+            {
+              "columns": 1,
+              "rows": 1,
+              "cellNumber": 1
+            },
+            {
+              "columns": 4,
+              "rows": 3,
+              "cellNumber": 14
+            },
+            {
+              "columns": 1,
+              "rows": 4,
+              "cellNumber": 16
+            }
+          ],
+          "betAmount": 4500.0,
+          "code": 200,
+          "winAmount": 0.0,
+          "balance": 3169380.0,
+          "multiplier": 0.0,
+          "coefficientSum": 0.0,
+          "currency": "IDR",
+          "win": false,
+          "isMaxWinAutoCashOut": false
+        },
+        "code": 200,
+        "nextTile": 111.54,
+        "win": false,
+        "cashout": 0.0,
+        "openCell": {
+          "columns": 1,
+          "rows": 1,
+          "cellNumber": 1
+        }
+      }
+    }
+  ]
+}

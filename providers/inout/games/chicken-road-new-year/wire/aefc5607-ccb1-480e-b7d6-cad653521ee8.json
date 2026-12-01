@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "game_code": "chicken-road-new-year",
+  "round_id": "aefc5607-ccb1-480e-b7d6-cad653521ee8",
+  "exchanges": [
+    {
+      "request_json": "[\"gameService\",{\"action\":\"bet\",\"payload\":{\"betAmount\":\"0.120000000\",\"currency\":\"USD\",\"difficulty\":\"DAREDEVIL\"}}]",
+      "response_json": "[{\"isFinished\":false,\"coeff\":\"0.00\",\"winAmount\":\"0\",\"difficulty\":\"DAREDEVIL\",\"betAmount\":\"0.12\",\"currency\":\"USD\"}]",
+      "request_sequence": 88,
+      "sequence": 92
+    },
+    {
+      "request_json": "[\"gameService\",{\"action\":\"step\",\"payload\":{\"lineNumber\":0}}]",
+      "response_json": "[{\"isFinished\":false,\"coeff\":\"1.44\",\"winAmount\":\"0.17\",\"difficulty\":\"DAREDEVIL\",\"lineNumber\":0,\"betAmount\":\"0.12\",\"currency\":\"USD\"}]",
+      "request_sequence": 93,
+      "sequence": 95
+    },
+    {
+      "request_json": "[\"gameService\",{\"action\":\"step\",\"payload\":{\"lineNumber\":1}}]",
+      "response_json": "[{\"isFinished\":false,\"coeff\":\"2.21\",\"winAmount\":\"0.26\",\"difficulty\":\"DAREDEVIL\",\"lineNumber\":1,\"betAmount\":\"0.12\",\"currency\":\"USD\"}]",
+      "request_sequence": 96,
+      "sequence": 97
+    },
+    {
+      "request_json": "[\"gameService\",{\"action\":\"withdraw\"}]",
+      "response_json": "[{\"isFinished\":true,\"isWin\":true,\"coeff\":\"2.21\",\"winAmount\":\"0.26\",\"difficulty\":\"DAREDEVIL\",\"lineNumber\":1,\"collisionPositions\":[18,21,5,23,10,17,4,24,16],\"betAmount\":\"0.12\",\"currency\":\"USD\"}]",
+      "request_sequence": 98,
+      "sequence": 100
+    }
+  ]
+}

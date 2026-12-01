@@ -10,3 +10,8 @@ games/*/analysis/*.decode.js -text -whitespace
 *.cconb binary
 games/*/history/static/** -text -whitespace
 games/*/replay_data/** -text -whitespace
+
+# Preserve archived non-JILI assets and original wire fixtures.
+providers/*/games/*/static/** -text -whitespace
+providers/*/games/*/wire/** -text -whitespace
+providers/*/games/*/replay_data/** -text -whitespace

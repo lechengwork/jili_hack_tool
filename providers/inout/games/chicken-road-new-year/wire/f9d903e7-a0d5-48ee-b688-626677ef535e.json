@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "game_code": "chicken-road-new-year",
+  "round_id": "f9d903e7-a0d5-48ee-b688-626677ef535e",
+  "exchanges": [
+    {
+      "request_json": "[\"gameService\",{\"action\":\"bet\",\"payload\":{\"betAmount\":\"0.120000000\",\"currency\":\"USD\",\"difficulty\":\"HARD\"}}]",
+      "response_json": "[{\"isFinished\":false,\"coeff\":\"0.00\",\"winAmount\":\"0\",\"difficulty\":\"HARD\",\"betAmount\":\"0.12\",\"currency\":\"USD\"}]",
+      "request_sequence": 70,
+      "sequence": 72
+    },
+    {
+      "request_json": "[\"gameService\",{\"action\":\"step\",\"payload\":{\"lineNumber\":0}}]",
+      "response_json": "[{\"isFinished\":false,\"coeff\":\"1.18\",\"winAmount\":\"0.14\",\"difficulty\":\"HARD\",\"lineNumber\":0,\"betAmount\":\"0.12\",\"currency\":\"USD\"}]",
+      "request_sequence": 73,
+      "sequence": 74
+    },
+    {
+      "request_json": "[\"gameService\",{\"action\":\"step\",\"payload\":{\"lineNumber\":1}}]",
+      "response_json": "[{\"isFinished\":false,\"coeff\":\"1.46\",\"winAmount\":\"0.17\",\"difficulty\":\"HARD\",\"lineNumber\":1,\"betAmount\":\"0.12\",\"currency\":\"USD\"}]",
+      "request_sequence": 75,
+      "sequence": 77
+    },
+    {
+      "request_json": "[\"gameService\",{\"action\":\"step\",\"payload\":{\"lineNumber\":2}}]",
+      "response_json": "[{\"isFinished\":true,\"isWin\":false,\"coeff\":\"0.00\",\"winAmount\":\"0\",\"difficulty\":\"HARD\",\"lineNumber\":2,\"collisionPositions\":[2,18,25,5,17],\"betAmount\":\"0.12\",\"currency\":\"USD\"}]",
+      "request_sequence": 78,
+      "sequence": 81
+    }
+  ]
+}

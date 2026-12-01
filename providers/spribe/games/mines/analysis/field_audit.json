@@ -1,0 +1,1171 @@
+{
+  "game": "SPRIBE Mines",
+  "source_scope": "All existing gameplay math fields, including tool metadata and containers; excludes credentials and unrelated lobby/telemetry API fields.",
+  "rounds": 45,
+  "field_paths": 80,
+  "documented_paths": 80,
+  "confidence_counts": {
+    "已確認": 74,
+    "可判讀": 6
+  },
+  "unmapped_paths": [],
+  "new_online_rounds": 0,
+  "source_math_sha256": {
+    "math/20261116T102254+0800-0001.json": "ec909cd09824cbf78313489df0ecfe56583955e00fa2cbdbd88fea5f20b817c8",
+    "math/20261116T102254+0800-0002.json": "6a92c0ce3958bc26549d3b5ecfebbc147470c9ae842b3d1321901aea78764f72",
+    "math/20261116T102254+0800-0003.json": "2f5a3084550f71a173cb073bcb4d9e283f854d9ec7494daf8af806e9e6fa08d6",
+    "math/20261116T102254+0800-0004.json": "d34e136ae89361fbdf2fa1ca4d2ed9838e031244c7747db0c1cd14e883f02edd",
+    "math/20261116T102254+0800-0005.json": "6280bd42704d5e17c5ca8c5d49d242944aae27f1c7d182071b15d6ec06151ce2",
+    "math/20261116T102254+0800-0006.json": "51f8d490101d00e709ec0eb20fc35bb688552f9c1ec0c0466ea07790cfb83396",
+    "math/20261116T102254+0800-0007.json": "3a76dce0499a2004e6f076def30f09a9aa6ea1e09730477052db55f1bb37d3b9",
+    "math/20261116T102254+0800-0008.json": "8f70897710b8ece06ee91fe330abc37ec0797dcc15bf862b4efa7057c4189b05",
+    "math/20261116T102254+0800-0009.json": "897cbb6458133b49a81c0c65ee7346f2e83628246e8ed906340e51cccc2059a1",
+    "math/20261116T102254+0800-0010.json": "afc295eda4f0b464e273bfbc086d74a3dac63514ba7f5288882dd95eec73bc6f",
+    "math/20261116T102254+0800-0011.json": "ff69e234daa9c70de988efce57f05cf1559d9a8faee2c5a83dae594f8f66e84c",
+    "math/20261116T102254+0800-0012.json": "dc6dd6e258ed05d51c37732e25acb2233de99f7f659abc67c16cd9a0832ecdf0",
+    "math/20261116T102254+0800-0013.json": "fdb47fcde2975d62ad19deb4fd28f17fc06f5cdc58b1417cf459f26a3e740d0f",
+    "math/20261116T102254+0800-0014.json": "f60ad2415666c5c5e097d45499a53c45d8d23bb5c50094feee9a153f412388bf",
+    "math/20261116T102254+0800-0015.json": "34d5a37a6873fbad0c40f72d6a486438dc6c4929feb36d3c42c3794720f051b3",
+    "math/20261116T102254+0800-0016.json": "aa88d186dff0e088d1e5aad58eb8e4a28a3ed1b16e118f5c36fa4090bf215ee9",
+    "math/20261116T102254+0800-0017.json": "bfbecbffe4e5c5de6d3961d526ae27f80b7d1c9075638a64ea803186d2a439d5",
+    "math/20261116T102254+0800-0018.json": "816f578128bfb9474d355dca200985a7fb12e0171e795d3aa690a39d0da4f482",
+    "math/20261116T102254+0800-0019.json": "04ad41eeb52371c969ca314b1c4f42cfd9610d0298cce6be33466550e1626903",
+    "math/20261116T102254+0800-0020.json": "9cac703f087efe0de259537587413022eda82c97a982a46694bae3cc6dcb30dd",
+    "math/20261116T102254+0800-0021.json": "a74eae7aeb75a520f246ff90bb202ac40de8a5b644d873fb8144fd29c41945fe",
+    "math/20261116T102254+0800-0022.json": "6a555e2d8cf2717c87388be3ba824f21461252cce264eb64e8fbd0ad8afd23a7",
+    "math/20261116T102254+0800-0023.json": "17d8e1612f932e1301f462e1063c8bfdd41648be12c434eb40ee442c1f50b090",
+    "math/20261116T102254+0800-0024.json": "8dff41465177e8c766db5ec6048d353b7a7e748af0a2afb63cd233ed1b287d94",
+    "math/20261116T102254+0800-0025.json": "fe18d8a7fb7842414192d97ae0a92b1b2ecc53c54d9244952786ef7a8ff81acb",
+    "math/20261116T102254+0800-0026.json": "cdd66621f1c80d5d9180c69df2f4619425255b8fb418ddf415fb51405ccee988",
+    "math/20261116T102254+0800-0027.json": "f736aa0d5d07c78cc3d3755148599fefd4d2a1df8ac23dc8f453aba6dcfcc59a",
+    "math/20261116T102254+0800-0028.json": "ad62744d57acb12225e9baac734e695c229566ae07e413b9418d77f71ee5c0c7",
+    "math/20261116T102254+0800-0029.json": "c2b70a8c1886aa873f20fd5facdeb67593ae554e65abd3c11d0070c3e7f25df4",
+    "math/20261116T102254+0800-0030.json": "fbe88ce467ae387a509b7815e127cef8341c18c4c4cb17edf4dafdf105d39b7f",
+    "math/20261116T102254+0800-0031.json": "ce6aa76c5002a4f6dd8c3234802f1c997086396e6efeab86e810d2e776b423ed",
+    "math/20261116T102254+0800-0032.json": "42018a4bbe72d9da7eab999c22ee30adfbe459a37b33ad2a01397dc73efbdf95",
+    "math/20261116T102254+0800-0033.json": "75c5853e8f704235cf6488a3ee55a8191c41076486a08e7b6fef04cd9091c6e9",
+    "math/20261116T102254+0800-0034.json": "f02416cb6844dd94ce71838d954bb4a0d99d8404080bba2498a4f04ab454c23a",
+    "math/20261116T102254+0800-0035.json": "0733a055610146a39435cdc1f22c516566a2f0c8738c64310685fd1f0121c4b9",
+    "math/20261116T102254+0800-0036.json": "f4fab97cd11fc61de5e56bd9b4b5f676c72da76ac3b15ea736b06172ef535279",
+    "math/20261116T102254+0800-0037.json": "57b08073f69855ea7aeeb9480d1dabb837a4a3bee258332b1a6a5642f676f18a",
+    "math/20261116T102254+0800-0038.json": "b8cd03701b604dd889d5b23b561d36c75f517a7494d6b7c84466233902151348",
+    "math/20261116T102254+0800-0039.json": "a77543e9e0175246903d940df619533f9b0eca0e44d3cb591b19a2a578f04929",
+    "math/20261116T102254+0800-0040.json": "5f46550a017f11d3701f57b1d926aa3f81fa3c24af82429fb58c22bcb11bccf3",
+    "math/20261116T102254+0800-0041.json": "047a4dbf540030fd2febed0edefa89fa7f1f7d0e304f2b2f0e75a53637cee54c",
+    "math/20261116T102254+0800-0042.json": "fb3738a309962cacd9a2a42605d928a56587c415457e6ad256a23b7ff8b94085",
+    "math/20261116T102254+0800-0043.json": "3239fc63b043da3a12f770c01739bef60b763268d5c9b71f1ccb3eb7efbefe73",
+    "math/20261116T102254+0800-0044.json": "8f6c52f7b5577201da95ded4833537db5957a8f992a3874b6ab8f322d27ce87e",
+    "math/20261116T102254+0800-0045.json": "33cc3dd1ef8d6427b99fc5f3d59469cc77e0392783fd2f67dba513d34c38fba0"
+  },
+  "fields": [
+    {
+      "path": "schema_version",
+      "types": [
+        "integer"
+      ],
+      "examples": [
+        "1"
+      ],
+      "observed_in_rounds": 45,
+      "meaning": "本機 math 介面格式版本；不是遊戲服務端版本。",
+      "confidence": "已確認",
+      "evidence": "本款 adapter/capture 建立的外層欄位；與原始包對照"
+    },
+    {
+      "path": "capture_round_id",
+      "types": [
+        "string"
+      ],
+      "examples": [
+        "識別／種子文字（例值省略）"
+      ],
+      "observed_in_rounds": 45,
+      "meaning": "本機 session＋成功開局序號，不是伺服器原始單號。",
+      "confidence": "已確認",
+      "evidence": "本款 adapter/capture 建立的外層欄位；與原始包對照"
+    },
+    {
+      "path": "currency",
+      "types": [
+        "string"
+      ],
+      "examples": [
+        "\"IDR\""
+      ],
+      "observed_in_rounds": 45,
+      "meaning": "本檔來源幣別；所有金額以該幣別解讀，不能混幣別加總。",
+      "confidence": "已確認",
+      "evidence": "本款 adapter/capture 建立的外層欄位；與原始包對照"
+    },
+    {
+      "path": "complete",
+      "types": [
+        "boolean"
+      ],
+      "examples": [
+        "true"
+      ],
+      "observed_in_rounds": 45,
+      "meaning": "工具判定本回合已有終局；false 代表仍在進行，不是錯誤或輸掉。",
+      "confidence": "已確認",
+      "evidence": "本款 adapter/capture 建立的外層欄位；與原始包對照"
+    },
+    {
+      "path": "mode",
+      "types": [
+        "string"
+      ],
+      "examples": [
+        "\"autoPlay\"",
+        "\"bet\""
+      ],
+      "observed_in_rounds": 45,
+      "meaning": "原始下注指令：bet 為手動開格流程，autoPlay 為預選格整回合。",
+      "confidence": "已確認",
+      "evidence": "本款 adapter/capture 建立的外層欄位；與原始包對照"
+    },
+    {
+      "path": "spinReq",
+      "types": [
+        "object"
+      ],
+      "examples": [
+        "{}／[]"
+      ],
+      "observed_in_rounds": 45,
+      "meaning": "原始輸入物件；欄位依這個動作解讀。",
+      "confidence": "已確認",
+      "evidence": "INTERFACE.md／原始實包與 adapter"
+    },
+    {
+      "path": "spinReq.clientSeed",
+      "types": [
+        "string"
+      ],
+      "examples": [
+        "識別／種子文字（例值省略）"
+      ],
+      "observed_in_rounds": 45,
+      "meaning": "客戶端公平性種子字串，下注輸入之一；不是 SmartFox 登入 tk。",
+      "confidence": "已確認",
+      "evidence": "INTERFACE.md／原始實包與 adapter"
+    },
+    {
+      "path": "spinReq.bet",
+      "types": [
+        "number"
+      ],
+      "examples": [
+        "4500.0"
+      ],
+      "observed_in_rounds": 45,
+      "meaning": "下注本金，來源 IDR，本批 4500。",
+      "confidence": "已確認",
+      "evidence": "INTERFACE.md／原始實包與 adapter"
+    },
+    {
+      "path": "spinReq.minesAmount",
+      "types": [
+        "number"
+      ],
+      "examples": [
+        "3.0"
+      ],
+      "observed_in_rounds": 45,
+      "meaning": "本回合地雷數，本批 3；邏輯上是整數，原 SFS 輸入型別仍照 wire 保留。",
+      "confidence": "已確認",
+      "evidence": "INTERFACE.md／原始實包與 adapter"
+    },
+    {
+      "path": "data",
+      "types": [
+        "object"
+      ],
+      "examples": [
+        "{}／[]"
+      ],
+      "observed_in_rounds": 45,
+      "meaning": "該訊息的原始應用層結果；逐欄位說明見子路徑。",
+      "confidence": "已確認",
+      "evidence": "INTERFACE.md／原始實包與 adapter"
+    },
+    {
+      "path": "data.code",
+      "types": [
+        "integer"
+      ],
+      "examples": [
+        "200"
+      ],
+      "observed_in_rounds": 45,
+      "meaning": "應用層回應碼，200 為成功；非 200 不能充作成功樣本。",
+      "confidence": "已確認",
+      "evidence": "INTERFACE.md／原始實包與 adapter"
+    },
+    {
+      "path": "data.winAmount",
+      "types": [
+        "number"
+      ],
+      "examples": [
+        "4500.0"
+      ],
+      "observed_in_rounds": 39,
+      "meaning": "手動 betResponse 的起始金額，本批 4500，不是已支付贏分；autoPlay 結算要讀 endGame.winAmount。",
+      "confidence": "已確認",
+      "evidence": "INTERFACE.md／原始實包與 adapter"
+    },
+    {
+      "path": "data.balance",
+      "types": [
+        "number"
+      ],
+      "examples": [
+        "3088380.0",
+        "3092880.0",
+        "3097380.0"
+      ],
+      "observed_in_rounds": 39,
+      "meaning": "該回應當下的來源 IDR 餘額；mock 只替換本機帳本餘額。",
+      "confidence": "已確認",
+      "evidence": "INTERFACE.md／原始實包與 adapter"
+    },
+    {
+      "path": "data.multiplier",
+      "types": [
+        "number"
+      ],
+      "examples": [
+        "1.0"
+      ],
+      "observed_in_rounds": 39,
+      "meaning": "該訊息階段的顯示／回收倍數；起始為 1，終局為結算倍數。展示有截短，不用它重算精確 winAmount。",
+      "confidence": "已確認",
+      "evidence": "INTERFACE.md／原始實包與 adapter"
+    },
+    {
+      "path": "data.nextTile",
+      "types": [
+        "number"
+      ],
+      "examples": [
+        "1.1"
+      ],
+      "observed_in_rounds": 39,
+      "meaning": "下一個安全格的提示倍率，不是目前已結算倍率。此版本初始化有 coefficients 表，前端用下一倍率算提示。",
+      "confidence": "已確認",
+      "evidence": "原始 160.*.js：continueGame/updatePayout；已保存 init.gameConfig.coefficients"
+    },
+    {
+      "path": "data.currency",
+      "types": [
+        "string"
+      ],
+      "examples": [
+        "\"IDR\""
+      ],
+      "observed_in_rounds": 39,
+      "meaning": "此訊息的金額幣別，本批 IDR；不是幣別倍率。",
+      "confidence": "已確認",
+      "evidence": "INTERFACE.md／原始實包與 adapter"
+    },
+    {
+      "path": "data.win",
+      "types": [
+        "boolean"
+      ],
+      "examples": [
+        "false"
+      ],
+      "observed_in_rounds": 39,
+      "meaning": "betResponse 的初始 win=false 旗標，不能據此說回合已輸；autoPlay 的真結果要看 endGame.win。",
+      "confidence": "已確認",
+      "evidence": "INTERFACE.md／原始實包與 adapter"
+    },
+    {
+      "path": "data.cashout",
+      "types": [
+        "number"
+      ],
+      "examples": [
+        "4500.0"
+      ],
+      "observed_in_rounds": 39,
+      "meaning": "目前可領的總回收，含本金；安全格逐步更新但尚未入帳，踩雷可變 0。",
+      "confidence": "已確認",
+      "evidence": "INTERFACE.md／原始實包與 adapter"
+    },
+    {
+      "path": "steps",
+      "types": [
+        "array"
+      ],
+      "examples": [
+        "{}／[]"
+      ],
+      "observed_in_rounds": 45,
+      "meaning": "Mines 的有序開格／收款步驟，與同檔下注屬於同一回合。",
+      "confidence": "已確認",
+      "evidence": "INTERFACE.md／原始實包與 adapter"
+    },
+    {
+      "path": "steps[]",
+      "types": [
+        "object"
+      ],
+      "examples": [
+        "{}／[]"
+      ],
+      "observed_in_rounds": 39,
+      "meaning": "Mines 的有序開格／收款步驟，與同檔下注屬於同一回合。",
+      "confidence": "已確認",
+      "evidence": "INTERFACE.md／原始實包與 adapter"
+    },
+    {
+      "path": "steps[].command",
+      "types": [
+        "string"
+      ],
+      "examples": [
+        "\"cashOut\"",
+        "\"openCell\""
+      ],
+      "observed_in_rounds": 39,
+      "meaning": "局內步驟指令 openCell 或 cashOut，不是新一局。",
+      "confidence": "已確認",
+      "evidence": "INTERFACE.md／原始實包與 adapter"
+    },
+    {
+      "path": "steps[].spinReq",
+      "types": [
+        "object"
+      ],
+      "examples": [
+        "{}／[]"
+      ],
+      "observed_in_rounds": 39,
+      "meaning": "原始輸入物件；欄位依這個動作解讀。",
+      "confidence": "已確認",
+      "evidence": "INTERFACE.md／原始實包與 adapter"
+    },
+    {
+      "path": "steps[].spinReq.row",
+      "types": [
+        "number"
+      ],
+      "examples": [
+        "1.0",
+        "2.0",
+        "3.0"
+      ],
+      "observed_in_rounds": 39,
+      "meaning": "手動／autoPlay 輸入的列，1..5；不是 0 起座標。",
+      "confidence": "已確認",
+      "evidence": "INTERFACE.md／原始實包與 adapter"
+    },
+    {
+      "path": "steps[].spinReq.column",
+      "types": [
+        "number"
+      ],
+      "examples": [
+        "1.0",
+        "2.0",
+        "3.0"
+      ],
+      "observed_in_rounds": 39,
+      "meaning": "手動／autoPlay 輸入的欄，1..5；不是 0 起座標。",
+      "confidence": "已確認",
+      "evidence": "INTERFACE.md／原始實包與 adapter"
+    },
+    {
+      "path": "steps[].data",
+      "types": [
+        "object"
+      ],
+      "examples": [
+        "{}／[]"
+      ],
+      "observed_in_rounds": 39,
+      "meaning": "該訊息的原始應用層結果；逐欄位說明見子路徑。",
+      "confidence": "已確認",
+      "evidence": "INTERFACE.md／原始實包與 adapter"
+    },
+    {
+      "path": "steps[].data.code",
+      "types": [
+        "integer"
+      ],
+      "examples": [
+        "200"
+      ],
+      "observed_in_rounds": 39,
+      "meaning": "應用層回應碼，200 為成功；非 200 不能充作成功樣本。",
+      "confidence": "已確認",
+      "evidence": "INTERFACE.md／原始實包與 adapter"
+    },
+    {
+      "path": "steps[].data.nextTile",
+      "types": [
+        "number"
+      ],
+      "examples": [
+        "1.25",
+        "1.44",
+        "1.67"
+      ],
+      "observed_in_rounds": 39,
+      "meaning": "下一個安全格的提示倍率，不是目前已結算倍率。此版本初始化有 coefficients 表，前端用下一倍率算提示。",
+      "confidence": "已確認",
+      "evidence": "原始 160.*.js：continueGame/updatePayout；已保存 init.gameConfig.coefficients"
+    },
+    {
+      "path": "steps[].data.win",
+      "types": [
+        "boolean"
+      ],
+      "examples": [
+        "false",
+        "true"
+      ],
+      "observed_in_rounds": 39,
+      "meaning": "openCell 是否安全格（true）；false 且有 endGame 代表踩雷終局，不等於所有訊息的「本局獲利」。",
+      "confidence": "已確認",
+      "evidence": "INTERFACE.md／原始實包與 adapter"
+    },
+    {
+      "path": "steps[].data.cashout",
+      "types": [
+        "number"
+      ],
+      "examples": [
+        "0.0",
+        "10360.68",
+        "119517.85"
+      ],
+      "observed_in_rounds": 39,
+      "meaning": "目前可領的總回收，含本金；安全格逐步更新但尚未入帳，踩雷可變 0。",
+      "confidence": "已確認",
+      "evidence": "INTERFACE.md／原始實包與 adapter"
+    },
+    {
+      "path": "steps[].data.openCell",
+      "types": [
+        "object"
+      ],
+      "examples": [
+        "{}／[]"
+      ],
+      "observed_in_rounds": 39,
+      "meaning": "這一步打開的單一格子座標與格號。",
+      "confidence": "已確認",
+      "evidence": "INTERFACE.md／原始實包與 adapter"
+    },
+    {
+      "path": "steps[].data.openCell.columns",
+      "types": [
+        "integer"
+      ],
+      "examples": [
+        "1",
+        "2",
+        "3"
+      ],
+      "observed_in_rounds": 39,
+      "meaning": "回應格子的欄，1..5；名稱為複數但值是單一格的欄號。",
+      "confidence": "已確認",
+      "evidence": "INTERFACE.md／原始實包與 adapter"
+    },
+    {
+      "path": "steps[].data.openCell.rows",
+      "types": [
+        "integer"
+      ],
+      "examples": [
+        "1",
+        "2",
+        "3"
+      ],
+      "observed_in_rounds": 39,
+      "meaning": "回應格子的列，1..5；名稱為複數但值是單一格的列號。",
+      "confidence": "已確認",
+      "evidence": "INTERFACE.md／原始實包與 adapter"
+    },
+    {
+      "path": "steps[].data.openCell.cellNumber",
+      "types": [
+        "integer"
+      ],
+      "examples": [
+        "1",
+        "10",
+        "11"
+      ],
+      "observed_in_rounds": 39,
+      "meaning": "回應格號 1..25；本批等於 (rows−1)×5+columns。",
+      "confidence": "已確認",
+      "evidence": "INTERFACE.md／原始實包與 adapter"
+    },
+    {
+      "path": "steps[].data.endGame",
+      "types": [
+        "object"
+      ],
+      "examples": [
+        "{}／[]"
+      ],
+      "observed_in_rounds": 31,
+      "meaning": "踩雷／autoPlay 的整回合結算物件。",
+      "confidence": "已確認",
+      "evidence": "INTERFACE.md／原始實包與 adapter"
+    },
+    {
+      "path": "steps[].data.endGame.mines",
+      "types": [
+        "array"
+      ],
+      "examples": [
+        "{}／[]"
+      ],
+      "observed_in_rounds": 31,
+      "meaning": "終局才揭示的地雷座標清單；不是下注前就知道的結果。",
+      "confidence": "已確認",
+      "evidence": "INTERFACE.md／原始實包與 adapter"
+    },
+    {
+      "path": "steps[].data.endGame.mines[]",
+      "types": [
+        "object"
+      ],
+      "examples": [
+        "{}／[]"
+      ],
+      "observed_in_rounds": 31,
+      "meaning": "終局才揭示的地雷座標清單；不是下注前就知道的結果。",
+      "confidence": "已確認",
+      "evidence": "INTERFACE.md／原始實包與 adapter"
+    },
+    {
+      "path": "steps[].data.endGame.mines[].columns",
+      "types": [
+        "integer"
+      ],
+      "examples": [
+        "1",
+        "2",
+        "3"
+      ],
+      "observed_in_rounds": 31,
+      "meaning": "回應格子的欄，1..5；名稱為複數但值是單一格的欄號。",
+      "confidence": "已確認",
+      "evidence": "INTERFACE.md／原始實包與 adapter"
+    },
+    {
+      "path": "steps[].data.endGame.mines[].rows",
+      "types": [
+        "integer"
+      ],
+      "examples": [
+        "1",
+        "2",
+        "3"
+      ],
+      "observed_in_rounds": 31,
+      "meaning": "回應格子的列，1..5；名稱為複數但值是單一格的列號。",
+      "confidence": "已確認",
+      "evidence": "INTERFACE.md／原始實包與 adapter"
+    },
+    {
+      "path": "steps[].data.endGame.mines[].cellNumber",
+      "types": [
+        "integer"
+      ],
+      "examples": [
+        "1",
+        "10",
+        "11"
+      ],
+      "observed_in_rounds": 31,
+      "meaning": "回應格號 1..25；本批等於 (rows−1)×5+columns。",
+      "confidence": "已確認",
+      "evidence": "INTERFACE.md／原始實包與 adapter"
+    },
+    {
+      "path": "steps[].data.endGame.betAmount",
+      "types": [
+        "number"
+      ],
+      "examples": [
+        "4500.0"
+      ],
+      "observed_in_rounds": 31,
+      "meaning": "終局回報的下注本金，IDR；和開局 bet 對照，不再額外扣一次。",
+      "confidence": "已確認",
+      "evidence": "INTERFACE.md／原始實包與 adapter"
+    },
+    {
+      "path": "steps[].data.endGame.code",
+      "types": [
+        "integer"
+      ],
+      "examples": [
+        "200"
+      ],
+      "observed_in_rounds": 31,
+      "meaning": "應用層回應碼，200 為成功；非 200 不能充作成功樣本。",
+      "confidence": "已確認",
+      "evidence": "INTERFACE.md／原始實包與 adapter"
+    },
+    {
+      "path": "steps[].data.endGame.winAmount",
+      "types": [
+        "number"
+      ],
+      "examples": [
+        "0.0"
+      ],
+      "observed_in_rounds": 31,
+      "meaning": "真正終局的總回收，IDR、含本金；cashOutResponse 直接在 data，踩雷／autoPlay 在 endGame。只入帳一次。",
+      "confidence": "已確認",
+      "evidence": "INTERFACE.md／原始實包與 adapter"
+    },
+    {
+      "path": "steps[].data.endGame.balance",
+      "types": [
+        "number"
+      ],
+      "examples": [
+        "3092880.0",
+        "3097380.0",
+        "3101880.0"
+      ],
+      "observed_in_rounds": 31,
+      "meaning": "該回應當下的來源 IDR 餘額；mock 只替換本機帳本餘額。",
+      "confidence": "已確認",
+      "evidence": "INTERFACE.md／原始實包與 adapter"
+    },
+    {
+      "path": "steps[].data.endGame.multiplier",
+      "types": [
+        "number"
+      ],
+      "examples": [
+        "0.0"
+      ],
+      "observed_in_rounds": 31,
+      "meaning": "該訊息階段的顯示／回收倍數；起始為 1，終局為結算倍數。展示有截短，不用它重算精確 winAmount。",
+      "confidence": "已確認",
+      "evidence": "INTERFACE.md／原始實包與 adapter"
+    },
+    {
+      "path": "steps[].data.endGame.coefficientSum",
+      "types": [
+        "number"
+      ],
+      "examples": [
+        "0.0"
+      ],
+      "observed_in_rounds": 31,
+      "meaning": "服務端終局的有效係數彙總欄；本批 45 個終局均等於 multiplier，不是把開過每格的倍率累加，也不再乘一次派彩。前端未直接讀此鍵，跨模式定義仍保留。",
+      "confidence": "可判讀",
+      "evidence": "INTERFACE.md／原始實包與 adapter"
+    },
+    {
+      "path": "steps[].data.endGame.currency",
+      "types": [
+        "string"
+      ],
+      "examples": [
+        "\"IDR\""
+      ],
+      "observed_in_rounds": 31,
+      "meaning": "此訊息的金額幣別，本批 IDR；不是幣別倍率。",
+      "confidence": "已確認",
+      "evidence": "INTERFACE.md／原始實包與 adapter"
+    },
+    {
+      "path": "steps[].data.endGame.win",
+      "types": [
+        "boolean"
+      ],
+      "examples": [
+        "false"
+      ],
+      "observed_in_rounds": 31,
+      "meaning": "整回合終局是否有贏分／成功，不是單格是否安全。",
+      "confidence": "已確認",
+      "evidence": "INTERFACE.md／原始實包與 adapter"
+    },
+    {
+      "path": "steps[].data.endGame.isMaxWinAutoCashOut",
+      "types": [
+        "boolean"
+      ],
+      "examples": [
+        "false"
+      ],
+      "observed_in_rounds": 31,
+      "meaning": "是否因最高贏分限制而自動收款的標記；前端傳入贏分提示。現有樣本都 false，未聲稱觸發過 true。",
+      "confidence": "可判讀",
+      "evidence": "原始 160.*.js showWinToast、766.*.js toast payload"
+    },
+    {
+      "path": "steps[].data.mines",
+      "types": [
+        "array"
+      ],
+      "examples": [
+        "{}／[]"
+      ],
+      "observed_in_rounds": 8,
+      "meaning": "終局才揭示的地雷座標清單；不是下注前就知道的結果。",
+      "confidence": "已確認",
+      "evidence": "INTERFACE.md／原始實包與 adapter"
+    },
+    {
+      "path": "steps[].data.mines[]",
+      "types": [
+        "object"
+      ],
+      "examples": [
+        "{}／[]"
+      ],
+      "observed_in_rounds": 8,
+      "meaning": "終局才揭示的地雷座標清單；不是下注前就知道的結果。",
+      "confidence": "已確認",
+      "evidence": "INTERFACE.md／原始實包與 adapter"
+    },
+    {
+      "path": "steps[].data.mines[].columns",
+      "types": [
+        "integer"
+      ],
+      "examples": [
+        "1",
+        "2",
+        "3"
+      ],
+      "observed_in_rounds": 8,
+      "meaning": "回應格子的欄，1..5；名稱為複數但值是單一格的欄號。",
+      "confidence": "已確認",
+      "evidence": "INTERFACE.md／原始實包與 adapter"
+    },
+    {
+      "path": "steps[].data.mines[].rows",
+      "types": [
+        "integer"
+      ],
+      "examples": [
+        "1",
+        "2",
+        "3"
+      ],
+      "observed_in_rounds": 8,
+      "meaning": "回應格子的列，1..5；名稱為複數但值是單一格的列號。",
+      "confidence": "已確認",
+      "evidence": "INTERFACE.md／原始實包與 adapter"
+    },
+    {
+      "path": "steps[].data.mines[].cellNumber",
+      "types": [
+        "integer"
+      ],
+      "examples": [
+        "1",
+        "10",
+        "12"
+      ],
+      "observed_in_rounds": 8,
+      "meaning": "回應格號 1..25；本批等於 (rows−1)×5+columns。",
+      "confidence": "已確認",
+      "evidence": "INTERFACE.md／原始實包與 adapter"
+    },
+    {
+      "path": "steps[].data.betAmount",
+      "types": [
+        "number"
+      ],
+      "examples": [
+        "4500.0"
+      ],
+      "observed_in_rounds": 8,
+      "meaning": "終局回報的下注本金，IDR；和開局 bet 對照，不再額外扣一次。",
+      "confidence": "已確認",
+      "evidence": "INTERFACE.md／原始實包與 adapter"
+    },
+    {
+      "path": "steps[].data.winAmount",
+      "types": [
+        "number"
+      ],
+      "examples": [
+        "10360.68",
+        "12303.3",
+        "22064.83"
+      ],
+      "observed_in_rounds": 8,
+      "meaning": "真正終局的總回收，IDR、含本金；cashOutResponse 直接在 data，踩雷／autoPlay 在 endGame。只入帳一次。",
+      "confidence": "已確認",
+      "evidence": "INTERFACE.md／原始實包與 adapter"
+    },
+    {
+      "path": "steps[].data.balance",
+      "types": [
+        "number"
+      ],
+      "examples": [
+        "3111834.93",
+        "3112295.15",
+        "3113655.83"
+      ],
+      "observed_in_rounds": 8,
+      "meaning": "該回應當下的來源 IDR 餘額；mock 只替換本機帳本餘額。",
+      "confidence": "已確認",
+      "evidence": "INTERFACE.md／原始實包與 adapter"
+    },
+    {
+      "path": "steps[].data.multiplier",
+      "types": [
+        "number"
+      ],
+      "examples": [
+        "1.1",
+        "1.67",
+        "2.3"
+      ],
+      "observed_in_rounds": 8,
+      "meaning": "該訊息階段的顯示／回收倍數；起始為 1，終局為結算倍數。展示有截短，不用它重算精確 winAmount。",
+      "confidence": "已確認",
+      "evidence": "INTERFACE.md／原始實包與 adapter"
+    },
+    {
+      "path": "steps[].data.coefficientSum",
+      "types": [
+        "number"
+      ],
+      "examples": [
+        "1.1",
+        "1.67",
+        "2.3"
+      ],
+      "observed_in_rounds": 8,
+      "meaning": "服務端終局的有效係數彙總欄；本批 45 個終局均等於 multiplier，不是把開過每格的倍率累加，也不再乘一次派彩。前端未直接讀此鍵，跨模式定義仍保留。",
+      "confidence": "可判讀",
+      "evidence": "INTERFACE.md／原始實包與 adapter"
+    },
+    {
+      "path": "steps[].data.currency",
+      "types": [
+        "string"
+      ],
+      "examples": [
+        "\"IDR\""
+      ],
+      "observed_in_rounds": 8,
+      "meaning": "此訊息的金額幣別，本批 IDR；不是幣別倍率。",
+      "confidence": "已確認",
+      "evidence": "INTERFACE.md／原始實包與 adapter"
+    },
+    {
+      "path": "steps[].data.isMaxWinAutoCashOut",
+      "types": [
+        "boolean"
+      ],
+      "examples": [
+        "false"
+      ],
+      "observed_in_rounds": 8,
+      "meaning": "是否因最高贏分限制而自動收款的標記；前端傳入贏分提示。現有樣本都 false，未聲稱觸發過 true。",
+      "confidence": "可判讀",
+      "evidence": "原始 160.*.js showWinToast、766.*.js toast payload"
+    },
+    {
+      "path": "spinReq.selectedCells",
+      "types": [
+        "array"
+      ],
+      "examples": [
+        "{}／[]"
+      ],
+      "observed_in_rounds": 6,
+      "meaning": "autoPlay 預先選擇的格子清單，保留順序。",
+      "confidence": "已確認",
+      "evidence": "INTERFACE.md／原始實包與 adapter"
+    },
+    {
+      "path": "spinReq.selectedCells[]",
+      "types": [
+        "object"
+      ],
+      "examples": [
+        "{}／[]"
+      ],
+      "observed_in_rounds": 6,
+      "meaning": "autoPlay 預先選擇的格子清單，保留順序。",
+      "confidence": "已確認",
+      "evidence": "INTERFACE.md／原始實包與 adapter"
+    },
+    {
+      "path": "spinReq.selectedCells[].index",
+      "types": [
+        "number"
+      ],
+      "examples": [
+        "10.0",
+        "11.0",
+        "12.0"
+      ],
+      "observed_in_rounds": 6,
+      "meaning": "autoPlay 預選格的 1 起格號；本批與 (row−1)×5+column 相符。",
+      "confidence": "已確認",
+      "evidence": "INTERFACE.md／原始實包與 adapter"
+    },
+    {
+      "path": "spinReq.selectedCells[].row",
+      "types": [
+        "number"
+      ],
+      "examples": [
+        "2.0",
+        "3.0",
+        "4.0"
+      ],
+      "observed_in_rounds": 6,
+      "meaning": "手動／autoPlay 輸入的列，1..5；不是 0 起座標。",
+      "confidence": "已確認",
+      "evidence": "INTERFACE.md／原始實包與 adapter"
+    },
+    {
+      "path": "spinReq.selectedCells[].column",
+      "types": [
+        "number"
+      ],
+      "examples": [
+        "1.0",
+        "2.0",
+        "3.0"
+      ],
+      "observed_in_rounds": 6,
+      "meaning": "手動／autoPlay 輸入的欄，1..5；不是 0 起座標。",
+      "confidence": "已確認",
+      "evidence": "INTERFACE.md／原始實包與 adapter"
+    },
+    {
+      "path": "data.endGame",
+      "types": [
+        "object"
+      ],
+      "examples": [
+        "{}／[]"
+      ],
+      "observed_in_rounds": 6,
+      "meaning": "踩雷／autoPlay 的整回合結算物件。",
+      "confidence": "已確認",
+      "evidence": "INTERFACE.md／原始實包與 adapter"
+    },
+    {
+      "path": "data.endGame.mines",
+      "types": [
+        "array"
+      ],
+      "examples": [
+        "{}／[]"
+      ],
+      "observed_in_rounds": 6,
+      "meaning": "終局才揭示的地雷座標清單；不是下注前就知道的結果。",
+      "confidence": "已確認",
+      "evidence": "INTERFACE.md／原始實包與 adapter"
+    },
+    {
+      "path": "data.endGame.mines[]",
+      "types": [
+        "object"
+      ],
+      "examples": [
+        "{}／[]"
+      ],
+      "observed_in_rounds": 6,
+      "meaning": "終局才揭示的地雷座標清單；不是下注前就知道的結果。",
+      "confidence": "已確認",
+      "evidence": "INTERFACE.md／原始實包與 adapter"
+    },
+    {
+      "path": "data.endGame.mines[].columns",
+      "types": [
+        "integer"
+      ],
+      "examples": [
+        "1",
+        "2",
+        "3"
+      ],
+      "observed_in_rounds": 6,
+      "meaning": "回應格子的欄，1..5；名稱為複數但值是單一格的欄號。",
+      "confidence": "已確認",
+      "evidence": "INTERFACE.md／原始實包與 adapter"
+    },
+    {
+      "path": "data.endGame.mines[].rows",
+      "types": [
+        "integer"
+      ],
+      "examples": [
+        "1",
+        "2",
+        "3"
+      ],
+      "observed_in_rounds": 6,
+      "meaning": "回應格子的列，1..5；名稱為複數但值是單一格的列號。",
+      "confidence": "已確認",
+      "evidence": "INTERFACE.md／原始實包與 adapter"
+    },
+    {
+      "path": "data.endGame.mines[].cellNumber",
+      "types": [
+        "integer"
+      ],
+      "examples": [
+        "14",
+        "15",
+        "16"
+      ],
+      "observed_in_rounds": 6,
+      "meaning": "回應格號 1..25；本批等於 (rows−1)×5+columns。",
+      "confidence": "已確認",
+      "evidence": "INTERFACE.md／原始實包與 adapter"
+    },
+    {
+      "path": "data.endGame.betAmount",
+      "types": [
+        "number"
+      ],
+      "examples": [
+        "4500.0"
+      ],
+      "observed_in_rounds": 6,
+      "meaning": "終局回報的下注本金，IDR；和開局 bet 對照，不再額外扣一次。",
+      "confidence": "已確認",
+      "evidence": "INTERFACE.md／原始實包與 adapter"
+    },
+    {
+      "path": "data.endGame.code",
+      "types": [
+        "integer"
+      ],
+      "examples": [
+        "200"
+      ],
+      "observed_in_rounds": 6,
+      "meaning": "應用層回應碼，200 為成功；非 200 不能充作成功樣本。",
+      "confidence": "已確認",
+      "evidence": "INTERFACE.md／原始實包與 adapter"
+    },
+    {
+      "path": "data.endGame.winAmount",
+      "types": [
+        "number"
+      ],
+      "examples": [
+        "0.0",
+        "7548.49",
+        "8806.57"
+      ],
+      "observed_in_rounds": 6,
+      "meaning": "真正終局的總回收，IDR、含本金；cashOutResponse 直接在 data，踩雷／autoPlay 在 endGame。只入帳一次。",
+      "confidence": "已確認",
+      "evidence": "INTERFACE.md／原始實包與 adapter"
+    },
+    {
+      "path": "data.endGame.balance",
+      "types": [
+        "number"
+      ],
+      "examples": [
+        "3111739.7",
+        "3111933.13",
+        "3113384.64"
+      ],
+      "observed_in_rounds": 6,
+      "meaning": "該回應當下的來源 IDR 餘額；mock 只替換本機帳本餘額。",
+      "confidence": "已確認",
+      "evidence": "INTERFACE.md／原始實包與 adapter"
+    },
+    {
+      "path": "data.endGame.multiplier",
+      "types": [
+        "number"
+      ],
+      "examples": [
+        "0.0",
+        "1.67",
+        "1.95"
+      ],
+      "observed_in_rounds": 6,
+      "meaning": "該訊息階段的顯示／回收倍數；起始為 1，終局為結算倍數。展示有截短，不用它重算精確 winAmount。",
+      "confidence": "已確認",
+      "evidence": "INTERFACE.md／原始實包與 adapter"
+    },
+    {
+      "path": "data.endGame.coefficientSum",
+      "types": [
+        "number"
+      ],
+      "examples": [
+        "0.0",
+        "1.67",
+        "1.95"
+      ],
+      "observed_in_rounds": 6,
+      "meaning": "服務端終局的有效係數彙總欄；本批 45 個終局均等於 multiplier，不是把開過每格的倍率累加，也不再乘一次派彩。前端未直接讀此鍵，跨模式定義仍保留。",
+      "confidence": "可判讀",
+      "evidence": "INTERFACE.md／原始實包與 adapter"
+    },
+    {
+      "path": "data.endGame.currency",
+      "types": [
+        "string"
+      ],
+      "examples": [
+        "\"IDR\""
+      ],
+      "observed_in_rounds": 6,
+      "meaning": "此訊息的金額幣別，本批 IDR；不是幣別倍率。",
+      "confidence": "已確認",
+      "evidence": "INTERFACE.md／原始實包與 adapter"
+    },
+    {
+      "path": "data.endGame.win",
+      "types": [
+        "boolean"
+      ],
+      "examples": [
+        "false",
+        "true"
+      ],
+      "observed_in_rounds": 6,
+      "meaning": "整回合終局是否有贏分／成功，不是單格是否安全。",
+      "confidence": "已確認",
+      "evidence": "INTERFACE.md／原始實包與 adapter"
+    },
+    {
+      "path": "data.endGame.isMaxWinAutoCashOut",
+      "types": [
+        "boolean"
+      ],
+      "examples": [
+        "false"
+      ],
+      "observed_in_rounds": 6,
+      "meaning": "是否因最高贏分限制而自動收款的標記；前端傳入贏分提示。現有樣本都 false，未聲稱觸發過 true。",
+      "confidence": "可判讀",
+      "evidence": "原始 160.*.js showWinToast、766.*.js toast payload"
+    }
+  ],
+  "checks": {
+    "source_math_hashes_unchanged": 45,
+    "unmapped_paths": 0,
+    "coordinate_checks": 339,
+    "selected_cell_checks": 27,
+    "terminal_coefficient_alias_matches": 45
+  }
+}

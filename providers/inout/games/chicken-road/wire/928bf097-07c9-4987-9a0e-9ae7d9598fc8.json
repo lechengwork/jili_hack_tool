@@ -1,0 +1,19 @@
+{
+  "schema_version": 1,
+  "game_code": "chicken-road",
+  "round_id": "928bf097-07c9-4987-9a0e-9ae7d9598fc8",
+  "exchanges": [
+    {
+      "request_json": "[\"gameService\",{\"action\":\"bet\",\"payload\":{\"betAmount\":\"0.120000000\",\"currency\":\"USD\",\"difficulty\":\"DAREDEVIL\"}}]",
+      "response_json": "[{\"isFinished\":false,\"coeff\":\"0.00\",\"winAmount\":\"0\",\"difficulty\":\"DAREDEVIL\",\"betAmount\":\"0.12\",\"currency\":\"USD\"}]",
+      "request_sequence": 100,
+      "sequence": 103
+    },
+    {
+      "request_json": "[\"gameService\",{\"action\":\"step\",\"payload\":{\"lineNumber\":0}}]",
+      "response_json": "[{\"isFinished\":true,\"isWin\":false,\"coeff\":\"0.00\",\"winAmount\":\"0\",\"difficulty\":\"DAREDEVIL\",\"lineNumber\":0,\"collisionPositions\":[13,14,12,18,10,0,24,8,2,11],\"betAmount\":\"0.12\",\"currency\":\"USD\"}]",
+      "request_sequence": 104,
+      "sequence": 105
+    }
+  ]
+}

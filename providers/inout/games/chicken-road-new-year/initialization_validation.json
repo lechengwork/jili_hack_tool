@@ -1,0 +1,36 @@
+{
+  "provider": "INOUT",
+  "code": "chicken-road-new-year",
+  "name": "Chicken Road Ice",
+  "source": "official free Demo",
+  "launch_host": "chicken-road-new-year.inout.games",
+  "currency": "USD",
+  "auth_field": "data",
+  "socket_host": "api.inout.games",
+  "socket_path": "/io",
+  "initialization_success": true,
+  "game_results": 0,
+  "game_requests_sent": 0,
+  "rounds_authorization": "User explicitly authorized 10 official free-demo rounds on 2026-11-16; completed. Historical init-only game_results=0 is not the current capture total.",
+  "bet_config": {
+    "minBetAmount": "0.12",
+    "maxBetAmount": "200.00",
+    "maxWinAmount": "20000.00",
+    "defaultBetAmount": "3.00",
+    "betPresets": [
+      "2.00",
+      "3.00",
+      "8.00",
+      "20.00"
+    ],
+    "currency": "USD"
+  },
+  "reference_session": "20261116T131150718751+0800",
+  "frontend_scripts": {
+    "static/js/852.8fe9c682.js": "484bce67b6d4519b56daafab7c01a682bea6549c1e7e244b6ee903479ae7fa3e",
+    "static/js/lib-react.7917ab31.js": "3ae7bb58a74c40c71cbc436c584b820e8e8337156710772062c89e0bccd7800d",
+    "static/js/lib-axios.a373f4be.js": "9f6183dbd74e99eb0f8ef16e3ded4c6ad60be10c48181f17ee8dc93477670ccf",
+    "static/js/index.31287e07.js": "a8d3907963e7faec633549e3cf2c5dd6993e8009a69ada5ac5fd6bc2a9cb6eaf"
+  },
+  "current_capture_report": "capture_validation.json"
+}

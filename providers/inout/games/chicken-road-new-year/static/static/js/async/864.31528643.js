@@ -1,0 +1,1 @@
+"use strict";(self.webpackChunkchicken_road_ice_client=self.webpackChunkchicken_road_ice_client||[]).push([["864"],{7635:function(c,e,i){i.r(e),i.d(e,{GRID_VERSION:()=>n});let n="0.0.1"}}]);

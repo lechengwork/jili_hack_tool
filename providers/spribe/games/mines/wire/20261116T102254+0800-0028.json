@@ -1,0 +1,409 @@
+{
+  "capture_round_id": "20261116T102254+0800-0028",
+  "bet": {
+    "send": {
+      "typed": {
+        "type": 18,
+        "value": {
+          "c": {
+            "type": 2,
+            "value": 1
+          },
+          "a": {
+            "type": 3,
+            "value": 13
+          },
+          "p": {
+            "type": 18,
+            "value": {
+              "c": {
+                "type": 8,
+                "value": "betHandler"
+              },
+              "r": {
+                "type": 4,
+                "value": -1
+              },
+              "p": {
+                "type": 18,
+                "value": {
+                  "clientSeed": {
+                    "type": 8,
+                    "value": "faaa2e2dc37419ead219"
+                  },
+                  "bet": {
+                    "type": 7,
+                    "value": 4500.0
+                  },
+                  "minesAmount": {
+                    "type": 7,
+                    "value": 3.0
+                  }
+                }
+              }
+            }
+          }
+        }
+      },
+      "template": {
+        "flag": 128,
+        "wire_b64": "gAB5EgADAAFjAgEAAWEDAA0AAXASAAMAAWMIAApiZXRIYW5kbGVyAAFyBP////8AAXASAAMACmNsaWVudFNlZWQIABRmYWFhMmUyZGMzNzQxOWVhZDIxOQADYmV0B0CxlAAAAAAAAAttaW5lc0Ftb3VudAdACAAAAAAAAA==",
+        "payload_b64": "EgADAAFjAgEAAWEDAA0AAXASAAMAAWMIAApiZXRIYW5kbGVyAAFyBP////8AAXASAAMACmNsaWVudFNlZWQIABRmYWFhMmUyZGMzNzQxOWVhZDIxOQADYmV0B0CxlAAAAAAAAAttaW5lc0Ftb3VudAdACAAAAAAAAA=="
+      }
+    },
+    "command": "bet",
+    "seq": 502,
+    "recv": {
+      "typed": {
+        "type": 18,
+        "value": {
+          "p": {
+            "type": 18,
+            "value": {
+              "p": {
+                "type": 18,
+                "value": {
+                  "code": {
+                    "type": 4,
+                    "value": 200
+                  },
+                  "winAmount": {
+                    "type": 7,
+                    "value": 4500.0
+                  },
+                  "balance": {
+                    "type": 7,
+                    "value": 3107334.93
+                  },
+                  "multiplier": {
+                    "type": 7,
+                    "value": 1.0
+                  },
+                  "nextTile": {
+                    "type": 7,
+                    "value": 1.1
+                  },
+                  "currency": {
+                    "type": 8,
+                    "value": "IDR"
+                  },
+                  "win": {
+                    "type": 1,
+                    "value": false
+                  },
+                  "cashout": {
+                    "type": 7,
+                    "value": 4500.0
+                  }
+                }
+              },
+              "c": {
+                "type": 8,
+                "value": "betResponse"
+              }
+            }
+          },
+          "a": {
+            "type": 3,
+            "value": 13
+          },
+          "c": {
+            "type": 2,
+            "value": 1
+          }
+        }
+      },
+      "template": {
+        "flag": 128,
+        "wire_b64": "gACtEgADAAFwEgACAAFwEgAIAARjb2RlBAAAAMgACXdpbkFtb3VudAdAsZQAAAAAAAAHYmFsYW5jZQdBR7UDdwo9cQAKbXVsdGlwbGllcgc/8AAAAAAAAAAIbmV4dFRpbGUHP/GZmZmZmZoACGN1cnJlbmN5CAADSURSAAN3aW4BAAAHY2FzaG91dAdAsZQAAAAAAAABYwgAC2JldFJlc3BvbnNlAAFhAwANAAFjAgE=",
+        "payload_b64": "EgADAAFwEgACAAFwEgAIAARjb2RlBAAAAMgACXdpbkFtb3VudAdAsZQAAAAAAAAHYmFsYW5jZQdBR7UDdwo9cQAKbXVsdGlwbGllcgc/8AAAAAAAAAAIbmV4dFRpbGUHP/GZmZmZmZoACGN1cnJlbmN5CAADSURSAAN3aW4BAAAHY2FzaG91dAdAsZQAAAAAAAABYwgAC2JldFJlc3BvbnNlAAFhAwANAAFjAgE="
+      }
+    }
+  },
+  "steps": [
+    {
+      "send": {
+        "typed": {
+          "type": 18,
+          "value": {
+            "c": {
+              "type": 2,
+              "value": 1
+            },
+            "a": {
+              "type": 3,
+              "value": 13
+            },
+            "p": {
+              "type": 18,
+              "value": {
+                "c": {
+                  "type": 8,
+                  "value": "openCellHandler"
+                },
+                "r": {
+                  "type": 4,
+                  "value": -1
+                },
+                "p": {
+                  "type": 18,
+                  "value": {
+                    "row": {
+                      "type": 7,
+                      "value": 5.0
+                    },
+                    "column": {
+                      "type": 7,
+                      "value": 2.0
+                    }
+                  }
+                }
+              }
+            }
+          }
+        },
+        "template": {
+          "flag": 128,
+          "wire_b64": "gABWEgADAAFjAgEAAWEDAA0AAXASAAMAAWMIAA9vcGVuQ2VsbEhhbmRsZXIAAXIE/////wABcBIAAgADcm93B0AUAAAAAAAAAAZjb2x1bW4HQAAAAAAAAAA=",
+          "payload_b64": "EgADAAFjAgEAAWEDAA0AAXASAAMAAWMIAA9vcGVuQ2VsbEhhbmRsZXIAAXIE/////wABcBIAAgADcm93B0AUAAAAAAAAAAZjb2x1bW4HQAAAAAAAAAA="
+        }
+      },
+      "command": "openCell",
+      "seq": 504,
+      "recv": {
+        "typed": {
+          "type": 18,
+          "value": {
+            "p": {
+              "type": 18,
+              "value": {
+                "p": {
+                  "type": 18,
+                  "value": {
+                    "code": {
+                      "type": 4,
+                      "value": 200
+                    },
+                    "nextTile": {
+                      "type": 7,
+                      "value": 1.25
+                    },
+                    "win": {
+                      "type": 1,
+                      "value": true
+                    },
+                    "cashout": {
+                      "type": 7,
+                      "value": 4960.22
+                    },
+                    "openCell": {
+                      "type": 18,
+                      "value": {
+                        "columns": {
+                          "type": 4,
+                          "value": 2
+                        },
+                        "rows": {
+                          "type": 4,
+                          "value": 5
+                        },
+                        "cellNumber": {
+                          "type": 4,
+                          "value": 22
+                        }
+                      }
+                    }
+                  }
+                },
+                "c": {
+                  "type": 8,
+                  "value": "openCellResponse"
+                }
+              }
+            },
+            "a": {
+              "type": 3,
+              "value": 13
+            },
+            "c": {
+              "type": 2,
+              "value": 1
+            }
+          }
+        },
+        "template": {
+          "flag": 128,
+          "wire_b64": "gACeEgADAAFwEgACAAFwEgAFAARjb2RlBAAAAMgACG5leHRUaWxlBz/0AAAAAAAAAAN3aW4BAQAHY2FzaG91dAdAs2A4UeuFHwAIb3BlbkNlbGwSAAMAB2NvbHVtbnMEAAAAAgAEcm93cwQAAAAFAApjZWxsTnVtYmVyBAAAABYAAWMIABBvcGVuQ2VsbFJlc3BvbnNlAAFhAwANAAFjAgE=",
+          "payload_b64": "EgADAAFwEgACAAFwEgAFAARjb2RlBAAAAMgACG5leHRUaWxlBz/0AAAAAAAAAAN3aW4BAQAHY2FzaG91dAdAs2A4UeuFHwAIb3BlbkNlbGwSAAMAB2NvbHVtbnMEAAAAAgAEcm93cwQAAAAFAApjZWxsTnVtYmVyBAAAABYAAWMIABBvcGVuQ2VsbFJlc3BvbnNlAAFhAwANAAFjAgE="
+        }
+      }
+    },
+    {
+      "send": {
+        "typed": {
+          "type": 18,
+          "value": {
+            "c": {
+              "type": 2,
+              "value": 1
+            },
+            "a": {
+              "type": 3,
+              "value": 13
+            },
+            "p": {
+              "type": 18,
+              "value": {
+                "c": {
+                  "type": 8,
+                  "value": "cashOutHandler"
+                },
+                "r": {
+                  "type": 4,
+                  "value": -1
+                },
+                "p": {
+                  "type": 18,
+                  "value": {}
+                }
+              }
+            }
+          }
+        },
+        "template": {
+          "flag": 128,
+          "wire_b64": "gAA2EgADAAFjAgEAAWEDAA0AAXASAAMAAWMIAA5jYXNoT3V0SGFuZGxlcgABcgT/////AAFwEgAA",
+          "payload_b64": "EgADAAFjAgEAAWEDAA0AAXASAAMAAWMIAA5jYXNoT3V0SGFuZGxlcgABcgT/////AAFwEgAA"
+        }
+      },
+      "command": "cashOut",
+      "seq": 506,
+      "recv": {
+        "typed": {
+          "type": 18,
+          "value": {
+            "p": {
+              "type": 18,
+              "value": {
+                "p": {
+                  "type": 18,
+                  "value": {
+                    "mines": {
+                      "type": 17,
+                      "value": [
+                        {
+                          "type": 18,
+                          "value": {
+                            "columns": {
+                              "type": 4,
+                              "value": 5
+                            },
+                            "rows": {
+                              "type": 4,
+                              "value": 2
+                            },
+                            "cellNumber": {
+                              "type": 4,
+                              "value": 10
+                            }
+                          }
+                        },
+                        {
+                          "type": 18,
+                          "value": {
+                            "columns": {
+                              "type": 4,
+                              "value": 2
+                            },
+                            "rows": {
+                              "type": 4,
+                              "value": 3
+                            },
+                            "cellNumber": {
+                              "type": 4,
+                              "value": 12
+                            }
+                          }
+                        },
+                        {
+                          "type": 18,
+                          "value": {
+                            "columns": {
+                              "type": 4,
+                              "value": 5
+                            },
+                            "rows": {
+                              "type": 4,
+                              "value": 3
+                            },
+                            "cellNumber": {
+                              "type": 4,
+                              "value": 15
+                            }
+                          }
+                        }
+                      ]
+                    },
+                    "betAmount": {
+                      "type": 7,
+                      "value": 4500.0
+                    },
+                    "code": {
+                      "type": 4,
+                      "value": 200
+                    },
+                    "winAmount": {
+                      "type": 7,
+                      "value": 4960.22
+                    },
+                    "balance": {
+                      "type": 7,
+                      "value": 3112295.15
+                    },
+                    "multiplier": {
+                      "type": 7,
+                      "value": 1.1
+                    },
+                    "coefficientSum": {
+                      "type": 7,
+                      "value": 1.1
+                    },
+                    "currency": {
+                      "type": 8,
+                      "value": "IDR"
+                    },
+                    "win": {
+                      "type": 1,
+                      "value": true
+                    },
+                    "isMaxWinAutoCashOut": {
+                      "type": 1,
+                      "value": false
+                    }
+                  }
+                },
+                "c": {
+                  "type": 8,
+                  "value": "cashOutResponse"
+                }
+              }
+            },
+            "a": {
+              "type": 3,
+              "value": 13
+            },
+            "c": {
+              "type": 2,
+              "value": 1
+            }
+          }
+        },
+        "template": {
+          "flag": 128,
+          "wire_b64": "gAFhEgADAAFwEgACAAFwEgAKAAVtaW5lcxEAAxIAAwAHY29sdW1ucwQAAAAFAARyb3dzBAAAAAIACmNlbGxOdW1iZXIEAAAAChIAAwAHY29sdW1ucwQAAAACAARyb3dzBAAAAAMACmNlbGxOdW1iZXIEAAAADBIAAwAHY29sdW1ucwQAAAAFAARyb3dzBAAAAAMACmNlbGxOdW1iZXIEAAAADwAJYmV0QW1vdW50B0CxlAAAAAAAAARjb2RlBAAAAMgACXdpbkFtb3VudAdAs2A4UeuFHwAHYmFsYW5jZQdBR76zkzMzMwAKbXVsdGlwbGllcgc/8ZmZmZmZmgAOY29lZmZpY2llbnRTdW0HP/GZmZmZmZoACGN1cnJlbmN5CAADSURSAAN3aW4BAQATaXNNYXhXaW5BdXRvQ2FzaE91dAEAAAFjCAAPY2FzaE91dFJlc3BvbnNlAAFhAwANAAFjAgE=",
+          "payload_b64": "EgADAAFwEgACAAFwEgAKAAVtaW5lcxEAAxIAAwAHY29sdW1ucwQAAAAFAARyb3dzBAAAAAIACmNlbGxOdW1iZXIEAAAAChIAAwAHY29sdW1ucwQAAAACAARyb3dzBAAAAAMACmNlbGxOdW1iZXIEAAAADBIAAwAHY29sdW1ucwQAAAAFAARyb3dzBAAAAAMACmNlbGxOdW1iZXIEAAAADwAJYmV0QW1vdW50B0CxlAAAAAAAAARjb2RlBAAAAMgACXdpbkFtb3VudAdAs2A4UeuFHwAHYmFsYW5jZQdBR76zkzMzMwAKbXVsdGlwbGllcgc/8ZmZmZmZmgAOY29lZmZpY2llbnRTdW0HP/GZmZmZmZoACGN1cnJlbmN5CAADSURSAAN3aW4BAQATaXNNYXhXaW5BdXRvQ2FzaE91dAEAAAFjCAAPY2FzaE91dFJlc3BvbnNlAAFhAwANAAFjAgE="
+        }
+      }
+    }
+  ]
+}

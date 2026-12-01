@@ -1,0 +1,90 @@
+{
+  "schema_version": 1,
+  "provider": "INOUT",
+  "game_code": "megablock",
+  "round_id": "b05cacf2-5f45-4e53-80ef-5a2934efde7f",
+  "round_id_source": "Official get-my-bets-history id; chronological, timestamp, bet, currency and win matched",
+  "server_round_id": "b05cacf2-5f45-4e53-80ef-5a2934efde7f",
+  "currency": "USD",
+  "complete": true,
+  "spinReq": {
+    "action": "play",
+    "payload": {
+      "amount": 0.12,
+      "currency": "USD",
+      "value": {
+        "difficulty": "HARD"
+      }
+    }
+  },
+  "data": {
+    "status": "lose",
+    "bet": {
+      "amount": "0.12",
+      "currency": "USD",
+      "decimalPlaces": 2
+    },
+    "isFinished": true,
+    "isWin": false,
+    "coeff": 0,
+    "winAmount": "0",
+    "difficulty": "HARD",
+    "lineNumber": 0,
+    "collisionPositions": [
+      0,
+      14,
+      2,
+      1,
+      10
+    ]
+  },
+  "finishReq": {
+    "action": "step",
+    "payload": {
+      "lineNumber": 0
+    }
+  },
+  "substeps": [
+    {
+      "spinReq": {
+        "action": "play",
+        "payload": {
+          "amount": 0.12,
+          "currency": "USD",
+          "value": {
+            "difficulty": "HARD"
+          }
+        }
+      },
+      "data": {
+        "status": "in-game",
+        "bet": {
+          "amount": "0.12",
+          "currency": "USD",
+          "decimalPlaces": 2
+        },
+        "isFinished": false,
+        "coeff": 0,
+        "winAmount": "0",
+        "difficulty": "HARD"
+      }
+    }
+  ],
+  "capture_round_id": "20261116T111932716134+0800-0005",
+  "fairness": {
+    "decimal": "5.0265573414107086e+153",
+    "clientSeed": "bde582c8099aeb0f",
+    "serverSeed": "b1f55929111522f520c37c9cceb5c7257060f040",
+    "combinedHash": "5ff94cecd5463488a743db97d8924969f04f0676c8990268882d86942df4d8c7fc0c4a2808cef6e77a80d6a685fb6821066ca0b9bc6688359868e30345d2e785",
+    "hashedServerSeed": "5e1d81a24f5a349460a8547b4382061b4ad121c3bec6fc8fa962a19c75e32fbd2c08a26eaa061eef30a9ea2140d71be4d102d821c8a46f5bf363b0d0aee2fd13"
+  },
+  "history": {
+    "createdAt": "2026-11-16T03:19:40.177Z",
+    "betAmount": 0.12,
+    "win": 0,
+    "withdrawCoeff": 0,
+    "gameMeta": {
+      "coeff": "0"
+    }
+  }
+}

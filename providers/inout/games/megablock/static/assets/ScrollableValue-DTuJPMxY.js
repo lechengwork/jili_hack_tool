@@ -1,0 +1,1 @@
+import{j as t}from"./gameService-AqXngC8J.js";const o=t.div.withConfig({componentId:"sc-d74qfj-0"})(["min-width:0;white-space:nowrap;overflow-x:auto;overflow-y:hidden;scrollbar-width:none;-ms-overflow-style:none;user-select:text !important;-webkit-user-select:text !important;-webkit-touch-callout:default;cursor:text;&::-webkit-scrollbar{display:none;}"]);export{o as S};

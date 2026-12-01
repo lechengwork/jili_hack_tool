@@ -1,0 +1,11 @@
+{
+  "provider": "INOUT",
+  "code": "megablock",
+  "official_catalog_id": "12839ede-e4e1-4a5c-b250-ce1d597c9938",
+  "runtime_configuration_gameId": "4f19edec-cb1a-4184-bf02-67fbd461513a",
+  "runtime_manifest_gameMode": "megablock",
+  "launch_host": "megablock.inout.games",
+  "platform_id": null,
+  "verified": true,
+  "scope": "Official free Demo only; not CMS or real-money platform"
+}

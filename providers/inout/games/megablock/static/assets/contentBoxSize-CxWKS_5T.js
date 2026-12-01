@@ -1,0 +1,1 @@
+const n=a=>{const t=getComputedStyle(a),o=Number.parseFloat(t.paddingLeft||"0")||0,d=Number.parseFloat(t.paddingRight||"0")||0,e=Number.parseFloat(t.paddingTop||"0")||0,i=Number.parseFloat(t.paddingBottom||"0")||0;return{width:Math.max(0,a.clientWidth-o-d),height:Math.max(0,a.clientHeight-e-i)}};export{n as g};

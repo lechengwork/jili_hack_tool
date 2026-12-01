@@ -1,0 +1,1 @@
+import{d as o}from"./vendor-react-C-8OP2cA.js";import{w as i,X as a,x as n,v as r,a as c,E as p}from"./autoplayStopControl-MYFAipE8.js";import{cj as m}from"../ce331ecdb466-main.js";function P(e){const s=m.value;return o.useMemo(()=>{const t=i(e);return{style:(e.offsetUnit==="design"?a:n)(t),size:c(e),anchor:t.anchor,editableProps:r(e.section,p(e))}},[e,s])}export{P as u};

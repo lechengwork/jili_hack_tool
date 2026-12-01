@@ -1,0 +1,36 @@
+{
+  "provider": "INOUT",
+  "code": "chicken-road",
+  "name": "Chicken Road",
+  "source": "official free Demo",
+  "launch_host": "chicken-road.inout.games",
+  "currency": "USD",
+  "auth_field": "data",
+  "socket_host": "api.inout.games",
+  "socket_path": "/io",
+  "initialization_success": true,
+  "game_results": 0,
+  "game_requests_sent": 0,
+  "rounds_authorization": "User explicitly authorized 10 official free-demo rounds on 2026-11-16; completed. Historical init-only game_results=0 is not the current capture total.",
+  "bet_config": {
+    "minBetAmount": "0.01",
+    "maxBetAmount": "150.00",
+    "maxWinAmount": "10000.00",
+    "defaultBetAmount": "3.00",
+    "betPresets": [
+      "2.00",
+      "3.00",
+      "8.00",
+      "20.00"
+    ],
+    "currency": "USD"
+  },
+  "reference_session": "20261116T131150718843+0800",
+  "frontend_scripts": {
+    "static/js/958.03fa3637.js": "7e56a39e87e6e124c377205331a74e94cc37b13fd06bd6b43e73b4d07efa112f",
+    "static/js/index.04accbc0.js": "c7d1b5727d3a77aa0f821254396ba752eaf54dea6bbc27fb4637ace9e622dec7",
+    "static/js/lib-react.66956bcc.js": "c6717d3e6ddce2b4988bed9d71e7a5557e05e3e52df1f788ac3b510e090d7784",
+    "static/js/lib-axios.02585cd9.js": "2350a94b9896160212d3cf596c49a480ad646557bdb421f94bdb029c699b752d"
+  },
+  "current_capture_report": "capture_validation.json"
+}

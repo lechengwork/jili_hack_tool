@@ -1,0 +1,122 @@
+{
+  "schema_version": 1,
+  "provider": "INOUT",
+  "game_code": "chicken-road-new-year",
+  "round_id": "d6564828-ffc0-4445-bc39-bb8ad76ead50",
+  "server_round_id": "d6564828-ffc0-4445-bc39-bb8ad76ead50",
+  "round_id_source": "Official get-my-bets-history id; chronological, timestamp, bet, currency and win matched",
+  "currency": "USD",
+  "complete": true,
+  "spinReq": {
+    "action": "bet",
+    "payload": {
+      "betAmount": "0.120000000",
+      "currency": "USD",
+      "difficulty": "EASY"
+    }
+  },
+  "data": {
+    "isFinished": true,
+    "isWin": true,
+    "coeff": "1.06",
+    "winAmount": "0.12",
+    "difficulty": "EASY",
+    "lineNumber": 2,
+    "collisionPositions": [
+      12
+    ],
+    "betAmount": "0.12",
+    "currency": "USD"
+  },
+  "finishReq": {
+    "action": "withdraw"
+  },
+  "substeps": [
+    {
+      "spinReq": {
+        "action": "bet",
+        "payload": {
+          "betAmount": "0.120000000",
+          "currency": "USD",
+          "difficulty": "EASY"
+        }
+      },
+      "data": {
+        "isFinished": false,
+        "coeff": "0.00",
+        "winAmount": "0",
+        "difficulty": "EASY",
+        "betAmount": "0.12",
+        "currency": "USD"
+      }
+    },
+    {
+      "spinReq": {
+        "action": "step",
+        "payload": {
+          "lineNumber": 0
+        }
+      },
+      "data": {
+        "isFinished": false,
+        "coeff": "1.01",
+        "winAmount": "0.12",
+        "difficulty": "EASY",
+        "lineNumber": 0,
+        "betAmount": "0.12",
+        "currency": "USD"
+      }
+    },
+    {
+      "spinReq": {
+        "action": "step",
+        "payload": {
+          "lineNumber": 1
+        }
+      },
+      "data": {
+        "isFinished": false,
+        "coeff": "1.03",
+        "winAmount": "0.12",
+        "difficulty": "EASY",
+        "lineNumber": 1,
+        "betAmount": "0.12",
+        "currency": "USD"
+      }
+    },
+    {
+      "spinReq": {
+        "action": "step",
+        "payload": {
+          "lineNumber": 2
+        }
+      },
+      "data": {
+        "isFinished": false,
+        "coeff": "1.06",
+        "winAmount": "0.12",
+        "difficulty": "EASY",
+        "lineNumber": 2,
+        "betAmount": "0.12",
+        "currency": "USD"
+      }
+    }
+  ],
+  "capture_round_id": "20261116T131754431455+0800-0009",
+  "fairness": {
+    "decimal": "8.424157891406735e+153",
+    "clientSeed": "5fb6ee3506825c55",
+    "serverSeed": "dc1a6eeefb461cd1fc3abf98e330c0e643e24645",
+    "combinedHash": "a0d86d10e2ddeb0a6a12dc97bbfedf1c381b2cc8718493ad43b26ed42f52c6a5bf7c066705e4d378a4160c0b84cf22a265df0bcd9ac6a4005c99fc380bee10e5",
+    "hashedServerSeed": "9d8e0b7873273f1d9764f34ea62cbb8d606f5ba236bcb0d8ce0a6526c76cc69ce35ad0a65c2f24b22483fca147db86161204e510aaa5b0a4113494f4335aaabe"
+  },
+  "history": {
+    "createdAt": "2026-11-16T05:18:06.459Z",
+    "betAmount": 0.12,
+    "win": 0.12,
+    "withdrawCoeff": 1.06,
+    "gameMeta": {
+      "coeff": "1.06"
+    }
+  }
+}

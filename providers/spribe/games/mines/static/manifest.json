@@ -1,0 +1,182 @@
+{
+  "https://turbo.staging.spribe.dev/styles.4453c4687263cc7a.css": {
+    "sha256": "c57b7b6806938473d4f82c5677c235cad0a900a0be910edc0d1de3ad50ffde71",
+    "size": 145722,
+    "content_type": "text/css"
+  },
+  "https://turbo.staging.spribe.dev/runtime.70bc7b46dfe559b7.js": {
+    "sha256": "98ff52bc1f3b38706bb3a6459375efb67dd0a3891d187f51688496d30611e046",
+    "size": 3220,
+    "content_type": "application/javascript"
+  },
+  "https://turbo.staging.spribe.dev/polyfills.1ecdee280aaf04e6.js": {
+    "sha256": "a27a509b1071d0c2aae9bfb4057c6583ee265be61d105311a0d3ab5bc5a9854e",
+    "size": 45749,
+    "content_type": "application/javascript"
+  },
+  "https://turbo.staging.spribe.dev/main.1d0ee0a9e3353176.js": {
+    "sha256": "75705a772e48f33de6e7e7a7d1d87bfefb27d7e5e1879addf9aa269090b59f37",
+    "size": 1299035,
+    "content_type": "application/javascript"
+  },
+  "https://turbo.staging.spribe.dev/assets/favicon.png": {
+    "sha256": "be3d2fcb78bf889a1badab46810017cf2b39dfb8b1964a0b6918a7b8cd91c55d",
+    "size": 517,
+    "content_type": "image/png"
+  },
+  "https://turbo.staging.spribe.dev/assets/i18n/en.json?v=2.1.52_fe04c54c": {
+    "sha256": "efad64e23e9d47d5dcf6f1fdfa3e81d244a8f05cfee85067c883a49726dbc86f",
+    "size": 22768,
+    "content_type": "application/json"
+  },
+  "https://turbo.staging.spribe.dev/assets/i18n/zh.json?v=2.1.52_fe04c54c": {
+    "sha256": "7e2ea20d1d8785745f0f42d5268af331b83232a45c5838910887d784163a327a",
+    "size": 22700,
+    "content_type": "application/json"
+  },
+  "https://turbo.staging.spribe.dev/718.baa529ad6abb8653.js": {
+    "sha256": "164b7e57de011103701d8db9df9dcf41c0cc671115443374b32e65a2e351fb61",
+    "size": 706298,
+    "content_type": "application/javascript"
+  },
+  "https://turbo.staging.spribe.dev/common.f9ea558bc945f349.js": {
+    "sha256": "8df73041f228287e97efe888783c1322fca5d433c8d65155b25225660e96b271",
+    "size": 4136,
+    "content_type": "application/javascript"
+  },
+  "https://turbo.staging.spribe.dev/766.de650fcfbb53ebc7.js": {
+    "sha256": "7fb8e37966b3cf450322fa4597413b3c202f9b0ede3a26d4aa7e02e027651577",
+    "size": 41080,
+    "content_type": "application/javascript"
+  },
+  "https://turbo.staging.spribe.dev/160.e9817fe41a76f0ff.js": {
+    "sha256": "23eb0b6d80b1b6aa872fa08bfccb21fc61e592329bcb1da8f3934df05e00753d",
+    "size": 67076,
+    "content_type": "application/javascript"
+  },
+  "https://turbo.staging.spribe.dev/assets/resources/dist/mines/mines.json?v=2.1.52_fe04c54c": {
+    "sha256": "9d21124fb188de79e6ea0d99e72a384367c2d78c6f11c4e8ae0992aa94112f68",
+    "size": 2847,
+    "content_type": "application/json"
+  },
+  "https://turbo.staging.spribe.dev/assets/sounds/minesSound.mp3?v=2.1.52_fe04c54c": {
+    "sha256": "e7b7129a7904cfa70b3ac45a5e76c573123b0bcffdb418671ca530f85b9a0047",
+    "size": 97009,
+    "content_type": "audio/mpeg"
+  },
+  "https://turbo.staging.spribe.dev/assets/sounds/commonSound.mp3?v=2.1.52_fe04c54c": {
+    "sha256": "c278e6e969c09dfcaddf3af714750e77efd7a1af9f6fe2136ed526ccbdb3119d",
+    "size": 193140,
+    "content_type": "audio/mpeg"
+  },
+  "https://turbo.staging.spribe.dev/.well-known/appspecific/com.chrome.devtools.json": {
+    "sha256": "039025995306eb6ee62bc913e3e4f52eb6e53ca7ab63f526cec0151d34ef48af",
+    "size": 32051,
+    "content_type": "text/html"
+  },
+  "https://fonts.gstatic.com/s/roboto/v51/KFO7CnqEu92Fr1ME7kSn66aGLdTylUAMa3yUBHMdazQ.woff2": {
+    "sha256": "0a44e0bb6ba5c8537e8814c148ef7755f1bce12112361231f595ecc584a18d7a",
+    "size": 37520,
+    "content_type": "font/woff2"
+  },
+  "https://turbo.staging.spribe.dev/assets/resources/dist/mines/mines.png?v=2.1.52_fe04c54c": {
+    "sha256": "2f49745449772cf06b430446a1c04a86cadb8fca588ef5f68cb9040c955d1ccb",
+    "size": 26990,
+    "content_type": "image/png"
+  },
+  "https://turbo.staging.spribe.dev/assets/icons/icon-question.svg": {
+    "sha256": "646007c9bc5b4db60bce7726b085a555226f0e8d5f625163fae92c588625a33b",
+    "size": 514,
+    "content_type": "image/svg+xml"
+  },
+  "https://turbo.staging.spribe.dev/icon-coin.35e2c2ac0b9fe1fa.svg": {
+    "sha256": "be81e5ce1549da24257ca42a9b8ba62351ccc44c45c54a99a4401a46d7a2f30b",
+    "size": 2519,
+    "content_type": "image/svg+xml"
+  },
+  "https://turbo.staging.spribe.dev/icon-minus.496f2e671ff32d15.svg": {
+    "sha256": "a5892379ad5c83cbd5c44130bb5f39882a4a4ddaeecfc61ca1dbfa1299041d96",
+    "size": 1030,
+    "content_type": "image/svg+xml"
+  },
+  "https://turbo.staging.spribe.dev/icon-plus.feaff32a610ebd64.svg": {
+    "sha256": "9330874be2fa671ec057ab82127fa7330417d16ddc28161f7aa6782159ad0296",
+    "size": 1274,
+    "content_type": "image/svg+xml"
+  },
+  "https://turbo.staging.spribe.dev/assets/icons/icon-dice.svg": {
+    "sha256": "a50c54895b4ba1ba389ac0e35a6c7250863904452760b03e30b443a003fe48b0",
+    "size": 2332,
+    "content_type": "image/svg+xml"
+  },
+  "https://turbo.staging.spribe.dev/assets/icons/icon-auto-game.svg": {
+    "sha256": "7933623b83c1efa5468775d40576f904f6830370dd078616cf982e103d3a6469",
+    "size": 581,
+    "content_type": "image/svg+xml"
+  },
+  "https://turbo.staging.spribe.dev/assets/icons/icon-goal.svg": {
+    "sha256": "7ad82eb7677509ac6d2897847fa0406edce1b8714a7b484af382b4fcfdc944ab",
+    "size": 2205,
+    "content_type": "image/svg+xml"
+  },
+  "https://turbo.staging.spribe.dev/assets/icons/icon-hi-lo.svg": {
+    "sha256": "67b2b8b54d7c5a38a7bd0f43a6823699c844f5f27cd1fed2a077873ca0608b75",
+    "size": 2395,
+    "content_type": "image/svg+xml"
+  },
+  "https://turbo.staging.spribe.dev/assets/icons/icon-mines.svg": {
+    "sha256": "51ef88f58292adf3c77c9ab56fb38f9ca31e9c3c1521928ba7a4bc3128b1d332",
+    "size": 1933,
+    "content_type": "image/svg+xml"
+  },
+  "https://turbo.staging.spribe.dev/assets/icons/icon-plinko.svg": {
+    "sha256": "6f2e353d2c3d9fa1e983473ee29d7d09e46aacfae3ac7355874b53cb8130bc6a",
+    "size": 1421,
+    "content_type": "image/svg+xml"
+  },
+  "https://turbo.staging.spribe.dev/assets/icons/icon-keno.svg": {
+    "sha256": "c6c191823d6b07cbf891924e0eeae3e879c325103b9754e5aaaf958e4e7c01f6",
+    "size": 4160,
+    "content_type": "image/svg+xml"
+  },
+  "https://turbo.staging.spribe.dev/assets/icons/icon-mini-roulette.svg": {
+    "sha256": "75889fc7c5089a34a0074b8068b08c87f0e6450101c56dbc128f30f8457acfc4",
+    "size": 4149,
+    "content_type": "image/svg+xml"
+  },
+  "https://turbo.staging.spribe.dev/icon-play.284324538612d258.svg": {
+    "sha256": "666cf05384737c33c9344297ba145d6be09419e57182651ff79eb35a8b0b2610",
+    "size": 1185,
+    "content_type": "image/svg+xml"
+  },
+  "https://turbo.staging.spribe.dev/assets/icons/icon-hotline.svg": {
+    "sha256": "e63391bb76ed24e56d02bee49d2546f766def14720d840c922604ef8504a8f9f",
+    "size": 921,
+    "content_type": "image/svg+xml"
+  },
+  "https://turbo.staging.spribe.dev/assets/icons/screen-too-small.svg": {
+    "sha256": "fe7ffacaa6dee0be5b60796886aa2cd6b334375d5c38de6e68790a47cd1c544f",
+    "size": 729,
+    "content_type": "image/svg+xml"
+  },
+  "https://turbo.staging.spribe.dev/icon-burger-menu.d11de584b7113bad.svg": {
+    "sha256": "513abefe9e0ffc8dcc9bec7bb9402096652a9a2af1e509d02e584fb028e74ead",
+    "size": 1125,
+    "content_type": "image/svg+xml"
+  },
+  "https://turbo.staging.spribe.dev/icon-dd-arrow.e394e8c554623388.svg": {
+    "sha256": "e5c3e69b447570fe2b5d0bf38c17a5dfc342983b634b61d71aa4771200967247",
+    "size": 1604,
+    "content_type": "image/svg+xml"
+  },
+  "https://turbo.staging.spribe.dev/icon-auto-play.4977be4170e6076b.svg": {
+    "sha256": "d988441fe01646a1c8d331c0c47e2e444f8254116b0400d042214126e8aa6335",
+    "size": 3819,
+    "content_type": "image/svg+xml"
+  },
+  "https://turbo.staging.spribe.dev/icon-close.80820f7ad5714881.svg": {
+    "sha256": "caf7e25e5f1bf35056cb9cc62cebf39b19fea3cf58a54b8a9c3587ce8d6a3aff",
+    "size": 1490,
+    "content_type": "image/svg+xml"
+  }
+}

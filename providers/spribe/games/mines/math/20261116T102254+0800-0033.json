@@ -1,0 +1,106 @@
+{
+  "schema_version": 1,
+  "capture_round_id": "20261116T102254+0800-0033",
+  "currency": "IDR",
+  "complete": true,
+  "mode": "bet",
+  "spinReq": {
+    "clientSeed": "959a567df11af7beeb2b",
+    "bet": 4500.0,
+    "minesAmount": 3.0
+  },
+  "data": {
+    "code": 200,
+    "winAmount": 4500.0,
+    "balance": 3110516.51,
+    "multiplier": 1.0,
+    "nextTile": 1.1,
+    "currency": "IDR",
+    "win": false,
+    "cashout": 4500.0
+  },
+  "steps": [
+    {
+      "command": "openCell",
+      "spinReq": {
+        "row": 5.0,
+        "column": 4.0
+      },
+      "data": {
+        "code": 200,
+        "nextTile": 1.25,
+        "win": true,
+        "cashout": 4960.22,
+        "openCell": {
+          "columns": 4,
+          "rows": 5,
+          "cellNumber": 24
+        }
+      }
+    },
+    {
+      "command": "openCell",
+      "spinReq": {
+        "row": 4.0,
+        "column": 5.0
+      },
+      "data": {
+        "code": 200,
+        "nextTile": 1.44,
+        "win": true,
+        "cashout": 5668.83,
+        "openCell": {
+          "columns": 5,
+          "rows": 4,
+          "cellNumber": 20
+        }
+      }
+    },
+    {
+      "command": "openCell",
+      "spinReq": {
+        "row": 3.0,
+        "column": 4.0
+      },
+      "data": {
+        "endGame": {
+          "mines": [
+            {
+              "columns": 4,
+              "rows": 4,
+              "cellNumber": 19
+            },
+            {
+              "columns": 1,
+              "rows": 5,
+              "cellNumber": 21
+            },
+            {
+              "columns": 4,
+              "rows": 3,
+              "cellNumber": 14
+            }
+          ],
+          "betAmount": 4500.0,
+          "code": 200,
+          "winAmount": 0.0,
+          "balance": 3110516.51,
+          "multiplier": 0.0,
+          "coefficientSum": 0.0,
+          "currency": "IDR",
+          "win": false,
+          "isMaxWinAutoCashOut": false
+        },
+        "code": 200,
+        "nextTile": 1.67,
+        "win": false,
+        "cashout": 0.0,
+        "openCell": {
+          "columns": 4,
+          "rows": 3,
+          "cellNumber": 14
+        }
+      }
+    }
+  ]
+}

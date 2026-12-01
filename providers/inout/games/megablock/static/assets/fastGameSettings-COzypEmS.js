@@ -1,0 +1,1 @@
+import{G as a}from"./autoplayStopControl-MYFAipE8.js";import{aA as e}from"../ce331ecdb466-main.js";const t="fastGame.button.enabled",o="betBar.desktop.speedCard.enabled",r=()=>e(t,!0),d=()=>a()&&e(o,!0);export{d as h,r as i};

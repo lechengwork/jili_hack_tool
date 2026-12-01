@@ -1,0 +1,12 @@
+{
+  "platform_id": "118022005",
+  "code": "mines",
+  "name": "地雷",
+  "verified": true,
+  "evidence": [
+    "fresh LoginGame 118022005 -> /games/launch/mines?game=mines",
+    "front-end app config games.mines.zone=mines",
+    "observed SFS login zone=mines and init/gameplay"
+  ],
+  "source_session": "20261116T102254+0800"
+}

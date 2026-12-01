@@ -1,0 +1,164 @@
+{
+  "schema_version": 1,
+  "capture_round_id": "20261116T102254+0800-0030",
+  "currency": "IDR",
+  "complete": true,
+  "mode": "bet",
+  "spinReq": {
+    "clientSeed": "d93b7e3bb3d9395696a4",
+    "bet": 4500.0,
+    "minesAmount": 3.0
+  },
+  "data": {
+    "code": 200,
+    "winAmount": 4500.0,
+    "balance": 3103295.15,
+    "multiplier": 1.0,
+    "nextTile": 1.1,
+    "currency": "IDR",
+    "win": false,
+    "cashout": 4500.0
+  },
+  "steps": [
+    {
+      "command": "openCell",
+      "spinReq": {
+        "row": 4.0,
+        "column": 5.0
+      },
+      "data": {
+        "code": 200,
+        "nextTile": 1.25,
+        "win": true,
+        "cashout": 4960.22,
+        "openCell": {
+          "columns": 5,
+          "rows": 4,
+          "cellNumber": 20
+        }
+      }
+    },
+    {
+      "command": "openCell",
+      "spinReq": {
+        "row": 4.0,
+        "column": 4.0
+      },
+      "data": {
+        "code": 200,
+        "nextTile": 1.44,
+        "win": true,
+        "cashout": 5668.83,
+        "openCell": {
+          "columns": 4,
+          "rows": 4,
+          "cellNumber": 19
+        }
+      }
+    },
+    {
+      "command": "openCell",
+      "spinReq": {
+        "row": 3.0,
+        "column": 5.0
+      },
+      "data": {
+        "code": 200,
+        "nextTile": 1.67,
+        "win": true,
+        "cashout": 6519.15,
+        "openCell": {
+          "columns": 5,
+          "rows": 3,
+          "cellNumber": 15
+        }
+      }
+    },
+    {
+      "command": "openCell",
+      "spinReq": {
+        "row": 3.0,
+        "column": 4.0
+      },
+      "data": {
+        "code": 200,
+        "nextTile": 1.95,
+        "win": true,
+        "cashout": 7548.49,
+        "openCell": {
+          "columns": 4,
+          "rows": 3,
+          "cellNumber": 14
+        }
+      }
+    },
+    {
+      "command": "openCell",
+      "spinReq": {
+        "row": 2.0,
+        "column": 4.0
+      },
+      "data": {
+        "code": 200,
+        "nextTile": 2.3,
+        "win": true,
+        "cashout": 8806.57,
+        "openCell": {
+          "columns": 4,
+          "rows": 2,
+          "cellNumber": 9
+        }
+      }
+    },
+    {
+      "command": "openCell",
+      "spinReq": {
+        "row": 3.0,
+        "column": 2.0
+      },
+      "data": {
+        "code": 200,
+        "nextTile": 2.73,
+        "win": true,
+        "cashout": 10360.68,
+        "openCell": {
+          "columns": 2,
+          "rows": 3,
+          "cellNumber": 12
+        }
+      }
+    },
+    {
+      "command": "cashOut",
+      "spinReq": {},
+      "data": {
+        "mines": [
+          {
+            "columns": 4,
+            "rows": 1,
+            "cellNumber": 4
+          },
+          {
+            "columns": 3,
+            "rows": 5,
+            "cellNumber": 23
+          },
+          {
+            "columns": 5,
+            "rows": 5,
+            "cellNumber": 25
+          }
+        ],
+        "betAmount": 4500.0,
+        "code": 200,
+        "winAmount": 10360.68,
+        "balance": 3113655.83,
+        "multiplier": 2.3,
+        "coefficientSum": 2.3,
+        "currency": "IDR",
+        "win": true,
+        "isMaxWinAutoCashOut": false
+      }
+    }
+  ]
+}

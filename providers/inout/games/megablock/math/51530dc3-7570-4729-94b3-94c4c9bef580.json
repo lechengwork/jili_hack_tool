@@ -1,0 +1,95 @@
+{
+  "schema_version": 1,
+  "provider": "INOUT",
+  "game_code": "megablock",
+  "round_id": "51530dc3-7570-4729-94b3-94c4c9bef580",
+  "round_id_source": "Official get-my-bets-history id; chronological, timestamp, bet, currency and win matched",
+  "server_round_id": "51530dc3-7570-4729-94b3-94c4c9bef580",
+  "currency": "USD",
+  "complete": true,
+  "spinReq": {
+    "action": "play",
+    "payload": {
+      "amount": 0.12,
+      "currency": "USD",
+      "value": {
+        "difficulty": "DAREDEVIL"
+      }
+    }
+  },
+  "data": {
+    "status": "lose",
+    "bet": {
+      "amount": "0.12",
+      "currency": "USD",
+      "decimalPlaces": 2
+    },
+    "isFinished": true,
+    "isWin": false,
+    "coeff": 0,
+    "winAmount": "0",
+    "difficulty": "DAREDEVIL",
+    "lineNumber": 0,
+    "collisionPositions": [
+      1,
+      2,
+      22,
+      0,
+      5,
+      9,
+      4,
+      11,
+      14,
+      7
+    ]
+  },
+  "finishReq": {
+    "action": "step",
+    "payload": {
+      "lineNumber": 0
+    }
+  },
+  "substeps": [
+    {
+      "spinReq": {
+        "action": "play",
+        "payload": {
+          "amount": 0.12,
+          "currency": "USD",
+          "value": {
+            "difficulty": "DAREDEVIL"
+          }
+        }
+      },
+      "data": {
+        "status": "in-game",
+        "bet": {
+          "amount": "0.12",
+          "currency": "USD",
+          "decimalPlaces": 2
+        },
+        "isFinished": false,
+        "coeff": 0,
+        "winAmount": "0",
+        "difficulty": "DAREDEVIL"
+      }
+    }
+  ],
+  "capture_round_id": "20261116T111932716134+0800-0007",
+  "fairness": {
+    "decimal": "1.5073077512511147e+153",
+    "clientSeed": "bde582c8099aeb0f",
+    "serverSeed": "5a97510fed1c8c9323c4664b7cbf1ea3161f1b7f",
+    "combinedHash": "1cc7911ae207b036453fc8501793a6396ec5c5452546ee029bac9bbd446f200ece862cb62c2e4a3db54d4e08aeffcb58499fbe2329f450154cca045e388f2a6a",
+    "hashedServerSeed": "0bf115325cbeb8a5673d25bb46a5d3a2a1f76c1ff2305ccf124c653a5832e8a47fd9058a1e62507c8080eb4a23d0eb0700b34680b9db7b7b3370fa0afd763f38"
+  },
+  "history": {
+    "createdAt": "2026-11-16T03:19:41.786Z",
+    "betAmount": 0.12,
+    "win": 0,
+    "withdrawCoeff": 0,
+    "gameMeta": {
+      "coeff": "0"
+    }
+  }
+}

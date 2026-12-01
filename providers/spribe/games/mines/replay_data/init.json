@@ -1,0 +1,792 @@
+[
+  {
+    "typed": {
+      "type": 18,
+      "value": {
+        "p": {
+          "type": 18,
+          "value": {
+            "ct": {
+              "type": 4,
+              "value": 1024
+            },
+            "ms": {
+              "type": 4,
+              "value": 500000
+            },
+            "tk": {
+              "type": 8,
+              "value": "LOCALMOCK"
+            },
+            "aph": {
+              "type": 1,
+              "value": false
+            }
+          }
+        },
+        "a": {
+          "type": 3,
+          "value": 0
+        },
+        "c": {
+          "type": 2,
+          "value": 0
+        }
+      }
+    }
+  },
+  {
+    "typed": {
+      "type": 18,
+      "value": {
+        "p": {
+          "type": 18,
+          "value": {
+            "rs": {
+              "type": 3,
+              "value": 0
+            },
+            "zn": {
+              "type": 8,
+              "value": "mines"
+            },
+            "un": {
+              "type": 8,
+              "value": "LOCALMOCK"
+            },
+            "pi": {
+              "type": 3,
+              "value": 0
+            },
+            "rl": {
+              "type": 17,
+              "value": [
+                {
+                  "type": 17,
+                  "value": [
+                    {
+                      "type": 4,
+                      "value": 1896
+                    },
+                    {
+                      "type": 8,
+                      "value": "main"
+                    },
+                    {
+                      "type": 8,
+                      "value": "default"
+                    },
+                    {
+                      "type": 1,
+                      "value": false
+                    },
+                    {
+                      "type": 1,
+                      "value": false
+                    },
+                    {
+                      "type": 1,
+                      "value": false
+                    },
+                    {
+                      "type": 3,
+                      "value": 0
+                    },
+                    {
+                      "type": 3,
+                      "value": 50
+                    },
+                    {
+                      "type": 17,
+                      "value": []
+                    }
+                  ]
+                }
+              ]
+            },
+            "id": {
+              "type": 4,
+              "value": 3538
+            }
+          }
+        },
+        "a": {
+          "type": 3,
+          "value": 1
+        },
+        "c": {
+          "type": 2,
+          "value": 0
+        }
+      }
+    }
+  },
+  {
+    "typed": {
+      "type": 18,
+      "value": {
+        "p": {
+          "type": 18,
+          "value": {
+            "p": {
+              "type": 18,
+              "value": {
+                "gameConfig": {
+                  "type": 18,
+                  "value": {
+                    "coefficients": {
+                      "type": 18,
+                      "value": {
+                        "11": {
+                          "type": 15,
+                          "value": [
+                            1.73,
+                            3.19,
+                            6.12,
+                            12.25,
+                            25.74,
+                            57.2,
+                            135.86,
+                            349.35,
+                            989.85,
+                            3167.52,
+                            11878.23,
+                            55431.76,
+                            360306.5,
+                            4323678.0
+                          ]
+                        },
+                        "12": {
+                          "type": 15,
+                          "value": [
+                            1.86,
+                            3.73,
+                            7.8,
+                            17.16,
+                            40.04,
+                            100.1,
+                            271.72,
+                            815.17,
+                            2771.58,
+                            11086.35,
+                            55431.76,
+                            388022.38,
+                            5044291.0
+                          ]
+                        },
+                        "13": {
+                          "type": 15,
+                          "value": [
+                            2.02,
+                            4.4,
+                            10.14,
+                            24.78,
+                            65.07,
+                            185.91,
+                            588.73,
+                            2119.44,
+                            9007.66,
+                            48040.86,
+                            360306.49,
+                            5044290.99
+                          ]
+                        },
+                        "14": {
+                          "type": 15,
+                          "value": [
+                            2.2,
+                            5.29,
+                            13.52,
+                            37.18,
+                            111.55,
+                            371.83,
+                            1412.96,
+                            6358.35,
+                            36030.65,
+                            288245.2,
+                            4323678.0
+                          ]
+                        },
+                        "15": {
+                          "type": 15,
+                          "value": [
+                            2.42,
+                            6.46,
+                            18.59,
+                            58.43,
+                            204.5,
+                            818.03,
+                            3885.65,
+                            23313.94,
+                            198168.57,
+                            3170697.19
+                          ]
+                        },
+                        "16": {
+                          "type": 15,
+                          "value": [
+                            2.69,
+                            8.08,
+                            26.55,
+                            97.38,
+                            409.01,
+                            2045.08,
+                            12952.19,
+                            116569.74,
+                            1981685.74
+                          ]
+                        },
+                        "17": {
+                          "type": 15,
+                          "value": [
+                            3.03,
+                            10.39,
+                            39.83,
+                            175.29,
+                            920.28,
+                            6135.25,
+                            58284.87,
+                            1049127.75
+                          ]
+                        },
+                        "18": {
+                          "type": 15,
+                          "value": [
+                            3.46,
+                            13.85,
+                            63.74,
+                            350.58,
+                            2454.1,
+                            24541.0,
+                            466279.0
+                          ]
+                        },
+                        "19": {
+                          "type": 15,
+                          "value": [
+                            4.04,
+                            19.4,
+                            111.55,
+                            818.03,
+                            8589.35,
+                            171787.0
+                          ]
+                        },
+                        "1": {
+                          "type": 15,
+                          "value": [
+                            1.01,
+                            1.05,
+                            1.1,
+                            1.15,
+                            1.21,
+                            1.27,
+                            1.34,
+                            1.42,
+                            1.51,
+                            1.61,
+                            1.73,
+                            1.86,
+                            2.02,
+                            2.2,
+                            2.42,
+                            2.69,
+                            3.03,
+                            3.46,
+                            4.04,
+                            4.84,
+                            6.06,
+                            8.08,
+                            12.12,
+                            24.24
+                          ]
+                        },
+                        "2": {
+                          "type": 15,
+                          "value": [
+                            1.05,
+                            1.15,
+                            1.25,
+                            1.38,
+                            1.53,
+                            1.7,
+                            1.9,
+                            2.13,
+                            2.42,
+                            2.77,
+                            3.19,
+                            3.73,
+                            4.4,
+                            5.29,
+                            6.46,
+                            8.08,
+                            10.39,
+                            13.85,
+                            19.4,
+                            29.1,
+                            48.5,
+                            97.0,
+                            291.0
+                          ]
+                        },
+                        "3": {
+                          "type": 15,
+                          "value": [
+                            1.1,
+                            1.25,
+                            1.44,
+                            1.67,
+                            1.95,
+                            2.3,
+                            2.73,
+                            3.28,
+                            3.98,
+                            4.9,
+                            6.12,
+                            7.8,
+                            10.14,
+                            13.52,
+                            18.59,
+                            26.55,
+                            39.83,
+                            63.74,
+                            111.55,
+                            223.1,
+                            557.75,
+                            2231.0
+                          ]
+                        },
+                        "4": {
+                          "type": 15,
+                          "value": [
+                            1.15,
+                            1.38,
+                            1.67,
+                            2.05,
+                            2.53,
+                            3.16,
+                            4.0,
+                            5.15,
+                            6.74,
+                            8.98,
+                            12.25,
+                            17.16,
+                            24.78,
+                            37.18,
+                            58.43,
+                            97.38,
+                            175.29,
+                            350.58,
+                            818.03,
+                            2454.1,
+                            12270.5
+                          ]
+                        },
+                        "5": {
+                          "type": 15,
+                          "value": [
+                            1.21,
+                            1.53,
+                            1.95,
+                            2.53,
+                            3.32,
+                            4.43,
+                            6.01,
+                            8.32,
+                            11.79,
+                            17.16,
+                            25.74,
+                            40.04,
+                            65.07,
+                            111.54,
+                            204.5,
+                            409.01,
+                            920.28,
+                            2454.09,
+                            8589.34,
+                            51536.09
+                          ]
+                        },
+                        "6": {
+                          "type": 15,
+                          "value": [
+                            1.27,
+                            1.7,
+                            2.3,
+                            3.16,
+                            4.43,
+                            6.33,
+                            9.25,
+                            13.88,
+                            21.45,
+                            34.32,
+                            57.2,
+                            100.1,
+                            185.91,
+                            371.83,
+                            818.03,
+                            2045.08,
+                            6135.25,
+                            24541.0,
+                            171787.0
+                          ]
+                        },
+                        "7": {
+                          "type": 15,
+                          "value": [
+                            1.34,
+                            1.9,
+                            2.73,
+                            4.0,
+                            6.01,
+                            9.25,
+                            14.65,
+                            23.97,
+                            40.75,
+                            72.45,
+                            135.86,
+                            271.72,
+                            588.73,
+                            1412.96,
+                            3885.65,
+                            12952.19,
+                            58284.87,
+                            466278.99
+                          ]
+                        },
+                        "8": {
+                          "type": 15,
+                          "value": [
+                            1.42,
+                            2.13,
+                            3.28,
+                            5.15,
+                            8.32,
+                            13.88,
+                            23.97,
+                            43.15,
+                            81.51,
+                            163.03,
+                            349.35,
+                            815.17,
+                            2119.45,
+                            6358.35,
+                            23313.95,
+                            116569.75,
+                            1049127.75
+                          ]
+                        },
+                        "9": {
+                          "type": 15,
+                          "value": [
+                            1.51,
+                            2.42,
+                            3.98,
+                            6.74,
+                            11.79,
+                            21.45,
+                            40.75,
+                            81.51,
+                            173.22,
+                            395.94,
+                            989.85,
+                            2771.58,
+                            9007.66,
+                            36030.64,
+                            198168.57,
+                            1981685.74
+                          ]
+                        },
+                        "20": {
+                          "type": 15,
+                          "value": [
+                            4.85,
+                            29.1,
+                            223.1,
+                            2454.1,
+                            51536.1
+                          ]
+                        },
+                        "10": {
+                          "type": 15,
+                          "value": [
+                            1.61,
+                            2.77,
+                            4.9,
+                            8.98,
+                            17.16,
+                            34.32,
+                            72.45,
+                            163.03,
+                            395.94,
+                            1055.84,
+                            3167.52,
+                            11086.35,
+                            48040.86,
+                            288245.19,
+                            3170697.19
+                          ]
+                        }
+                      }
+                    },
+                    "defaultMinesAmount": {
+                      "type": 4,
+                      "value": 3
+                    }
+                  }
+                },
+                "code": {
+                  "type": 4,
+                  "value": 200
+                },
+                "freeBets": {
+                  "type": 17,
+                  "value": []
+                },
+                "user": {
+                  "type": 18,
+                  "value": {
+                    "settings": {
+                      "type": 18,
+                      "value": {
+                        "music": {
+                          "type": 1,
+                          "value": false
+                        },
+                        "sound": {
+                          "type": 1,
+                          "value": true
+                        }
+                      }
+                    },
+                    "balance": {
+                      "type": 7,
+                      "value": 3178380.0
+                    },
+                    "avatar": {
+                      "type": 8,
+                      "value": "av-23.png"
+                    },
+                    "userId": {
+                      "type": 8,
+                      "value": "LOCALMOCK"
+                    },
+                    "username": {
+                      "type": 8,
+                      "value": "LOCALMOCK"
+                    }
+                  }
+                },
+                "config": {
+                  "type": 18,
+                  "value": {
+                    "isRtpPerMode": {
+                      "type": 1,
+                      "value": false
+                    },
+                    "isAutoBetFeatureEnabled": {
+                      "type": 1,
+                      "value": false
+                    },
+                    "maxBet": {
+                      "type": 7,
+                      "value": 1500000.0
+                    },
+                    "betPrecision": {
+                      "type": 4,
+                      "value": 2
+                    },
+                    "isCurrencyNameHidden": {
+                      "type": 1,
+                      "value": false
+                    },
+                    "isLoginTimer": {
+                      "type": 1,
+                      "value": false
+                    },
+                    "smallScreenWarning": {
+                      "type": 1,
+                      "value": false
+                    },
+                    "isClockVisible": {
+                      "type": 1,
+                      "value": false
+                    },
+                    "isShowMultiplierExplanation": {
+                      "type": 1,
+                      "value": false
+                    },
+                    "fastBets": {
+                      "type": 15,
+                      "value": [
+                        1500.0,
+                        3000.0,
+                        4500.0,
+                        6000.0,
+                        7500.0,
+                        9000.0,
+                        10500.0,
+                        12000.0,
+                        18000.0,
+                        30000.0,
+                        60000.0,
+                        150000.0,
+                        300000.0,
+                        750000.0,
+                        1500000.0
+                      ]
+                    },
+                    "isShowRtp": {
+                      "type": 1,
+                      "value": false
+                    },
+                    "showPaytableOnStart": {
+                      "type": 1,
+                      "value": false
+                    },
+                    "isGameNavigationEnabled": {
+                      "type": 1,
+                      "value": true
+                    },
+                    "isBetsHistoryEndBalanceEnabled": {
+                      "type": 1,
+                      "value": false
+                    },
+                    "autoBetNumberOfRoundsList": {
+                      "type": 12,
+                      "value": [
+                        3,
+                        10,
+                        25,
+                        100,
+                        200,
+                        500
+                      ]
+                    },
+                    "activeGame": {
+                      "type": 8,
+                      "value": "mines"
+                    },
+                    "pingIntervalMs": {
+                      "type": 5,
+                      "value": 5000
+                    },
+                    "currency": {
+                      "type": 8,
+                      "value": "IDR"
+                    },
+                    "displayedAutoCashOutTimer": {
+                      "type": 5,
+                      "value": 10
+                    },
+                    "isBetsHistoryStartBalanceEnabled": {
+                      "type": 1,
+                      "value": false
+                    },
+                    "autoPlayMode": {
+                      "type": 8,
+                      "value": "roundsAndStopConditions"
+                    },
+                    "backToHomeActionType": {
+                      "type": 8,
+                      "value": "navigate"
+                    },
+                    "inactivityTimeForDisconnect": {
+                      "type": 5,
+                      "value": 0
+                    },
+                    "isActiveGameFocused": {
+                      "type": 1,
+                      "value": false
+                    },
+                    "isShowLastRoundStateUntilNextRound": {
+                      "type": 1,
+                      "value": false
+                    },
+                    "isBalanceValidationEnabled": {
+                      "type": 1,
+                      "value": true
+                    },
+                    "minBet": {
+                      "type": 7,
+                      "value": 1500.0
+                    },
+                    "isFreeBetDepositEnabled": {
+                      "type": 1,
+                      "value": false
+                    },
+                    "isHideFreeBetsInUserMenu": {
+                      "type": 1,
+                      "value": false
+                    },
+                    "houseEdge": {
+                      "type": 7,
+                      "value": 3.0
+                    },
+                    "accountHistoryActionType": {
+                      "type": 8,
+                      "value": "navigate"
+                    },
+                    "decreaseOrExceedStopPointReq": {
+                      "type": 1,
+                      "value": false
+                    },
+                    "minRoundDurationInMillis": {
+                      "type": 5,
+                      "value": 0
+                    },
+                    "overallAutoCashOutTimer": {
+                      "type": 5,
+                      "value": 30
+                    },
+                    "gameList": {
+                      "type": 16,
+                      "value": [
+                        "dice",
+                        "plinko",
+                        "goal",
+                        "hi-lo",
+                        "mines",
+                        "keno",
+                        "mini-roulette",
+                        "hotline"
+                      ]
+                    },
+                    "isMaxWinAm": {
+                      "type": 1,
+                      "value": false
+                    },
+                    "defaultBetValue": {
+                      "type": 7,
+                      "value": 4500.0
+                    },
+                    "maxUserWin": {
+                      "type": 7,
+                      "value": 150000000.0
+                    },
+                    "isShowWinAmountUntilNextRound": {
+                      "type": 1,
+                      "value": false
+                    }
+                  }
+                }
+              }
+            },
+            "c": {
+              "type": 8,
+              "value": "init"
+            }
+          }
+        },
+        "a": {
+          "type": 3,
+          "value": 13
+        },
+        "c": {
+          "type": 2,
+          "value": 1
+        }
+      }
+    }
+  }
+]

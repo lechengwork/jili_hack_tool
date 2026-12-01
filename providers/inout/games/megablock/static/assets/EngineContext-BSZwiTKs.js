@@ -1,0 +1,1 @@
+import{d as n}from"./vendor-react-C-8OP2cA.js";const t=n.createContext(null),o=t.Provider,s=()=>{const e=n.useContext(t);if(!e)throw new Error("useEngine must be used within an <EngineProvider>");return e};export{o as E,s as u};

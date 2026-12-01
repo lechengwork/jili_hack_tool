@@ -1,0 +1,1 @@
+import{aw as o}from"../ce331ecdb466-main.js";const e=o(null),r=t=>{if(t){e.value=t;return}const n=e.value;n&&!n.isConnected&&(e.value=null)},u="game-stage-root",s=()=>typeof document>"u"?null:document.getElementById(u)??document.getElementById("fit-root")??document.body;export{e as f,s as g,r as p};

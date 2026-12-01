@@ -1,0 +1,1 @@
+import{aw as s}from"../ce331ecdb466-main.js";const a=new Set,t=e=>(a.add(e),()=>a.delete(e)),l=e=>{a.forEach(i=>{try{i(e)}catch(n){console.warn(`[timeline] signal "${e.name}" handler failed`,n)}})},o=s(!1);export{l as e,o as i,t as s};

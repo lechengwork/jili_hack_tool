@@ -1,0 +1,15 @@
+{
+  "rounds": 10,
+  "game_exchanges_byte_roundtrip": 37,
+  "native_JSON_parse_payloads": 74,
+  "math_socketio_actions": 47,
+  "wire_socketio_actions": 47,
+  "modified_math_socketio_actions": 4,
+  "modified_coeff": 3.33,
+  "modified_winAmount": "0.39",
+  "modified_team_json_overwrite_prevented": true,
+  "sample_cycle_verified": true,
+  "same_server_math_hot_reload_verified": true,
+  "application_signatures": "No signature/encryption field in observed game ACKs; TLS transport is separate.",
+  "browser_validation_report": "browser_validation.json (manual original-frontend visual QA)"
+}

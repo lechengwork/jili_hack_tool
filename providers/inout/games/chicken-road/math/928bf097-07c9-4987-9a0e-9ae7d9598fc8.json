@@ -1,0 +1,83 @@
+{
+  "schema_version": 1,
+  "provider": "INOUT",
+  "game_code": "chicken-road",
+  "round_id": "928bf097-07c9-4987-9a0e-9ae7d9598fc8",
+  "server_round_id": "928bf097-07c9-4987-9a0e-9ae7d9598fc8",
+  "round_id_source": "Official get-my-bets-history id; chronological, timestamp, bet, currency and win matched",
+  "currency": "USD",
+  "complete": true,
+  "spinReq": {
+    "action": "bet",
+    "payload": {
+      "betAmount": "0.120000000",
+      "currency": "USD",
+      "difficulty": "DAREDEVIL"
+    }
+  },
+  "data": {
+    "isFinished": true,
+    "isWin": false,
+    "coeff": "0.00",
+    "winAmount": "0",
+    "difficulty": "DAREDEVIL",
+    "lineNumber": 0,
+    "collisionPositions": [
+      13,
+      14,
+      12,
+      18,
+      10,
+      0,
+      24,
+      8,
+      2,
+      11
+    ],
+    "betAmount": "0.12",
+    "currency": "USD"
+  },
+  "finishReq": {
+    "action": "step",
+    "payload": {
+      "lineNumber": 0
+    }
+  },
+  "substeps": [
+    {
+      "spinReq": {
+        "action": "bet",
+        "payload": {
+          "betAmount": "0.120000000",
+          "currency": "USD",
+          "difficulty": "DAREDEVIL"
+        }
+      },
+      "data": {
+        "isFinished": false,
+        "coeff": "0.00",
+        "winAmount": "0",
+        "difficulty": "DAREDEVIL",
+        "betAmount": "0.12",
+        "currency": "USD"
+      }
+    }
+  ],
+  "capture_round_id": "20261116T131756022489+0800-0008",
+  "fairness": {
+    "decimal": "4.395346178391184e+153",
+    "clientSeed": "55cc42c906093fd3",
+    "serverSeed": "028050974893fe5b6b8839e6377efbf8b58c52f0",
+    "combinedHash": "53ec012cff5ee4b6b56b60188fbc968c626fe7e68c620912bf518ee3aabee0e1e4f3bd6286fec0e566a7d9c1255000324c5a4276a3b09ff9b0dbfd3117ff9ded",
+    "hashedServerSeed": "c44bd971d13a97df029389f1e1e5a7e591c8504cb1ba6209bbfda25c838f6e68637865aed1f4a26eb6655eb86e9a105565ec9104acc5aa1881a67537c4d284dd"
+  },
+  "history": {
+    "createdAt": "2026-11-16T05:18:08.054Z",
+    "betAmount": 0.12,
+    "win": 0,
+    "withdrawCoeff": 0,
+    "gameMeta": {
+      "coeff": "0"
+    }
+  }
+}

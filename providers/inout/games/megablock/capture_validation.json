@@ -1,0 +1,108 @@
+{
+  "game_mode": "megablock",
+  "source": "official free Demo",
+  "currency": "USD",
+  "complete_rounds": 10,
+  "outcomes": {
+    "win": 5,
+    "lose": 5
+  },
+  "difficulties": {
+    "EASY": 4,
+    "DAREDEVIL": 2,
+    "MEDIUM": 2,
+    "HARD": 2
+  },
+  "bet_total": "1.20",
+  "return_total": "0.81",
+  "game_exchanges": 32,
+  "all_application_exchanges_revalidated": 41,
+  "rounds": [
+    {
+      "round_id": "476557c1-12c9-4329-944e-15e7f8286cb2",
+      "exchanges": 3,
+      "byte_roundtrip": true,
+      "server_seed_sha512": true
+    },
+    {
+      "round_id": "82c9d6d6-d5ce-45f5-9fee-eb43824822b5",
+      "exchanges": 4,
+      "byte_roundtrip": true,
+      "server_seed_sha512": true
+    },
+    {
+      "round_id": "092adb34-a9c4-4cb8-89b0-e3a4239ef070",
+      "exchanges": 4,
+      "byte_roundtrip": true,
+      "server_seed_sha512": true
+    },
+    {
+      "round_id": "fe8234a9-15f4-4887-b7e3-0a62d881fa67",
+      "exchanges": 3,
+      "byte_roundtrip": true,
+      "server_seed_sha512": true
+    },
+    {
+      "round_id": "37d4c7f5-9613-46ab-86c3-4b565521c64d",
+      "exchanges": 4,
+      "byte_roundtrip": true,
+      "server_seed_sha512": true
+    },
+    {
+      "round_id": "51530dc3-7570-4729-94b3-94c4c9bef580",
+      "exchanges": 2,
+      "byte_roundtrip": true,
+      "server_seed_sha512": true
+    },
+    {
+      "round_id": "7440f274-9ddf-48fd-b967-9645fbf0685d",
+      "exchanges": 4,
+      "byte_roundtrip": true,
+      "server_seed_sha512": true
+    },
+    {
+      "round_id": "76854797-651f-485e-862b-7162b67b9789",
+      "exchanges": 3,
+      "byte_roundtrip": true,
+      "server_seed_sha512": true
+    },
+    {
+      "round_id": "b05cacf2-5f45-4e53-80ef-5a2934efde7f",
+      "exchanges": 2,
+      "byte_roundtrip": true,
+      "server_seed_sha512": true
+    },
+    {
+      "round_id": "a57acb74-8cbb-4351-85de-770ba11f45f3",
+      "exchanges": 3,
+      "byte_roundtrip": true,
+      "server_seed_sha512": true
+    }
+  ],
+  "session_reports": {
+    "20261116T111932716134+0800": {
+      "rounds": 9,
+      "complete": 9,
+      "conflicts": [],
+      "rejected_sequences": [],
+      "errors": [],
+      "roundtrip_exchanges": 29
+    },
+    "20261116T111554210456+0800": {
+      "rounds": 1,
+      "complete": 1,
+      "conflicts": [],
+      "rejected_sequences": [
+        14
+      ],
+      "errors": [],
+      "roundtrip_exchanges": 3
+    }
+  },
+  "limitations": [
+    "10 demo rounds are not an RTP estimate or probability distribution.",
+    "Only USD 0.12 and captured step/cashout paths verified.",
+    "No bonus/auto-play/promotion/disconnect-in-round/Windows/real-platform validation.",
+    "SHA512(serverSeed) matches history hashedServerSeed; combinedHash algorithm and pre-bet commitment were not observed. No application signature in game ACKs."
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "reference": "/Users/dyson/Downloads/fachai/ws_messages.txt",
+  "reference_frames": 263,
+  "reference_byte_roundtrip_passed": 263,
+  "spribe_frames": 753,
+  "spribe_decode_errors": 0,
+  "serializer_basis": "SPRIBE original SFS2X JS codec + FaChai cross-check",
+  "full_typed_payload_reconstruction": true
+}

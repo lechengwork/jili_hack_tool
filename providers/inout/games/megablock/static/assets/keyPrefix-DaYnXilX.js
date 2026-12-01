@@ -1,0 +1,1 @@
+import{ec as n,e2 as r}from"../ce331ecdb466-main.js";const i="peperoad",o=()=>{const e=n()?.keyPrefix;if(e)return e;const t=r()?.i18n?.keyPrefix;return typeof t=="string"&&t.length>0?t:i},s=e=>`${o()}.${e}`;export{o as g,s as t};

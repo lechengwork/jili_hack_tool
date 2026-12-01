@@ -1,0 +1,58 @@
+{
+  "checked_at": "2026-12-01T01:55:38.429968+00:00",
+  "scope": "Relocated files, schemas, original byte roundtrip, loopback protocol replay, modified-math replay, archived static HTTP. No upstream capture or new browser/Windows/all-locale validation.",
+  "games": [
+    {
+      "provider": "inout",
+      "game_code": "megablock",
+      "complete_rounds": 10,
+      "wire_rounds": 10,
+      "byte_roundtrip_exchanges": 32,
+      "native_json_payloads": 64,
+      "math_loopback_actions": 42,
+      "wire_loopback_actions": 42,
+      "modified_math_hot_reload": true,
+      "archived_static_http_files": 396,
+      "passed": true
+    },
+    {
+      "provider": "inout",
+      "game_code": "chicken-road-new-year",
+      "complete_rounds": 10,
+      "wire_rounds": 10,
+      "byte_roundtrip_exchanges": 37,
+      "native_json_payloads": 74,
+      "math_loopback_actions": 47,
+      "wire_loopback_actions": 47,
+      "modified_math_hot_reload": true,
+      "archived_static_http_files": 67,
+      "passed": true
+    },
+    {
+      "provider": "inout",
+      "game_code": "chicken-road",
+      "complete_rounds": 10,
+      "wire_rounds": 10,
+      "byte_roundtrip_exchanges": 37,
+      "native_json_payloads": 74,
+      "math_loopback_actions": 47,
+      "wire_loopback_actions": 47,
+      "modified_math_hot_reload": true,
+      "archived_static_http_files": 154,
+      "passed": true
+    },
+    {
+      "provider": "spribe",
+      "game_code": "mines",
+      "complete_rounds": 45,
+      "wire_rounds": 45,
+      "byte_roundtrip_frames": 514,
+      "modified_math_hot_reload": true,
+      "math_and_wire_each_mode_two_cycles": true,
+      "archived_static_http_files": 36,
+      "loopback_websocket": true,
+      "passed": true
+    }
+  ],
+  "passed": true
+}

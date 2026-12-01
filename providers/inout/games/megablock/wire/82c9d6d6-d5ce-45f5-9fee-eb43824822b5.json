@@ -1,0 +1,30 @@
+{
+  "schema_version": 1,
+  "round_id": "82c9d6d6-d5ce-45f5-9fee-eb43824822b5",
+  "exchanges": [
+    {
+      "request_json": "[\"gameService\",{\"action\":\"play\",\"payload\":{\"amount\":0.12,\"currency\":\"USD\",\"value\":{\"difficulty\":\"DAREDEVIL\"}}}]",
+      "response_json": "[{\"status\":\"in-game\",\"bet\":{\"amount\":\"0.12\",\"currency\":\"USD\",\"decimalPlaces\":2},\"isFinished\":false,\"coeff\":0,\"winAmount\":\"0\",\"difficulty\":\"DAREDEVIL\"}]",
+      "request_sequence": 68,
+      "sequence": 70
+    },
+    {
+      "request_json": "[\"gameService\",{\"action\":\"step\",\"payload\":{\"lineNumber\":0}}]",
+      "response_json": "[{\"status\":\"in-game\",\"bet\":{\"amount\":\"0.12\",\"currency\":\"USD\",\"decimalPlaces\":2},\"isFinished\":false,\"coeff\":1.6,\"winAmount\":\"0.19\",\"difficulty\":\"DAREDEVIL\",\"lineNumber\":0}]",
+      "request_sequence": 71,
+      "sequence": 72
+    },
+    {
+      "request_json": "[\"gameService\",{\"action\":\"step\",\"payload\":{\"lineNumber\":1}}]",
+      "response_json": "[{\"status\":\"in-game\",\"bet\":{\"amount\":\"0.12\",\"currency\":\"USD\",\"decimalPlaces\":2},\"isFinished\":false,\"coeff\":2.74,\"winAmount\":\"0.32\",\"difficulty\":\"DAREDEVIL\",\"lineNumber\":1}]",
+      "request_sequence": 73,
+      "sequence": 74
+    },
+    {
+      "request_json": "[\"gameService\",{\"action\":\"payout\"}]",
+      "response_json": "[{\"status\":\"win\",\"bet\":{\"amount\":\"0.12\",\"currency\":\"USD\",\"decimalPlaces\":2},\"isFinished\":true,\"isWin\":true,\"coeff\":2.74,\"winAmount\":\"0.32\",\"difficulty\":\"DAREDEVIL\",\"lineNumber\":1,\"collisionPositions\":[22,8,16,20,4,6,10,7,17,24]}]",
+      "request_sequence": 75,
+      "sequence": 77
+    }
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "provider": "INOUT",
+  "source_url": "https://inout.games/en/games",
+  "source_type": "official public catalogue",
+  "source_filter": "is_active=true; is_creative_stand=false",
+  "imported_at": "2026-11-16T11:06:42+08:00",
+  "count": 83,
+  "source_sha256": "0d8fd38a7775ba70de0e1ef9e9eaadcfcd2b72178a5cf28ac800c2680b579e3d",
+  "selected_game": "megablock",
+  "mapping_note": "Official catalogue UUIDs are not CMS platform IDs. Per-game identity_validation.json records free-Demo scope; CMS platform_id remains unknown."
+}

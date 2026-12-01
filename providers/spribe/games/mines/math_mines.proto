@@ -1,0 +1,55 @@
+syntax = "proto3";
+package spribe.mines;
+// Known observed fields. JSON + typed wire templates preserve unknown fields.
+message SelectedCell { uint32 index = 1; uint32 row = 2; uint32 column = 3; }
+message BetRequest {
+ string client_seed = 1 [json_name="clientSeed"];
+ double bet = 2;
+ uint32 mines_amount = 3 [json_name="minesAmount"];
+ repeated SelectedCell selected_cells = 4 [json_name="selectedCells"];
+}
+message CellRequest { optional uint32 row = 1; optional uint32 column = 2; }
+message Cell { uint32 columns = 1; uint32 rows = 2; uint32 cell_number = 3 [json_name="cellNumber"]; }
+message EndGame {
+ repeated Cell mines = 1;
+ double bet_amount = 2 [json_name="betAmount"];
+ uint32 code = 3;
+ double win_amount = 4 [json_name="winAmount"];
+ double balance = 5;
+ double multiplier = 6;
+ double coefficient_sum = 7 [json_name="coefficientSum"];
+ string currency = 8;
+ bool win = 9;
+ bool is_max_win_auto_cash_out = 10 [json_name="isMaxWinAutoCashOut"];
+}
+message Result {
+ optional uint32 code = 1;
+ optional double win_amount = 2 [json_name="winAmount"];
+ optional double balance = 3;
+ optional double multiplier = 4;
+ optional double next_tile = 5 [json_name="nextTile"];
+ optional string currency = 6;
+ optional bool win = 7;
+ optional double cashout = 8;
+ Cell open_cell = 9 [json_name="openCell"];
+ EndGame end_game = 10 [json_name="endGame"];
+ repeated Cell mines = 11;
+ optional double bet_amount = 12 [json_name="betAmount"];
+ optional double coefficient_sum = 13 [json_name="coefficientSum"];
+ optional bool is_max_win_auto_cash_out = 14 [json_name="isMaxWinAutoCashOut"];
+}
+message Step {
+ string command = 1;
+ CellRequest spin_req = 2 [json_name="spinReq"];
+ Result data = 3;
+}
+message MathRound {
+ uint32 schema_version = 1 [json_name="schema_version"];
+ string capture_round_id = 2 [json_name="capture_round_id"];
+ string currency = 3;
+ bool complete = 4;
+ BetRequest spin_req = 5 [json_name="spinReq"];
+ Result data = 6;
+ repeated Step steps = 7;
+ string mode = 8;
+}

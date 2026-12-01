@@ -1,0 +1,1 @@
+import{r as t}from"./autoplayStopControl-MYFAipE8.js";const r=""+new URL("startScreenBoard-UTxDQbm3.webp",import.meta.url).href,e=""+new URL("startScreenPlayButton-BiTym8c5.png",import.meta.url).href,a="startScreen.board",n="startScreen.playButton",l=()=>t(a)??r,s=()=>t(n)??e;export{s as a,l as g};

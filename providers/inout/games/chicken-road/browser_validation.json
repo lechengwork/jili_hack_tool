@@ -1,0 +1,45 @@
+{
+  "date": "2026-11-16",
+  "game_code": "chicken-road",
+  "browser": "IAB on macOS",
+  "source": "offline loopback only",
+  "round_id": "20edad4d-f183-4d95-a1e9-d9063f0d6ef5",
+  "original_math": {
+    "startup": true,
+    "bet_and_first_step": true,
+    "cashout": "0.12",
+    "balance_after": "1000"
+  },
+  "modified_math": {
+    "independent_copy": true,
+    "coeff": "3.33",
+    "cashout": "0.39",
+    "win_display": "0.39",
+    "balance_after": "1000.27"
+  },
+  "original_wire": {
+    "startup": true,
+    "bet_and_first_step": true,
+    "cashout": "0.12",
+    "win_display": "0.12",
+    "balance_after": "1000"
+  },
+  "screenshots": [
+    "validation/original.jpg",
+    "validation/modified-win.jpg",
+    "validation/wire.jpg",
+    "validation/modified-before.jpg"
+  ],
+  "offline_adjustments": [
+    "API, Socket.IO and translation CDN use loopback; auth token is LOCALMOCK_ONLY.",
+    "Original third-party Sentry/Hotjar initialization is removed at serve time; original files retained.",
+    "CSP permits same origin, local WebSocket and data/blob assets; external connections blocked.",
+    "Online counter is an explicit local zero.",
+    "Only absent/null countryCode transport metadata is treated as equivalent; captured game inputs remain frozen."
+  ],
+  "limitations": [
+    "Only EASY graphical path verified; all four difficulties verified through captured backend replay.",
+    "Road/ice multiplier markers use the original coefficient table; per-round edits update cashout and outcome, not that table.",
+    "No other stakes, skins, bonus/freebet, autoplay, promotion, reconnect-in-round, Windows or production-platform verification."
+  ]
+}

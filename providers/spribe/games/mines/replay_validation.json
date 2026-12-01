@@ -1,0 +1,37 @@
+{
+  "platform_id": "118022005",
+  "code": "mines",
+  "verified_at": "2026-11-16",
+  "complete_rounds": 45,
+  "manual_rounds": 39,
+  "autoplay_rounds": 6,
+  "manual_cashouts": 8,
+  "browser_checks": {
+    "offline_entry": true,
+    "manual_bet": true,
+    "mine_hit": true,
+    "safe_cell": true,
+    "cashout": true,
+    "modified_math_cashout_5000": true,
+    "autoplay_visual": false
+  },
+  "tests_passed": 5,
+  "math_and_wire_two_cycles_each_mode": true,
+  "proto_compiled": true,
+  "google_protobuf_rounds": 45,
+  "assets_sha256_verified": 36,
+  "assets_bytes": 2783244,
+  "public_fixture_private_token_scan": "passed",
+  "upstream_requests_in_mock": 0,
+  "captured_inputs": {
+    "currency": "IDR",
+    "bet": 4500,
+    "minesAmount": 3
+  },
+  "limitations": [
+    "Only captured exact input paths are replayed",
+    "AutoPlay protocol tested; no separate offline autoPlay browser animation validation",
+    "Windows/mobile not tested",
+    "No full probability distribution or fairness-chain proof"
+  ]
+}

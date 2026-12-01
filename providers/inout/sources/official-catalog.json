@@ -1,0 +1,1586 @@
+[
+  {
+    "count": 83,
+    "next": null,
+    "previous": null,
+    "results": [
+      {
+        "id": "d7fa2e68-1d7e-4e8c-9991-baebd88fa71d",
+        "title": "Bounce Ball",
+        "subtitle": "Let It Bounce!",
+        "slug": "bounce-ball",
+        "image": {
+          "id": "62b8655c-44e9-4102-b4cb-a2fda2886ae2",
+          "url": "https://static.inout.games/images/ed24bf514e4491d4e1fa79bbf724f2b26f297607721b82630953be302939fcec.png",
+          "src": "https://static.inout.games/images/ed24bf514e4491d4e1fa79bbf724f2b26f297607721b82630953be302939fcec.png",
+          "width": 1504,
+          "height": 960,
+          "alt_text": ""
+        },
+        "game_mode": "bounce-ball",
+        "game_type": "single_player",
+        "is_new": true,
+        "is_popular": false,
+        "is_coming_soon": false
+      },
+      {
+        "id": "3076d2d2-d19c-4c7a-bc97-e43f86ee38c0",
+        "title": "Knife Rush",
+        "subtitle": "Every Throw Counts.",
+        "slug": "knife-rush",
+        "image": {
+          "id": "4bf7ae32-c8df-40ee-8311-ff3bf0ffb2ef",
+          "url": "https://static.inout.games/images/72e4443de367414f0c17e970813e7c7eef066a6f3c1935b564d8068f4d386d88.png",
+          "src": "https://static.inout.games/images/72e4443de367414f0c17e970813e7c7eef066a6f3c1935b564d8068f4d386d88.png",
+          "width": 1504,
+          "height": 960,
+          "alt_text": ""
+        },
+        "game_mode": "knife-rush",
+        "game_type": "single_player",
+        "is_new": true,
+        "is_popular": false,
+        "is_coming_soon": false
+      },
+      {
+        "id": "1acfe411-0f1e-4910-b1d2-502763f44c9f",
+        "title": "Craft & Drop",
+        "subtitle": "Dig Deeper. Win Bigger.",
+        "slug": "craft-and-drop",
+        "image": {
+          "id": "df7fd7f5-dee5-4876-8af1-71928f775f22",
+          "url": "https://static.inout.games/images/e519100e1f34efdeb5f9547506572a6301cf74c274ad2d595b17ec4b7cb9c614_uz9Rxsf.png",
+          "src": "https://static.inout.games/images/e519100e1f34efdeb5f9547506572a6301cf74c274ad2d595b17ec4b7cb9c614_uz9Rxsf.png",
+          "width": 1504,
+          "height": 960,
+          "alt_text": ""
+        },
+        "game_mode": "craft-and-drop",
+        "game_type": "single_player",
+        "is_new": true,
+        "is_popular": false,
+        "is_coming_soon": false
+      },
+      {
+        "id": "9d098055-6513-4062-ba16-922429f83100",
+        "title": "Grand Hustle",
+        "subtitle": "Mission Passed. Respect+.",
+        "slug": "grand-hustle",
+        "image": {
+          "id": "01077b4f-e3ba-458d-b5f2-d2270574bfc2",
+          "url": "https://static.inout.games/images/5ae14bee8b83cb727171cd5a3022d5e940cff073a05235fbbd4ee3ffee7dc1b6.png",
+          "src": "https://static.inout.games/images/5ae14bee8b83cb727171cd5a3022d5e940cff073a05235fbbd4ee3ffee7dc1b6.png",
+          "width": 1920,
+          "height": 1080,
+          "alt_text": ""
+        },
+        "game_mode": "grand-hustle",
+        "game_type": "single_player",
+        "is_new": true,
+        "is_popular": true,
+        "is_coming_soon": false
+      },
+      {
+        "id": "fdf44618-d237-465d-96cc-0f762f574f0f",
+        "title": "Avia Wheel",
+        "subtitle": "Fortune Favors the Bold.",
+        "slug": "avia-wheel",
+        "image": {
+          "id": "8dcbd729-c104-4d22-b67c-5b13d3d0b253",
+          "url": "https://static.inout.games/images/d591ed938d61f221759695eef58c7ee80b9de834603f28af40ac6f4461a6e97e_5Dh5LDo.png",
+          "src": "https://static.inout.games/images/d591ed938d61f221759695eef58c7ee80b9de834603f28af40ac6f4461a6e97e_5Dh5LDo.png",
+          "width": 1504,
+          "height": 960,
+          "alt_text": ""
+        },
+        "game_mode": "avia-wheel",
+        "game_type": "single_player",
+        "is_new": true,
+        "is_popular": false,
+        "is_coming_soon": false
+      },
+      {
+        "id": "c4b8c3c2-b7b2-47be-a5f5-5605598441bf",
+        "title": "Pulsar",
+        "subtitle": "Keep Your Finger on the Pulse.",
+        "slug": "pulsar",
+        "image": {
+          "id": "908c18b7-138b-4667-8819-2f70a221c7ad",
+          "url": "https://static.inout.games/images/e8626f1e834f719d47eecce2539250b404e14a647d018457ed20d3b2c6831e79.png",
+          "src": "https://static.inout.games/images/e8626f1e834f719d47eecce2539250b404e14a647d018457ed20d3b2c6831e79.png",
+          "width": 1504,
+          "height": 960,
+          "alt_text": ""
+        },
+        "game_mode": "pulsar",
+        "game_type": "single_player",
+        "is_new": true,
+        "is_popular": false,
+        "is_coming_soon": false
+      },
+      {
+        "id": "aba1fced-32ec-488b-88d2-3d29df7e3955",
+        "title": "Mine Slot Halloween",
+        "subtitle": "No Tricks. Just a Hit.",
+        "slug": "mine-slot-halloween",
+        "image": {
+          "id": "588ffff5-a6c4-47c0-a3d8-8cb0a3193918",
+          "url": "https://static.inout.games/images/7dd22280e7f180f70a65896e7079a95ffee90e6b8a704d747270ab6bbc6b55d4.png",
+          "src": "https://static.inout.games/images/7dd22280e7f180f70a65896e7079a95ffee90e6b8a704d747270ab6bbc6b55d4.png",
+          "width": 1504,
+          "height": 960,
+          "alt_text": ""
+        },
+        "game_mode": "mine-slot-halloween",
+        "game_type": "single_player",
+        "is_new": true,
+        "is_popular": false,
+        "is_coming_soon": false
+      },
+      {
+        "id": "c45c11f0-8f22-4099-9682-513d12a94354",
+        "title": "Rump And Halloween",
+        "subtitle": "Make Halloween Great Again.",
+        "slug": "rump-and-halloween",
+        "image": {
+          "id": "81fc36c3-f766-4315-8460-cdab0348135d",
+          "url": "https://static.inout.games/images/7bea5a2860c714a988eb5196a31e71f909937ab1027f1c889ae032686b33b252.png",
+          "src": "https://static.inout.games/images/7bea5a2860c714a988eb5196a31e71f909937ab1027f1c889ae032686b33b252.png",
+          "width": 1504,
+          "height": 960,
+          "alt_text": ""
+        },
+        "game_mode": "rump-and-halloween",
+        "game_type": "single_player",
+        "is_new": true,
+        "is_popular": false,
+        "is_coming_soon": false
+      },
+      {
+        "id": "1e3bd8d6-e51d-4632-bfff-77c1ae4cbb0c",
+        "title": "Aztec Totem",
+        "subtitle": "A Classic Carved in Stone.",
+        "slug": "aztec-totem",
+        "image": {
+          "id": "fc65f3d0-9741-4216-96bd-e85817d88c44",
+          "url": "https://static.inout.games/images/5edd74285f9369ccfa27acc3891eac4642d60d0226c7c1d7bf36d579e29e0986.png",
+          "src": "https://static.inout.games/images/5edd74285f9369ccfa27acc3891eac4642d60d0226c7c1d7bf36d579e29e0986.png",
+          "width": 1504,
+          "height": 960,
+          "alt_text": ""
+        },
+        "game_mode": "aztec-totem",
+        "game_type": "single_player",
+        "is_new": true,
+        "is_popular": false,
+        "is_coming_soon": false
+      },
+      {
+        "id": "14751234-cdbb-48ae-bf77-bc46a36aba39",
+        "title": "Zeus Flip",
+        "subtitle": "Gods Love the Classics.",
+        "slug": "zeus-flip",
+        "image": {
+          "id": "710df7ec-3260-47a3-a569-3670d5e53c2f",
+          "url": "https://static.inout.games/images/a96ef59ef4da39c22555637a0839caab918c88e0748ea2ee8d3df8c367483a82.png",
+          "src": "https://static.inout.games/images/a96ef59ef4da39c22555637a0839caab918c88e0748ea2ee8d3df8c367483a82.png",
+          "width": 1504,
+          "height": 960,
+          "alt_text": ""
+        },
+        "game_mode": "zeus-flip",
+        "game_type": "single_player",
+        "is_new": false,
+        "is_popular": false,
+        "is_coming_soon": false
+      },
+      {
+        "id": "962cb3c6-d6d8-4f68-9b81-ecad0c1a8eaf",
+        "title": "MegaBlock Empire",
+        "subtitle": "A Worldwide BLOCKbuster.",
+        "slug": "megablock-empire",
+        "image": {
+          "id": "5b2c41eb-3127-4685-a31c-c39bf5774375",
+          "url": "https://static.inout.games/images/769d8fb630e1c25d533b290bd4cb3aeb473eee2d499e4b76eb2bc7a2514e7e75.png",
+          "src": "https://static.inout.games/images/769d8fb630e1c25d533b290bd4cb3aeb473eee2d499e4b76eb2bc7a2514e7e75.png",
+          "width": 1504,
+          "height": 960,
+          "alt_text": ""
+        },
+        "game_mode": "megablock-empire",
+        "game_type": "single_player",
+        "is_new": false,
+        "is_popular": true,
+        "is_coming_soon": false
+      },
+      {
+        "id": "bcd0bab6-4503-4b4e-8092-19c72d3e2356",
+        "title": "KO Million",
+        "subtitle": "Step Into the Ring.",
+        "slug": "ko-million",
+        "image": {
+          "id": "83e80b98-c452-4038-8ecd-e19af127c284",
+          "url": "https://static.inout.games/images/a55b3ca3cc37e3f2cd3741739025ab491da59bfa4b12795fffaf530fb91f1d4c.png",
+          "src": "https://static.inout.games/images/a55b3ca3cc37e3f2cd3741739025ab491da59bfa4b12795fffaf530fb91f1d4c.png",
+          "width": 1504,
+          "height": 958,
+          "alt_text": ""
+        },
+        "game_mode": "ko-million",
+        "game_type": "single_player",
+        "is_new": false,
+        "is_popular": false,
+        "is_coming_soon": false
+      },
+      {
+        "id": "9f98f076-011f-4e49-90bb-8b80032ef40f",
+        "title": "Tower Dash",
+        "subtitle": "Drop. Build. Climb Higher.",
+        "slug": "tower-dash",
+        "image": {
+          "id": "338dd9e4-198b-4b4a-aabe-f42689a7a725",
+          "url": "https://static.inout.games/images/755af7be2662ed5b199fd67ecc9a0db3c6035f54141e654989b83118d05af18a.png",
+          "src": "https://static.inout.games/images/755af7be2662ed5b199fd67ecc9a0db3c6035f54141e654989b83118d05af18a.png",
+          "width": 1504,
+          "height": 960,
+          "alt_text": ""
+        },
+        "game_mode": "tower-dash",
+        "game_type": "single_player",
+        "is_new": false,
+        "is_popular": false,
+        "is_coming_soon": false
+      },
+      {
+        "id": "7c51a7fb-c954-4689-90fd-517baf5687b9",
+        "title": "Dragon Pots",
+        "subtitle": "Chase the Multipliers. Unleash the Dragon.",
+        "slug": "dragon-pots",
+        "image": {
+          "id": "cb513396-a60c-4cfe-a608-a067a5491225",
+          "url": "https://static.inout.games/images/207b93aaad0ae80b2dfde9705c874b368c5467aee2614f878423959f2f3ebbdd.png",
+          "src": "https://static.inout.games/images/207b93aaad0ae80b2dfde9705c874b368c5467aee2614f878423959f2f3ebbdd.png",
+          "width": 1504,
+          "height": 960,
+          "alt_text": ""
+        },
+        "game_mode": "dragon-pots",
+        "game_type": "single_player",
+        "is_new": false,
+        "is_popular": true,
+        "is_coming_soon": false
+      },
+      {
+        "id": "171375d7-d7a6-42c9-9c08-c4e4414285e2",
+        "title": "Rump And Friends",
+        "subtitle": "Make Slots Great Again.",
+        "slug": "rump-and-friends",
+        "image": {
+          "id": "a3b9421b-9a37-46f9-9967-6ec18ee207f2",
+          "url": "https://static.inout.games/images/a9ec87efd1343df9976dcdbee24e10eb04bfa2998d3ca0b57fc31f57d3e448dd.png",
+          "src": "https://static.inout.games/images/a9ec87efd1343df9976dcdbee24e10eb04bfa2998d3ca0b57fc31f57d3e448dd.png",
+          "width": 1504,
+          "height": 960,
+          "alt_text": ""
+        },
+        "game_mode": "rump-and-friends",
+        "game_type": "single_player",
+        "is_new": false,
+        "is_popular": true,
+        "is_coming_soon": false
+      },
+      {
+        "id": "8d244f65-ae40-4cf8-8096-5e1eb8e19218",
+        "title": "Joker's Clash",
+        "subtitle": "One More Joker in the Deck.",
+        "slug": "jokers-clash",
+        "image": {
+          "id": "c7709958-6102-4444-81dd-5e3c2dead46a",
+          "url": "https://static.inout.games/images/10dfccffd703b795abf200a71fecccaf13804ee24578d3e04ca874b73c43e253.png",
+          "src": "https://static.inout.games/images/10dfccffd703b795abf200a71fecccaf13804ee24578d3e04ca874b73c43e253.png",
+          "width": 1504,
+          "height": 960,
+          "alt_text": ""
+        },
+        "game_mode": "jokers-clash",
+        "game_type": "single_player",
+        "is_new": false,
+        "is_popular": false,
+        "is_coming_soon": false
+      },
+      {
+        "id": "33847174-bc75-4dd2-8db9-cb19b8f03946",
+        "title": "Royal Drop",
+        "subtitle": "A Royal Trend in a New Format.",
+        "slug": "royal-drop",
+        "image": {
+          "id": "e0f17ea3-a8c7-4bdf-8e17-78d7eb9aefcc",
+          "url": "https://static.inout.games/images/6e0d6fc8e6fbf6c9089025039b44a5555e12906a96f0bcf90984db4f99ab3d0e.png",
+          "src": "https://static.inout.games/images/6e0d6fc8e6fbf6c9089025039b44a5555e12906a96f0bcf90984db4f99ab3d0e.png",
+          "width": 1504,
+          "height": 960,
+          "alt_text": ""
+        },
+        "game_mode": "royal-drop",
+        "game_type": "single_player",
+        "is_new": false,
+        "is_popular": false,
+        "is_coming_soon": false
+      },
+      {
+        "id": "e2b849a8-38d1-4176-9ad9-d1d96ceb90e2",
+        "title": "Wheel Out",
+        "subtitle": "Every Great Wheel Out Starts with a Good Push",
+        "slug": "wheel-out",
+        "image": {
+          "id": "85b5c410-b109-4f3b-b36a-0d3462009c83",
+          "url": "https://static.inout.games/images/e043be0f079783eec5349ecfd8f3db992a92ba60ea51da0bd1211ee9ad20bff3.png",
+          "src": "https://static.inout.games/images/e043be0f079783eec5349ecfd8f3db992a92ba60ea51da0bd1211ee9ad20bff3.png",
+          "width": 1504,
+          "height": 960,
+          "alt_text": ""
+        },
+        "game_mode": "wheel-out",
+        "game_type": "single_player",
+        "is_new": false,
+        "is_popular": true,
+        "is_coming_soon": false
+      },
+      {
+        "id": "e90f8bd2-f827-4787-a431-3df4846786ca",
+        "title": "Frog Jump",
+        "subtitle": "Control in Every Jump",
+        "slug": "frog-jump",
+        "image": {
+          "id": "02f9e3ea-3075-4fe8-a6e8-75cd7d335b35",
+          "url": "https://static.inout.games/images/c8f501bf99ced8de1f6419ea1a8c4833fbbe3af7eb3d5334ad36147f3b442ddb.png",
+          "src": "https://static.inout.games/images/c8f501bf99ced8de1f6419ea1a8c4833fbbe3af7eb3d5334ad36147f3b442ddb.png",
+          "width": 1504,
+          "height": 960,
+          "alt_text": ""
+        },
+        "game_mode": "frog-jump",
+        "game_type": "single_player",
+        "is_new": false,
+        "is_popular": false,
+        "is_coming_soon": false
+      },
+      {
+        "id": "7869cb49-e485-48d2-9e15-db72bba1d5ad",
+        "title": "Ice Fish",
+        "subtitle": "Hooked on the Big Catch",
+        "slug": "ice-fish",
+        "image": {
+          "id": "f3cf16e6-9fc5-4ad9-bc00-32fe02bb63f2",
+          "url": "https://static.inout.games/images/7ac407f9ffd3b1f7d1f7231b5b03d1f5f942cc3ceb5f9780c75381481bbd4494.png",
+          "src": "https://static.inout.games/images/7ac407f9ffd3b1f7d1f7231b5b03d1f5f942cc3ceb5f9780c75381481bbd4494.png",
+          "width": 1504,
+          "height": 960,
+          "alt_text": ""
+        },
+        "game_mode": "ice-fish",
+        "game_type": "single_player",
+        "is_new": false,
+        "is_popular": true,
+        "is_coming_soon": false
+      },
+      {
+        "id": "814cd4f0-2d28-4488-905b-cadaf9a732c8",
+        "title": "Fruit Love Fever",
+        "subtitle": "Fruits, Drama & Chaos",
+        "slug": "fruit-love-fever",
+        "image": {
+          "id": "155e1637-a914-4a2f-bf67-503508796271",
+          "url": "https://static.inout.games/images/b51c65c6f4987c22af615303674664a8d60edb0c31cf5324f81c1b433542aaa6.png",
+          "src": "https://static.inout.games/images/b51c65c6f4987c22af615303674664a8d60edb0c31cf5324f81c1b433542aaa6.png",
+          "width": 1504,
+          "height": 960,
+          "alt_text": ""
+        },
+        "game_mode": "fruit-love-fever",
+        "game_type": "single_player",
+        "is_new": false,
+        "is_popular": false,
+        "is_coming_soon": false
+      },
+      {
+        "id": "1d732a58-8058-4a90-9a5c-5eb3dcaf5d09",
+        "title": "Drop The Billionare",
+        "subtitle": "Make Instant Great Again",
+        "slug": "drop-the-billionaire",
+        "image": {
+          "id": "641cb627-b5df-4ebe-923e-794a58c62775",
+          "url": "https://static.inout.games/images/40ae583ade43a11bbf0cdb6843f413b094b038e2f7e06921619dd56a2b010ea6.png",
+          "src": "https://static.inout.games/images/40ae583ade43a11bbf0cdb6843f413b094b038e2f7e06921619dd56a2b010ea6.png",
+          "width": 1504,
+          "height": 960,
+          "alt_text": ""
+        },
+        "game_mode": "drop-the-billionaire",
+        "game_type": "single_player",
+        "is_new": false,
+        "is_popular": false,
+        "is_coming_soon": false
+      },
+      {
+        "id": "4aa863b0-4756-490b-802e-4e5457145be9",
+        "title": "Penalty Nations Cup",
+        "subtitle": "Feel the Final",
+        "slug": "penalty-nations-cup",
+        "image": {
+          "id": "919ffcc7-67ed-4731-b15d-215a796027ec",
+          "url": "https://static.inout.games/images/abe0b75ffad9ef98ffdc33d2c649a8d6d7b02a255195a0040a8bc57e923da99a_HtrzDxC.png",
+          "src": "https://static.inout.games/images/abe0b75ffad9ef98ffdc33d2c649a8d6d7b02a255195a0040a8bc57e923da99a_HtrzDxC.png",
+          "width": 1504,
+          "height": 960,
+          "alt_text": ""
+        },
+        "game_mode": "penalty-nations-cup",
+        "game_type": "single_player",
+        "is_new": false,
+        "is_popular": false,
+        "is_coming_soon": false
+      },
+      {
+        "id": "1df40e75-4a33-49d5-8688-b6d9be3f4325",
+        "title": "Frog Road",
+        "subtitle": "From Meme to Game",
+        "slug": "peperoad",
+        "image": {
+          "id": "2f1a9030-223f-4348-b649-ab52b38694e4",
+          "url": "https://static.inout.games/images/54527d9c9961a0dd0c5a64d10c7ba2a8b84df7aff71e9aea3d8d406223e40140.png",
+          "src": "https://static.inout.games/images/54527d9c9961a0dd0c5a64d10c7ba2a8b84df7aff71e9aea3d8d406223e40140.png",
+          "width": 1504,
+          "height": 960,
+          "alt_text": ""
+        },
+        "game_mode": "peperoad",
+        "game_type": "single_player",
+        "is_new": false,
+        "is_popular": false,
+        "is_coming_soon": false
+      },
+      {
+        "id": "9bea3b40-aafb-4338-b175-e9e0927a41b9",
+        "title": "Twist San Quentin",
+        "subtitle": "Don’t Drop the Soap",
+        "slug": "twist-san-quentin",
+        "image": {
+          "id": "340f01ce-4581-4ec8-84f6-38c3c56a5f62",
+          "url": "https://static.inout.games/images/0b3f18702fb82e571918436074ceac290cf62aafc8d93d53d7f2c0b7875b1537.png",
+          "src": "https://static.inout.games/images/0b3f18702fb82e571918436074ceac290cf62aafc8d93d53d7f2c0b7875b1537.png",
+          "width": 1504,
+          "height": 960,
+          "alt_text": ""
+        },
+        "game_mode": "twist-san-quentin",
+        "game_type": "single_player",
+        "is_new": false,
+        "is_popular": false,
+        "is_coming_soon": false
+      },
+      {
+        "id": "ffb67e08-f5a6-4b79-bfac-b75b1e4a6175",
+        "title": "Jumper",
+        "subtitle": "Jump to the Top.",
+        "slug": "jumper",
+        "image": {
+          "id": "092b0ef6-7ae0-453d-9219-1381a49db4b3",
+          "url": "https://static.inout.games/images/e3fd011721be5c94b061bf23ddea4c1ca53fd4c68c007a795d5047efffe82fbf.png",
+          "src": "https://static.inout.games/images/e3fd011721be5c94b061bf23ddea4c1ca53fd4c68c007a795d5047efffe82fbf.png",
+          "width": 1504,
+          "height": 960,
+          "alt_text": ""
+        },
+        "game_mode": "jumper",
+        "game_type": "single_player",
+        "is_new": false,
+        "is_popular": false,
+        "is_coming_soon": false
+      },
+      {
+        "id": "ccb93eb9-bfad-4961-8ae9-59c7320c76f5",
+        "title": "Chicken Road 2.0",
+        "subtitle": "Beware of the car!",
+        "slug": "chicken-road-two",
+        "image": {
+          "id": "c0e1a0e4-d99a-4e54-925d-89bd1c8ce8cf",
+          "url": "https://static.inout.games/images/5e82a268558e4c909977bf7c28b1cc3f.png",
+          "src": "https://static.inout.games/images/5e82a268558e4c909977bf7c28b1cc3f.png",
+          "width": 753,
+          "height": 481,
+          "alt_text": ""
+        },
+        "game_mode": "chicken-road-two",
+        "game_type": "single_player",
+        "is_new": false,
+        "is_popular": true,
+        "is_coming_soon": false
+      },
+      {
+        "id": "649dd97f-97ef-40fe-b156-7bfe921eaab0",
+        "title": "Joker Pyre",
+        "subtitle": "The Ace Up Your Sleeve",
+        "slug": "joker-pyre",
+        "image": {
+          "id": "cf94a27d-deed-48d0-9405-7ead397d4288",
+          "url": "https://static.inout.games/images/4350d89214d5aff664c9fa9004676a69dba7b35ad0e7c7d02da7605b72bc10ab.png",
+          "src": "https://static.inout.games/images/4350d89214d5aff664c9fa9004676a69dba7b35ad0e7c7d02da7605b72bc10ab.png",
+          "width": 1504,
+          "height": 960,
+          "alt_text": ""
+        },
+        "game_mode": "joker-pyre",
+        "game_type": "single_player",
+        "is_new": false,
+        "is_popular": false,
+        "is_coming_soon": false
+      },
+      {
+        "id": "34c0ff2f-bf33-45c0-a16e-8db7fe352280",
+        "title": "Chicken Road",
+        "subtitle": "Don't become a fried chicken",
+        "slug": "chicken-road",
+        "image": {
+          "id": "e81f646c-6de9-491b-9bf4-d24b4ba2bde2",
+          "url": "https://static.inout.games/images/a78678b48f654984bf89d54d556ab3c2.png",
+          "src": "https://static.inout.games/images/a78678b48f654984bf89d54d556ab3c2.png",
+          "width": 752,
+          "height": 480,
+          "alt_text": ""
+        },
+        "game_mode": "chicken-road",
+        "game_type": "single_player",
+        "is_new": false,
+        "is_popular": false,
+        "is_coming_soon": false
+      },
+      {
+        "id": "dc4cff17-9138-4ebb-9ecb-c9398509df27",
+        "title": "Chicken Coin",
+        "subtitle": "Hold & Win. Done the INOUT way.",
+        "slug": "chicken-coin",
+        "image": {
+          "id": "49c4b612-f13f-4ab6-b379-ae52a7186074",
+          "url": "https://static.inout.games/images/3e8605e71c48b965f15fae00fa0780f0aac8e9294e043f6dd055c97f4ce99b8e.png",
+          "src": "https://static.inout.games/images/3e8605e71c48b965f15fae00fa0780f0aac8e9294e043f6dd055c97f4ce99b8e.png",
+          "width": 1504,
+          "height": 960,
+          "alt_text": ""
+        },
+        "game_mode": "chicken-coin",
+        "game_type": "single_player",
+        "is_new": false,
+        "is_popular": false,
+        "is_coming_soon": false
+      },
+      {
+        "id": "ede82ae0-79b1-4bb5-a611-858419d94221",
+        "title": "Chicken Road Bonus",
+        "subtitle": "The chicken you know. But with a bonus.",
+        "slug": "chicken-road-bonus",
+        "image": {
+          "id": "e1a1dacc-831c-4fb3-8cfd-407e4844c79c",
+          "url": "https://static.inout.games/images/93dc1b52922103bddf3c3e12a1f1766c6d4387556fdcc41f98ceb871f3157da1.jpg",
+          "src": "https://static.inout.games/images/93dc1b52922103bddf3c3e12a1f1766c6d4387556fdcc41f98ceb871f3157da1.jpg",
+          "width": 1280,
+          "height": 817,
+          "alt_text": ""
+        },
+        "game_mode": "chicken-road-bonus",
+        "game_type": "single_player",
+        "is_new": false,
+        "is_popular": false,
+        "is_coming_soon": false
+      },
+      {
+        "id": "f45bc610-c1eb-451f-bee0-307e5a40146a",
+        "title": "Mine Slot",
+        "subtitle": "One Block at a time, closer to the goal.",
+        "slug": "mine-slot",
+        "image": {
+          "id": "b1c27738-84fb-4d45-aebc-958cd223a284",
+          "url": "https://static.inout.games/images/9df5910f5008ad21848a90cee0a209ca4bc4156ce7d5fc69fde6653792fd23fa.jpg",
+          "src": "https://static.inout.games/images/9df5910f5008ad21848a90cee0a209ca4bc4156ce7d5fc69fde6653792fd23fa.jpg",
+          "width": 1504,
+          "height": 960,
+          "alt_text": ""
+        },
+        "game_mode": "mine-slot",
+        "game_type": "single_player",
+        "is_new": false,
+        "is_popular": false,
+        "is_coming_soon": false
+      },
+      {
+        "id": "18d5e4d1-e54d-422c-a907-ac822fc2cfb2",
+        "title": "Plinko AZTEC",
+        "subtitle": "Unleash the Power of the Aztecs",
+        "slug": "plinko-aztec",
+        "image": {
+          "id": "3db8c2f6-8832-44d2-934b-db8000f19752",
+          "url": "https://static.inout.games/images/4c669593551346f5b1f3e7b4da32096d.png",
+          "src": "https://static.inout.games/images/4c669593551346f5b1f3e7b4da32096d.png",
+          "width": 1450,
+          "height": 960,
+          "alt_text": ""
+        },
+        "game_mode": "plinko-aztec",
+        "game_type": "single_player",
+        "is_new": false,
+        "is_popular": false,
+        "is_coming_soon": false
+      },
+      {
+        "id": "5f6f1cf1-780e-4b37-810e-6946479c7db4",
+        "title": "Twist",
+        "subtitle": "Power of the elements",
+        "slug": "twist",
+        "image": {
+          "id": "18a5f169-2b1f-4788-baca-09cfd3bb4f5d",
+          "url": "https://static.inout.games/images/26aeb95eb22042a8b6cac39179dcbe0d.png",
+          "src": "https://static.inout.games/images/26aeb95eb22042a8b6cac39179dcbe0d.png",
+          "width": 1450,
+          "height": 960,
+          "alt_text": ""
+        },
+        "game_mode": "twist",
+        "game_type": "single_player",
+        "is_new": false,
+        "is_popular": false,
+        "is_coming_soon": false
+      },
+      {
+        "id": "a712e75f-ed23-42f3-a4f0-a2ef19ee1a61",
+        "title": "Penalty Unlimited",
+        "subtitle": "Top scorer",
+        "slug": "penalty-unlimited",
+        "image": {
+          "id": "84c6b0ac-4ac9-4ebc-ad44-42e310a67c66",
+          "url": "https://static.inout.games/images/adfcb2f75c8a4f76ada397b21f5db09c.png",
+          "src": "https://static.inout.games/images/adfcb2f75c8a4f76ada397b21f5db09c.png",
+          "width": 1450,
+          "height": 960,
+          "alt_text": ""
+        },
+        "game_mode": "penalty-unlimited",
+        "game_type": "single_player",
+        "is_new": false,
+        "is_popular": false,
+        "is_coming_soon": false
+      },
+      {
+        "id": "740eb9b7-bc9c-49a0-a811-8f5a1c824796",
+        "title": "Chicken Road 2 Bonus",
+        "subtitle": "Back to the road. With more bonus power.",
+        "slug": "chicken-road-two-bonus",
+        "image": {
+          "id": "42a0a6e5-6382-4ead-a942-64d58c41f0d7",
+          "url": "https://static.inout.games/images/da4a4f5e948df6b0f0c1180a4ffc955defec818029c071140bd672ed6372a037_9aC0PHV.png",
+          "src": "https://static.inout.games/images/da4a4f5e948df6b0f0c1180a4ffc955defec818029c071140bd672ed6372a037_9aC0PHV.png",
+          "width": 1504,
+          "height": 960,
+          "alt_text": ""
+        },
+        "game_mode": "chicken-road-two-bonus",
+        "game_type": "single_player",
+        "is_new": false,
+        "is_popular": false,
+        "is_coming_soon": false
+      },
+      {
+        "id": "9b2561f2-bb14-4354-8f39-fe732665aecb",
+        "title": "Squid Gamebler",
+        "subtitle": "The game begins… take a part or take it all",
+        "slug": "squid-game",
+        "image": {
+          "id": "10018b35-1795-49a6-b90e-e0511a599c71",
+          "url": "https://static.inout.games/images/96effda837c0451cb327ce0cb3b96202.png",
+          "src": "https://static.inout.games/images/96effda837c0451cb327ce0cb3b96202.png",
+          "width": 752,
+          "height": 480,
+          "alt_text": ""
+        },
+        "game_mode": "squid-game",
+        "game_type": "single_player",
+        "is_new": false,
+        "is_popular": false,
+        "is_coming_soon": false
+      },
+      {
+        "id": "12839ede-e4e1-4a5c-b250-ce1d597c9938",
+        "title": "MegaBlock",
+        "subtitle": "Build Higher. Go Further.",
+        "slug": "megablock",
+        "image": {
+          "id": "24367725-9e69-4e26-bd7e-e932d43d48c9",
+          "url": "https://static.inout.games/images/115ffc5947abbda64b85aa89da9082445abf6002791e8d4f765c37bf8188452c.png",
+          "src": "https://static.inout.games/images/115ffc5947abbda64b85aa89da9082445abf6002791e8d4f765c37bf8188452c.png",
+          "width": 1504,
+          "height": 960,
+          "alt_text": ""
+        },
+        "game_mode": "megablock",
+        "game_type": "single_player",
+        "is_new": false,
+        "is_popular": false,
+        "is_coming_soon": false
+      },
+      {
+        "id": "e520957c-8ed6-4d02-b9ff-2a9c427653a8",
+        "title": "Chicken Road Vegas",
+        "subtitle": "What happens in Vegas, stays in Vegas",
+        "slug": "chicken-road-vegas",
+        "image": {
+          "id": "bdca2960-3dff-4574-8b54-4ec84d9ad47f",
+          "url": "https://static.inout.games/images/4f9f2c33062b40daa9dda9a50f0cdaa3.png",
+          "src": "https://static.inout.games/images/4f9f2c33062b40daa9dda9a50f0cdaa3.png",
+          "width": 1504,
+          "height": 960,
+          "alt_text": ""
+        },
+        "game_mode": "chicken-road-vegas",
+        "game_type": "single_player",
+        "is_new": false,
+        "is_popular": false,
+        "is_coming_soon": false
+      },
+      {
+        "id": "ec6b31e5-a765-41dc-9f20-b9b47d0c712b",
+        "title": "Forest Arrow",
+        "subtitle": "Bull's eye",
+        "slug": "forest-fortune-v1",
+        "image": {
+          "id": "1425b10b-e964-4795-a3a4-493af66a9c0d",
+          "url": "https://static.inout.games/images/efa280355ad64d63b7b30d41909aa19f.png",
+          "src": "https://static.inout.games/images/efa280355ad64d63b7b30d41909aa19f.png",
+          "width": 725,
+          "height": 480,
+          "alt_text": ""
+        },
+        "game_mode": "forest-fortune-v1",
+        "game_type": "single_player",
+        "is_new": false,
+        "is_popular": false,
+        "is_coming_soon": false
+      },
+      {
+        "id": "05d9dea3-8efe-4eb8-85ca-82ad57f97523",
+        "title": "Chicken Banana",
+        "subtitle": "Simple moves. Quick rounds. Pure fun.",
+        "slug": "chicken-banana",
+        "image": {
+          "id": "6add613d-ffc9-4e74-ae7e-c2e7f4a93558",
+          "url": "https://static.inout.games/images/caba1800ff31000a8a70261ae411b3d7362e4003da681d129a88725c5a239949.png",
+          "src": "https://static.inout.games/images/caba1800ff31000a8a70261ae411b3d7362e4003da681d129a88725c5a239949.png",
+          "width": 1504,
+          "height": 960,
+          "alt_text": ""
+        },
+        "game_mode": "chicken-banana",
+        "game_type": "single_player",
+        "is_new": false,
+        "is_popular": false,
+        "is_coming_soon": false
+      },
+      {
+        "id": "e5c38330-5d4f-469b-b843-c0cd2eb73787",
+        "title": "Chicken Shoot",
+        "subtitle": "Take aim. Shoot fast. Stay sharp.",
+        "slug": "chicken-shoot",
+        "image": {
+          "id": "66d325c1-c14c-475b-87a3-2970559f25b2",
+          "url": "https://static.inout.games/images/fd680c2dbefd54e45cf5f59bb6dedc444b9e1752bb9a8535d6740322a952929c.png",
+          "src": "https://static.inout.games/images/fd680c2dbefd54e45cf5f59bb6dedc444b9e1752bb9a8535d6740322a952929c.png",
+          "width": 1504,
+          "height": 960,
+          "alt_text": ""
+        },
+        "game_mode": "chicken-shoot",
+        "game_type": "single_player",
+        "is_new": false,
+        "is_popular": false,
+        "is_coming_soon": false
+      },
+      {
+        "id": "5b91d85a-acf4-4a53-9261-6a11e366afe0",
+        "title": "Mine Slot 2",
+        "subtitle": "Dig deeper. Discover more.",
+        "slug": "mine-slot-two",
+        "image": {
+          "id": "fbeb743b-84be-434f-a92c-c5edafd12af5",
+          "url": "https://static.inout.games/images/66274d387f8595446e5d732bf102739a210c10e40d460dbe6db9120889e12444_7aYRxQl.png",
+          "src": "https://static.inout.games/images/66274d387f8595446e5d732bf102739a210c10e40d460dbe6db9120889e12444_7aYRxQl.png",
+          "width": 1504,
+          "height": 960,
+          "alt_text": ""
+        },
+        "game_mode": "mine-slot-two",
+        "game_type": "single_player",
+        "is_new": false,
+        "is_popular": false,
+        "is_coming_soon": false
+      },
+      {
+        "id": "78b0f7c3-0a89-45ab-9f05-24b8dfb00a37",
+        "title": "Avia Fly 2",
+        "subtitle": "Is it a chicken? Is it a plane? No. Chicken in a plane!",
+        "slug": "aviafly-two",
+        "image": {
+          "id": "58c4cb4d-5e5b-4835-af4d-9486b2dc9f99",
+          "url": "https://static.inout.games/images/8c8ea55902feb628205eb1af061f7b6c75e3ce72a57259c0c687fe4a596c2180.jpg",
+          "src": "https://static.inout.games/images/8c8ea55902feb628205eb1af061f7b6c75e3ce72a57259c0c687fe4a596c2180.jpg",
+          "width": 1280,
+          "height": 817,
+          "alt_text": ""
+        },
+        "game_mode": "aviafly-two",
+        "game_type": "single_player",
+        "is_new": false,
+        "is_popular": true,
+        "is_coming_soon": false
+      },
+      {
+        "id": "438adf56-abbe-4d4f-a817-d8ea4c1e6d5a",
+        "title": "Diver",
+        "subtitle": "Unlimited swim to winnings",
+        "slug": "diver",
+        "image": {
+          "id": "a49e72f5-4801-4e5e-8810-009e26ab545e",
+          "url": "https://static.inout.games/images/d2684b267c87499e8514d0ba557d945c.jpg",
+          "src": "https://static.inout.games/images/d2684b267c87499e8514d0ba557d945c.jpg",
+          "width": 1504,
+          "height": 960,
+          "alt_text": ""
+        },
+        "game_mode": "diver",
+        "game_type": "multi_player",
+        "is_new": false,
+        "is_popular": false,
+        "is_coming_soon": false
+      },
+      {
+        "id": "efdc1a9f-6813-473d-9a6f-35be35dd529f",
+        "title": "Plinko 1000",
+        "subtitle": "May the Egyptian force be with you",
+        "slug": "plinko",
+        "image": {
+          "id": "2c5735e4-156c-4703-9e84-7bf66c7e2279",
+          "url": "https://static.inout.games/images/e6c8ae60d0ad45c989d8e3dbaeac4957.jpg",
+          "src": "https://static.inout.games/images/e6c8ae60d0ad45c989d8e3dbaeac4957.jpg",
+          "width": 1504,
+          "height": 960,
+          "alt_text": ""
+        },
+        "game_mode": "plinko",
+        "game_type": "single_player",
+        "is_new": false,
+        "is_popular": false,
+        "is_coming_soon": false
+      },
+      {
+        "id": "b354fc87-c502-4417-bbee-95b8f06f5881",
+        "title": "Chicken Road Gold",
+        "subtitle": "All that glitters is gold",
+        "slug": "chicken-road-gold",
+        "image": {
+          "id": "1a3c0f90-a402-4048-b3d9-64ff36a9aee0",
+          "url": "https://static.inout.games/images/e820ddd391494b05a7fa6919f809428b.png",
+          "src": "https://static.inout.games/images/e820ddd391494b05a7fa6919f809428b.png",
+          "width": 3008,
+          "height": 1920,
+          "alt_text": ""
+        },
+        "game_mode": "chicken-road-gold",
+        "game_type": "single_player",
+        "is_new": false,
+        "is_popular": false,
+        "is_coming_soon": false
+      },
+      {
+        "id": "834fbdd3-c82b-47a8-8167-f4c4b60f47dc",
+        "title": "Mines",
+        "subtitle": "Everything ingenious is simple",
+        "slug": "platform-mines",
+        "image": {
+          "id": "d242e205-d8c2-46f7-9ecd-318966004f23",
+          "url": "https://static.inout.games/images/a3e2740ac5464f1e97914de0cb254a39.png",
+          "src": "https://static.inout.games/images/a3e2740ac5464f1e97914de0cb254a39.png",
+          "width": 752,
+          "height": 480,
+          "alt_text": ""
+        },
+        "game_mode": "platform-mines",
+        "game_type": "single_player",
+        "is_new": false,
+        "is_popular": false,
+        "is_coming_soon": false
+      },
+      {
+        "id": "4be99285-6d36-4b55-869d-54fc5068c21f",
+        "title": "Wheel",
+        "subtitle": "Spin the wheel of fortune",
+        "slug": "wheel",
+        "image": {
+          "id": "3dc9cf81-b855-473b-85df-ec7bff37347c",
+          "url": "https://static.inout.games/images/a060a32a506f4330aa84c7bf217c9281.png",
+          "src": "https://static.inout.games/images/a060a32a506f4330aa84c7bf217c9281.png",
+          "width": 752,
+          "height": 480,
+          "alt_text": ""
+        },
+        "game_mode": "wheel",
+        "game_type": "multi_player",
+        "is_new": false,
+        "is_popular": false,
+        "is_coming_soon": false
+      },
+      {
+        "id": "a8bd2466-352a-4f4d-892e-f11ba30948c2",
+        "title": "Lucky Mines",
+        "subtitle": "Сlassic minesweeper at maximum",
+        "slug": "lucky-mines",
+        "image": {
+          "id": "6bad6fe5-e80d-4654-87d2-724be754180b",
+          "url": "https://static.inout.games/images/180c3224d9c945ad97fbd8682013e430.png",
+          "src": "https://static.inout.games/images/180c3224d9c945ad97fbd8682013e430.png",
+          "width": 752,
+          "height": 480,
+          "alt_text": ""
+        },
+        "game_mode": "lucky-mines",
+        "game_type": "single_player",
+        "is_new": false,
+        "is_popular": false,
+        "is_coming_soon": false
+      },
+      {
+        "id": "40a0465f-0289-40ff-9c11-1ce44e219092",
+        "title": "Pengu Sport",
+        "subtitle": "A clean hit, a long flight - and strong results",
+        "slug": "pengu-sport",
+        "image": {
+          "id": "76a94984-d959-4258-8b62-c38ec8d161fd",
+          "url": "https://static.inout.games/images/6dff1c4244b44764b47d28c85acc702e.png",
+          "src": "https://static.inout.games/images/6dff1c4244b44764b47d28c85acc702e.png",
+          "width": 1504,
+          "height": 960,
+          "alt_text": ""
+        },
+        "game_mode": "pengu-sport",
+        "game_type": "single_player",
+        "is_new": false,
+        "is_popular": false,
+        "is_coming_soon": false
+      },
+      {
+        "id": "ebf5ec56-4754-44d9-a613-644bbade6b20",
+        "title": "Sugar Daddy",
+        "subtitle": "Daddy will be pleased",
+        "slug": "sugar-daddy",
+        "image": {
+          "id": "2048ce03-bfbe-43be-8bc4-684e6db202ec",
+          "url": "https://static.inout.games/images/98495da3621f4a05b2b535995b7aa109.png",
+          "src": "https://static.inout.games/images/98495da3621f4a05b2b535995b7aa109.png",
+          "width": 1504,
+          "height": 960,
+          "alt_text": ""
+        },
+        "game_mode": "sugar-daddy",
+        "game_type": "multi_player",
+        "is_new": false,
+        "is_popular": false,
+        "is_coming_soon": false
+      },
+      {
+        "id": "8594b0ae-97ed-475f-9f76-1ef2647576a0",
+        "title": "Avia Fly",
+        "subtitle": "Only victorious flights",
+        "slug": "aviafly",
+        "image": {
+          "id": "ac659c95-81ee-446a-9916-3c78856916ad",
+          "url": "https://static.inout.games/images/16a0f1e5752649e2b8af748e29076481.jpg",
+          "src": "https://static.inout.games/images/16a0f1e5752649e2b8af748e29076481.jpg",
+          "width": 1504,
+          "height": 960,
+          "alt_text": ""
+        },
+        "game_mode": "aviafly",
+        "game_type": "multi_player",
+        "is_new": false,
+        "is_popular": false,
+        "is_coming_soon": false
+      },
+      {
+        "id": "e6767ba5-e8d7-44ec-91ff-118c3e951b97",
+        "title": "Rabbit Road",
+        "subtitle": "Collect all the carrots",
+        "slug": "rabbit-road-inout",
+        "image": {
+          "id": "cb72384b-5b80-4425-b695-11cc78886574",
+          "url": "https://static.inout.games/images/213d42703d3e44cbb68317b14f5428f4.png",
+          "src": "https://static.inout.games/images/213d42703d3e44cbb68317b14f5428f4.png",
+          "width": 752,
+          "height": 480,
+          "alt_text": ""
+        },
+        "game_mode": "rabbit-road-inout",
+        "game_type": "single_player",
+        "is_new": false,
+        "is_popular": false,
+        "is_coming_soon": false
+      },
+      {
+        "id": "26ef2d11-ab80-4ad1-8686-996417453524",
+        "title": "Chicken Road Ice",
+        "subtitle": "Chicken Road Ice - cold setting, hot performance.",
+        "slug": "chicken-road-new-year",
+        "image": {
+          "id": "d0d5caea-8ec1-4c51-a423-1033c5c6c21d",
+          "url": "https://static.inout.games/images/21421c8690b3455ea6a154fb8a3129c0.png",
+          "src": "https://static.inout.games/images/21421c8690b3455ea6a154fb8a3129c0.png",
+          "width": 1504,
+          "height": 960,
+          "alt_text": ""
+        },
+        "game_mode": "chicken-road-new-year",
+        "game_type": "single_player",
+        "is_new": false,
+        "is_popular": false,
+        "is_coming_soon": false
+      },
+      {
+        "id": "d38b83cb-5292-449d-a723-dce86acc9fbe",
+        "title": "Fish Road",
+        "subtitle": "Dive deep and chase your fortune",
+        "slug": "fish-road-v1",
+        "image": {
+          "id": "d6bc9025-93c3-4936-a09b-129bbca44d6e",
+          "url": "https://static.inout.games/images/7ff22fbb88224784a33e035b1b582272.png",
+          "src": "https://static.inout.games/images/7ff22fbb88224784a33e035b1b582272.png",
+          "width": 3879,
+          "height": 2568,
+          "alt_text": ""
+        },
+        "game_mode": "fish-road-v1",
+        "game_type": "single_player",
+        "is_new": false,
+        "is_popular": false,
+        "is_coming_soon": false
+      },
+      {
+        "id": "4c2dab5d-86ca-4963-9004-3ae265998efe",
+        "title": "Cricket Road",
+        "subtitle": "Cricket Road - where precision meets reward!",
+        "slug": "cricket-road",
+        "image": {
+          "id": "3e26c14d-b5be-40d0-85de-cc08e8f54ab9",
+          "url": "https://static.inout.games/images/99263e2f97e346c6912753935fa78b5b.png",
+          "src": "https://static.inout.games/images/99263e2f97e346c6912753935fa78b5b.png",
+          "width": 720,
+          "height": 460,
+          "alt_text": ""
+        },
+        "game_mode": "cricket-road",
+        "game_type": "single_player",
+        "is_new": false,
+        "is_popular": false,
+        "is_coming_soon": false
+      },
+      {
+        "id": "2de2f0c8-af52-4b25-92c4-0648fc4fde85",
+        "title": "Crash",
+        "subtitle": "Grab your luck by the tail",
+        "slug": "crash",
+        "image": {
+          "id": "83556499-308f-49c7-b5bf-efb24b209488",
+          "url": "https://static.inout.games/images/c3c843a0ea2745af903652d6d3a03bf1.png",
+          "src": "https://static.inout.games/images/c3c843a0ea2745af903652d6d3a03bf1.png",
+          "width": 752,
+          "height": 480,
+          "alt_text": ""
+        },
+        "game_mode": "crash",
+        "game_type": "multi_player",
+        "is_new": false,
+        "is_popular": false,
+        "is_coming_soon": false
+      },
+      {
+        "id": "da875434-70e6-4f7a-bf79-c850cc45c9b1",
+        "title": "Tower",
+        "subtitle": "Immortal classic",
+        "slug": "tower",
+        "image": {
+          "id": "a71b85db-bf2a-44b4-9487-50da037517ed",
+          "url": "https://static.inout.games/images/bf906f13e8c34423be188c2c5c8c0be3.png",
+          "src": "https://static.inout.games/images/bf906f13e8c34423be188c2c5c8c0be3.png",
+          "width": 752,
+          "height": 480,
+          "alt_text": ""
+        },
+        "game_mode": "tower",
+        "game_type": "single_player",
+        "is_new": false,
+        "is_popular": false,
+        "is_coming_soon": false
+      },
+      {
+        "id": "d0046f63-b7db-4fa1-b1e1-2c683a98b0df",
+        "title": "Joker Poker",
+        "subtitle": "Your joker is up your sleeve",
+        "slug": "joker-poker",
+        "image": {
+          "id": "775dce31-b91c-49af-b08f-c1d38f05dcf5",
+          "url": "https://static.inout.games/images/8e1df369780d44c49c09714eb4962ebd.png",
+          "src": "https://static.inout.games/images/8e1df369780d44c49c09714eb4962ebd.png",
+          "width": 752,
+          "height": 480,
+          "alt_text": ""
+        },
+        "game_mode": "joker-poker",
+        "game_type": "single_player",
+        "is_new": false,
+        "is_popular": false,
+        "is_coming_soon": false
+      },
+      {
+        "id": "102e1d3f-98c0-4d12-bc74-d25a27351fe8",
+        "title": "Roulette",
+        "subtitle": "A fresh take on a classic",
+        "slug": "roulette",
+        "image": {
+          "id": "c79991e9-a23a-4566-b106-2c650c7457ac",
+          "url": "https://static.inout.games/images/ee94cb15ca6440689710250732cbeff1.jpg",
+          "src": "https://static.inout.games/images/ee94cb15ca6440689710250732cbeff1.jpg",
+          "width": 1504,
+          "height": 960,
+          "alt_text": ""
+        },
+        "game_mode": "roulette",
+        "game_type": "multi_player",
+        "is_new": false,
+        "is_popular": false,
+        "is_coming_soon": false
+      },
+      {
+        "id": "6d4868bc-1c80-4466-82ff-c8b603e1c557",
+        "title": "BalloniX",
+        "subtitle": "Make the chicken reach the sky!",
+        "slug": "ballonix",
+        "image": {
+          "id": "649790b5-fa10-4973-b8c4-3e53558a0a39",
+          "url": "https://static.inout.games/images/dcf6e70d77e74267928507f0505c1767.png",
+          "src": "https://static.inout.games/images/dcf6e70d77e74267928507f0505c1767.png",
+          "width": 1450,
+          "height": 961,
+          "alt_text": ""
+        },
+        "game_mode": "ballonix",
+        "game_type": "single_player",
+        "is_new": false,
+        "is_popular": false,
+        "is_coming_soon": false
+      },
+      {
+        "id": "ed15fbd4-a76e-44a6-a535-5be7588678be",
+        "title": "Chicken Royal",
+        "subtitle": "The legendary chicken in a brand-new role!",
+        "slug": "chicken-royal",
+        "image": {
+          "id": "4cd47e80-20a1-4c8c-9f2a-b47698fb37f8",
+          "url": "https://static.inout.games/images/34b6c1e5dd4f4e62ad3f6a264f41083d.png",
+          "src": "https://static.inout.games/images/34b6c1e5dd4f4e62ad3f6a264f41083d.png",
+          "width": 752,
+          "height": 480,
+          "alt_text": ""
+        },
+        "game_mode": "chicken-royal",
+        "game_type": "single_player",
+        "is_new": false,
+        "is_popular": false,
+        "is_coming_soon": false
+      },
+      {
+        "id": "feaf5663-58b6-4548-9f20-5443df0eca3f",
+        "title": "Chicken Road Race",
+        "subtitle": "Chicken Road Race - the ultimate speed-run chicken!",
+        "slug": "chicken-road-race",
+        "image": {
+          "id": "a90aed2b-ce14-4b14-9ccc-5c978176a1aa",
+          "url": "https://static.inout.games/images/363b71a43c7b4ad695bfcd6649375c7b.png",
+          "src": "https://static.inout.games/images/363b71a43c7b4ad695bfcd6649375c7b.png",
+          "width": 1504,
+          "height": 960,
+          "alt_text": ""
+        },
+        "game_mode": "chicken-road-race",
+        "game_type": "single_player",
+        "is_new": false,
+        "is_popular": false,
+        "is_coming_soon": false
+      },
+      {
+        "id": "d6c9290a-172f-4711-9b7d-82984709a396",
+        "title": "Topo Mole",
+        "subtitle": "Hit Fast. Win Faster.",
+        "slug": "topo-mole",
+        "image": {
+          "id": "58d83d68-0f32-4dc1-8926-2c4813ad7d81",
+          "url": "https://static.inout.games/images/a925b3f70820ac0e0510905801f3445492f92f8cc79b253f2c998e934af07a94.png",
+          "src": "https://static.inout.games/images/a925b3f70820ac0e0510905801f3445492f92f8cc79b253f2c998e934af07a94.png",
+          "width": 1504,
+          "height": 960,
+          "alt_text": ""
+        },
+        "game_mode": "topo-mole",
+        "game_type": "single_player",
+        "is_new": false,
+        "is_popular": false,
+        "is_coming_soon": false
+      },
+      {
+        "id": "2863c4f1-d73f-44ef-882a-db307859a02e",
+        "title": "Hamster Run",
+        "subtitle": "No hamsters were harmed",
+        "slug": "hamster-run",
+        "image": {
+          "id": "f241384c-dde0-4508-8ffc-9b82ba2b0d36",
+          "url": "https://static.inout.games/images/a1f101326858411680610e7c5df770ee.png",
+          "src": "https://static.inout.games/images/a1f101326858411680610e7c5df770ee.png",
+          "width": 752,
+          "height": 480,
+          "alt_text": ""
+        },
+        "game_mode": "hamster-run",
+        "game_type": "multi_player",
+        "is_new": false,
+        "is_popular": false,
+        "is_coming_soon": false
+      },
+      {
+        "id": "0f27de3e-bb26-4fdc-8a27-0e5e69b1f63f",
+        "title": "Double Online",
+        "subtitle": "Double your luck",
+        "slug": "new-double",
+        "image": {
+          "id": "f0256adc-0b3a-47b7-9f90-da6f5d4301ef",
+          "url": "https://static.inout.games/images/1ff68edc3b9e4ce6be71f318bf22621a.png",
+          "src": "https://static.inout.games/images/1ff68edc3b9e4ce6be71f318bf22621a.png",
+          "width": 752,
+          "height": 480,
+          "alt_text": ""
+        },
+        "game_mode": "new-double",
+        "game_type": "multi_player",
+        "is_new": false,
+        "is_popular": false,
+        "is_coming_soon": false
+      },
+      {
+        "id": "fbec808d-13f2-49cc-a98b-4a96e3c595c0",
+        "title": "Hot Mines",
+        "subtitle": "Wild hot winning",
+        "slug": "hot-mines",
+        "image": {
+          "id": "d7090921-a2b0-4d22-846b-e7e24b231856",
+          "url": "https://static.inout.games/images/e9599cf9cc2aa345882dbb242b92f667cdf2f09abe8c09933d6833446ff063ea.jpg",
+          "src": "https://static.inout.games/images/e9599cf9cc2aa345882dbb242b92f667cdf2f09abe8c09933d6833446ff063ea.jpg",
+          "width": 1504,
+          "height": 960,
+          "alt_text": ""
+        },
+        "game_mode": "hot-mines",
+        "game_type": "single_player",
+        "is_new": false,
+        "is_popular": false,
+        "is_coming_soon": false
+      },
+      {
+        "id": "60e7d36e-ce09-41b9-ac95-98c29ea37ac4",
+        "title": "CoinFlip",
+        "subtitle": "Pirate romance",
+        "slug": "coinflip",
+        "image": {
+          "id": "8495759f-8f88-4032-8d3c-4f8a8c01219d",
+          "url": "https://static.inout.games/images/71bbe8916c2a4fc68dec8f045814d803.png",
+          "src": "https://static.inout.games/images/71bbe8916c2a4fc68dec8f045814d803.png",
+          "width": 752,
+          "height": 480,
+          "alt_text": ""
+        },
+        "game_mode": "coinflip",
+        "game_type": "single_player",
+        "is_new": false,
+        "is_popular": false,
+        "is_coming_soon": false
+      },
+      {
+        "id": "15ee9cf2-9b93-473c-90cb-c48a2342ed22",
+        "title": "Stairs",
+        "subtitle": "Conquer this peak",
+        "slug": "stairs",
+        "image": {
+          "id": "be19b74f-aee9-4d47-bdaa-fd1a949f3e82",
+          "url": "https://static.inout.games/images/6f4b43e987b743798aa317d87d75b497.png",
+          "src": "https://static.inout.games/images/6f4b43e987b743798aa317d87d75b497.png",
+          "width": 752,
+          "height": 480,
+          "alt_text": ""
+        },
+        "game_mode": "stairs",
+        "game_type": "single_player",
+        "is_new": false,
+        "is_popular": false,
+        "is_coming_soon": false
+      },
+      {
+        "id": "82349959-51b5-4ea9-9173-4f54a55d3352",
+        "title": "Limbo",
+        "subtitle": "A space odyssey with a cat",
+        "slug": "limbo",
+        "image": {
+          "id": "c1c5cf90-711a-434e-8551-7ac973343862",
+          "url": "https://static.inout.games/images/263342df556f43148d1273bf10f84b1b.png",
+          "src": "https://static.inout.games/images/263342df556f43148d1273bf10f84b1b.png",
+          "width": 752,
+          "height": 480,
+          "alt_text": ""
+        },
+        "game_mode": "limbo",
+        "game_type": "single_player",
+        "is_new": false,
+        "is_popular": false,
+        "is_coming_soon": false
+      },
+      {
+        "id": "61f03531-838c-4ee9-b60f-f686f431d31b",
+        "title": "Bubbles",
+        "subtitle": "Burst your lucky bubble",
+        "slug": "bubbles",
+        "image": {
+          "id": "b3e6130e-8ba8-4798-a347-60d6ab96a5fd",
+          "url": "https://static.inout.games/images/b76c5b953b8948c797c8d69165396d53.png",
+          "src": "https://static.inout.games/images/b76c5b953b8948c797c8d69165396d53.png",
+          "width": 752,
+          "height": 480,
+          "alt_text": ""
+        },
+        "game_mode": "bubbles",
+        "game_type": "single_player",
+        "is_new": false,
+        "is_popular": false,
+        "is_coming_soon": false
+      },
+      {
+        "id": "d174ac31-1334-4ab8-841d-22a59ed8cc0c",
+        "title": "Chicken vs Zombies",
+        "subtitle": "Survive the undead",
+        "slug": "chicken-road-zombies",
+        "image": {
+          "id": "06836412-cbbd-48f7-9d5d-5068b01daa40",
+          "url": "https://static.inout.games/images/ffcb832945094c749a68887a9d936d6e.jpg",
+          "src": "https://static.inout.games/images/ffcb832945094c749a68887a9d936d6e.jpg",
+          "width": 880,
+          "height": 620,
+          "alt_text": ""
+        },
+        "game_mode": "chicken-road-zombies",
+        "game_type": "single_player",
+        "is_new": false,
+        "is_popular": false,
+        "is_coming_soon": false
+      },
+      {
+        "id": "1a61933d-3f68-495a-9e3a-131682ee80d8",
+        "title": "Robo Dice",
+        "subtitle": "The magic of numbers",
+        "slug": "robo-dice",
+        "image": {
+          "id": "2f81e0e7-930e-4618-b394-8eea36d84207",
+          "url": "https://static.inout.games/images/547672b2ab7e4527aa6e2ff6ffad209e.png",
+          "src": "https://static.inout.games/images/547672b2ab7e4527aa6e2ff6ffad209e.png",
+          "width": 752,
+          "height": 480,
+          "alt_text": ""
+        },
+        "game_mode": "robo-dice",
+        "game_type": "single_player",
+        "is_new": false,
+        "is_popular": false,
+        "is_coming_soon": false
+      },
+      {
+        "id": "a20822e7-6a5d-42b6-bbf8-4188fd75a2ed",
+        "title": "Hilo Joker",
+        "subtitle": "Your lucky card",
+        "slug": "new-hilo",
+        "image": {
+          "id": "4e74e066-9a54-4fa5-9511-540a6d681d5e",
+          "url": "https://static.inout.games/images/a589fc940b924e158e50af00e9187dc8.png",
+          "src": "https://static.inout.games/images/a589fc940b924e158e50af00e9187dc8.png",
+          "width": 752,
+          "height": 480,
+          "alt_text": ""
+        },
+        "game_mode": "new-hilo",
+        "game_type": "multi_player",
+        "is_new": false,
+        "is_popular": false,
+        "is_coming_soon": false
+      },
+      {
+        "id": "a49a6b40-537f-48e5-8afc-26bb9e2ac919",
+        "title": "Fish Boom",
+        "subtitle": "Fish Boom - the underwater blast of bonuses!",
+        "slug": "fish-boom",
+        "image": {
+          "id": "47d64c01-d611-45a0-a148-87fc841116b6",
+          "url": "https://static.inout.games/images/b768490ab152462faddbf6d5d71bc36f.png",
+          "src": "https://static.inout.games/images/b768490ab152462faddbf6d5d71bc36f.png",
+          "width": 1504,
+          "height": 960,
+          "alt_text": ""
+        },
+        "game_mode": "fish-boom",
+        "game_type": "single_player",
+        "is_new": false,
+        "is_popular": false,
+        "is_coming_soon": false
+      },
+      {
+        "id": "ee6872f0-4e83-4825-8352-49d90fd2f72f",
+        "title": "Twist X-mas",
+        "subtitle": "Twist X-Mas - a winter edition of INOUT’s top title.",
+        "slug": "twist-new-year",
+        "image": {
+          "id": "6e6ade2d-7221-4a55-bda2-aa096da2e40b",
+          "url": "https://static.inout.games/images/045d20b379ae4647bb44f4df7e7eaa2e.png",
+          "src": "https://static.inout.games/images/045d20b379ae4647bb44f4df7e7eaa2e.png",
+          "width": 960,
+          "height": 684,
+          "alt_text": ""
+        },
+        "game_mode": "twist-new-year",
+        "game_type": "single_player",
+        "is_new": false,
+        "is_popular": false,
+        "is_coming_soon": false
+      },
+      {
+        "id": "2bcda7df-bad6-4d29-9931-e45d9565849b",
+        "title": "Cryptos",
+        "subtitle": "Mining big winnings",
+        "slug": "cryptos",
+        "image": {
+          "id": "9771c615-3b4f-4070-a0c0-de22c5312ede",
+          "url": "https://static.inout.games/images/4d53db844c4d40b4a0666482c32eb0d6.png",
+          "src": "https://static.inout.games/images/4d53db844c4d40b4a0666482c32eb0d6.png",
+          "width": 752,
+          "height": 480,
+          "alt_text": ""
+        },
+        "game_mode": "cryptos",
+        "game_type": "single_player",
+        "is_new": false,
+        "is_popular": false,
+        "is_coming_soon": false
+      },
+      {
+        "id": "84556076-7348-431e-abfc-8421ffb30b2c",
+        "title": "Rock Paper Scissors",
+        "subtitle": "The classic duel, reimagined",
+        "slug": "rock-paper-scissors",
+        "image": {
+          "id": "040f03cf-fbc0-4477-a211-99c8f16b01d9",
+          "url": "https://static.inout.games/images/3554dbc3bef14025a754e54dd7853b97.png",
+          "src": "https://static.inout.games/images/3554dbc3bef14025a754e54dd7853b97.png",
+          "width": 752,
+          "height": 480,
+          "alt_text": ""
+        },
+        "game_mode": "rock-paper-scissors",
+        "game_type": "single_player",
+        "is_new": false,
+        "is_popular": false,
+        "is_coming_soon": false
+      },
+      {
+        "id": "84e9d003-72e6-4b38-8ac1-7ba0212d64d6",
+        "title": "Goblin Tower",
+        "subtitle": "Find the treasured pouch",
+        "slug": "goblin-tower",
+        "image": {
+          "id": "c466bc38-bdfc-4e1f-90a5-3a5c7e855484",
+          "url": "https://static.inout.games/images/a3b4e9bb2e2e44768c2ad1fa65e41a1e.png",
+          "src": "https://static.inout.games/images/a3b4e9bb2e2e44768c2ad1fa65e41a1e.png",
+          "width": 752,
+          "height": 480,
+          "alt_text": ""
+        },
+        "game_mode": "goblin-tower",
+        "game_type": "single_player",
+        "is_new": false,
+        "is_popular": false,
+        "is_coming_soon": false
+      },
+      {
+        "id": "3a26230f-fd7b-4711-b0c7-e84de6769df6",
+        "title": "Triple",
+        "subtitle": "So much juicy",
+        "slug": "triple",
+        "image": {
+          "id": "7018e59d-fa87-42e9-8364-92643de96a12",
+          "url": "https://static.inout.games/images/ff7287769cd14888a8b4310ed86b247a.png",
+          "src": "https://static.inout.games/images/ff7287769cd14888a8b4310ed86b247a.png",
+          "width": 752,
+          "height": 480,
+          "alt_text": ""
+        },
+        "game_mode": "triple",
+        "game_type": "single_player",
+        "is_new": false,
+        "is_popular": false,
+        "is_coming_soon": false
+      },
+      {
+        "id": "d0f93b83-fabc-4ab8-8427-b4471b063a44",
+        "title": "Sweet Keno",
+        "subtitle": "It's so sweet for you",
+        "slug": "keno",
+        "image": {
+          "id": "f96b0d35-ddc6-4d30-ade5-e465a58c7b1a",
+          "url": "https://static.inout.games/images/d91e42080d6b483090e2fef5f643a21e.png",
+          "src": "https://static.inout.games/images/d91e42080d6b483090e2fef5f643a21e.png",
+          "width": 752,
+          "height": 480,
+          "alt_text": ""
+        },
+        "game_mode": "keno",
+        "game_type": "single_player",
+        "is_new": false,
+        "is_popular": false,
+        "is_coming_soon": false
+      },
+      {
+        "id": "40131c1e-c5ef-47cc-8f59-f1d013cb0d8d",
+        "title": "Jogo Do Bicho",
+        "subtitle": "Test your animal instincts",
+        "slug": "jogo-do-bicho",
+        "image": {
+          "id": "de98f99e-2649-446e-98b5-232be1dc286e",
+          "url": "https://static.inout.games/images/9f8ddd86b4234072ab0d593115f54f7f.png",
+          "src": "https://static.inout.games/images/9f8ddd86b4234072ab0d593115f54f7f.png",
+          "width": 752,
+          "height": 480,
+          "alt_text": ""
+        },
+        "game_mode": "jogo-do-bicho",
+        "game_type": "single_player",
+        "is_new": false,
+        "is_popular": false,
+        "is_coming_soon": false
+      }
+    ]
+  }
+]

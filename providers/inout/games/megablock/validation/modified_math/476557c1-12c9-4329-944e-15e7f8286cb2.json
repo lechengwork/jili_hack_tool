@@ -1,0 +1,104 @@
+{
+  "schema_version": 1,
+  "provider": "INOUT",
+  "game_code": "megablock",
+  "round_id": "476557c1-12c9-4329-944e-15e7f8286cb2",
+  "round_id_source": "Official get-my-bets-history id; chronological, timestamp, bet, currency and win matched",
+  "server_round_id": "476557c1-12c9-4329-944e-15e7f8286cb2",
+  "currency": "USD",
+  "complete": true,
+  "spinReq": {
+    "action": "play",
+    "payload": {
+      "amount": 0.12,
+      "currency": "USD",
+      "value": {
+        "difficulty": "EASY"
+      }
+    }
+  },
+  "data": {
+    "status": "win",
+    "bet": {
+      "amount": "0.12",
+      "currency": "USD",
+      "decimalPlaces": 2
+    },
+    "isFinished": true,
+    "isWin": true,
+    "coeff": 3.33,
+    "winAmount": "0.39",
+    "difficulty": "EASY",
+    "lineNumber": 0,
+    "collisionPositions": [
+      6
+    ]
+  },
+  "finishReq": {
+    "action": "payout"
+  },
+  "substeps": [
+    {
+      "spinReq": {
+        "action": "play",
+        "payload": {
+          "amount": 0.12,
+          "currency": "USD",
+          "value": {
+            "difficulty": "EASY"
+          }
+        }
+      },
+      "data": {
+        "status": "in-game",
+        "bet": {
+          "amount": "0.12",
+          "currency": "USD",
+          "decimalPlaces": 2
+        },
+        "isFinished": false,
+        "coeff": 0,
+        "winAmount": "0",
+        "difficulty": "EASY"
+      }
+    },
+    {
+      "spinReq": {
+        "action": "step",
+        "payload": {
+          "lineNumber": 0
+        }
+      },
+      "data": {
+        "status": "in-game",
+        "bet": {
+          "amount": "0.12",
+          "currency": "USD",
+          "decimalPlaces": 2
+        },
+        "isFinished": false,
+        "coeff": 3.33,
+        "winAmount": "0.39",
+        "difficulty": "EASY",
+        "lineNumber": 0
+      }
+    }
+  ],
+  "capture_round_id": "20261116T111554210456+0800-0001",
+  "fairness": {
+    "decimal": "9.307089119777562e+153",
+    "clientSeed": "bde582c8099aeb0f",
+    "serverSeed": "0342fc48340f8ffeefb6974d41d175a848330fa8",
+    "combinedHash": "b1b41a9ebb27c9403df17032f5e0dd624e9e93c427e254df00933d345bbbeafab479b8a867e72895b39a4592096ec33156c56f3773f549ba44080fdd27423878",
+    "hashedServerSeed": "4a08533d4f0554794d5c660585f0df85e4193d5938c34f8bc2f525d989eedc5e733f1a2ff4d403d3a26b38446cd65746d15ca9c09f4f7ad0c5b3f2ee2337636b"
+  },
+  "history": {
+    "createdAt": "2026-11-16T03:16:22.422Z",
+    "betAmount": 0.12,
+    "win": 0.12,
+    "withdrawCoeff": 1.01,
+    "gameMeta": {
+      "coeff": "1.01"
+    }
+  }
+}

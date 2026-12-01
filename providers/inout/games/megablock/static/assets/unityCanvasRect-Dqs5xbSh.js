@@ -1,0 +1,1 @@
+const i=({code:n,key:t})=>n==="Space"||t===" ";let e=null;const a=()=>typeof document>"u"?null:(e&&e.isConnected||(e=document.querySelector("canvas")),e),c=()=>{const n=a();if(!n)return null;const t=n.getBoundingClientRect();return t.width<=0||t.height<=0?null:{top:t.top,left:t.left,width:t.width,height:t.height}},r=()=>a();export{c as a,r as g,i};

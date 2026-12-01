@@ -1,0 +1,18 @@
+{
+  "schema_version": 1,
+  "round_id": "51530dc3-7570-4729-94b3-94c4c9bef580",
+  "exchanges": [
+    {
+      "request_json": "[\"gameService\",{\"action\":\"play\",\"payload\":{\"amount\":0.12,\"currency\":\"USD\",\"value\":{\"difficulty\":\"DAREDEVIL\"}}}]",
+      "response_json": "[{\"status\":\"in-game\",\"bet\":{\"amount\":\"0.12\",\"currency\":\"USD\",\"decimalPlaces\":2},\"isFinished\":false,\"coeff\":0,\"winAmount\":\"0\",\"difficulty\":\"DAREDEVIL\"}]",
+      "request_sequence": 61,
+      "sequence": 64
+    },
+    {
+      "request_json": "[\"gameService\",{\"action\":\"step\",\"payload\":{\"lineNumber\":0}}]",
+      "response_json": "[{\"status\":\"lose\",\"bet\":{\"amount\":\"0.12\",\"currency\":\"USD\",\"decimalPlaces\":2},\"isFinished\":true,\"isWin\":false,\"coeff\":0,\"winAmount\":\"0\",\"difficulty\":\"DAREDEVIL\",\"lineNumber\":0,\"collisionPositions\":[1,2,22,0,5,9,4,11,14,7]}]",
+      "request_sequence": 65,
+      "sequence": 66
+    }
+  ]
+}

@@ -101,3 +101,8 @@ games/*/analysis/browser_strings.html
 games/*/analysis/original_guards.html
 /artifacts/texture_webp_batch_first_pass.json
 /artifacts/texture_webp_batch_second_pass.json
+
+# Multi-provider warehouse: private sessions and replay runtime
+/providers/**/sessions/
+/providers/**/*.private*
+/providers/**/mock_runtime.jsonl

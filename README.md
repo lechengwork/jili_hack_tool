@@ -1,3 +1,5 @@
+> **INOUT／SPRIBE 四款交付資料**：請看 [多品牌遊戲清單](PROVIDER_INVENTORY.md)，含 75 局 math、schema／proto、adapter、抓包及離線重播入口。資料位於 `providers/`，JILI 仍使用原有 `games/`。
+
 # JILI 696 route X — 本地 mock harness
 
 > ⚠ **以前能重播、現在打開就卡（dateLock / j-002-00003 /「设备时间异常 MSG 8」）？**

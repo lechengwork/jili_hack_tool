@@ -1,0 +1,236 @@
+{
+  "schema_version": 1,
+  "capture_round_id": "20261116T102254+0800-0034",
+  "currency": "IDR",
+  "complete": true,
+  "mode": "bet",
+  "spinReq": {
+    "clientSeed": "c4524e1a60cafe069e80",
+    "bet": 4500.0,
+    "minesAmount": 3.0
+  },
+  "data": {
+    "code": 200,
+    "winAmount": 4500.0,
+    "balance": 3106016.51,
+    "multiplier": 1.0,
+    "nextTile": 1.1,
+    "currency": "IDR",
+    "win": false,
+    "cashout": 4500.0
+  },
+  "steps": [
+    {
+      "command": "openCell",
+      "spinReq": {
+        "row": 5.0,
+        "column": 3.0
+      },
+      "data": {
+        "code": 200,
+        "nextTile": 1.25,
+        "win": true,
+        "cashout": 4960.22,
+        "openCell": {
+          "columns": 3,
+          "rows": 5,
+          "cellNumber": 23
+        }
+      }
+    },
+    {
+      "command": "openCell",
+      "spinReq": {
+        "row": 3.0,
+        "column": 4.0
+      },
+      "data": {
+        "code": 200,
+        "nextTile": 1.44,
+        "win": true,
+        "cashout": 5668.83,
+        "openCell": {
+          "columns": 4,
+          "rows": 3,
+          "cellNumber": 14
+        }
+      }
+    },
+    {
+      "command": "openCell",
+      "spinReq": {
+        "row": 2.0,
+        "column": 3.0
+      },
+      "data": {
+        "code": 200,
+        "nextTile": 1.67,
+        "win": true,
+        "cashout": 6519.15,
+        "openCell": {
+          "columns": 3,
+          "rows": 2,
+          "cellNumber": 8
+        }
+      }
+    },
+    {
+      "command": "openCell",
+      "spinReq": {
+        "row": 1.0,
+        "column": 2.0
+      },
+      "data": {
+        "code": 200,
+        "nextTile": 1.95,
+        "win": true,
+        "cashout": 7548.49,
+        "openCell": {
+          "columns": 2,
+          "rows": 1,
+          "cellNumber": 2
+        }
+      }
+    },
+    {
+      "command": "openCell",
+      "spinReq": {
+        "row": 1.0,
+        "column": 4.0
+      },
+      "data": {
+        "code": 200,
+        "nextTile": 2.3,
+        "win": true,
+        "cashout": 8806.57,
+        "openCell": {
+          "columns": 4,
+          "rows": 1,
+          "cellNumber": 4
+        }
+      }
+    },
+    {
+      "command": "openCell",
+      "spinReq": {
+        "row": 4.0,
+        "column": 5.0
+      },
+      "data": {
+        "code": 200,
+        "nextTile": 2.73,
+        "win": true,
+        "cashout": 10360.68,
+        "openCell": {
+          "columns": 5,
+          "rows": 4,
+          "cellNumber": 20
+        }
+      }
+    },
+    {
+      "command": "openCell",
+      "spinReq": {
+        "row": 4.0,
+        "column": 2.0
+      },
+      "data": {
+        "code": 200,
+        "nextTile": 3.28,
+        "win": true,
+        "cashout": 12303.3,
+        "openCell": {
+          "columns": 2,
+          "rows": 4,
+          "cellNumber": 17
+        }
+      }
+    },
+    {
+      "command": "openCell",
+      "spinReq": {
+        "row": 5.0,
+        "column": 5.0
+      },
+      "data": {
+        "code": 200,
+        "nextTile": 3.98,
+        "win": true,
+        "cashout": 14763.97,
+        "openCell": {
+          "columns": 5,
+          "rows": 5,
+          "cellNumber": 25
+        }
+      }
+    },
+    {
+      "command": "openCell",
+      "spinReq": {
+        "row": 2.0,
+        "column": 1.0
+      },
+      "data": {
+        "code": 200,
+        "nextTile": 4.9,
+        "win": true,
+        "cashout": 17927.67,
+        "openCell": {
+          "columns": 1,
+          "rows": 2,
+          "cellNumber": 6
+        }
+      }
+    },
+    {
+      "command": "openCell",
+      "spinReq": {
+        "row": 3.0,
+        "column": 1.0
+      },
+      "data": {
+        "code": 200,
+        "nextTile": 6.12,
+        "win": true,
+        "cashout": 22064.83,
+        "openCell": {
+          "columns": 1,
+          "rows": 3,
+          "cellNumber": 11
+        }
+      }
+    },
+    {
+      "command": "cashOut",
+      "spinReq": {},
+      "data": {
+        "mines": [
+          {
+            "columns": 1,
+            "rows": 1,
+            "cellNumber": 1
+          },
+          {
+            "columns": 2,
+            "rows": 2,
+            "cellNumber": 7
+          },
+          {
+            "columns": 2,
+            "rows": 3,
+            "cellNumber": 12
+          }
+        ],
+        "betAmount": 4500.0,
+        "code": 200,
+        "winAmount": 22064.83,
+        "balance": 3128081.34,
+        "multiplier": 4.9,
+        "coefficientSum": 4.9,
+        "currency": "IDR",
+        "win": true,
+        "isMaxWinAutoCashOut": false
+      }
+    }
+  ]
+}

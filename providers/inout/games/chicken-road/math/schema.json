@@ -1,0 +1,158 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:inout:chicken-road:math:1",
+  "title": "chicken-road observed per-round math",
+  "type": "object",
+  "required": [
+    "schema_version",
+    "provider",
+    "game_code",
+    "round_id",
+    "currency",
+    "complete",
+    "spinReq",
+    "data",
+    "finishReq",
+    "substeps"
+  ],
+  "properties": {
+    "schema_version": {
+      "const": 1
+    },
+    "provider": {
+      "const": "INOUT"
+    },
+    "game_code": {
+      "const": "chicken-road"
+    },
+    "round_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "server_round_id": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "currency": {
+      "const": "USD"
+    },
+    "complete": {
+      "type": "boolean"
+    },
+    "spinReq": {
+      "$ref": "#/$defs/request"
+    },
+    "finishReq": {
+      "$ref": "#/$defs/request"
+    },
+    "data": {
+      "$ref": "#/$defs/result"
+    },
+    "substeps": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "spinReq",
+          "data"
+        ],
+        "properties": {
+          "spinReq": {
+            "$ref": "#/$defs/request"
+          },
+          "data": {
+            "$ref": "#/$defs/result"
+          }
+        },
+        "additionalProperties": true
+      }
+    },
+    "fairness": {
+      "type": "object",
+      "additionalProperties": true
+    },
+    "history": {
+      "type": "object",
+      "additionalProperties": true
+    }
+  },
+  "additionalProperties": true,
+  "$defs": {
+    "request": {
+      "type": "object",
+      "required": [
+        "action"
+      ],
+      "properties": {
+        "action": {
+          "enum": [
+            "bet",
+            "step",
+            "withdraw"
+          ]
+        },
+        "payload": {
+          "type": "object",
+          "additionalProperties": true
+        }
+      },
+      "additionalProperties": true
+    },
+    "money": {
+      "type": "string",
+      "pattern": "^-?[0-9]+(?:\\.[0-9]+)?$"
+    },
+    "result": {
+      "type": "object",
+      "required": [
+        "isFinished",
+        "coeff",
+        "winAmount",
+        "difficulty",
+        "betAmount",
+        "currency"
+      ],
+      "properties": {
+        "isFinished": {
+          "type": "boolean"
+        },
+        "isWin": {
+          "type": "boolean"
+        },
+        "coeff": {
+          "$ref": "#/$defs/money"
+        },
+        "winAmount": {
+          "$ref": "#/$defs/money"
+        },
+        "difficulty": {
+          "enum": [
+            "EASY",
+            "MEDIUM",
+            "HARD",
+            "DAREDEVIL"
+          ]
+        },
+        "lineNumber": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "collisionPositions": {
+          "type": "array",
+          "items": {
+            "type": "integer"
+          }
+        },
+        "betAmount": {
+          "$ref": "#/$defs/money"
+        },
+        "currency": {
+          "const": "USD"
+        }
+      },
+      "additionalProperties": true
+    }
+  }
+}

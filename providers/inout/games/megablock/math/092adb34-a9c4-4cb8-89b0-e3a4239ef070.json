@@ -1,0 +1,130 @@
+{
+  "schema_version": 1,
+  "provider": "INOUT",
+  "game_code": "megablock",
+  "round_id": "092adb34-a9c4-4cb8-89b0-e3a4239ef070",
+  "round_id_source": "Official get-my-bets-history id; chronological, timestamp, bet, currency and win matched",
+  "server_round_id": "092adb34-a9c4-4cb8-89b0-e3a4239ef070",
+  "currency": "USD",
+  "complete": true,
+  "spinReq": {
+    "action": "play",
+    "payload": {
+      "amount": 0.12,
+      "currency": "USD",
+      "value": {
+        "difficulty": "MEDIUM"
+      }
+    }
+  },
+  "data": {
+    "status": "lose",
+    "bet": {
+      "amount": "0.12",
+      "currency": "USD",
+      "decimalPlaces": 2
+    },
+    "isFinished": true,
+    "isWin": false,
+    "coeff": 0,
+    "winAmount": "0",
+    "difficulty": "MEDIUM",
+    "lineNumber": 2,
+    "collisionPositions": [
+      2,
+      14,
+      3
+    ]
+  },
+  "finishReq": {
+    "action": "step",
+    "payload": {
+      "lineNumber": 2
+    }
+  },
+  "substeps": [
+    {
+      "spinReq": {
+        "action": "play",
+        "payload": {
+          "amount": 0.12,
+          "currency": "USD",
+          "value": {
+            "difficulty": "MEDIUM"
+          }
+        }
+      },
+      "data": {
+        "status": "in-game",
+        "bet": {
+          "amount": "0.12",
+          "currency": "USD",
+          "decimalPlaces": 2
+        },
+        "isFinished": false,
+        "coeff": 0,
+        "winAmount": "0",
+        "difficulty": "MEDIUM"
+      }
+    },
+    {
+      "spinReq": {
+        "action": "step",
+        "payload": {
+          "lineNumber": 0
+        }
+      },
+      "data": {
+        "status": "in-game",
+        "bet": {
+          "amount": "0.12",
+          "currency": "USD",
+          "decimalPlaces": 2
+        },
+        "isFinished": false,
+        "coeff": 1.09,
+        "winAmount": "0.13",
+        "difficulty": "MEDIUM",
+        "lineNumber": 0
+      }
+    },
+    {
+      "spinReq": {
+        "action": "step",
+        "payload": {
+          "lineNumber": 1
+        }
+      },
+      "data": {
+        "status": "in-game",
+        "bet": {
+          "amount": "0.12",
+          "currency": "USD",
+          "decimalPlaces": 2
+        },
+        "isFinished": false,
+        "coeff": 1.24,
+        "winAmount": "0.14",
+        "difficulty": "MEDIUM",
+        "lineNumber": 1
+      }
+    }
+  ],
+  "capture_round_id": "20261116T111932716134+0800-0003",
+  "fairness": {
+    "decimal": "8.667147524781141e+153",
+    "clientSeed": "bde582c8099aeb0f",
+    "serverSeed": "ebb0bf53b98b9b4b397604069106e5eb94acb775",
+    "combinedHash": "a57c2276da012c347df575b77d245ae35991200148b5ebc3a4abd092164bfc7e199d3e7b91eaab9116bee414ac5d522a76a4384f67ea24c8661b689e837715e4",
+    "hashedServerSeed": "0e0fa5553b4713602a3a20ce917c20e687c0cd1ffbef2ff3de35d50dee1c081446085210ee6519f5b5b6de1c8d5119e6fef05d08b590889fffa40ebe63446ff3"
+  },
+  "history": {
+    "createdAt": "2026-11-16T03:19:38.111Z",
+    "betAmount": 0.12,
+    "win": 0,
+    "withdrawCoeff": 0,
+    "gameMeta": {
+      "coeff": "0"
+    }
+  }
+}

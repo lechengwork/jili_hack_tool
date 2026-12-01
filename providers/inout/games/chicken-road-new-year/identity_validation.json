@@ -1,0 +1,15 @@
+{
+  "provider": "INOUT",
+  "code": "chicken-road-new-year",
+  "official_catalog_id": "26ef2d11-ab80-4ad1-8686-996417453524",
+  "platform_id": null,
+  "launch_host": "chicken-road-new-year.inout.games",
+  "verified": true,
+  "scope": "Official free Demo identity, 10 captured rounds, own frontend and offline EASY visual verification; not CMS/real-money validation.",
+  "frontend_scripts": {
+    "static/js/852.8fe9c682.js": "484bce67b6d4519b56daafab7c01a682bea6549c1e7e244b6ee903479ae7fa3e",
+    "static/js/lib-react.7917ab31.js": "3ae7bb58a74c40c71cbc436c584b820e8e8337156710772062c89e0bccd7800d",
+    "static/js/lib-axios.a373f4be.js": "9f6183dbd74e99eb0f8ef16e3ded4c6ad60be10c48181f17ee8dc93477670ccf",
+    "static/js/index.31287e07.js": "a8d3907963e7faec633549e3cf2c5dd6993e8009a69ada5ac5fd6bc2a9cb6eaf"
+  }
+}

@@ -1,0 +1,1 @@
+import{cK as a}from"../ce331ecdb466-main.js";import{a as t}from"./gameService-AqXngC8J.js";const i=e=>{e.send({type:"ApplyWhiteLabel",payload:a()})},r=e=>{t(e).catch(s=>{console.warn("[session] engine-requested resync failed",s)})};export{r as a,i as b};

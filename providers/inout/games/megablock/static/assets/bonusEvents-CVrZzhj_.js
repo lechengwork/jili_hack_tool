@@ -1,0 +1,1 @@
+import{r as a,a as i}from"./spinReadyRelease-D40YPdKC.js";import{h as r}from"./engineBonusEvents-4vp3cBCV.js";const u=({engine:n,roundRequestGate:s})=>{const t={engine:n,isSpinReadyStale:s.isRequestInFlight};return e=>{if(e.type==="SpinReady"){a(t);return}i(e)&&r(e)}};export{u as s};

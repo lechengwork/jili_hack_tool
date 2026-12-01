@@ -1,0 +1,857 @@
+{
+  "game": "INOUT Chicken Road Ice",
+  "source_scope": "All existing gameplay math fields, including tool metadata and containers; excludes credentials and unrelated lobby/telemetry API fields.",
+  "rounds": 10,
+  "field_paths": 60,
+  "documented_paths": 60,
+  "confidence_counts": {
+    "已確認": 55,
+    "可判讀": 5
+  },
+  "unmapped_paths": [],
+  "new_online_rounds": 0,
+  "source_math_sha256": {
+    "math/1517374c-701c-431f-9682-d02b76bdc752.json": "d6d8950cac010f1806576afe6e88e0557aceea3564f646479a55413345bc2a04",
+    "math/21127924-794c-4171-9153-4f2ec7f18c49.json": "65cdf40418d715cf36d8900d72810e2628d76e9582855861f42efd166f68766d",
+    "math/3faa7bf9-63dc-4b25-b2a6-cf9d9de57bff.json": "46e68a767440cd073192814a6282b9f4a22586c393dd1f3ab16592d71cd485d8",
+    "math/6c084b83-449d-4243-af5a-a38a7232c868.json": "c7da2dbeb01eeb2d1dfe6dc92bdacf1033bbfb9ccd77788773e563dc9254743c",
+    "math/aba3b731-9fdb-4821-95f2-80443c97cba6.json": "37541795975fa57b339b2996b3294fd57a80e231aebe6ead6eb70570caa4e1e9",
+    "math/aefc5607-ccb1-480e-b7d6-cad653521ee8.json": "106012f8dbd5826ea05e70f2a5c6e4bcd6180e6a9e6584133ae7a9c46495534e",
+    "math/c44c9c40-fe5a-46f9-9d20-23fd627ac015.json": "d091bcd4eeca14db71b2f0f52beff7dfe48cd9e5e2004a1b1edfd2b949452321",
+    "math/d6564828-ffc0-4445-bc39-bb8ad76ead50.json": "c9d6909b44afe804f66bae7dc083b3edec806716258c4445098393207f99e0f9",
+    "math/f9d903e7-a0d5-48ee-b688-626677ef535e.json": "3ae942e9abd7e1d115a09be292901737a45ad5ded7abbfff30973d8f66bac56a",
+    "math/faad989f-c01e-4001-9a02-6842f18ab952.json": "095c3e265b26c815ec665d605f286809175ac1cfacb667782bf2782eff0c90b3"
+  },
+  "fields": [
+    {
+      "path": "schema_version",
+      "types": [
+        "integer"
+      ],
+      "examples": [
+        "1"
+      ],
+      "observed_in_rounds": 10,
+      "meaning": "本機 math 介面格式版本；不是遊戲服務端版本。",
+      "confidence": "已確認",
+      "evidence": "本款 adapter/capture 建立的外層欄位；與原始包對照"
+    },
+    {
+      "path": "provider",
+      "types": [
+        "string"
+      ],
+      "examples": [
+        "\"INOUT\""
+      ],
+      "observed_in_rounds": 10,
+      "meaning": "本機紀錄的供應商名稱。",
+      "confidence": "已確認",
+      "evidence": "本款 adapter/capture 建立的外層欄位；與原始包對照"
+    },
+    {
+      "path": "game_code",
+      "types": [
+        "string"
+      ],
+      "examples": [
+        "\"chicken-road-new-year\""
+      ],
+      "observed_in_rounds": 10,
+      "meaning": "已核對的供應商原始遊戲代碼；不是 CMS 平台 ID。",
+      "confidence": "已確認",
+      "evidence": "本款 adapter/capture 建立的外層欄位；與原始包對照"
+    },
+    {
+      "path": "round_id",
+      "types": [
+        "string"
+      ],
+      "examples": [
+        "識別／種子文字（例值省略）"
+      ],
+      "observed_in_rounds": 10,
+      "meaning": "本回合識別字串；PP 是 rid，INOUT 是已對回歷史的原始 UUID。不可轉浮點數。",
+      "confidence": "已確認",
+      "evidence": "本款 adapter/capture 建立的外層欄位；與原始包對照"
+    },
+    {
+      "path": "server_round_id",
+      "types": [
+        "string"
+      ],
+      "examples": [
+        "識別／種子文字（例值省略）"
+      ],
+      "observed_in_rounds": 10,
+      "meaning": "已核對的官網歷史原始單號，與 round_id 一致。",
+      "confidence": "已確認",
+      "evidence": "本款 adapter/capture 建立的外層欄位；與原始包對照"
+    },
+    {
+      "path": "round_id_source",
+      "types": [
+        "string"
+      ],
+      "examples": [
+        "識別／種子文字（例值省略）"
+      ],
+      "observed_in_rounds": 10,
+      "meaning": "工具記錄的單號取得／關聯依據，不是隨機結果。",
+      "confidence": "已確認",
+      "evidence": "本款 adapter/capture 建立的外層欄位；與原始包對照"
+    },
+    {
+      "path": "currency",
+      "types": [
+        "string"
+      ],
+      "examples": [
+        "\"USD\""
+      ],
+      "observed_in_rounds": 10,
+      "meaning": "本檔來源幣別；所有金額以該幣別解讀，不能混幣別加總。",
+      "confidence": "已確認",
+      "evidence": "本款 adapter/capture 建立的外層欄位；與原始包對照"
+    },
+    {
+      "path": "complete",
+      "types": [
+        "boolean"
+      ],
+      "examples": [
+        "true"
+      ],
+      "observed_in_rounds": 10,
+      "meaning": "工具判定本回合已有終局；false 代表仍在進行，不是錯誤或輸掉。",
+      "confidence": "已確認",
+      "evidence": "本款 adapter/capture 建立的外層欄位；與原始包對照"
+    },
+    {
+      "path": "spinReq",
+      "types": [
+        "object"
+      ],
+      "examples": [
+        "{}／[]"
+      ],
+      "observed_in_rounds": 10,
+      "meaning": "原始輸入物件；欄位依這個動作解讀。",
+      "confidence": "已確認",
+      "evidence": "INTERFACE.md／原始實包與 adapter"
+    },
+    {
+      "path": "spinReq.action",
+      "types": [
+        "string"
+      ],
+      "examples": [
+        "\"bet\""
+      ],
+      "observed_in_rounds": 10,
+      "meaning": "本次原始動作。MegaBlock：play/step/payout；兩款 Chicken Road：bet/step/withdraw。",
+      "confidence": "已確認",
+      "evidence": "INTERFACE.md／原始實包與 adapter"
+    },
+    {
+      "path": "spinReq.payload",
+      "types": [
+        "object"
+      ],
+      "examples": [
+        "{}／[]"
+      ],
+      "observed_in_rounds": 10,
+      "meaning": "此動作的原始參數物件。",
+      "confidence": "已確認",
+      "evidence": "INTERFACE.md／原始實包與 adapter"
+    },
+    {
+      "path": "spinReq.payload.betAmount",
+      "types": [
+        "string"
+      ],
+      "examples": [
+        "\"0.120000000\""
+      ],
+      "observed_in_rounds": 10,
+      "meaning": "兩款 Chicken Road 的字串下注額／回應本金；輸入保留 9 位小數表示，回應本批 \"0.12\"，皆為 USD。",
+      "confidence": "已確認",
+      "evidence": "INTERFACE.md／原始實包與 adapter"
+    },
+    {
+      "path": "spinReq.payload.currency",
+      "types": [
+        "string"
+      ],
+      "examples": [
+        "\"USD\""
+      ],
+      "observed_in_rounds": 10,
+      "meaning": "本檔來源幣別；所有金額以該幣別解讀，不能混幣別加總。",
+      "confidence": "已確認",
+      "evidence": "INTERFACE.md／原始實包與 adapter"
+    },
+    {
+      "path": "spinReq.payload.difficulty",
+      "types": [
+        "string"
+      ],
+      "examples": [
+        "\"DAREDEVIL\"",
+        "\"EASY\"",
+        "\"HARD\""
+      ],
+      "observed_in_rounds": 10,
+      "meaning": "難度模式：EASY、MEDIUM、HARD、DAREDEVIL。Road 畫面 Hardcore 對應 DAREDEVIL。",
+      "confidence": "已確認",
+      "evidence": "INTERFACE.md／原始實包與 adapter"
+    },
+    {
+      "path": "data",
+      "types": [
+        "object"
+      ],
+      "examples": [
+        "{}／[]"
+      ],
+      "observed_in_rounds": 10,
+      "meaning": "該訊息的原始應用層結果；逐欄位說明見子路徑。",
+      "confidence": "已確認",
+      "evidence": "INTERFACE.md／原始實包與 adapter"
+    },
+    {
+      "path": "data.isFinished",
+      "types": [
+        "boolean"
+      ],
+      "examples": [
+        "true"
+      ],
+      "observed_in_rounds": 10,
+      "meaning": "服務端是否已結束這一局；中途 step=false，終局才 true。",
+      "confidence": "已確認",
+      "evidence": "INTERFACE.md／原始實包與 adapter"
+    },
+    {
+      "path": "data.isWin",
+      "types": [
+        "boolean"
+      ],
+      "examples": [
+        "false",
+        "true"
+      ],
+      "observed_in_rounds": 10,
+      "meaning": "終局是否中獎／成功收款；未出現不能自行當作 false 終局。",
+      "confidence": "已確認",
+      "evidence": "INTERFACE.md／原始實包與 adapter"
+    },
+    {
+      "path": "data.coeff",
+      "types": [
+        "string"
+      ],
+      "examples": [
+        "\"0.00\"",
+        "\"1.01\"",
+        "\"1.03\""
+      ],
+      "observed_in_rounds": 10,
+      "meaning": "當前可收款／終局回收倍數（含本金）；開局與落敗為 0。MegaBlock 用數字，Chicken Road 用字串。",
+      "confidence": "已確認",
+      "evidence": "INTERFACE.md／原始實包與 adapter"
+    },
+    {
+      "path": "data.winAmount",
+      "types": [
+        "string"
+      ],
+      "examples": [
+        "\"0\"",
+        "\"0.12\"",
+        "\"0.16\""
+      ],
+      "observed_in_rounds": 10,
+      "meaning": "中途為當下可領金額，終局為總回收；只在真正結束時入帳一次，不能把各步相加。",
+      "confidence": "已確認",
+      "evidence": "INTERFACE.md／原始實包與 adapter"
+    },
+    {
+      "path": "data.difficulty",
+      "types": [
+        "string"
+      ],
+      "examples": [
+        "\"DAREDEVIL\"",
+        "\"EASY\"",
+        "\"HARD\""
+      ],
+      "observed_in_rounds": 10,
+      "meaning": "難度模式：EASY、MEDIUM、HARD、DAREDEVIL。Road 畫面 Hardcore 對應 DAREDEVIL。",
+      "confidence": "已確認",
+      "evidence": "INTERFACE.md／原始實包與 adapter"
+    },
+    {
+      "path": "data.lineNumber",
+      "types": [
+        "integer"
+      ],
+      "examples": [
+        "0",
+        "1",
+        "2"
+      ],
+      "observed_in_rounds": 10,
+      "meaning": "從 0 起的步／路段索引；0 是第一步，不是第 0 局。開局尚未回傳時不能強補。",
+      "confidence": "已確認",
+      "evidence": "INTERFACE.md／原始實包與 adapter"
+    },
+    {
+      "path": "data.collisionPositions",
+      "types": [
+        "array"
+      ],
+      "examples": [
+        "{}／[]"
+      ],
+      "observed_in_rounds": 10,
+      "meaning": "終局揭示的碰撞／危險落點索引清單。這批輸局最小值=最後 lineNumber、收款時最小值在其後；可判讀為路徑結果／演出資料，完整陣列生成規則未推導，不當盤面倍率。",
+      "confidence": "可判讀",
+      "evidence": "本款獨立 10 局檢查；保留完整清單，不套另一款生成規則"
+    },
+    {
+      "path": "data.collisionPositions[]",
+      "types": [
+        "integer"
+      ],
+      "examples": [
+        "0",
+        "1",
+        "10"
+      ],
+      "observed_in_rounds": 10,
+      "meaning": "終局揭示的碰撞／危險落點索引清單。這批輸局最小值=最後 lineNumber、收款時最小值在其後；可判讀為路徑結果／演出資料，完整陣列生成規則未推導，不當盤面倍率。",
+      "confidence": "可判讀",
+      "evidence": "本款獨立 10 局檢查；保留完整清單，不套另一款生成規則"
+    },
+    {
+      "path": "data.betAmount",
+      "types": [
+        "string"
+      ],
+      "examples": [
+        "\"0.12\""
+      ],
+      "observed_in_rounds": 10,
+      "meaning": "兩款 Chicken Road 的字串下注額／回應本金；輸入保留 9 位小數表示，回應本批 \"0.12\"，皆為 USD。",
+      "confidence": "已確認",
+      "evidence": "INTERFACE.md／原始實包與 adapter"
+    },
+    {
+      "path": "data.currency",
+      "types": [
+        "string"
+      ],
+      "examples": [
+        "\"USD\""
+      ],
+      "observed_in_rounds": 10,
+      "meaning": "本檔來源幣別；所有金額以該幣別解讀，不能混幣別加總。",
+      "confidence": "已確認",
+      "evidence": "INTERFACE.md／原始實包與 adapter"
+    },
+    {
+      "path": "finishReq",
+      "types": [
+        "object"
+      ],
+      "examples": [
+        "{}／[]"
+      ],
+      "observed_in_rounds": 10,
+      "meaning": "與頂層 data 對應的最後一筆原始請求。",
+      "confidence": "已確認",
+      "evidence": "INTERFACE.md／原始實包與 adapter"
+    },
+    {
+      "path": "finishReq.action",
+      "types": [
+        "string"
+      ],
+      "examples": [
+        "\"step\"",
+        "\"withdraw\""
+      ],
+      "observed_in_rounds": 10,
+      "meaning": "本次原始動作。MegaBlock：play/step/payout；兩款 Chicken Road：bet/step/withdraw。",
+      "confidence": "已確認",
+      "evidence": "INTERFACE.md／原始實包與 adapter"
+    },
+    {
+      "path": "substeps",
+      "types": [
+        "array"
+      ],
+      "examples": [
+        "{}／[]"
+      ],
+      "observed_in_rounds": 10,
+      "meaning": "最終結果之前的有序交換；含開局，不重複放最後結果。",
+      "confidence": "已確認",
+      "evidence": "INTERFACE.md／原始實包與 adapter"
+    },
+    {
+      "path": "substeps[]",
+      "types": [
+        "object"
+      ],
+      "examples": [
+        "{}／[]"
+      ],
+      "observed_in_rounds": 10,
+      "meaning": "最終結果之前的有序交換；含開局，不重複放最後結果。",
+      "confidence": "已確認",
+      "evidence": "INTERFACE.md／原始實包與 adapter"
+    },
+    {
+      "path": "substeps[].spinReq",
+      "types": [
+        "object"
+      ],
+      "examples": [
+        "{}／[]"
+      ],
+      "observed_in_rounds": 10,
+      "meaning": "原始輸入物件；欄位依這個動作解讀。",
+      "confidence": "已確認",
+      "evidence": "INTERFACE.md／原始實包與 adapter"
+    },
+    {
+      "path": "substeps[].spinReq.action",
+      "types": [
+        "string"
+      ],
+      "examples": [
+        "\"bet\"",
+        "\"step\""
+      ],
+      "observed_in_rounds": 10,
+      "meaning": "本次原始動作。MegaBlock：play/step/payout；兩款 Chicken Road：bet/step/withdraw。",
+      "confidence": "已確認",
+      "evidence": "INTERFACE.md／原始實包與 adapter"
+    },
+    {
+      "path": "substeps[].spinReq.payload",
+      "types": [
+        "object"
+      ],
+      "examples": [
+        "{}／[]"
+      ],
+      "observed_in_rounds": 10,
+      "meaning": "此動作的原始參數物件。",
+      "confidence": "已確認",
+      "evidence": "INTERFACE.md／原始實包與 adapter"
+    },
+    {
+      "path": "substeps[].spinReq.payload.betAmount",
+      "types": [
+        "string"
+      ],
+      "examples": [
+        "\"0.120000000\""
+      ],
+      "observed_in_rounds": 10,
+      "meaning": "兩款 Chicken Road 的字串下注額／回應本金；輸入保留 9 位小數表示，回應本批 \"0.12\"，皆為 USD。",
+      "confidence": "已確認",
+      "evidence": "INTERFACE.md／原始實包與 adapter"
+    },
+    {
+      "path": "substeps[].spinReq.payload.currency",
+      "types": [
+        "string"
+      ],
+      "examples": [
+        "\"USD\""
+      ],
+      "observed_in_rounds": 10,
+      "meaning": "本檔來源幣別；所有金額以該幣別解讀，不能混幣別加總。",
+      "confidence": "已確認",
+      "evidence": "INTERFACE.md／原始實包與 adapter"
+    },
+    {
+      "path": "substeps[].spinReq.payload.difficulty",
+      "types": [
+        "string"
+      ],
+      "examples": [
+        "\"DAREDEVIL\"",
+        "\"EASY\"",
+        "\"HARD\""
+      ],
+      "observed_in_rounds": 10,
+      "meaning": "難度模式：EASY、MEDIUM、HARD、DAREDEVIL。Road 畫面 Hardcore 對應 DAREDEVIL。",
+      "confidence": "已確認",
+      "evidence": "INTERFACE.md／原始實包與 adapter"
+    },
+    {
+      "path": "substeps[].data",
+      "types": [
+        "object"
+      ],
+      "examples": [
+        "{}／[]"
+      ],
+      "observed_in_rounds": 10,
+      "meaning": "該訊息的原始應用層結果；逐欄位說明見子路徑。",
+      "confidence": "已確認",
+      "evidence": "INTERFACE.md／原始實包與 adapter"
+    },
+    {
+      "path": "substeps[].data.isFinished",
+      "types": [
+        "boolean"
+      ],
+      "examples": [
+        "false"
+      ],
+      "observed_in_rounds": 10,
+      "meaning": "服務端是否已結束這一局；中途 step=false，終局才 true。",
+      "confidence": "已確認",
+      "evidence": "INTERFACE.md／原始實包與 adapter"
+    },
+    {
+      "path": "substeps[].data.coeff",
+      "types": [
+        "string"
+      ],
+      "examples": [
+        "\"0.00\"",
+        "\"1.01\"",
+        "\"1.03\""
+      ],
+      "observed_in_rounds": 10,
+      "meaning": "當前可收款／終局回收倍數（含本金）；開局與落敗為 0。MegaBlock 用數字，Chicken Road 用字串。",
+      "confidence": "已確認",
+      "evidence": "INTERFACE.md／原始實包與 adapter"
+    },
+    {
+      "path": "substeps[].data.winAmount",
+      "types": [
+        "string"
+      ],
+      "examples": [
+        "\"0\"",
+        "\"0.12\"",
+        "\"0.14\""
+      ],
+      "observed_in_rounds": 10,
+      "meaning": "中途為當下可領金額，終局為總回收；只在真正結束時入帳一次，不能把各步相加。",
+      "confidence": "已確認",
+      "evidence": "INTERFACE.md／原始實包與 adapter"
+    },
+    {
+      "path": "substeps[].data.difficulty",
+      "types": [
+        "string"
+      ],
+      "examples": [
+        "\"DAREDEVIL\"",
+        "\"EASY\"",
+        "\"HARD\""
+      ],
+      "observed_in_rounds": 10,
+      "meaning": "難度模式：EASY、MEDIUM、HARD、DAREDEVIL。Road 畫面 Hardcore 對應 DAREDEVIL。",
+      "confidence": "已確認",
+      "evidence": "INTERFACE.md／原始實包與 adapter"
+    },
+    {
+      "path": "substeps[].data.betAmount",
+      "types": [
+        "string"
+      ],
+      "examples": [
+        "\"0.12\""
+      ],
+      "observed_in_rounds": 10,
+      "meaning": "兩款 Chicken Road 的字串下注額／回應本金；輸入保留 9 位小數表示，回應本批 \"0.12\"，皆為 USD。",
+      "confidence": "已確認",
+      "evidence": "INTERFACE.md／原始實包與 adapter"
+    },
+    {
+      "path": "substeps[].data.currency",
+      "types": [
+        "string"
+      ],
+      "examples": [
+        "\"USD\""
+      ],
+      "observed_in_rounds": 10,
+      "meaning": "本檔來源幣別；所有金額以該幣別解讀，不能混幣別加總。",
+      "confidence": "已確認",
+      "evidence": "INTERFACE.md／原始實包與 adapter"
+    },
+    {
+      "path": "substeps[].spinReq.payload.lineNumber",
+      "types": [
+        "integer"
+      ],
+      "examples": [
+        "0",
+        "1",
+        "2"
+      ],
+      "observed_in_rounds": 9,
+      "meaning": "從 0 起的步／路段索引；0 是第一步，不是第 0 局。開局尚未回傳時不能強補。",
+      "confidence": "已確認",
+      "evidence": "INTERFACE.md／原始實包與 adapter"
+    },
+    {
+      "path": "substeps[].data.lineNumber",
+      "types": [
+        "integer"
+      ],
+      "examples": [
+        "0",
+        "1",
+        "2"
+      ],
+      "observed_in_rounds": 9,
+      "meaning": "從 0 起的步／路段索引；0 是第一步，不是第 0 局。開局尚未回傳時不能強補。",
+      "confidence": "已確認",
+      "evidence": "INTERFACE.md／原始實包與 adapter"
+    },
+    {
+      "path": "capture_round_id",
+      "types": [
+        "string"
+      ],
+      "examples": [
+        "識別／種子文字（例值省略）"
+      ],
+      "observed_in_rounds": 10,
+      "meaning": "本機 session＋成功開局序號，不是伺服器原始單號。",
+      "confidence": "已確認",
+      "evidence": "本款 adapter/capture 建立的外層欄位；與原始包對照"
+    },
+    {
+      "path": "fairness",
+      "types": [
+        "object"
+      ],
+      "examples": [
+        "{}／[]"
+      ],
+      "observed_in_rounds": 10,
+      "meaning": "歷史附帶的公平性資訊，不是機率模型或登入資料。",
+      "confidence": "已確認",
+      "evidence": "INTERFACE.md／原始實包與 adapter"
+    },
+    {
+      "path": "fairness.decimal",
+      "types": [
+        "string"
+      ],
+      "examples": [
+        "\"1.0929777634792507e+154\"",
+        "\"1.1504849931083958e+154\"",
+        "\"1.3024176849864982e+154\""
+      ],
+      "observed_in_rounds": 10,
+      "meaning": "combinedHash 的十六進位整數轉成 JavaScript Number 後的十進位字串；30/30 筆相符。這個近似表示會損失整數精度，不是金額／倍率，也不能還原完整 hash。",
+      "confidence": "已確認",
+      "evidence": "本機原生 JavaScript Number(BigInt(\"0x\"+hash)) 與 30 筆來源字串交叉核對"
+    },
+    {
+      "path": "fairness.clientSeed",
+      "types": [
+        "string"
+      ],
+      "examples": [
+        "識別／種子文字（例值省略）"
+      ],
+      "observed_in_rounds": 10,
+      "meaning": "客戶端公平性種子文字，不是登入 token；與其他公平性資料一起作事後查核。",
+      "confidence": "已確認",
+      "evidence": "INTERFACE.md／原始實包與 adapter"
+    },
+    {
+      "path": "fairness.serverSeed",
+      "types": [
+        "string"
+      ],
+      "examples": [
+        "識別／種子文字（例值省略）"
+      ],
+      "observed_in_rounds": 10,
+      "meaning": "本局完成後歷史揭示的伺服器公平性種子，不是登入憑證。",
+      "confidence": "已確認",
+      "evidence": "INTERFACE.md／原始實包與 adapter"
+    },
+    {
+      "path": "fairness.combinedHash",
+      "types": [
+        "string"
+      ],
+      "examples": [
+        "識別／種子文字（例值省略）"
+      ],
+      "observed_in_rounds": 10,
+      "meaning": "公平性頁顯示的組合雜湊值；可辨識其用途，但串接順序／nonce 等生成細節未作推導。",
+      "confidence": "可判讀",
+      "evidence": "INTERFACE.md／原始實包與 adapter"
+    },
+    {
+      "path": "fairness.hashedServerSeed",
+      "types": [
+        "string"
+      ],
+      "examples": [
+        "識別／種子文字（例值省略）"
+      ],
+      "observed_in_rounds": 10,
+      "meaning": "serverSeed 的 SHA512 摘要；現有 30 局都已核對相等。不是應用層封包簽章。",
+      "confidence": "已確認",
+      "evidence": "INTERFACE.md／原始實包與 adapter"
+    },
+    {
+      "path": "history",
+      "types": [
+        "object"
+      ],
+      "examples": [
+        "{}／[]"
+      ],
+      "observed_in_rounds": 10,
+      "meaning": "已對回單號的歷史結算快照，不重複入帳。",
+      "confidence": "已確認",
+      "evidence": "INTERFACE.md／原始實包與 adapter"
+    },
+    {
+      "path": "history.createdAt",
+      "types": [
+        "string"
+      ],
+      "examples": [
+        "\"2026-11-16T05:15:47.712Z\"",
+        "\"2026-11-16T05:17:57.511Z\"",
+        "\"2026-11-16T05:17:58.396Z\""
+      ],
+      "observed_in_rounds": 10,
+      "meaning": "歷史紀錄建立時間，UTC ISO8601；這批在 bet/play 發送到 ACK 的時間窗內，供局號關聯，不當作收款完成時間。",
+      "confidence": "已確認",
+      "evidence": "INTERFACE.md／原始實包與 adapter"
+    },
+    {
+      "path": "history.betAmount",
+      "types": [
+        "number"
+      ],
+      "examples": [
+        "0.12"
+      ],
+      "observed_in_rounds": 10,
+      "meaning": "歷史所記的本局本金，來源 USD，與開局請求核對。",
+      "confidence": "已確認",
+      "evidence": "INTERFACE.md／原始實包與 adapter"
+    },
+    {
+      "path": "history.win",
+      "types": [
+        "integer",
+        "number"
+      ],
+      "examples": [
+        "0",
+        "0.12",
+        "0.16"
+      ],
+      "observed_in_rounds": 10,
+      "meaning": "歷史所記終局總回收，與 data.winAmount 核對；不是另發一筆錢。",
+      "confidence": "已確認",
+      "evidence": "INTERFACE.md／原始實包與 adapter"
+    },
+    {
+      "path": "history.withdrawCoeff",
+      "types": [
+        "integer",
+        "number"
+      ],
+      "examples": [
+        "0",
+        "1.01",
+        "1.03"
+      ],
+      "observed_in_rounds": 10,
+      "meaning": "歷史終局／收款倍數，本批與終局 coeff 一致，落敗為 0。",
+      "confidence": "可判讀",
+      "evidence": "INTERFACE.md／原始實包與 adapter"
+    },
+    {
+      "path": "history.gameMeta",
+      "types": [
+        "object"
+      ],
+      "examples": [
+        "{}／[]"
+      ],
+      "observed_in_rounds": 10,
+      "meaning": "歷史的遊戲專屬附加資訊。",
+      "confidence": "已確認",
+      "evidence": "INTERFACE.md／原始實包與 adapter"
+    },
+    {
+      "path": "history.gameMeta.coeff",
+      "types": [
+        "string"
+      ],
+      "examples": [
+        "\"0\"",
+        "\"1.01\"",
+        "\"1.03\""
+      ],
+      "observed_in_rounds": 10,
+      "meaning": "gameMeta 中保存的結果倍數字串，本批和終局 coeff 對應。",
+      "confidence": "可判讀",
+      "evidence": "INTERFACE.md／原始實包與 adapter"
+    },
+    {
+      "path": "finishReq.payload",
+      "types": [
+        "object"
+      ],
+      "examples": [
+        "{}／[]"
+      ],
+      "observed_in_rounds": 2,
+      "meaning": "此動作的原始參數物件。",
+      "confidence": "已確認",
+      "evidence": "INTERFACE.md／原始實包與 adapter"
+    },
+    {
+      "path": "finishReq.payload.lineNumber",
+      "types": [
+        "integer"
+      ],
+      "examples": [
+        "0",
+        "2"
+      ],
+      "observed_in_rounds": 2,
+      "meaning": "從 0 起的步／路段索引；0 是第一步，不是第 0 局。開局尚未回傳時不能強補。",
+      "confidence": "已確認",
+      "evidence": "INTERFACE.md／原始實包與 adapter"
+    }
+  ],
+  "checks": {
+    "source_math_hashes_unchanged": 10,
+    "unmapped_paths": 0,
+    "collision_index_relation_matches": 10,
+    "decimal_hash_number_matches_all_inout": {
+      "checked": 30,
+      "matches": 30,
+      "mismatches": []
+    }
+  }
+}

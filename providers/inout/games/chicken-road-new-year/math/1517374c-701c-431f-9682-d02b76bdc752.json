@@ -1,0 +1,90 @@
+{
+  "schema_version": 1,
+  "provider": "INOUT",
+  "game_code": "chicken-road-new-year",
+  "round_id": "1517374c-701c-431f-9682-d02b76bdc752",
+  "server_round_id": "1517374c-701c-431f-9682-d02b76bdc752",
+  "round_id_source": "Official get-my-bets-history id; chronological, timestamp, bet, currency and win matched",
+  "currency": "USD",
+  "complete": true,
+  "spinReq": {
+    "action": "bet",
+    "payload": {
+      "betAmount": "0.120000000",
+      "currency": "USD",
+      "difficulty": "MEDIUM"
+    }
+  },
+  "data": {
+    "isFinished": true,
+    "isWin": true,
+    "coeff": "1.08",
+    "winAmount": "0.12",
+    "difficulty": "MEDIUM",
+    "lineNumber": 0,
+    "collisionPositions": [
+      21,
+      6,
+      25
+    ],
+    "betAmount": "0.12",
+    "currency": "USD"
+  },
+  "finishReq": {
+    "action": "withdraw"
+  },
+  "substeps": [
+    {
+      "spinReq": {
+        "action": "bet",
+        "payload": {
+          "betAmount": "0.120000000",
+          "currency": "USD",
+          "difficulty": "MEDIUM"
+        }
+      },
+      "data": {
+        "isFinished": false,
+        "coeff": "0.00",
+        "winAmount": "0",
+        "difficulty": "MEDIUM",
+        "betAmount": "0.12",
+        "currency": "USD"
+      }
+    },
+    {
+      "spinReq": {
+        "action": "step",
+        "payload": {
+          "lineNumber": 0
+        }
+      },
+      "data": {
+        "isFinished": false,
+        "coeff": "1.08",
+        "winAmount": "0.12",
+        "difficulty": "MEDIUM",
+        "lineNumber": 0,
+        "betAmount": "0.12",
+        "currency": "USD"
+      }
+    }
+  ],
+  "capture_round_id": "20261116T131754431455+0800-0004",
+  "fairness": {
+    "decimal": "1.0929777634792507e+154",
+    "clientSeed": "5fb6ee3506825c55",
+    "serverSeed": "f26dde72f131169af55c332279d42f79652e7634",
+    "combinedHash": "d0afa3e5e0655789f6f891aface3d76fe07a80628e149d21785febe8a4bad99da67d68efb194bc91574991193493f5dff3b1afab29b6442f62ef93be1c61753b",
+    "hashedServerSeed": "ff37cbd5e424c0fc3949daf205e7d04a37d7d4dc23c5f6db8ee12c27de8b95d9463002c70e4663f652108b2090c41b68067cb49e23a961a288dec572702ff487"
+  },
+  "history": {
+    "createdAt": "2026-11-16T05:18:01.172Z",
+    "betAmount": 0.12,
+    "win": 0.12,
+    "withdrawCoeff": 1.08,
+    "gameMeta": {
+      "coeff": "1.08"
+    }
+  }
+}

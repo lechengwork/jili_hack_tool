@@ -1,0 +1,15 @@
+{
+  "provider": "INOUT",
+  "code": "chicken-road",
+  "official_catalog_id": "34c0ff2f-bf33-45c0-a16e-8db7fe352280",
+  "platform_id": null,
+  "launch_host": "chicken-road.inout.games",
+  "verified": true,
+  "scope": "Official free Demo identity, 10 captured rounds, own frontend and offline EASY visual verification; not CMS/real-money validation.",
+  "frontend_scripts": {
+    "static/js/958.03fa3637.js": "7e56a39e87e6e124c377205331a74e94cc37b13fd06bd6b43e73b4d07efa112f",
+    "static/js/index.04accbc0.js": "c7d1b5727d3a77aa0f821254396ba752eaf54dea6bbc27fb4637ace9e622dec7",
+    "static/js/lib-react.66956bcc.js": "c6717d3e6ddce2b4988bed9d71e7a5557e05e3e52df1f788ac3b510e090d7784",
+    "static/js/lib-axios.02585cd9.js": "2350a94b9896160212d3cf596c49a480ad646557bdb421f94bdb029c699b752d"
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "schema_version": 1,
+  "game_code": "chicken-road",
+  "round_id": "6a2f1d1d-0f06-4cd7-a17b-ce5a71f79f8a",
+  "exchanges": [
+    {
+      "request_json": "[\"gameService\",{\"action\":\"bet\",\"payload\":{\"betAmount\":\"0.120000000\",\"currency\":\"USD\",\"difficulty\":\"EASY\"}}]",
+      "response_json": "[{\"isFinished\":false,\"coeff\":\"0.00\",\"winAmount\":\"0\",\"difficulty\":\"EASY\",\"betAmount\":\"0.12\",\"currency\":\"USD\"}]",
+      "request_sequence": 15,
+      "sequence": 17
+    },
+    {
+      "request_json": "[\"gameService\",{\"action\":\"step\",\"payload\":{\"lineNumber\":0}}]",
+      "response_json": "[{\"isFinished\":false,\"coeff\":\"1.03\",\"winAmount\":\"0.12\",\"difficulty\":\"EASY\",\"lineNumber\":0,\"betAmount\":\"0.12\",\"currency\":\"USD\"}]",
+      "request_sequence": 18,
+      "sequence": 19
+    },
+    {
+      "request_json": "[\"gameService\",{\"action\":\"withdraw\"}]",
+      "response_json": "[{\"isFinished\":true,\"isWin\":true,\"coeff\":\"1.03\",\"winAmount\":\"0.12\",\"difficulty\":\"EASY\",\"lineNumber\":0,\"collisionPositions\":[9],\"betAmount\":\"0.12\",\"currency\":\"USD\"}]",
+      "request_sequence": 20,
+      "sequence": 24
+    }
+  ]
+}

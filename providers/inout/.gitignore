@@ -1,0 +1,8 @@
+__pycache__/
+.venv/
+*.pyc
+*.log
+*.pid
+*.private*
+games/*/sessions/
+games/*/mock_runtime.jsonl

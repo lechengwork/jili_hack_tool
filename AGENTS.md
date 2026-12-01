@@ -6,7 +6,7 @@
 
 ## 專案與遊戲資料夾
 
-- 所有遊戲都放在同一個jili_hack_tool專案，以`games/<JILI原始gameID>/`區分。
+- JILI 遊戲放在同一個 jili_hack_tool 專案，以 `games/<JILI原始gameID>/` 區分；非 JILI 品牌依下方多品牌倉庫約定放置。
 - 每款的程式、素材、擷取資料、mock、replay及驗證結果都放在該遊戲目錄；共用傳輸層可留在`routex/`，根目錄可保留既有慣例的啟動入口。
 - 給機率團隊的逐局資料放在`games/<gameID>/math/<單號>.json`，介面說明放在`math/INTERFACE.md`，並提供該遊戲專用math proto及雙向adapter。
 - 預設直接使用專案內的遊戲資料夾；除非使用者另行要求，不建立獨立交付ZIP、dist專案或額外完整複本。
@@ -44,3 +44,11 @@
 - 可以沿用已驗證的共用傳輸工具，但每款封包結構、schema及特殊模式都須以該款實包與原始codec確認，不可直接套用696或其他遊戲的欄位／倍率／enum語意。
 - 保留未知欄位及原始表示；未確認的語意維持中性名稱並列出證據與缺口。
 - 不把真站token、session key、GRV或含憑證原始請求放入交付資料或版本控制。
+
+## 多品牌倉庫（2026-12-01 使用者指定）
+
+- 本目錄兼作抓取資料倉庫。INOUT 三款與 SPRIBE Mines 分別在 `providers/inout/`、`providers/spribe/`；各品牌保留原本 `games/<原始代碼>/` 與品牌共用工具。JILI 原路徑與清單不改。
+- 機率團隊先看根目錄 `PROVIDER_INVENTORY.md`／`provider_inventory.json`，核對 math、INTERFACE、schema／proto、adapter、capture、replay 及已抓局數。倉庫離線驗證為 `python3 check_provider_inventory.py --write-report`。
+- 保留各款原生協定及金額單位；INOUT 使用 JSON schema，SPRIBE 使用 SFS typed wire／math proto。不得強套 JILI ID、加密、schema 或 VPN 流程。平台 ID 未核對填 null，不猜測。
+- 本次是已授權四款的歸檔，不代表新遊戲／新回合擷取授權。來源工作區保留，倉庫副本不含私人 sessions、憑證、虛擬環境或執行 log；不連上游、不部署。後續機率修改以倉庫指定工作檔為準，不以來源重新複製覆蓋。
+- 歷史素材／瀏覽器報告保留原日期與限制。本次歸檔驗證不等於全語系、完整動態素材或 Windows 驗收；缺口列在交付清單及各款報告。新增／擴充驗收仍應按本款原始 metadata 與實包確認。

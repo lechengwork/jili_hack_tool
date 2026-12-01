@@ -1,0 +1,45 @@
+{
+  "date": "2026-11-16",
+  "browser": "IAB desktop viewport on macOS; native Chrome also loaded shell during development",
+  "game_mode": "megablock",
+  "source": "offline loopback only",
+  "round_id": "476557c1-12c9-4329-944e-15e7f8286cb2",
+  "original_math": {
+    "front_end_loaded": true,
+    "play_and_first_step": true,
+    "cashout_display": "0.12",
+    "last_win_display": "0.12",
+    "final_balance_display": "1000",
+    "screenshot": "validation/original.jpg"
+  },
+  "modified_math": {
+    "independent_math_copy": true,
+    "coeff": 3.33,
+    "cashout_display": "0.39",
+    "last_win_display": "0.39",
+    "final_balance_display": "1000.27",
+    "screenshots": [
+      "validation/modified-before-cashout.jpg",
+      "validation/modified-settled.jpg"
+    ]
+  },
+  "original_wire": {
+    "play_and_first_step": true,
+    "cashout_display": "0.12",
+    "last_win_display": "0.12",
+    "final_balance_display": "1000",
+    "screenshot": "validation/wire-settled.jpg"
+  },
+  "offline_adjustments": [
+    "Manifest API/ws/i18n redirected to loopback; auth is LOCALMOCK only.",
+    "External font links/imports removed at HTTP serve time; original assets retained.",
+    "Unity .br files were saved already decoded (magic bytes checked); HTTP serves without duplicate Content-Encoding.",
+    "Only exact optional gameType=megablock is treated as same selected identity; other options remain exact."
+  ],
+  "limitations": [
+    "EASY graphical path verified; other difficulty paths verified at backend only.",
+    "Unity next-step multiplier labels use original config.coefficients; no claim they track edited single-round coeff.",
+    "Unity Online count is original client presentation, not a live player connection.",
+    "No Windows or real-platform verification."
+  ]
+}

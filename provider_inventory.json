@@ -1,0 +1,108 @@
+{
+  "version": 1,
+  "archived_on": "2026-12-01",
+  "scope": "User-selected INOUT and SPRIBE deliveries only; JILI catalog remains unchanged.",
+  "games": [
+    {
+      "provider": "inout",
+      "game_code": "megablock",
+      "name": "MegaBlock",
+      "platform_id": null,
+      "rounds": 10,
+      "currency": "USD",
+      "bet": "0.12",
+      "math": "providers/inout/games/megablock/math",
+      "interface": "providers/inout/games/megablock/math/INTERFACE.md",
+      "field_guide": "providers/inout/games/megablock/math/FIELD_GUIDE.md",
+      "schema": "providers/inout/games/megablock/math/schema.json",
+      "proto": null,
+      "adapter": "providers/inout/games/megablock/math_adapter.py",
+      "capture": "providers/inout/games/megablock/capture.py",
+      "finish": "providers/inout/games/megablock/finish_capture.py",
+      "replay": "python3 providers/inout/replay.py --game megablock",
+      "url": "http://127.0.0.1:9096/game?gameMode=megablock&operatorId=LOCALMOCK&authToken=LOCALMOCK&currency=USD&lang=en",
+      "historical_browser_validation": "providers/inout/games/megablock/browser_validation.json",
+      "limitations": [
+        "USD 0.12；4個難度有後端樣本，僅 EASY 有歷史圖形驗證",
+        "路徑倍率標示來自原始設定表",
+        "未全面驗證所有語系、動態資源、Windows、其他下注／bonus／斷線恢復"
+      ]
+    },
+    {
+      "provider": "inout",
+      "game_code": "chicken-road-new-year",
+      "name": "Chicken Road Ice",
+      "platform_id": null,
+      "rounds": 10,
+      "currency": "USD",
+      "bet": "0.12",
+      "math": "providers/inout/games/chicken-road-new-year/math",
+      "interface": "providers/inout/games/chicken-road-new-year/math/INTERFACE.md",
+      "field_guide": "providers/inout/games/chicken-road-new-year/math/FIELD_GUIDE.md",
+      "schema": "providers/inout/games/chicken-road-new-year/math/schema.json",
+      "proto": null,
+      "adapter": "providers/inout/games/chicken-road-new-year/math_adapter.py",
+      "capture": "providers/inout/games/chicken-road-new-year/capture.py",
+      "finish": "providers/inout/games/chicken-road-new-year/finish_capture.py",
+      "replay": "python3 providers/inout/replay.py --game chicken-road-new-year",
+      "url": "http://127.0.0.1:9121/game?gameMode=chicken-road-new-year&operatorId=LOCALMOCK&authToken=LOCALMOCK&currency=USD&lang=en",
+      "historical_browser_validation": "providers/inout/games/chicken-road-new-year/browser_validation.json",
+      "limitations": [
+        "USD 0.12；4個難度有後端樣本，僅 EASY 有歷史圖形驗證",
+        "路徑倍率標示來自原始設定表",
+        "未全面驗證所有語系、動態資源、Windows、其他下注／bonus／斷線恢復"
+      ]
+    },
+    {
+      "provider": "inout",
+      "game_code": "chicken-road",
+      "name": "Chicken Road",
+      "platform_id": null,
+      "rounds": 10,
+      "currency": "USD",
+      "bet": "0.12",
+      "math": "providers/inout/games/chicken-road/math",
+      "interface": "providers/inout/games/chicken-road/math/INTERFACE.md",
+      "field_guide": "providers/inout/games/chicken-road/math/FIELD_GUIDE.md",
+      "schema": "providers/inout/games/chicken-road/math/schema.json",
+      "proto": null,
+      "adapter": "providers/inout/games/chicken-road/math_adapter.py",
+      "capture": "providers/inout/games/chicken-road/capture.py",
+      "finish": "providers/inout/games/chicken-road/finish_capture.py",
+      "replay": "python3 providers/inout/replay.py --game chicken-road",
+      "url": "http://127.0.0.1:9122/game?gameMode=chicken-road&operatorId=LOCALMOCK&authToken=LOCALMOCK&currency=USD&lang=en",
+      "historical_browser_validation": "providers/inout/games/chicken-road/browser_validation.json",
+      "limitations": [
+        "USD 0.12；4個難度有後端樣本，僅 EASY 有歷史圖形驗證",
+        "路徑倍率標示來自原始設定表",
+        "未全面驗證所有語系、動態資源、Windows、其他下注／bonus／斷線恢復"
+      ]
+    },
+    {
+      "provider": "spribe",
+      "game_code": "mines",
+      "name": "Mines",
+      "platform_id": "118022005",
+      "rounds": 45,
+      "currency": "IDR",
+      "bet": "4500",
+      "math": "providers/spribe/games/mines/math",
+      "interface": "providers/spribe/games/mines/math/INTERFACE.md",
+      "field_guide": "providers/spribe/games/mines/math/FIELD_GUIDE.md",
+      "schema": null,
+      "proto": "providers/spribe/games/mines/math_mines.proto",
+      "adapter": "providers/spribe/math_adapter.py",
+      "capture": "providers/spribe/capture.py",
+      "finish": "providers/spribe/export_math.py",
+      "replay": "python3 providers/spribe/replay.py",
+      "url": "http://127.0.0.1:9097/launch",
+      "historical_browser_validation": "providers/spribe/games/mines/replay_validation.json",
+      "limitations": [
+        "IDR 4500／3顆地雷，39手動＋6 autoPlay",
+        "capture_round_id 是本機編號，不是原始伺服器單號",
+        "手動有歷史圖形驗證；autoPlay 僅協定回放驗證",
+        "未全面驗證所有語系、動態資源、Windows、其他下注／最高派彩／斷線恢復"
+      ]
+    }
+  ]
+}

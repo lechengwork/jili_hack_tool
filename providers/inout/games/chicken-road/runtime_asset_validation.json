@@ -1,0 +1,544 @@
+{
+  "code": "chicken-road",
+  "validated_files": 126,
+  "files": {
+    "favicon-16x16.png": {
+      "bytes": 604,
+      "sha256": "0142b48fb3e61ac78e1ff15b791c11c8e6d6058b18417138774d93a5d3bef0dd"
+    },
+    "favicon-144x144.png": {
+      "bytes": 7419,
+      "sha256": "8e94c05fcfa8c8785ed6820af81ded3dfe8d98e9501923d706e55364759923bd"
+    },
+    "favicon.ico": {
+      "bytes": 372526,
+      "sha256": "3c0dc366d07d36f041528307c51071c0041e4d8351dafc695521a1d12e2f4836"
+    },
+    "favicon-128x128.png": {
+      "bytes": 6548,
+      "sha256": "c2c1abd3c4c77d39b75507ff3c442cd99926472ed1accbcf5ae7979656e784df"
+    },
+    "index.html": {
+      "bytes": 7689,
+      "sha256": "4fb0cefc6f7d5078339f36b14384b4463192d5539a18b5d489bdeff13a95e487"
+    },
+    "favicon-512x512.png": {
+      "bytes": 32096,
+      "sha256": "fcb96d4a62e9744947fdaf45e072e27cf48671577afd59773bdd235bfc0b5b2c"
+    },
+    "favicon-114x114.png": {
+      "bytes": 5649,
+      "sha256": "7aa621c46899a4e91756ad9353a759fab197c87fd071b3152976bde23c7bba9d"
+    },
+    "favicon-60x60.png": {
+      "bytes": 2807,
+      "sha256": "91ea5e7724399d0826a9f9a1a07cd28b03aeee72b1c5760b64e8d377b272b42b"
+    },
+    "favicon-180x180.png": {
+      "bytes": 9364,
+      "sha256": "1299736688f683b1a244e888ae1a94e3cc1f2c3d1c940187d4dea9dbea3c0e95"
+    },
+    "favicon-96x96.png": {
+      "bytes": 4734,
+      "sha256": "3adb462c43a65695f970ed06ffc8debe9de7f178a87ec4ab4b9fff5fab086c4e"
+    },
+    "favicon-72x72.png": {
+      "bytes": 3438,
+      "sha256": "187fc3c6927da53a2cd76005310c32fdcfa44d2c24f5c05dd2e8478071fa1a68"
+    },
+    "manifest.json": {
+      "bytes": 1092,
+      "sha256": "e5103ec9f26a776fd564c27909814083aa1f88f1087bffb55454edb809c8feab"
+    },
+    "favicon-152x152.png": {
+      "bytes": 7766,
+      "sha256": "20833b037dab6796e4b2b9730f11bf2c38c098003512f5b7035a1b979e57092f"
+    },
+    "favicon-57x57.png": {
+      "bytes": 2670,
+      "sha256": "d33fadf4b5b9bb24188a32042e613653ec51ce7365708782427070793c59b842"
+    },
+    "favicon-120x120.png": {
+      "bytes": 6047,
+      "sha256": "b4a9e6c9840d15266153a497f2e9f09d1540f0c360c227f2fe144dcb84d34d43"
+    },
+    "favicon-192x192.png": {
+      "bytes": 9968,
+      "sha256": "80e3f9b3a81e6bbf994266ba7a0a64784dcfb7b754e25f6509dad6ffd99df843"
+    },
+    "favicon.svg": {
+      "bytes": 6110,
+      "sha256": "f6cd8718a675695868a4f698148ee587a8de2836d387c3233519f0a5271ed386"
+    },
+    "favicon-32x32.png": {
+      "bytes": 1355,
+      "sha256": "ce1c25c58591deb27987441d2de3f5e63a96176405d5d96808c17d181a4d86e9"
+    },
+    "favicon-384x384.png": {
+      "bytes": 22538,
+      "sha256": "4fb69b290d1c9e3b565251ddae67d6c43f6854b6b93948d25c4b86d28226448e"
+    },
+    "favicon-76x76.png": {
+      "bytes": 3630,
+      "sha256": "eadf8e9c4252cd8ea54b92f5fc05a88e63e1c982f5680c78a911bd4d4f073f0f"
+    },
+    "static/svg/logo_mobile.57d4dc22.svg": {
+      "bytes": 4696,
+      "sha256": "8f8b9e36e4868ef6a52f615a7033ebfaa3d0d6df86a512b8a638e05e08513918"
+    },
+    "static/svg/logo-menu.4a9c7cb3.svg": {
+      "bytes": 5905,
+      "sha256": "9aca59a406bb57c4dd503cd5fcf1907219afc53045c73739a1802cc736e6a0db"
+    },
+    "static/svg/sprite.15f83879.svg": {
+      "bytes": 302026,
+      "sha256": "7ec6f847e91f92aff4bd72399092b757e2b7294ca43ca770bbb44ab99f1b55cd"
+    },
+    "static/svg/1xbetLogoDesktop.49b3b8e0.svg": {
+      "bytes": 7178,
+      "sha256": "fded5bfed3dc5b4ab35c74691503311d2cdab7e41851df57c8f70b2158c9b52a"
+    },
+    "static/svg/1xbetLogo.8197dece.svg": {
+      "bytes": 6451,
+      "sha256": "b8933722663bb3cda8ed24029694544477688a30e3c321bd0e6dc4eb6527cfab"
+    },
+    "static/svg/logo-vendor.2ec2a0c2.svg": {
+      "bytes": 4610,
+      "sha256": "657ebedfdc9ed332680d44dd8a003c36e19dd00e406d69bfcc97005131e31a20"
+    },
+    "static/svg/logo.ac3f4929.svg": {
+      "bytes": 4183,
+      "sha256": "779eed6a83010d90c01352d3ce64b95c1e3672325053d2e7759a3f09f537ce5c"
+    },
+    "static/css/958.59b0d2f2.css": {
+      "bytes": 16693,
+      "sha256": "bf64ece3c12ac2adee44a40da0248c90c8115f393d4e8c0f52a8b99a44a47828"
+    },
+    "static/css/index.815ef1db.css": {
+      "bytes": 19985,
+      "sha256": "5f1bd2b8ac0a0502bf477bff8f410a45b2ceb079c0f93f4df687cfdc33900922"
+    },
+    "static/js/958.03fa3637.js": {
+      "bytes": 1694864,
+      "sha256": "7e56a39e87e6e124c377205331a74e94cc37b13fd06bd6b43e73b4d07efa112f"
+    },
+    "static/js/index.04accbc0.js": {
+      "bytes": 429446,
+      "sha256": "c7d1b5727d3a77aa0f821254396ba752eaf54dea6bbc27fb4637ace9e622dec7"
+    },
+    "static/js/lib-react.66956bcc.js": {
+      "bytes": 140146,
+      "sha256": "c6717d3e6ddce2b4988bed9d71e7a5557e05e3e52df1f788ac3b510e090d7784"
+    },
+    "static/js/lib-axios.02585cd9.js": {
+      "bytes": 34118,
+      "sha256": "2350a94b9896160212d3cf596c49a480ad646557bdb421f94bdb029c699b752d"
+    },
+    "static/js/async/906.ee21637d.js": {
+      "bytes": 8798,
+      "sha256": "77ccac6f4f0913f9c002d33353e86bd7a88126d00b2d6196471135759a7a2355"
+    },
+    "static/js/async/497.de594016.js": {
+      "bytes": 6176,
+      "sha256": "057bec1764e3c385f8f46f7c44c6092b28edf90a631c01a5c584627ee13c0cfb"
+    },
+    "static/js/async/711.f347eb7c.js": {
+      "bytes": 59067,
+      "sha256": "b16d61b29c7f708fe37201e120c14ae13f132ce4b930994c89c8f05fcb465207"
+    },
+    "static/js/async/921.650b00c3.js": {
+      "bytes": 182590,
+      "sha256": "30e806c6518c6b406f74e0572f95ce2db6897dbab96e7723e56d036bcfe11fd8"
+    },
+    "static/js/async/433.4b924647.js": {
+      "bytes": 760,
+      "sha256": "8fab0138ea9b3cce8b2de58449549075795900659258c24437fc55b02bbf53f9"
+    },
+    "static/js/async/50.6434ebc9.js": {
+      "bytes": 104357,
+      "sha256": "605958fef2e103b15365cfdbb41d92860bb6a9ef6b4b05d172b6abd4508e2bb7"
+    },
+    "static/js/async/864.084fa252.js": {
+      "bytes": 182,
+      "sha256": "b9ae89694e51589a47008e17abd43a96c70372a963a255d9b216dc70dc1ecffb"
+    },
+    "static/js/async/192.e3a90013.js": {
+      "bytes": 5829,
+      "sha256": "4824340b12565b86f468e69158038b3aea7e5a0b4a03b5fa3cc1fb836509795f"
+    },
+    "static/image/chicken_jump_ice.846b20d5.png": {
+      "bytes": 158174,
+      "sha256": "eab22166428d8c9e8c22130d9de93d5abcaf70d8aa89ac0716bd11661a8f17cb"
+    },
+    "static/image/fire_16.41ef15bd.png": {
+      "bytes": 147733,
+      "sha256": "d2a5b8411412751e4f1aa0364fad70cf5cd696ca38222c96dcc1d12c8884f28e"
+    },
+    "static/image/chicken_go_ice.307720d6.png": {
+      "bytes": 230177,
+      "sha256": "b00b36ada006a1190959fa1cd52751066a09fb18fdaf5e2ef187b09660b5a53a"
+    },
+    "static/image/fire_17.ed8f51ce.png": {
+      "bytes": 22258,
+      "sha256": "32d55d75a6b6c3cf7c159db9b99a8645b56d45ec091ce589bb6c43ae4a070e0b"
+    },
+    "static/image/fire_10.89544218.png": {
+      "bytes": 38295,
+      "sha256": "92524e0e5cdb980de89759637960bebde71735cd58b31a19c998e5eaca8084d5"
+    },
+    "static/image/chicken_jump.eee1689c.png": {
+      "bytes": 110907,
+      "sha256": "f5cf26c40cc1da0b02ff0eb60a17ceecac2428a9e50b2a304d9ccef3e3667a9a"
+    },
+    "static/image/chicken_jump_1xbet.91c87e28.png": {
+      "bytes": 100538,
+      "sha256": "89d31cf999eb20c7a0cb7f0cb084377d82af0ec3eecb60e6c4b333db45ea34ff"
+    },
+    "static/image/fire_0.3246501e.png": {
+      "bytes": 17379,
+      "sha256": "39476f440cb24ee11dd4f8ea38a76ec7d9954afc6685654fa44bb278adda2e94"
+    },
+    "static/image/fire_1.9ad83785.png": {
+      "bytes": 8441,
+      "sha256": "a6bc79d5103a358ca9ef64d6fb40b9c08d7818de979acf5bc975311703518ac4"
+    },
+    "static/image/fire_16.9b4be762.png": {
+      "bytes": 25775,
+      "sha256": "264ff10644695504c389b0e5f7047d7f62c4a7a592895fef70aa2a7ffdfea184"
+    },
+    "static/image/fire_19.5b928cf1.png": {
+      "bytes": 83029,
+      "sha256": "91cc357b2c35b8ee0f4004cee4c12e78661c3ae679458245e729029960df1b37"
+    },
+    "static/image/fire_9.df7d1272.png": {
+      "bytes": 156453,
+      "sha256": "cd5835f4715fcbd4c7563f081122b72d7c167d9cfceb08ef4145c6ab190a2a7c"
+    },
+    "static/image/fire_3.02c7cdc8.png": {
+      "bytes": 101870,
+      "sha256": "ab77f4596cf67c0a4da15877c0d2cca2c37b06a15bccb072a8a8ae64b95f21ac"
+    },
+    "static/image/fire_7.153faf81.png": {
+      "bytes": 110851,
+      "sha256": "0d7b7e5ec6b211c93e2d08cc695920cfc352a34d23ccbde748abd34003f3f386"
+    },
+    "static/image/walls.088ccf7e.png": {
+      "bytes": 14148,
+      "sha256": "b2f9939d8400ebcd3190fdbb3cb5eb6f955c66988f4d49c9a6750c1d8e0b008d"
+    },
+    "static/image/chicken_dead_ice.df2f8a20.png": {
+      "bytes": 36174,
+      "sha256": "ed3f7d0ccfe602406a55cf5d7a6ab265e8e7ee98a66a9274dc3ce7d33573025f"
+    },
+    "static/image/fire_14.0f23fa2b.png": {
+      "bytes": 40975,
+      "sha256": "26faff4aafce383116bd3dbd56b0aa170c8150ad9aac6089bc964c0e7fcbe281"
+    },
+    "static/image/chicken_dead.7381d21f.png": {
+      "bytes": 6215,
+      "sha256": "f55c9c656b9b45af89d37591958fb069a79f92a0c7d87b8bc18ab989cea421c4"
+    },
+    "static/image/fire_10.14abd54b.png": {
+      "bytes": 190919,
+      "sha256": "ce2af5cbc233fb19b040f3d68c449b137e6592ddf3c371918efe4a6ca96a2783"
+    },
+    "static/image/fire_12.7b2bd152.png": {
+      "bytes": 37018,
+      "sha256": "6d61748cffc1d16402c883dccf37e146847a8ad2c26737eef934ae450b8d0011"
+    },
+    "static/image/fire_7.2c90f2bb.png": {
+      "bytes": 24803,
+      "sha256": "bbcc2a6e13237fdebc542bfa4d91e55a4c90d866e2251fc4e980e0d8bdc375d4"
+    },
+    "static/image/fire_5.e2d7f355.png": {
+      "bytes": 77966,
+      "sha256": "7a1c4ed985da19135ea37396f74274daa74fc37ce3a81a3051d51d7bb90df7fc"
+    },
+    "static/image/chicken_idle_1xbet.39afc7ae.png": {
+      "bytes": 180717,
+      "sha256": "c9c09f185d2274a52083f13a215bf22a7808105f32895658f2ec926ecbe3f715"
+    },
+    "static/image/fire_21.7cfff8f4.png": {
+      "bytes": 28649,
+      "sha256": "da1e10de78748c6b583e9ca6c29c9ef8d4b4d8a6f3ca2888ebc6c59594bcb03b"
+    },
+    "static/image/chicken_idle_1xbet_newyear.12fc9d2b.png": {
+      "bytes": 172449,
+      "sha256": "3498605560d68f30d362c6a7116e43c865961877c41445611869fd2c2d8d05ae"
+    },
+    "static/image/fire_18.e0afef05.png": {
+      "bytes": 16627,
+      "sha256": "3ee820590049d09f9ce93ee5bfa445ee8367e9d5d096b4fb04fb055bb605d7ef"
+    },
+    "static/image/fire_4.e9c50911.png": {
+      "bytes": 23898,
+      "sha256": "6045ae033ece50bfc56fd14ecb2ff8f7954ab9af213322fc67b059c2fceda99e"
+    },
+    "static/image/decors.c8330713.png": {
+      "bytes": 23424,
+      "sha256": "2d543fc3e74502e8ecb315b75290730d7cb4ef86d212c308d0417939cf7510d3"
+    },
+    "static/image/fire_6.676369e0.png": {
+      "bytes": 95928,
+      "sha256": "99fb87616a73ea90a9af8b7d22bf79cb33cb0c19690a93f32c84f57374c2db3b"
+    },
+    "static/image/fire_6.104b3fcc.png": {
+      "bytes": 23845,
+      "sha256": "ad78ae67c0dc1a2869e16112e038dee1a61591ae39d9cdddda985aae21fdff89"
+    },
+    "static/image/chicken_go.b42c64c7.png": {
+      "bytes": 169826,
+      "sha256": "dbafb4887031cc99b95ea521783642153e080296366c1e7066623493fad7790d"
+    },
+    "static/image/fire_20.8a3b0bf6.png": {
+      "bytes": 9796,
+      "sha256": "21ddf9b5cd96f504cac6e1637b746d9cb1ffabb901b070d28792f6c5fed73142"
+    },
+    "static/image/fire_11.93867fc9.png": {
+      "bytes": 208764,
+      "sha256": "66a69b5a56e7656c31019ca36091a5a0fb2af234ecfc7b4d256229cbf6f6cc9e"
+    },
+    "static/image/walls_1xbet_newyear.990f9952.png": {
+      "bytes": 27468,
+      "sha256": "f157f07986e2300de902d6642cb323f5d05c637ed60f1adc57911280896b1315"
+    },
+    "static/image/objects_1xbet.85fb0983.png": {
+      "bytes": 163278,
+      "sha256": "f5a334952ba7255c20792a45b01995c59e3c4c44a8b333f399201afb5256094b"
+    },
+    "static/image/fire_13.7e92dc18.png": {
+      "bytes": 41948,
+      "sha256": "398a717c3806e584c3aa6db42fb948739c10be3f0c8378f9a63cb8f6058524ec"
+    },
+    "static/image/fire_15.bfc3d03a.png": {
+      "bytes": 184741,
+      "sha256": "d52f781c345c1e237f74d336615dca172a5ab264af6e7156e3736ae4fe06f9e2"
+    },
+    "static/image/fire_13.e3ab8041.png": {
+      "bytes": 244855,
+      "sha256": "4d1743ed7b94be4ac8b09dc644f529db155512414c613e4a39d8b6eccd0306ef"
+    },
+    "static/image/chicken_1xbet.101f17e8.png": {
+      "bytes": 8960,
+      "sha256": "04aff178f3ce219b0bb74f934f7280ab1ed26e104913d4366b4271622fc205e8"
+    },
+    "static/image/chicken_idle.25cea8f2.png": {
+      "bytes": 175272,
+      "sha256": "0609226e35d4fb7183df6e577cf9f8345ceccf7adf20757a242403575417225a"
+    },
+    "static/image/objects_1xbet_newyear.2b92eee7.png": {
+      "bytes": 263684,
+      "sha256": "305f377ae5fda403da370f44511716061fce3ebe2a642550de1f0e1141717d40"
+    },
+    "static/image/mini_fire.dfe6b2f8.png": {
+      "bytes": 42590,
+      "sha256": "300799d32663ac2009f630f8e2b42dc61a891ead8957fe6c63347c0c25766944"
+    },
+    "static/image/objects_ice.7f42e754.png": {
+      "bytes": 137068,
+      "sha256": "504dbaf0c3698276b5af88affd6bbcfc77d5f9c7caebfc2f9d67d0a8bfbcf17b"
+    },
+    "static/image/fire_17.6ea29681.png": {
+      "bytes": 127786,
+      "sha256": "a80ebaa327da99886718eeb7383c65a47faa5bdd146ab7afae5135d49baf490b"
+    },
+    "static/image/fire_21.035bcec7.png": {
+      "bytes": 4818,
+      "sha256": "5cd8da6aa60ea81a8d4350c69a61a4fc68a2965931a74a16775b4a9bd7b4b446"
+    },
+    "static/image/chicken_ice.f6518140.png": {
+      "bytes": 32206,
+      "sha256": "b1039ca6c7313e99c43c1f859ba69208db290168334e5755c38a7e6598ee54ea"
+    },
+    "static/image/fire_1.c5e677bb.png": {
+      "bytes": 49245,
+      "sha256": "aac138d72518b1f460b535cfec9970a66a5c9992431dc3851a2a064fb3cca87f"
+    },
+    "static/image/chicken_jump_1xbet_newyear.b4f08b9d.png": {
+      "bytes": 124178,
+      "sha256": "11d913722c1138591e8557688872787861274a8a59b9c28f2185f5f8de9fd99c"
+    },
+    "static/image/fire_3.142913d2.png": {
+      "bytes": 18896,
+      "sha256": "eb4c3a9fb94302179a0b8b1b07862ce2df886e487e7f0a12f3305b7351933f71"
+    },
+    "static/image/chicken_idle_ice.d37f26bf.png": {
+      "bytes": 286408,
+      "sha256": "c715aa1c7bf8dcfa3631f39b628d055f5478572eb8d6434af7c392475d635e01"
+    },
+    "static/image/objects.dd88e12a.png": {
+      "bytes": 228113,
+      "sha256": "7941c5bbbaa628f3624232cf6abb56f21e893d0b1108c8464f56aa3cc9ca7b95"
+    },
+    "static/image/fire_2.a47c19af.png": {
+      "bytes": 80797,
+      "sha256": "ecba63c8bb164b0ca9e2992b736b9b8fddee292bfe33fe4a18c1bbb05dff1337"
+    },
+    "static/image/fire_19.6ea0025f.png": {
+      "bytes": 14258,
+      "sha256": "32baa3267c40885e2e17ded990f668714880168869d6e1ea35a7f4630d4e9e99"
+    },
+    "static/image/fire_8.7a988852.png": {
+      "bytes": 121334,
+      "sha256": "57c41dd1d8aff1cfbb636582fa7763f4a2c021c19b7c7821eb4f5cc06cbfd2e0"
+    },
+    "static/image/fire_4.434935dd.png": {
+      "bytes": 114256,
+      "sha256": "a3ef5041592b5b01ede797e2149f47e7a9cebde87977e4f7655072fc4ba25215"
+    },
+    "static/image/ice.d5370c37.png": {
+      "bytes": 64556,
+      "sha256": "fb2c5e7a2550c38ca18b86ea918520ca9da490a301d05e1dce8ad1b01cd74f3c"
+    },
+    "static/image/fire_5.d0eac6b8.png": {
+      "bytes": 21604,
+      "sha256": "418f72887f2d6ee800096d06ecccc9ac12757ee10e297f791fca51d90b464247"
+    },
+    "static/image/decors_1xbet_newyear.56de6417.png": {
+      "bytes": 194594,
+      "sha256": "6e25688f6dc0d07f6239f3335d8b4d93d06adcd0b92242f17aca041af4430b22"
+    },
+    "static/image/1xbet_newyear.59c58d65.png": {
+      "bytes": 23508,
+      "sha256": "1139fa8ab3a4f630710ca600df0902fab2e70afba35f6a8741a17f72abf3d6d9"
+    },
+    "static/image/chicken.765ce439.png": {
+      "bytes": 8431,
+      "sha256": "37b15fc9b3b7751f748ed7b50182603624c04f46d28fa4d410b26df103944d7a"
+    },
+    "static/image/fire_14.965f4052.png": {
+      "bytes": 230242,
+      "sha256": "46ac9f9ec7966c8e9a6109efc7ce92b51c7c5ac35cb6e1c1ee697cae0a079686"
+    },
+    "static/image/fire_8.977c6e23.png": {
+      "bytes": 26703,
+      "sha256": "cb60687e527077e4dfc7d0155ca904654eb1f5cb7d1ceb2f7fb3eed10d1936da"
+    },
+    "static/image/fire_11.130ecd66.png": {
+      "bytes": 40999,
+      "sha256": "d6f4bc7ad99c6764b654466e60511daf9de331dc1ddea318d0be18fb8ef65dff"
+    },
+    "static/image/lights.f23a706d.png": {
+      "bytes": 60950,
+      "sha256": "2b9d0a1e269eda4b6f3ff2b2ba17425accd64d8f0ae8ae70765b12bb5f9749c5"
+    },
+    "static/image/fire_18.44f9920b.png": {
+      "bytes": 103302,
+      "sha256": "ccbff4f75003707d20a41eba54a692ce72a84162ee63b937139da63c0c61cae7"
+    },
+    "static/image/mini_fire_ice.dba5a2b9.png": {
+      "bytes": 49902,
+      "sha256": "7c566082f7f24db8bdcc3708afa9431c5a59d6d568cd677f403c2ddd906590bf"
+    },
+    "static/image/1xbet.ffc3f3f2.png": {
+      "bytes": 21869,
+      "sha256": "97d063967e0448c013cc637fd15c09a37004167193da5ce75719a7e7acfcb357"
+    },
+    "static/image/fire_12.3031c9a4.png": {
+      "bytes": 209611,
+      "sha256": "bcd324f6f2699293c26f1f69a1535566eb45943399f566104e41ccc324eed71a"
+    },
+    "static/image/fire_9.5f880ccc.png": {
+      "bytes": 29485,
+      "sha256": "f2e127fdf981028f6df2806cd707369431d8409f448a4ebf59d481b415bc6e2a"
+    },
+    "static/image/fire_2.c0e631ce.png": {
+      "bytes": 15401,
+      "sha256": "c8b36427721ec54a6e510bdcf8718a0014f6b7c2ef85a75e061e40e021d39a56"
+    },
+    "static/image/chicken_dead_1xbet.57a7108b.png": {
+      "bytes": 6399,
+      "sha256": "e20d666d0c75bf63861817fe2cdc9c4ee10e0d1defcc465c78ab7abbd958e57c"
+    },
+    "static/image/fire_15.c5014278.png": {
+      "bytes": 30137,
+      "sha256": "702be3c3aa60df4a2b0ec021c1e4ec5f2b157ee9a5a4bd2ac486487b07d5e024"
+    },
+    "static/image/chicken_go_1xbet.03f070da.png": {
+      "bytes": 149063,
+      "sha256": "bc950f1b5b092f6f088192cad2d1bf33549b2bf721d1713cabcd8ef6029fd2cd"
+    },
+    "static/image/chicken_go_1xbet_newyear.ee16d206.png": {
+      "bytes": 147597,
+      "sha256": "7a5a7a1a76ad8796f741ee8f07c81e3965cf2957f3c9614e7a1727e0584cfced"
+    },
+    "static/image/fire_20.413e2e5e.png": {
+      "bytes": 50981,
+      "sha256": "5d261a4db73fc468de4a922dd9b1fab900aabbd5aa2a35518209d68702c718df"
+    },
+    "static/media/Soundtrack.cfaea21c.webm": {
+      "bytes": 1659507,
+      "sha256": "e529368c5d5595e03bdf5e57db6ba2e6b5a5b842fa15ed7eef97d7da18c4dcbf"
+    },
+    "static/media/Win_1.3e26eda0.webm": {
+      "bytes": 12878,
+      "sha256": "c07b9bc752f3febd9c5e7751ab88dfeaf08a0babc20cc373bb643a9d5f47ef93"
+    },
+    "static/media/lose.947d247c.mp3": {
+      "bytes": 16716,
+      "sha256": "2679d87b1447aedf19003fa4bc317d0747d198742f37e947eded1b81fd51cbc5"
+    },
+    "static/media/Soundtrack.ea1cbf76.mp3": {
+      "bytes": 1865395,
+      "sha256": "879da78fa38f7ef477fb9d363231b70b1ba5b0abf1493fb3ceb8d9070e261399"
+    },
+    "static/media/Win_1.a30989e2.mp3": {
+      "bytes": 17180,
+      "sha256": "67655db9694a78af6b7122362736364f00dc3e3387d2352644d144e1d900de22"
+    },
+    "static/media/Step_1.4f141547.mp3": {
+      "bytes": 6313,
+      "sha256": "3c4d8acc8ae80a16dd24d93ccb86601276a61ceef36429641be2b57886c30ae8"
+    },
+    "static/media/Step_1.0fffed96.webm": {
+      "bytes": 5634,
+      "sha256": "dd2ff94d915e485e4ef87859926777dea053e04cae64c652f4d7e218b5606820"
+    },
+    "static/media/lose.ea35d305.webm": {
+      "bytes": 15528,
+      "sha256": "edcede030740183c5bab94c0034f0bbd98e4edcd61d525e9a0aff2c58f9f63b6"
+    },
+    "static/media/buttonClick.ee7c77f0.webm": {
+      "bytes": 4297,
+      "sha256": "acd535c5c5e5aae33ea52b31a777f61b790e7267e5ae7e95a0d3defbac97dbb1"
+    },
+    "i18n/translation/en.json": {
+      "bytes": 233732,
+      "sha256": "c7a20ba1f5af35e7d03740cc9da3df5f95c5bb46f68f22c5ab6ca7be7466b57f"
+    }
+  },
+  "invalid": [],
+  "missing_runtime_files": [],
+  "rejected_spa_fallback_probes": [
+    "static/js/chicken_go_ice.png",
+    "static/js/chicken_jump_1xbet.png",
+    "static/js/objects_1xbet.png",
+    "static/js/mini_fire.png",
+    "static/js/chicken_go_1xbet_newyear.png",
+    "static/js/chicken_idle_1xbet_newyear.png",
+    "static/js/decors_1xbet_newyear.png",
+    "static/js/walls.png",
+    "static/js/walls_1xbet_newyear.png",
+    "static/js/en.json",
+    "static/js/chicken_idle_ice.png",
+    "static/js/decors.png",
+    "static/js/chicken_idle_1xbet.png",
+    "static/js/en-social.json",
+    "static/js/1xbet_newyear.png",
+    "static/js/lights.png",
+    "static/js/objects.png",
+    "static/js/ice.png",
+    "static/js/mini_fire_ice.png",
+    "static/js/objects_ice.png",
+    "static/js/chicken_jump.png",
+    "static/js/chicken_go_1xbet.png",
+    "static/js/chicken_jump_ice.png",
+    "static/js/chicken_jump_1xbet_newyear.png",
+    "static/js/1xbet.png",
+    "static/js/chicken_idle.png",
+    "static/js/objects_1xbet_newyear.png",
+    "static/js/chicken_go.png"
+  ],
+  "note": "Rejected probes are JS import-specifier strings, not loaded runtime assets. Original probe records retained; browser scope is in browser_validation.json.",
+  "windows_verified": false
+}

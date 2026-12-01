@@ -1,0 +1,74 @@
+{
+  "schema_version": 1,
+  "capture_round_id": "20261116T102254+0800-0028",
+  "currency": "IDR",
+  "complete": true,
+  "mode": "bet",
+  "spinReq": {
+    "clientSeed": "faaa2e2dc37419ead219",
+    "bet": 4500.0,
+    "minesAmount": 3.0
+  },
+  "data": {
+    "code": 200,
+    "winAmount": 4500.0,
+    "balance": 3107334.93,
+    "multiplier": 1.0,
+    "nextTile": 1.1,
+    "currency": "IDR",
+    "win": false,
+    "cashout": 4500.0
+  },
+  "steps": [
+    {
+      "command": "openCell",
+      "spinReq": {
+        "row": 5.0,
+        "column": 2.0
+      },
+      "data": {
+        "code": 200,
+        "nextTile": 1.25,
+        "win": true,
+        "cashout": 4960.22,
+        "openCell": {
+          "columns": 2,
+          "rows": 5,
+          "cellNumber": 22
+        }
+      }
+    },
+    {
+      "command": "cashOut",
+      "spinReq": {},
+      "data": {
+        "mines": [
+          {
+            "columns": 5,
+            "rows": 2,
+            "cellNumber": 10
+          },
+          {
+            "columns": 2,
+            "rows": 3,
+            "cellNumber": 12
+          },
+          {
+            "columns": 5,
+            "rows": 3,
+            "cellNumber": 15
+          }
+        ],
+        "betAmount": 4500.0,
+        "code": 200,
+        "winAmount": 4960.22,
+        "balance": 3112295.15,
+        "multiplier": 1.1,
+        "coefficientSum": 1.1,
+        "currency": "IDR",
+        "win": true,
+        "isMaxWinAutoCashOut": false
+      }
+    }
+  ]
+}

@@ -1,0 +1,265 @@
+{
+  "code": "chicken-road-new-year",
+  "validated_files": 62,
+  "files": {
+    "favicon-16x16.png": {
+      "bytes": 604,
+      "sha256": "0142b48fb3e61ac78e1ff15b791c11c8e6d6058b18417138774d93a5d3bef0dd"
+    },
+    "favicon-144x144.png": {
+      "bytes": 7419,
+      "sha256": "8e94c05fcfa8c8785ed6820af81ded3dfe8d98e9501923d706e55364759923bd"
+    },
+    "favicon.ico": {
+      "bytes": 372526,
+      "sha256": "3c0dc366d07d36f041528307c51071c0041e4d8351dafc695521a1d12e2f4836"
+    },
+    "favicon-128x128.png": {
+      "bytes": 6548,
+      "sha256": "c2c1abd3c4c77d39b75507ff3c442cd99926472ed1accbcf5ae7979656e784df"
+    },
+    "index.html": {
+      "bytes": 7673,
+      "sha256": "2166ddd8f659acadb982cdd7479003ab25f19aed4076c7fcd71067e6a2988f50"
+    },
+    "favicon-512x512.png": {
+      "bytes": 32096,
+      "sha256": "fcb96d4a62e9744947fdaf45e072e27cf48671577afd59773bdd235bfc0b5b2c"
+    },
+    "favicon-114x114.png": {
+      "bytes": 5649,
+      "sha256": "7aa621c46899a4e91756ad9353a759fab197c87fd071b3152976bde23c7bba9d"
+    },
+    "favicon-60x60.png": {
+      "bytes": 2807,
+      "sha256": "91ea5e7724399d0826a9f9a1a07cd28b03aeee72b1c5760b64e8d377b272b42b"
+    },
+    "favicon-180x180.png": {
+      "bytes": 9364,
+      "sha256": "1299736688f683b1a244e888ae1a94e3cc1f2c3d1c940187d4dea9dbea3c0e95"
+    },
+    "favicon-96x96.png": {
+      "bytes": 4734,
+      "sha256": "3adb462c43a65695f970ed06ffc8debe9de7f178a87ec4ab4b9fff5fab086c4e"
+    },
+    "favicon-72x72.png": {
+      "bytes": 3438,
+      "sha256": "187fc3c6927da53a2cd76005310c32fdcfa44d2c24f5c05dd2e8478071fa1a68"
+    },
+    "manifest.json": {
+      "bytes": 1092,
+      "sha256": "e5103ec9f26a776fd564c27909814083aa1f88f1087bffb55454edb809c8feab"
+    },
+    "favicon-152x152.png": {
+      "bytes": 7766,
+      "sha256": "20833b037dab6796e4b2b9730f11bf2c38c098003512f5b7035a1b979e57092f"
+    },
+    "favicon-57x57.png": {
+      "bytes": 2670,
+      "sha256": "d33fadf4b5b9bb24188a32042e613653ec51ce7365708782427070793c59b842"
+    },
+    "favicon-120x120.png": {
+      "bytes": 6047,
+      "sha256": "b4a9e6c9840d15266153a497f2e9f09d1540f0c360c227f2fe144dcb84d34d43"
+    },
+    "favicon-192x192.png": {
+      "bytes": 9968,
+      "sha256": "80e3f9b3a81e6bbf994266ba7a0a64784dcfb7b754e25f6509dad6ffd99df843"
+    },
+    "favicon.svg": {
+      "bytes": 6110,
+      "sha256": "f6cd8718a675695868a4f698148ee587a8de2836d387c3233519f0a5271ed386"
+    },
+    "favicon-32x32.png": {
+      "bytes": 1355,
+      "sha256": "ce1c25c58591deb27987441d2de3f5e63a96176405d5d96808c17d181a4d86e9"
+    },
+    "favicon-384x384.png": {
+      "bytes": 22538,
+      "sha256": "4fb69b290d1c9e3b565251ddae67d6c43f6854b6b93948d25c4b86d28226448e"
+    },
+    "favicon-76x76.png": {
+      "bytes": 3630,
+      "sha256": "eadf8e9c4252cd8ea54b92f5fc05a88e63e1c982f5680c78a911bd4d4f073f0f"
+    },
+    "static/svg/logo-menu.4a9c7cb3.svg": {
+      "bytes": 5905,
+      "sha256": "9aca59a406bb57c4dd503cd5fcf1907219afc53045c73739a1802cc736e6a0db"
+    },
+    "static/svg/sprite.15f83879.svg": {
+      "bytes": 302026,
+      "sha256": "7ec6f847e91f92aff4bd72399092b757e2b7294ca43ca770bbb44ab99f1b55cd"
+    },
+    "static/svg/logo-vendor.2ec2a0c2.svg": {
+      "bytes": 4610,
+      "sha256": "657ebedfdc9ed332680d44dd8a003c36e19dd00e406d69bfcc97005131e31a20"
+    },
+    "static/css/852.8ccc753e.css": {
+      "bytes": 16603,
+      "sha256": "bfcc0444743fff0783637d443f26e5e306cb4eb136019bd59bbe4c712e4084d6"
+    },
+    "static/css/index.6a6f583d.css": {
+      "bytes": 19985,
+      "sha256": "b41622d8edbaa3f1096199ff5b2ef7ea6ee2216825a61d50daf0033d3889159f"
+    },
+    "static/js/852.8fe9c682.js": {
+      "bytes": 1407456,
+      "sha256": "484bce67b6d4519b56daafab7c01a682bea6549c1e7e244b6ee903479ae7fa3e"
+    },
+    "static/js/lib-react.7917ab31.js": {
+      "bytes": 140154,
+      "sha256": "3ae7bb58a74c40c71cbc436c584b820e8e8337156710772062c89e0bccd7800d"
+    },
+    "static/js/lib-axios.a373f4be.js": {
+      "bytes": 34126,
+      "sha256": "9f6183dbd74e99eb0f8ef16e3ded4c6ad60be10c48181f17ee8dc93477670ccf"
+    },
+    "static/js/index.31287e07.js": {
+      "bytes": 299107,
+      "sha256": "a8d3907963e7faec633549e3cf2c5dd6993e8009a69ada5ac5fd6bc2a9cb6eaf"
+    },
+    "static/js/async/192.6d216e8b.js": {
+      "bytes": 5837,
+      "sha256": "14a7f3b23dc2f87aa1cd24285b5119a58249f7e4c59f27be1165dc4d67c43100"
+    },
+    "static/js/async/864.31528643.js": {
+      "bytes": 190,
+      "sha256": "20eb18efb586006c1a6c1b0cdaf8a9079fc6a02b72f8b01a0b4c16f0b3cbe7c8"
+    },
+    "static/js/async/921.1da6397c.js": {
+      "bytes": 182598,
+      "sha256": "4f50cd6daff8541b414b00950c4442f55254286a78bc000db195b0347a751ed3"
+    },
+    "static/js/async/50.e00b8b72.js": {
+      "bytes": 104365,
+      "sha256": "bc8ca34b0979dd774e3090ffba12964eaf7e38d9e173f62e7ceeb3a1565f57cf"
+    },
+    "static/js/async/906.1376b77f.js": {
+      "bytes": 8806,
+      "sha256": "1443ddc7a7323e8265a660bfcb09d8eaf55929c50a7a0b4a23623f220c386a7d"
+    },
+    "static/js/async/711.e39a9923.js": {
+      "bytes": 59075,
+      "sha256": "540a648c0dfeec10b273f3a8b429c2ae5db709c1013d2058c3d768355220a5f0"
+    },
+    "static/js/async/497.e7553a83.js": {
+      "bytes": 6184,
+      "sha256": "3a28d887d9e14b42798797704795aa9c427f941431a118d47f2e869eaa6ba9fc"
+    },
+    "static/js/async/433.47056165.js": {
+      "bytes": 768,
+      "sha256": "d7bf56ef303cfa33502e3387148a613648fa4e1978c3dbea88c01c64fb6fff25"
+    },
+    "static/image/winNotification.aba8bdcf.png": {
+      "bytes": 42502,
+      "sha256": "a860102dcc70a0c32e3c0e9b1010daa062b7137c97a8cfb63f786025516727cd"
+    },
+    "static/image/objects.39ac6500.png": {
+      "bytes": 48104,
+      "sha256": "df15e3322eeec08ce4b4c4b7fdd25323ee2f8e3b7b7ccc47e4884fe3ce008442"
+    },
+    "static/image/road.f0bba017.png": {
+      "bytes": 89395,
+      "sha256": "d026cbc7f3b50488136d4ca29555daf6f008762a8995ec3f379a2771c40a73e6"
+    },
+    "static/image/finish_bg.2d100cfe.png": {
+      "bytes": 141648,
+      "sha256": "b81ddd71b55ab8ab7841d87d7ad76276f7fbe867f38e0b0df2ce4687b153adbf"
+    },
+    "static/image/winNotificationMobile.c17278ea.png": {
+      "bytes": 33880,
+      "sha256": "f0eea7474e188cb6333e1c7c5b522886f6432c04b7d2694157de0bfb461c3cde"
+    },
+    "static/image/logo.2937da75.png": {
+      "bytes": 21329,
+      "sha256": "e5af0c9e5c7594927c9d465b4b5aa111a287818e60f6bdc24597fcc840902a19"
+    },
+    "static/image/start_bg.88a876f0.png": {
+      "bytes": 90706,
+      "sha256": "9a3792da446120094774fc4f7dfc93a5191e3fb75a31679d59e12cffd383e6af"
+    },
+    "static/media/success.77dd562c.webm": {
+      "bytes": 16471,
+      "sha256": "bf7c98f21f93e390ca0dbdccb6ed3f709b4f6f113893f001c8e5b12464a3e32e"
+    },
+    "static/media/buttonClick.33a09752.mp3": {
+      "bytes": 12537,
+      "sha256": "4541371c06635100c9392c54f6018ca71c70ea345c22cb0b65686b85e8f0d937"
+    },
+    "static/media/cashout.753a6fb7.mp3": {
+      "bytes": 42362,
+      "sha256": "d2c0afccb26a95e2b30c87ee0d3b79cdbb5dba896c0d2974acf99142a0b451a0"
+    },
+    "static/media/lose.c46e3d0d.webm": {
+      "bytes": 15702,
+      "sha256": "f1f4dfd780e80f27119c5293fc554b8270ec944e17eba9ba281b631d5203235c"
+    },
+    "static/media/win.226fb8b2.mp3": {
+      "bytes": 36093,
+      "sha256": "ef928b930d3258dc652f4a68403a187447aa7772a40cf26861d5d94ace842634"
+    },
+    "static/media/buttonClick.f6703e31.webm": {
+      "bytes": 7124,
+      "sha256": "660d81cebfe11994d68d632e922683a4fa7d88706fc21add92f290fdd048509e"
+    },
+    "static/media/Soundtrack.bfe081ba.webm": {
+      "bytes": 721176,
+      "sha256": "c569b4d667e312a16776562db0a70aa5360a94795eaf0f25fa0218b1b28ea26a"
+    },
+    "static/media/lose.bd818828.mp3": {
+      "bytes": 26375,
+      "sha256": "c78b9fc3677a56356a57ed27a3846baf6c852bbb952e6f1307ddbd39e5aad4d5"
+    },
+    "static/media/jump.10adca70.webm": {
+      "bytes": 9734,
+      "sha256": "7e10c8a50de972b372f7b60c219149c75a6f5cbe8f343dfb48ac612aa31a55ae"
+    },
+    "static/media/jump.bcfd4d56.mp3": {
+      "bytes": 10993,
+      "sha256": "855f5c949f4977930f13a8c1e5c3ed01ad20ff20b7e69ed4dfebf51bd9520f4f"
+    },
+    "static/media/success.810af457.mp3": {
+      "bytes": 16971,
+      "sha256": "fcbfee53d7e115109e2ce46b0be269903414f0d5d0459c53fdb5f84bd1179325"
+    },
+    "static/media/cashout.1441b390.webm": {
+      "bytes": 33415,
+      "sha256": "40ae6dcedf2f836775e1d84fae950903b25a4793bc4337776a22cfbe6788b6c4"
+    },
+    "static/media/win.cc9a2923.webm": {
+      "bytes": 25196,
+      "sha256": "47ff297b90ff7b748d06e45e61465a2be3595b34f63a649e80a2bacd8712fd33"
+    },
+    "static/media/Soundtrack.7f83fa3e.mp3": {
+      "bytes": 1047972,
+      "sha256": "9363101b18866e2554b88f4e26451c8199ab16d4043e840a5c5f1c54afe550a9"
+    },
+    "i18n/translation/en.json": {
+      "bytes": 233732,
+      "sha256": "c7a20ba1f5af35e7d03740cc9da3df5f95c5bb46f68f22c5ab6ca7be7466b57f"
+    },
+    "anims_v2/chiken.atlas": {
+      "bytes": 8569,
+      "sha256": "c1b862baa2879aaaf5a43afa4a335e466fd6249fc8ddda3c44026015c4cbb4fd"
+    },
+    "anims_v2/chiken.png": {
+      "bytes": 186750,
+      "sha256": "d363c8a5eae9c56bdcb6c59d431d14c19a55ef2fbb9a98fe61e7ce2ffcc7eda5"
+    },
+    "anims_v2/chiken.json": {
+      "bytes": 712809,
+      "sha256": "b7c706bded8b0f7228d4ba7916ae1b868c6300b7be6d4e9f660d5fafa019b154"
+    }
+  },
+  "invalid": [],
+  "missing_runtime_files": [],
+  "rejected_spa_fallback_probes": [
+    "static/js/en.json",
+    "static/js/en-social.json",
+    "static/js/objects.png",
+    "static/js/anims_v2/chiken.atlas",
+    "static/js/anims_v2/chiken.json"
+  ],
+  "note": "Rejected probes are JS import-specifier strings, not loaded runtime assets. Original probe records retained; browser scope is in browser_validation.json.",
+  "windows_verified": false
+}

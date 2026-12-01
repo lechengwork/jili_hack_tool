@@ -1,0 +1,66 @@
+{
+  "schema_version": 1,
+  "capture_round_id": "20261116T102254+0800-0039",
+  "currency": "IDR",
+  "complete": true,
+  "mode": "autoPlay",
+  "spinReq": {
+    "clientSeed": "dca377c8084fd144f2ef",
+    "bet": 4500.0,
+    "minesAmount": 3.0,
+    "selectedCells": [
+      {
+        "index": 13.0,
+        "row": 3.0,
+        "column": 3.0
+      },
+      {
+        "index": 14.0,
+        "row": 3.0,
+        "column": 4.0
+      },
+      {
+        "index": 19.0,
+        "row": 4.0,
+        "column": 4.0
+      },
+      {
+        "index": 23.0,
+        "row": 5.0,
+        "column": 3.0
+      }
+    ]
+  },
+  "data": {
+    "endGame": {
+      "mines": [
+        {
+          "columns": 4,
+          "rows": 4,
+          "cellNumber": 19
+        },
+        {
+          "columns": 5,
+          "rows": 4,
+          "cellNumber": 20
+        },
+        {
+          "columns": 4,
+          "rows": 5,
+          "cellNumber": 24
+        }
+      ],
+      "betAmount": 4500.0,
+      "code": 200,
+      "winAmount": 0.0,
+      "balance": 3117884.64,
+      "multiplier": 0.0,
+      "coefficientSum": 0.0,
+      "currency": "IDR",
+      "win": false,
+      "isMaxWinAutoCashOut": false
+    },
+    "code": 200
+  },
+  "steps": []
+}

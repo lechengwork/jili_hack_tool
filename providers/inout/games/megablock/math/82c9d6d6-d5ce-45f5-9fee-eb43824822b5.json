@@ -1,0 +1,134 @@
+{
+  "schema_version": 1,
+  "provider": "INOUT",
+  "game_code": "megablock",
+  "round_id": "82c9d6d6-d5ce-45f5-9fee-eb43824822b5",
+  "round_id_source": "Official get-my-bets-history id; chronological, timestamp, bet, currency and win matched",
+  "server_round_id": "82c9d6d6-d5ce-45f5-9fee-eb43824822b5",
+  "currency": "USD",
+  "complete": true,
+  "spinReq": {
+    "action": "play",
+    "payload": {
+      "amount": 0.12,
+      "currency": "USD",
+      "value": {
+        "difficulty": "DAREDEVIL"
+      }
+    }
+  },
+  "data": {
+    "status": "win",
+    "bet": {
+      "amount": "0.12",
+      "currency": "USD",
+      "decimalPlaces": 2
+    },
+    "isFinished": true,
+    "isWin": true,
+    "coeff": 2.74,
+    "winAmount": "0.32",
+    "difficulty": "DAREDEVIL",
+    "lineNumber": 1,
+    "collisionPositions": [
+      22,
+      8,
+      16,
+      20,
+      4,
+      6,
+      10,
+      7,
+      17,
+      24
+    ]
+  },
+  "finishReq": {
+    "action": "payout"
+  },
+  "substeps": [
+    {
+      "spinReq": {
+        "action": "play",
+        "payload": {
+          "amount": 0.12,
+          "currency": "USD",
+          "value": {
+            "difficulty": "DAREDEVIL"
+          }
+        }
+      },
+      "data": {
+        "status": "in-game",
+        "bet": {
+          "amount": "0.12",
+          "currency": "USD",
+          "decimalPlaces": 2
+        },
+        "isFinished": false,
+        "coeff": 0,
+        "winAmount": "0",
+        "difficulty": "DAREDEVIL"
+      }
+    },
+    {
+      "spinReq": {
+        "action": "step",
+        "payload": {
+          "lineNumber": 0
+        }
+      },
+      "data": {
+        "status": "in-game",
+        "bet": {
+          "amount": "0.12",
+          "currency": "USD",
+          "decimalPlaces": 2
+        },
+        "isFinished": false,
+        "coeff": 1.6,
+        "winAmount": "0.19",
+        "difficulty": "DAREDEVIL",
+        "lineNumber": 0
+      }
+    },
+    {
+      "spinReq": {
+        "action": "step",
+        "payload": {
+          "lineNumber": 1
+        }
+      },
+      "data": {
+        "status": "in-game",
+        "bet": {
+          "amount": "0.12",
+          "currency": "USD",
+          "decimalPlaces": 2
+        },
+        "isFinished": false,
+        "coeff": 2.74,
+        "winAmount": "0.32",
+        "difficulty": "DAREDEVIL",
+        "lineNumber": 1
+      }
+    }
+  ],
+  "capture_round_id": "20261116T111932716134+0800-0008",
+  "fairness": {
+    "decimal": "1.1474175481851461e+154",
+    "clientSeed": "bde582c8099aeb0f",
+    "serverSeed": "5e2144e055c45e75d88a9fa79b64331c6ece2a36",
+    "combinedHash": "db1499fa24035396408fba3b0131ea663228606cbd9ff17cc2a6871b93cce28577297f319d5c5f0dc51a422c5b2078a7af732a4a2b2c8f10789a3fd0481bc80e",
+    "hashedServerSeed": "280fab1f56510f7e2437d6874e360eb7282c1f2dedf716c46a3a86bac2a9c6c47d2a7ab18b18ddf65698f264ca49ff1e0f2424ce71ddcd5acaf2f83443342bab"
+  },
+  "history": {
+    "createdAt": "2026-11-16T03:19:42.427Z",
+    "betAmount": 0.12,
+    "win": 0.32,
+    "withdrawCoeff": 2.74,
+    "gameMeta": {
+      "coeff": "2.74"
+    }
+  }
+}

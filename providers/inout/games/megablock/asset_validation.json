@@ -1,0 +1,2158 @@
+{
+  "files": {
+    "assets/AED-BgS3ZMBx.svg": {
+      "url": "https://megablock.inout.games/assets/AED-BgS3ZMBx.svg",
+      "bytes": 1361,
+      "sha256": "0dc709f5d1fc6ded12690a47107e6e5f2808b0698ce14b63d16286a92d816727"
+    },
+    "assets/AFN-D7XudidD.svg": {
+      "url": "https://megablock.inout.games/assets/AFN-D7XudidD.svg",
+      "bytes": 1047,
+      "sha256": "835dcdaaab11e452d26f7984d817b7f0ccc4cc0a056f3739e32e9c3d934f9afc"
+    },
+    "assets/ALL-CiTaWbCf.svg": {
+      "url": "https://megablock.inout.games/assets/ALL-CiTaWbCf.svg",
+      "bytes": 819,
+      "sha256": "0d00ce93146208f53dd3458976f8a9df605d6e688400093c36d833ff8b4818b8"
+    },
+    "assets/AMD-CusdHVAQ.svg": {
+      "url": "https://megablock.inout.games/assets/AMD-CusdHVAQ.svg",
+      "bytes": 1628,
+      "sha256": "4a8386731caa598b4d9b8604974061af7997e438579c9b46819661f46bb0ca90"
+    },
+    "assets/ANG-EtzISYTm.svg": {
+      "url": "https://megablock.inout.games/assets/ANG-EtzISYTm.svg",
+      "bytes": 1940,
+      "sha256": "2623fc124758b8f3ede1c3445b0edaecc3ec41cbb0b764267400a35830680f86"
+    },
+    "assets/AOA-CXqRPIIQ.svg": {
+      "url": "https://megablock.inout.games/assets/AOA-CXqRPIIQ.svg",
+      "bytes": 2255,
+      "sha256": "924d95a8170f5d1434cee466ff24a8c9dc1672cc38576344b3de80a6e034fd94"
+    },
+    "assets/ARS-CBFLXvTd.svg": {
+      "url": "https://megablock.inout.games/assets/ARS-CBFLXvTd.svg",
+      "bytes": 2337,
+      "sha256": "55d5f6ecc001ed8e61b202348a963c6885ff382d16c740355b78586ebda0c13e"
+    },
+    "assets/AUD-GwbKz0Kj.svg": {
+      "url": "https://megablock.inout.games/assets/AUD-GwbKz0Kj.svg",
+      "bytes": 1648,
+      "sha256": "f85abfbd20960f97d5f18b1744a3dc409a8e276a96716e35a801a9b8866aedc1"
+    },
+    "assets/AWG-Dgv_qxyC.svg": {
+      "url": "https://megablock.inout.games/assets/AWG-Dgv_qxyC.svg",
+      "bytes": 2841,
+      "sha256": "72afe978a35389e4c29666815a2db6f67c86735880d31491d80ec1bf39babd10"
+    },
+    "assets/AZN-BHrf9eJD.svg": {
+      "url": "https://megablock.inout.games/assets/AZN-BHrf9eJD.svg",
+      "bytes": 1038,
+      "sha256": "ae5a3c06c6ccbc5b299f24be6e5d046b23305d87580a22efd71959f82848a24c"
+    },
+    "assets/AmountWithCurrency-DH5I8mN_.js": {
+      "url": "https://megablock.inout.games/assets/AmountWithCurrency-DH5I8mN_.js",
+      "bytes": 740,
+      "sha256": "42323008f9543537cbebd0c8510cf79afc7c31b0f2571317f30718326375195a"
+    },
+    "assets/App-CRgfGzBO.js": {
+      "url": "https://megablock.inout.games/assets/App-CRgfGzBO.js",
+      "bytes": 27606,
+      "sha256": "00838b0f93f18d465eb86e0c49cd7c88a937729034e8f76df60fb2a5665bc858"
+    },
+    "assets/App-Dmpgz-3h.css": {
+      "url": "https://megablock.inout.games/assets/App-Dmpgz-3h.css",
+      "bytes": 9177,
+      "sha256": "3bb9a22f74e4be6b2b4aede642cafdfb948fa58698730c2a0c21bdef1c96acd9"
+    },
+    "assets/AutoplayModal-BuHj8KHg.js": {
+      "url": "https://megablock.inout.games/assets/AutoplayModal-BuHj8KHg.js",
+      "bytes": 4453,
+      "sha256": "519141a438e278ab2b1afa4357e5ba23077ad2f82b4605651b3194d98dfae0cf"
+    },
+    "assets/BAM-CkNWMZaC.svg": {
+      "url": "https://megablock.inout.games/assets/BAM-CkNWMZaC.svg",
+      "bytes": 897,
+      "sha256": "501efddc904b112ddd28fd773cbe7753fc8cc38bd0eb6da6c72c6cadbcec5259"
+    },
+    "assets/BBD-CSi9msy1.svg": {
+      "url": "https://megablock.inout.games/assets/BBD-CSi9msy1.svg",
+      "bytes": 2842,
+      "sha256": "c67f3059cc6c7c90dafe07fd68e6da32d549e5da3c732cc05726a1993ce7bf04"
+    },
+    "assets/BDT-DlC60WZL.svg": {
+      "url": "https://megablock.inout.games/assets/BDT-DlC60WZL.svg",
+      "bytes": 2755,
+      "sha256": "2acde8e8569c778fe0644a83f434ab23822ca5804481dea9422c30d5415b7b2a"
+    },
+    "assets/BGN-BKb2r1c5.svg": {
+      "url": "https://megablock.inout.games/assets/BGN-BKb2r1c5.svg",
+      "bytes": 2642,
+      "sha256": "29a47ec0d1db44a38031315f654456773ca9a8c2c91286c9c33379c286b5bf88"
+    },
+    "assets/BHD-DYSslJ6R.svg": {
+      "url": "https://megablock.inout.games/assets/BHD-DYSslJ6R.svg",
+      "bytes": 1957,
+      "sha256": "2236cd153d08abe8378eb77221495a25202c89ca2e845a443bdc8abaa09c9d84"
+    },
+    "assets/BIF-CVKVUmw0.svg": {
+      "url": "https://megablock.inout.games/assets/BIF-CVKVUmw0.svg",
+      "bytes": 1384,
+      "sha256": "17a0bc34d7cd78cffeb5a780dfe05f2f4aa70255c10914d37f1d06d866cf63ec"
+    },
+    "assets/BMD-BUqCQgyE.svg": {
+      "url": "https://megablock.inout.games/assets/BMD-BUqCQgyE.svg",
+      "bytes": 2240,
+      "sha256": "6e75539fb6079a75a2de573df8aea8edf082fcd846242b882018ce1656cabedc"
+    },
+    "assets/BND-VBa0iRAX.svg": {
+      "url": "https://megablock.inout.games/assets/BND-VBa0iRAX.svg",
+      "bytes": 2124,
+      "sha256": "b8636aa1b9f7906973952086c9a05c90bed70b3186c1f3341e0a5d48008479df"
+    },
+    "assets/BOB-ByegViN_.svg": {
+      "url": "https://megablock.inout.games/assets/BOB-ByegViN_.svg",
+      "bytes": 2257,
+      "sha256": "af10b0c9600aaa76465ef947be84d76ad3392f9945ec46a6357b36b66ef5a5ae"
+    },
+    "assets/BOV-BR8FPt30.svg": {
+      "url": "https://megablock.inout.games/assets/BOV-BR8FPt30.svg",
+      "bytes": 2805,
+      "sha256": "8f5dcfb413080cceedaa22bdb581ca2bc8112d2394c1e481ee5c63f3cb8bafad"
+    },
+    "assets/BRL-aLQEDWYU.svg": {
+      "url": "https://megablock.inout.games/assets/BRL-aLQEDWYU.svg",
+      "bytes": 2850,
+      "sha256": "f565adb3c184c13fcd913c8dd9ac6c68aaa15984ceb9e7073ea48fe7fbc1f594"
+    },
+    "assets/BSD-Bk-oXyKX.svg": {
+      "url": "https://megablock.inout.games/assets/BSD-Bk-oXyKX.svg",
+      "bytes": 3371,
+      "sha256": "8630246a5e6bf34bea36c4ae83c6a28c59a3d99763541c5a8ee7cd088cb85a47"
+    },
+    "assets/BTN-piezudPU.svg": {
+      "url": "https://megablock.inout.games/assets/BTN-piezudPU.svg",
+      "bytes": 1625,
+      "sha256": "6ebb21d06e5a1d84da16c9e25372a259e3f67a00af6bf8d6e528abbeaf902d89"
+    },
+    "assets/BUSD-BfbVGn_P.svg": {
+      "url": "https://megablock.inout.games/assets/BUSD-BfbVGn_P.svg",
+      "bytes": 1347,
+      "sha256": "761a2f3693576cd74796d0dc50e42d65d069b24b007ce4c2e4e1417ac97e8868"
+    },
+    "assets/BWP-DLJDiFFe.svg": {
+      "url": "https://megablock.inout.games/assets/BWP-DLJDiFFe.svg",
+      "bytes": 3038,
+      "sha256": "0d051dad2ae0303fb3aba42a5a3d6965b14f4ce3716fb120baf0cd46ae3fbde4"
+    },
+    "assets/BYN-EMo1I6w1.svg": {
+      "url": "https://megablock.inout.games/assets/BYN-EMo1I6w1.svg",
+      "bytes": 1671,
+      "sha256": "08a57e2049d2d1816ed53ef55f84198b55cf338f8dee3d40abdb24e3a0f2793f"
+    },
+    "assets/BZD-DN0zmhNN.svg": {
+      "url": "https://megablock.inout.games/assets/BZD-DN0zmhNN.svg",
+      "bytes": 1975,
+      "sha256": "581527c9f567a79fe6737ee89fdc0a1df12247ae31c6af5fb9bfcd249fc4098a"
+    },
+    "assets/BetBarRoot-DEOhYwhV.js": {
+      "url": "https://megablock.inout.games/assets/BetBarRoot-DEOhYwhV.js",
+      "bytes": 34785,
+      "sha256": "3e0d3c267c90a643fd3804c5740c941567f81286b5ca50bb2fe352d445f73fd3"
+    },
+    "assets/BetPresetsModal-2xbX0jl0.js": {
+      "url": "https://megablock.inout.games/assets/BetPresetsModal-2xbX0jl0.js",
+      "bytes": 3396,
+      "sha256": "207e7b6915eda5aa69c089100d53cccd3c6fe3055df0dd22c24f2a87922baa7f"
+    },
+    "assets/BetPresetsModal-cB3Ra_hc.css": {
+      "url": "https://megablock.inout.games/assets/BetPresetsModal-cB3Ra_hc.css",
+      "bytes": 1483,
+      "sha256": "17834bdd0e5a45400b56d8bea2429c18b32e174b162b0cb1cef5bf0a2c2cc3d1"
+    },
+    "assets/BoneTextLine-BqAeoDRP.js": {
+      "url": "https://megablock.inout.games/assets/BoneTextLine-BqAeoDRP.js",
+      "bytes": 1578,
+      "sha256": "0c73fa23b494b330198c5ab1a4e14605b1f4d8abf54f1c52a260b84fe50f0f4d"
+    },
+    "assets/BoneTextLine-czTKsQXk.css": {
+      "url": "https://megablock.inout.games/assets/BoneTextLine-czTKsQXk.css",
+      "bytes": 1919,
+      "sha256": "5b9ead46a0e4dbd2375d7bd1e142ff37012e5ff98af99f82e8d63d85af79e856"
+    },
+    "assets/BonusTotalWinPanel-CxXKqNS2.css": {
+      "url": "https://megablock.inout.games/assets/BonusTotalWinPanel-CxXKqNS2.css",
+      "bytes": 3304,
+      "sha256": "b5c798ecbf137c83d2d76b98080df32876ac24ec6ecf803a613a617570e22d97"
+    },
+    "assets/BonusTotalWinPanel-Kz1Ohmni.js": {
+      "url": "https://megablock.inout.games/assets/BonusTotalWinPanel-Kz1Ohmni.js",
+      "bytes": 9350,
+      "sha256": "32c3b2880f5899735ef5febf8d207a4c6a9bf1b805fb2795bc2b9023c5205aea"
+    },
+    "assets/CAD-DQd5RmPB.svg": {
+      "url": "https://megablock.inout.games/assets/CAD-DQd5RmPB.svg",
+      "bytes": 2041,
+      "sha256": "7f128c23311a4cf9407e94bbbf13c59bc1e7d96ca20f316f9167c0f15ed1b55c"
+    },
+    "assets/CDF-BVGjFxVX.svg": {
+      "url": "https://megablock.inout.games/assets/CDF-BVGjFxVX.svg",
+      "bytes": 1954,
+      "sha256": "3331f30f0f603bb958a9a3c73f5d480deb618cc52e12c6c6064de3c32fc13976"
+    },
+    "assets/CHE-EAuzAO3V.svg": {
+      "url": "https://megablock.inout.games/assets/CHE-EAuzAO3V.svg",
+      "bytes": 1512,
+      "sha256": "e64a4b5c5e0c2529f62ba792c4584606ab5c22f929a6a65041701bad9874aa7c"
+    },
+    "assets/CHF-D7ChhI4p.svg": {
+      "url": "https://megablock.inout.games/assets/CHF-D7ChhI4p.svg",
+      "bytes": 422,
+      "sha256": "c9fc9ddaa63223ffd72b6a39df2d6d6063f383cd700454f7ed93a45e35d5941a"
+    },
+    "assets/CHW-nS2yDw5Y.svg": {
+      "url": "https://megablock.inout.games/assets/CHW-nS2yDw5Y.svg",
+      "bytes": 2621,
+      "sha256": "ea59c3dab707b24466e20adad4b4d40cdb911127b726de4bf41180c976bc0f18"
+    },
+    "assets/CLF-BF3w65Xh.svg": {
+      "url": "https://megablock.inout.games/assets/CLF-BF3w65Xh.svg",
+      "bytes": 1465,
+      "sha256": "2e07923be8a4437a86728ea82c3cbfbb3d3e854b5fc63538923712efecd939f6"
+    },
+    "assets/CLP-Bz6EKVLP.svg": {
+      "url": "https://megablock.inout.games/assets/CLP-Bz6EKVLP.svg",
+      "bytes": 1444,
+      "sha256": "2d645b1b37c35afe71494071811fed264182afcf2772a9eae4a842c9b52f4ce9"
+    },
+    "assets/CNY-DAAsBe5P.svg": {
+      "url": "https://megablock.inout.games/assets/CNY-DAAsBe5P.svg",
+      "bytes": 1683,
+      "sha256": "1ce6dd6e24ebcabc3d6a36571d735a6f7109976e1fd6f7968a0d5ef9ce7f0362"
+    },
+    "assets/COP-KGZ90ubk.svg": {
+      "url": "https://megablock.inout.games/assets/COP-KGZ90ubk.svg",
+      "bytes": 2087,
+      "sha256": "81ce3531425204f0fe3991a03d25e1dc485c2a652fee2b30c593b7e9769e4da2"
+    },
+    "assets/COU-CH3T1lO9.svg": {
+      "url": "https://megablock.inout.games/assets/COU-CH3T1lO9.svg",
+      "bytes": 2975,
+      "sha256": "590920188e4faec44776c96d80bd30c332c39c5d0250046e35b14beb337e826e"
+    },
+    "assets/CRC-DXFzAc0B.svg": {
+      "url": "https://megablock.inout.games/assets/CRC-DXFzAc0B.svg",
+      "bytes": 1605,
+      "sha256": "8f1f264fa495f30c320c2efc992c43ef79a4d1d1c12350e8edf0ae749e82eb18"
+    },
+    "assets/CSC-Br6yg2p7.svg": {
+      "url": "https://megablock.inout.games/assets/CSC-Br6yg2p7.svg",
+      "bytes": 2828,
+      "sha256": "c7187839bfb33b297f53ae47e3dc87835ebb18b1da8b95a68e5a9f83b8bd9813"
+    },
+    "assets/CUP-CQo5FBeY.svg": {
+      "url": "https://megablock.inout.games/assets/CUP-CQo5FBeY.svg",
+      "bytes": 2412,
+      "sha256": "c93063ec4a52ee39fe6748fedcfce9cd4908cdd21a10a1cb451cf0cb373ae032"
+    },
+    "assets/CVE-BM1OXciS.svg": {
+      "url": "https://megablock.inout.games/assets/CVE-BM1OXciS.svg",
+      "bytes": 1772,
+      "sha256": "90ef3da5ca30b20e3a7701c67c483b42966fba4bcf53f585f82b99835f26939a"
+    },
+    "assets/CZK-CWcsG2_Q.svg": {
+      "url": "https://megablock.inout.games/assets/CZK-CWcsG2_Q.svg",
+      "bytes": 1374,
+      "sha256": "274d5a24c68a97b6782adda886579e7128e0a9f92548252cfc985db53e45c588"
+    },
+    "assets/CashoutModal-BNwkkVV9.css": {
+      "url": "https://megablock.inout.games/assets/CashoutModal-BNwkkVV9.css",
+      "bytes": 5452,
+      "sha256": "226f8ed43309c39557eda20cb84d0671cc8478c5dcc466ac423e570a93e39cd8"
+    },
+    "assets/CashoutModal-BltUi4w3.js": {
+      "url": "https://megablock.inout.games/assets/CashoutModal-BltUi4w3.js",
+      "bytes": 13068,
+      "sha256": "c9ab943ab8c2efaf547bff9c128a97614626f9f9096c7ecf1ab4eb891a763395"
+    },
+    "assets/ChangeAvatarModal-BiYYcica.js": {
+      "url": "https://megablock.inout.games/assets/ChangeAvatarModal-BiYYcica.js",
+      "bytes": 595,
+      "sha256": "4120261f01369232b0f3fcf65a8369e8c01da81523d40b0e5007dedf887c6da9"
+    },
+    "assets/Coins-Bw6mNm21.webp": {
+      "url": "https://megablock.inout.games/assets/Coins-Bw6mNm21.webp",
+      "bytes": 54762,
+      "sha256": "afaab33eac6927ce47d37bfb7799a6efaf00f3bc0898d23397af8a84e039e317"
+    },
+    "assets/CurrencyIcon-DBf4CUct.js": {
+      "url": "https://megablock.inout.games/assets/CurrencyIcon-DBf4CUct.js",
+      "bytes": 15891,
+      "sha256": "d337d40f149b4a5f2a220455f2bcddba7aa46a87136463403b9bda0364e575ce"
+    },
+    "assets/DEMO-DgNxEl5c.svg": {
+      "url": "https://megablock.inout.games/assets/DEMO-DgNxEl5c.svg",
+      "bytes": 1058,
+      "sha256": "28154be10f90abf17a6d7d97dfc4e4c97fd7641c1efea5ab0d6e9d1d7ca2c97d"
+    },
+    "assets/DJF-D1eb_Jh5.svg": {
+      "url": "https://megablock.inout.games/assets/DJF-D1eb_Jh5.svg",
+      "bytes": 1403,
+      "sha256": "a97b9af7d7b2edd687295281d75bf67077331f8b57e2d230e748d42f0bc33b44"
+    },
+    "assets/DKK-DAdq3oHY.svg": {
+      "url": "https://megablock.inout.games/assets/DKK-DAdq3oHY.svg",
+      "bytes": 817,
+      "sha256": "328ad22c783bb194c07fa9561ddbb3982488c4d664c25f84040f2a75788b3d39"
+    },
+    "assets/DLS-DSfbT51_.svg": {
+      "url": "https://megablock.inout.games/assets/DLS-DSfbT51_.svg",
+      "bytes": 2855,
+      "sha256": "4733bd5a05fb3d26f0a518a904ff762c7976e0638a5311d028eaf0b80efc4e9f"
+    },
+    "assets/DOP-Jqul2H8x.svg": {
+      "url": "https://megablock.inout.games/assets/DOP-Jqul2H8x.svg",
+      "bytes": 2563,
+      "sha256": "c2a2c7a873a6608ee6df6e23d34465fd42e64196a845c5697dd5a90b1e9bc801"
+    },
+    "assets/DZD-Bt_hjrPn.svg": {
+      "url": "https://megablock.inout.games/assets/DZD-Bt_hjrPn.svg",
+      "bytes": 1514,
+      "sha256": "0728a0722ccd581f4e36213cceaf7ed027aac73d0a09c30f43dd6f6d28b59c7e"
+    },
+    "assets/EGP-Dz62ZItx.svg": {
+      "url": "https://megablock.inout.games/assets/EGP-Dz62ZItx.svg",
+      "bytes": 1906,
+      "sha256": "3518225d239411c337000f7ef6072d3b807cf36a0610a5f5cb8b86be12247b9f"
+    },
+    "assets/ERN-DQXgHPlQ.svg": {
+      "url": "https://megablock.inout.games/assets/ERN-DQXgHPlQ.svg",
+      "bytes": 1174,
+      "sha256": "70325036aa1002c34901d8e670b5b7d7f41dde14e253ccef1831fb5cf628e59e"
+    },
+    "assets/ETB-D-YYFzmZ.svg": {
+      "url": "https://megablock.inout.games/assets/ETB-D-YYFzmZ.svg",
+      "bytes": 1461,
+      "sha256": "996a92070ed640af5f8b4674e53b2e0b83dfdddc3ae795fa33e6bf9ccae33925"
+    },
+    "assets/EUR-CmN2G0qC.svg": {
+      "url": "https://megablock.inout.games/assets/EUR-CmN2G0qC.svg",
+      "bytes": 1018,
+      "sha256": "0d1ea978666879a392d1474d5d92f16158780b20780db0dd4b6e7f6c19c026e1"
+    },
+    "assets/EngineContext-BSZwiTKs.js": {
+      "url": "https://megablock.inout.games/assets/EngineContext-BSZwiTKs.js",
+      "bytes": 229,
+      "sha256": "4e0e81c7dd854e4df1a0934a73db1bde7e7c0021529d459e01c7bc8d0b8ef039"
+    },
+    "assets/EngineProvider-BGvfrSYI.js": {
+      "url": "https://megablock.inout.games/assets/EngineProvider-BGvfrSYI.js",
+      "bytes": 14443,
+      "sha256": "13fba4a562bcf736513107dd8d7d05dc0f2cbbf8d32e0f7c67f623a2fcc75b16"
+    },
+    "assets/FJD-DhECWenl.svg": {
+      "url": "https://megablock.inout.games/assets/FJD-DhECWenl.svg",
+      "bytes": 1436,
+      "sha256": "7ff705a20a3d6f081b12d773749f9b724d48e76a405bf3046a3c770411d4d49a"
+    },
+    "assets/FKP-DJp7Ee5R.svg": {
+      "url": "https://megablock.inout.games/assets/FKP-DJp7Ee5R.svg",
+      "bytes": 1158,
+      "sha256": "c8e2cb2d51f4dcd4f609c00e0c609280130840db7d2a2eda47f2a0c76d2a4430"
+    },
+    "assets/FairnessModal-BJO0Punl.js": {
+      "url": "https://megablock.inout.games/assets/FairnessModal-BJO0Punl.js",
+      "bytes": 1119,
+      "sha256": "61b994a9c358be4957ed1cdd3771a4dcfa27da9f543d84e33a2c326a086b559e"
+    },
+    "assets/FreeGamesRouletteModal-Cc94gnM5.css": {
+      "url": "https://megablock.inout.games/assets/FreeGamesRouletteModal-Cc94gnM5.css",
+      "bytes": 5715,
+      "sha256": "56224aed5691b9978b33a5a810bfda352f36aee062481dccc8d405fcecdea25a"
+    },
+    "assets/FreeGamesRouletteModal-DHjLwbEq.js": {
+      "url": "https://megablock.inout.games/assets/FreeGamesRouletteModal-DHjLwbEq.js",
+      "bytes": 6686,
+      "sha256": "1beade4d7a880bfabc6397b0ef40480cdc2e0e3e93db849e23919247bd18a42b"
+    },
+    "assets/GBP-BmYfNxRV.svg": {
+      "url": "https://megablock.inout.games/assets/GBP-BmYfNxRV.svg",
+      "bytes": 835,
+      "sha256": "d08293d632cf06dee395164d9f3bf77076904f90dd22cee0da90e438c5ca37fd"
+    },
+    "assets/GC-CVrRhIUw.svg": {
+      "url": "https://megablock.inout.games/assets/GC-CVrRhIUw.svg",
+      "bytes": 2586,
+      "sha256": "c7bf3e43ed8c26d73e59d6d75e6a5756308099ae187353c380ca53e63e1eab65"
+    },
+    "assets/GEL-BoaFksBn.svg": {
+      "url": "https://megablock.inout.games/assets/GEL-BoaFksBn.svg",
+      "bytes": 1414,
+      "sha256": "ae7cabd75b27dc520a20bb2e42d9aa8f263132fa39adb5930b8e790e676303a6"
+    },
+    "assets/GHS-DVxn3-IS.svg": {
+      "url": "https://megablock.inout.games/assets/GHS-DVxn3-IS.svg",
+      "bytes": 3036,
+      "sha256": "867591c0df02d519575a4c425dc7da0d94386db297231fb1b4ffe56858eb8d6a"
+    },
+    "assets/GIP-DKSOWKwm.svg": {
+      "url": "https://megablock.inout.games/assets/GIP-DKSOWKwm.svg",
+      "bytes": 1882,
+      "sha256": "6fe57c3f045f0fd7c6e99f66a1ec1862442d5670b53797be581874f2f3054980"
+    },
+    "assets/GMD-CdPxPbkZ.svg": {
+      "url": "https://megablock.inout.games/assets/GMD-CdPxPbkZ.svg",
+      "bytes": 2195,
+      "sha256": "cf10f06de23d9446b0e15a2ff48165b4aaa06ae1aa9dd626200f6e3a9c0e9896"
+    },
+    "assets/GMS-Cx7OQGuV.svg": {
+      "url": "https://megablock.inout.games/assets/GMS-Cx7OQGuV.svg",
+      "bytes": 3363,
+      "sha256": "94a0a15b12ca1a3efe570be7bbe61ee2b1acbb3aa5489c382699ce3387e1220d"
+    },
+    "assets/GNF-w4RzudtD.svg": {
+      "url": "https://megablock.inout.games/assets/GNF-w4RzudtD.svg",
+      "bytes": 1608,
+      "sha256": "64db155f7710966abf4ed7147297b844e544cc853690f6507764b9d1971aed6f"
+    },
+    "assets/GTQ-BoODW3kh.svg": {
+      "url": "https://megablock.inout.games/assets/GTQ-BoODW3kh.svg",
+      "bytes": 927,
+      "sha256": "dce917ee5981cf0bf4fbdb95fc3f1fb5b421281704daa66e14099bf211c46a0c"
+    },
+    "assets/GYD-BtQ6liO7.svg": {
+      "url": "https://megablock.inout.games/assets/GYD-BtQ6liO7.svg",
+      "bytes": 1943,
+      "sha256": "c65e773a2fd940819ce29dc3265fc17ed7d58dec810c782d7efecf3a046ac8c5"
+    },
+    "assets/GameRoot-C9DyKNL_.js": {
+      "url": "https://megablock.inout.games/assets/GameRoot-C9DyKNL_.js",
+      "bytes": 42215,
+      "sha256": "a96d042c4a0ed7d964948c4c2f935643737d3cc4fab82411b867a317f4f5255c"
+    },
+    "assets/GameRoot-DmKAtPhH.css": {
+      "url": "https://megablock.inout.games/assets/GameRoot-DmKAtPhH.css",
+      "bytes": 18932,
+      "sha256": "931387dec4d0a707bb4700a2c8073f2b8242eef13e5a1602c32c3f95eab098b6"
+    },
+    "assets/GameRulesModal-BAu5P_x8.js": {
+      "url": "https://megablock.inout.games/assets/GameRulesModal-BAu5P_x8.js",
+      "bytes": 986,
+      "sha256": "7d587ae6841d5a1c48427609fe8e27e24c34a1b97038e18e14c711b90c30dcff"
+    },
+    "assets/HKD-Dz3sSRM5.svg": {
+      "url": "https://megablock.inout.games/assets/HKD-Dz3sSRM5.svg",
+      "bytes": 1162,
+      "sha256": "5e71b03e7b199ead0f5330131256394101f0a78c156e162bede2c823e6a3b40b"
+    },
+    "assets/HNL-DKG6eL75.svg": {
+      "url": "https://megablock.inout.games/assets/HNL-DKG6eL75.svg",
+      "bytes": 691,
+      "sha256": "b7a6543a34ef7b36b1ee944f84e285be97b40cbb6a8fb070118a8d3508e3ebbb"
+    },
+    "assets/HRK-DLzKFno3.svg": {
+      "url": "https://megablock.inout.games/assets/HRK-DLzKFno3.svg",
+      "bytes": 1025,
+      "sha256": "7e58f4ec3a5a38b486d99f0a711ac59799fde5143ff516334a20192b48e3e382"
+    },
+    "assets/HTG-BV4HA9Qi.svg": {
+      "url": "https://megablock.inout.games/assets/HTG-BV4HA9Qi.svg",
+      "bytes": 1431,
+      "sha256": "685aac3ab10aee5b9680a11f0cf49d48bde93323a53dc3ae670438b196a9b0e5"
+    },
+    "assets/HUF-B_tIpZp0.svg": {
+      "url": "https://megablock.inout.games/assets/HUF-B_tIpZp0.svg",
+      "bytes": 771,
+      "sha256": "b7fabc6be9070548e2bb50c012549453c59576767209fb14ce329e2de92060a7"
+    },
+    "assets/HowToPlayModal-x58JX0mN.js": {
+      "url": "https://megablock.inout.games/assets/HowToPlayModal-x58JX0mN.js",
+      "bytes": 2765,
+      "sha256": "80e64366b9d283a83403ea13595190f1cb8b745bf4321d1a15edecd56816e647"
+    },
+    "assets/I18nextProvider-Kpmt8hf_.js": {
+      "url": "https://megablock.inout.games/assets/I18nextProvider-Kpmt8hf_.js",
+      "bytes": 250,
+      "sha256": "e4e665a710efa4058cd2e479df6b245111e228660e1dea0ee88b294912ffc5e5"
+    },
+    "assets/IDR-DdZ7OyXr.svg": {
+      "url": "https://megablock.inout.games/assets/IDR-DdZ7OyXr.svg",
+      "bytes": 2177,
+      "sha256": "156afc4b494afbfeee85685efc54e1baf651ff999997e6139bc86645522732c8"
+    },
+    "assets/ILS-D6JRa2Gx.svg": {
+      "url": "https://megablock.inout.games/assets/ILS-D6JRa2Gx.svg",
+      "bytes": 1963,
+      "sha256": "9a327a3404dd977fce4f1953a8ba61f29dae713c19405571960c3499d81ce99b"
+    },
+    "assets/INR-BsX2FoNr.svg": {
+      "url": "https://megablock.inout.games/assets/INR-BsX2FoNr.svg",
+      "bytes": 704,
+      "sha256": "0c4c11d2218d674f03e2620bc50fc816738a2418f6490db10efe702ac6c45e32"
+    },
+    "assets/IQD-Cl2boTBb.svg": {
+      "url": "https://megablock.inout.games/assets/IQD-Cl2boTBb.svg",
+      "bytes": 2027,
+      "sha256": "a8b56d4935388594c72eab9261aee426345ef690a7096945f6e74e9bca099995"
+    },
+    "assets/IRR-CfzCV9oc.svg": {
+      "url": "https://megablock.inout.games/assets/IRR-CfzCV9oc.svg",
+      "bytes": 1430,
+      "sha256": "742e3a8352567e0385aec2edace532e2ee1b8cb3d1a6be72615fd9cb98e2269e"
+    },
+    "assets/ISK-DlUzGHUX.svg": {
+      "url": "https://megablock.inout.games/assets/ISK-DlUzGHUX.svg",
+      "bytes": 2059,
+      "sha256": "20a5eb4a8c4376e423810b24d72403140c480bdf2c3a23cca7c7bb7b9d827e38"
+    },
+    "assets/Insanibc-Bz-SoBdC.ttf": {
+      "url": "https://megablock.inout.games/assets/Insanibc-Bz-SoBdC.ttf",
+      "bytes": 21468,
+      "sha256": "d9a882e820b080c37fa749e1f1498421073e84dedc93331db551c9605c0b4fa9"
+    },
+    "assets/Insanibu-BG7YNkLS.ttf": {
+      "url": "https://megablock.inout.games/assets/Insanibu-BG7YNkLS.ttf",
+      "bytes": 22712,
+      "sha256": "56b6713de8b4aee76dda4a329d79a73b7ed73a43eb16551189f42f8b98ada995"
+    },
+    "assets/JMD-IQDiqSMk.svg": {
+      "url": "https://megablock.inout.games/assets/JMD-IQDiqSMk.svg",
+      "bytes": 1725,
+      "sha256": "1f4d5aabf63cec5b8b82fa1e4d000dfec37c0c648369cc323ae3ca8f5dc42c0d"
+    },
+    "assets/JOD-BfaiMIgx.svg": {
+      "url": "https://megablock.inout.games/assets/JOD-BfaiMIgx.svg",
+      "bytes": 2504,
+      "sha256": "cacaffbad9b4946eb026e8590b9320c38a94a07d2e0dc237f183bb4d2bfcc48b"
+    },
+    "assets/JPY-B4m6er5m.svg": {
+      "url": "https://megablock.inout.games/assets/JPY-B4m6er5m.svg",
+      "bytes": 498,
+      "sha256": "e16c74fa9adefdf8af3b44e558a25a3e8571f4668d298dd3196cd75474fe0f6f"
+    },
+    "assets/KES-DVTveQXH.svg": {
+      "url": "https://megablock.inout.games/assets/KES-DVTveQXH.svg",
+      "bytes": 2264,
+      "sha256": "9f12105754b9ed3133fd0289311d198cabc0ee822037bb44e00e25d404713095"
+    },
+    "assets/KGS-n-fG5JPd.svg": {
+      "url": "https://megablock.inout.games/assets/KGS-n-fG5JPd.svg",
+      "bytes": 1493,
+      "sha256": "708957bd716c9706825a46fdab59d2bdba7a2fb09cde8ba1d3c33a26b2928fae"
+    },
+    "assets/KHR-CJ60EjHw.svg": {
+      "url": "https://megablock.inout.games/assets/KHR-CJ60EjHw.svg",
+      "bytes": 1164,
+      "sha256": "8f55eaa0dc9037a0a7a697696e6f1e801ad497fb59bf41d7b5e9e3ccffd5c51d"
+    },
+    "assets/KMF-xzworouz.svg": {
+      "url": "https://megablock.inout.games/assets/KMF-xzworouz.svg",
+      "bytes": 947,
+      "sha256": "18bc51d443f7bbf28ccc852a3458f2bf39abc7f00e9a78ccc4ec757bc3936494"
+    },
+    "assets/KPW-C0HcsaGj.svg": {
+      "url": "https://megablock.inout.games/assets/KPW-C0HcsaGj.svg",
+      "bytes": 2247,
+      "sha256": "3968ae432eb649fa1b5705b8eb92ea6fc5ff7ca5672c5870f47cc1f099545ba3"
+    },
+    "assets/KRW-CH9-_Ftz.svg": {
+      "url": "https://megablock.inout.games/assets/KRW-CH9-_Ftz.svg",
+      "bytes": 564,
+      "sha256": "f90d5096ef8686d45d75c732d0e31cfcadee8cbee7ed498584b5027214dad7c3"
+    },
+    "assets/KWD-Cx_fvzcS.svg": {
+      "url": "https://megablock.inout.games/assets/KWD-Cx_fvzcS.svg",
+      "bytes": 2213,
+      "sha256": "fee1bfe95f4c4e2b5218208050e403ffa05c327857ba9b22c4938ddcd5be0768"
+    },
+    "assets/KYD-C6fI6pIA.svg": {
+      "url": "https://megablock.inout.games/assets/KYD-C6fI6pIA.svg",
+      "bytes": 1169,
+      "sha256": "5e8a18e174ede3451086e154ddf165bbba3affc45ddab468cd90f91d189a3835"
+    },
+    "assets/KZT-BF8XShgt.svg": {
+      "url": "https://megablock.inout.games/assets/KZT-BF8XShgt.svg",
+      "bytes": 314,
+      "sha256": "597c1a8d01dc2fed13997d9d9d4e327a0cea647988143bb2008e631129195d25"
+    },
+    "assets/LAK-DKFq0Qtb.svg": {
+      "url": "https://megablock.inout.games/assets/LAK-DKFq0Qtb.svg",
+      "bytes": 958,
+      "sha256": "84ba220a735aab7e503502c472f8a595143d5f7af1baaa78211fa81abcb313a7"
+    },
+    "assets/LBP-NB-cGK7g.svg": {
+      "url": "https://megablock.inout.games/assets/LBP-NB-cGK7g.svg",
+      "bytes": 1900,
+      "sha256": "c1dba7aa6765e38c600e15e943bb0c93cb2ec5c972f6c522a78eb05a75deaf5e"
+    },
+    "assets/LKR-CLxVmFU3.svg": {
+      "url": "https://megablock.inout.games/assets/LKR-CLxVmFU3.svg",
+      "bytes": 1121,
+      "sha256": "189dd7f24e39e2b03749e1b299901a776472efe6b39aa6d7ecb63779544123d4"
+    },
+    "assets/LRD-BxsW1-3E.svg": {
+      "url": "https://megablock.inout.games/assets/LRD-BxsW1-3E.svg",
+      "bytes": 1445,
+      "sha256": "8655e4f925a1d63740b4138df4c10eb4c9c5c394fdb31ca64c43b5694838fa3c"
+    },
+    "assets/LSL-J3trZkCH.svg": {
+      "url": "https://megablock.inout.games/assets/LSL-J3trZkCH.svg",
+      "bytes": 1890,
+      "sha256": "fdfcc84c694c80768fb28e634699824228a7a0225b1015d9d54ba9cdf5245a4b"
+    },
+    "assets/LYD-CmFm4HJI.svg": {
+      "url": "https://megablock.inout.games/assets/LYD-CmFm4HJI.svg",
+      "bytes": 1012,
+      "sha256": "f14181e34ac4f08ee31ed089da546b2bd311d6abe0c25e0ac51ef587e6c43ad4"
+    },
+    "assets/LaunchFailureScreen-Be96qpio.js": {
+      "url": "https://megablock.inout.games/assets/LaunchFailureScreen-Be96qpio.js",
+      "bytes": 1168,
+      "sha256": "e733ea74fb0f0dfec29bf9668233d00359a2579bf3a706facb3e75c1a265c2f7"
+    },
+    "assets/LaunchFailureScreen-ByA6F1Lu.css": {
+      "url": "https://megablock.inout.games/assets/LaunchFailureScreen-ByA6F1Lu.css",
+      "bytes": 193,
+      "sha256": "a5d8d7fba3db81b9b37aee0e5275262783bd79e17d550812cfda766cf418d4ca"
+    },
+    "assets/MAD-B2XU65cL.svg": {
+      "url": "https://megablock.inout.games/assets/MAD-B2XU65cL.svg",
+      "bytes": 1617,
+      "sha256": "05b39e7c92caab392b7e7a2cc346b14224108c3212a189356f6157604029a028"
+    },
+    "assets/MDL-BdVWsNSg.svg": {
+      "url": "https://megablock.inout.games/assets/MDL-BdVWsNSg.svg",
+      "bytes": 1271,
+      "sha256": "81a12f006e3b8209cc0d797291ce58b2206d74e43babd2e7c3f23ac9b7685a37"
+    },
+    "assets/MGA-Cgwcs7Pm.svg": {
+      "url": "https://megablock.inout.games/assets/MGA-Cgwcs7Pm.svg",
+      "bytes": 2014,
+      "sha256": "e94df8b30695fe3d1f7464976e641812f893eb78d2db96d819b41a09eaff774d"
+    },
+    "assets/MKD-D43QvZYz.svg": {
+      "url": "https://megablock.inout.games/assets/MKD-D43QvZYz.svg",
+      "bytes": 1431,
+      "sha256": "b326ba35639ebc87649aec5529fcd3b26f447f1b7caf5df4df05d1fe8a7a9e5e"
+    },
+    "assets/MMK-2IfXHJlz.svg": {
+      "url": "https://megablock.inout.games/assets/MMK-2IfXHJlz.svg",
+      "bytes": 1206,
+      "sha256": "ed8fb97817a494460895bcaeae676131a9a82a52ba3f292e7fa3ec64db5f14e2"
+    },
+    "assets/MNT-BXv2eanV.svg": {
+      "url": "https://megablock.inout.games/assets/MNT-BXv2eanV.svg",
+      "bytes": 968,
+      "sha256": "c5057120a08a102811c8272ccaa81001d0efb6a75eece521df223b1ff57be5a0"
+    },
+    "assets/MOP-Daoay8Of.svg": {
+      "url": "https://megablock.inout.games/assets/MOP-Daoay8Of.svg",
+      "bytes": 2364,
+      "sha256": "bf0124e6ad6159a5a4fd81a29129ef6d3084213e6aa194a3f56eba31f4da6569"
+    },
+    "assets/MRU-Chj4EPig.svg": {
+      "url": "https://megablock.inout.games/assets/MRU-Chj4EPig.svg",
+      "bytes": 1742,
+      "sha256": "e412c23365c3dbcbbb8b97fdd8cfcfdd2ecf9095a17f14aa281cb8ecf12cb8e1"
+    },
+    "assets/MUR-D5ZrzmFh.svg": {
+      "url": "https://megablock.inout.games/assets/MUR-D5ZrzmFh.svg",
+      "bytes": 1738,
+      "sha256": "5e7c8f80796d291637e5b5691853da31b11547b59bd6148b449d3951efb763d1"
+    },
+    "assets/MVR-la9sa2Pl.svg": {
+      "url": "https://megablock.inout.games/assets/MVR-la9sa2Pl.svg",
+      "bytes": 1570,
+      "sha256": "d3a3080904f73f19beb643b6a5d3c82197196a4bf2be08d4a9a64465531da665"
+    },
+    "assets/MWK-BrA1QJAE.svg": {
+      "url": "https://megablock.inout.games/assets/MWK-BrA1QJAE.svg",
+      "bytes": 1987,
+      "sha256": "e54682c1069a7e1d81bfbbd2f7d4265a6fdf70049e187859de666c107418d124"
+    },
+    "assets/MXN-DlMM-5rG.svg": {
+      "url": "https://megablock.inout.games/assets/MXN-DlMM-5rG.svg",
+      "bytes": 932,
+      "sha256": "a75ff64f41a46295b87dd33054d543221ca3859fceead39d4d7164ff8a8ee309"
+    },
+    "assets/MXV-Bk8Ty3EI.svg": {
+      "url": "https://megablock.inout.games/assets/MXV-Bk8Ty3EI.svg",
+      "bytes": 1165,
+      "sha256": "e6424c4b246717deb7e103c74b2f540a93d902273041c0368fb254d7bb75ed23"
+    },
+    "assets/MYR-C4Eg5rDz.svg": {
+      "url": "https://megablock.inout.games/assets/MYR-C4Eg5rDz.svg",
+      "bytes": 1321,
+      "sha256": "256fc704ac6e8a32d16a88aa30d313f18f05bfbe4e9cd78d10bbfb88ef4d1dbf"
+    },
+    "assets/MZN-BAklAng2.svg": {
+      "url": "https://megablock.inout.games/assets/MZN-BAklAng2.svg",
+      "bytes": 1010,
+      "sha256": "a83cf19eb232415764aba5567660d2ea1805858c002d6e2cfcb761f31ac46841"
+    },
+    "assets/MegaBlockBetBar-BpYj-oGH.js": {
+      "url": "https://megablock.inout.games/assets/MegaBlockBetBar-BpYj-oGH.js",
+      "bytes": 35817,
+      "sha256": "270ae529f5b6a123fe3e357cb4750eecbb408191c6a9c7a281c525b23d473a95"
+    },
+    "assets/MegaBlockBetBar-CePVHud8.css": {
+      "url": "https://megablock.inout.games/assets/MegaBlockBetBar-CePVHud8.css",
+      "bytes": 500,
+      "sha256": "8ffb602edcf1f0a155fe24bd81755b88455b15b94bc355b0916c33687cc96c1d"
+    },
+    "assets/MegaBlockBetDetailsModal-B5QWv6oo.css": {
+      "url": "https://megablock.inout.games/assets/MegaBlockBetDetailsModal-B5QWv6oo.css",
+      "bytes": 824,
+      "sha256": "87a3b10ca7d729be18592aa72e7faa0326a47738ca23a05a9d858716b32cd0f2"
+    },
+    "assets/MegaBlockBetDetailsModal-CR5U2BSQ.js": {
+      "url": "https://megablock.inout.games/assets/MegaBlockBetDetailsModal-CR5U2BSQ.js",
+      "bytes": 9748,
+      "sha256": "ecd51c3b96325be3d09218e1ef2d0a12571a04565d13e0fad4b5bd2b55619b72"
+    },
+    "assets/MegaBlockBetHistoryModal-D1w-GZKE.js": {
+      "url": "https://megablock.inout.games/assets/MegaBlockBetHistoryModal-D1w-GZKE.js",
+      "bytes": 11472,
+      "sha256": "144757126a8d1a52d87b6a73c81a2413137d77c86d7e262770debf1af5004d34"
+    },
+    "assets/MegaBlockChangeAvatarModal-Cercu-O4.js": {
+      "url": "https://megablock.inout.games/assets/MegaBlockChangeAvatarModal-Cercu-O4.js",
+      "bytes": 4501,
+      "sha256": "1b064d6cf22927ddbfed2d1984d629c149a0eb6df5ee5a5c933817b5b9e1f9ba"
+    },
+    "assets/MegaBlockGameRulesModal-BvrJOz8O.js": {
+      "url": "https://megablock.inout.games/assets/MegaBlockGameRulesModal-BvrJOz8O.js",
+      "bytes": 4215,
+      "sha256": "39e8608825eacb3e051c8472fd723be355bd0b546b2b6721284c76acb131330a"
+    },
+    "assets/MegaBlockLayoutSwitch-BbyjBJpR.js": {
+      "url": "https://megablock.inout.games/assets/MegaBlockLayoutSwitch-BbyjBJpR.js",
+      "bytes": 41046,
+      "sha256": "20918a824d81b193ab31e74f42e486a1207ae6f09d7f3f844c0f185fbd1595af"
+    },
+    "assets/MegaBlockShellBar-BV5x0ru4.js": {
+      "url": "https://megablock.inout.games/assets/MegaBlockShellBar-BV5x0ru4.js",
+      "bytes": 1556,
+      "sha256": "70483e332e971f42076c126b0c5e10fe68bcd848e0f0b11c7f861ce19ee774fc"
+    },
+    "assets/MegaWinModal-BJE8y21d.js": {
+      "url": "https://megablock.inout.games/assets/MegaWinModal-BJE8y21d.js",
+      "bytes": 10602,
+      "sha256": "e897ec58425c564505b25feff631f4c372e33ab2dae51d856ef4a72b7984beae"
+    },
+    "assets/MegaWinModal-DVIsoDnk.css": {
+      "url": "https://megablock.inout.games/assets/MegaWinModal-DVIsoDnk.css",
+      "bytes": 6037,
+      "sha256": "235c6bda35d25b30753f73cf9007685086f05bbf560d363fed4f9de2da79455b"
+    },
+    "assets/MobileUnderBarPanel-D6AY98k5.js": {
+      "url": "https://megablock.inout.games/assets/MobileUnderBarPanel-D6AY98k5.js",
+      "bytes": 3894,
+      "sha256": "075e41fb6579f6017515161cea8a0a63fdc33b5365150776decd82269b9db9bd"
+    },
+    "assets/ModalPrimitives-Ch_EddBf.js": {
+      "url": "https://megablock.inout.games/assets/ModalPrimitives-Ch_EddBf.js",
+      "bytes": 7054,
+      "sha256": "3ff6aa0366482c2b9e8625c1d2aa8611b7b29f48e16d6024bb489af16cbb0c6e"
+    },
+    "assets/MyBetHistoryModal-L51jEVHB.js": {
+      "url": "https://megablock.inout.games/assets/MyBetHistoryModal-L51jEVHB.js",
+      "bytes": 1570,
+      "sha256": "e1dbc9e61d5594943d0c17dd81a39d442037c29c18110a567332b2bc86ffef7e"
+    },
+    "assets/NAD-CcerqJOD.svg": {
+      "url": "https://megablock.inout.games/assets/NAD-CcerqJOD.svg",
+      "bytes": 1510,
+      "sha256": "23357754d8a7f8b21d04eab6fd1c549b32ca820d89c4c1a55608c19ef6e7a5a1"
+    },
+    "assets/NGN-qG-PfE5d.svg": {
+      "url": "https://megablock.inout.games/assets/NGN-qG-PfE5d.svg",
+      "bytes": 601,
+      "sha256": "924bc96a2f4bed206e586aed7373c1cf26d9cf1d3e3c844ce2b20169b2050d75"
+    },
+    "assets/NIO-BZe2TWCa.svg": {
+      "url": "https://megablock.inout.games/assets/NIO-BZe2TWCa.svg",
+      "bytes": 2041,
+      "sha256": "8795a88e056369ca757b15f2e8faf363afb7990cd18110a6a204037187ff9ea8"
+    },
+    "assets/NOK-B0_D0lh1.svg": {
+      "url": "https://megablock.inout.games/assets/NOK-B0_D0lh1.svg",
+      "bytes": 817,
+      "sha256": "06bb0925f1be48835f8716b652c50a24a28b86823c3dcecabaadddcae7df7319"
+    },
+    "assets/NPR-CVXdZjqF.svg": {
+      "url": "https://megablock.inout.games/assets/NPR-CVXdZjqF.svg",
+      "bytes": 1676,
+      "sha256": "57e5f153ee03f9b59a8b37f8c05a4e3519fdb892c074f6f9a3407cfb5ee5754b"
+    },
+    "assets/NZD-Cn9l6ziq.svg": {
+      "url": "https://megablock.inout.games/assets/NZD-Cn9l6ziq.svg",
+      "bytes": 1605,
+      "sha256": "a4341a8d4e8a04c6f3382896abb9adb2841283dddb550c618f83d09bd9e5d312"
+    },
+    "assets/OMR-XgS8aSWS.svg": {
+      "url": "https://megablock.inout.games/assets/OMR-XgS8aSWS.svg",
+      "bytes": 2365,
+      "sha256": "d48fe40668b17f2487d7626666739623f35a86a8da9e54337af3643c0975d799"
+    },
+    "assets/PAB-DNkzAwYZ.svg": {
+      "url": "https://megablock.inout.games/assets/PAB-DNkzAwYZ.svg",
+      "bytes": 1539,
+      "sha256": "2e9774e1d84d4bd47006196b7f202528ae3596c82a54d5e783304f491cf8bb8d"
+    },
+    "assets/PEN-DVRCkdU5.svg": {
+      "url": "https://megablock.inout.games/assets/PEN-DVRCkdU5.svg",
+      "bytes": 1935,
+      "sha256": "b8681dc4d6b29967c021053af3f10939d392577e0efcaea8ae3d61be1e4ecb2b"
+    },
+    "assets/PGK-CaT__zJn.svg": {
+      "url": "https://megablock.inout.games/assets/PGK-CaT__zJn.svg",
+      "bytes": 2027,
+      "sha256": "2450d879134fddef0df006f021c7ba5eaba2364dd40e1d391fb3ae198cdf847f"
+    },
+    "assets/PHP-DDpqei4o.svg": {
+      "url": "https://megablock.inout.games/assets/PHP-DDpqei4o.svg",
+      "bytes": 1542,
+      "sha256": "2897d8cf1c9d73dcc261f146855ab65f5d2f847e291545fc8aed1ac4a78d4516"
+    },
+    "assets/PKR-D54Ci39f.svg": {
+      "url": "https://megablock.inout.games/assets/PKR-D54Ci39f.svg",
+      "bytes": 2471,
+      "sha256": "f9b82f105178621ef4b4829023aa4e2ad2e1e233b9fe9dc151c372b8795bc6e8"
+    },
+    "assets/PLN-CRK-FZdL.svg": {
+      "url": "https://megablock.inout.games/assets/PLN-CRK-FZdL.svg",
+      "bytes": 525,
+      "sha256": "a5f47a2fa457c78e4689e5a13577639ceadeb3e16098a08f8665ae5e651abe70"
+    },
+    "assets/PYG-BIGSpG7E.svg": {
+      "url": "https://megablock.inout.games/assets/PYG-BIGSpG7E.svg",
+      "bytes": 1789,
+      "sha256": "4f2a05d263590c63fbd2deddb3ed6abdc9c93fd97f31298a5a7ccaec7b634867"
+    },
+    "assets/PlateWinWindow-CM65Wprg.js": {
+      "url": "https://megablock.inout.games/assets/PlateWinWindow-CM65Wprg.js",
+      "bytes": 22523,
+      "sha256": "1c1c60386b5f0eb8c87af77b8d41b6beada1d1ed0957706137f447d3b8bcee01"
+    },
+    "assets/PlateWinWindow-C_-oiggh.css": {
+      "url": "https://megablock.inout.games/assets/PlateWinWindow-C_-oiggh.css",
+      "bytes": 3769,
+      "sha256": "0dfb4bb1a3bbc83ed3cd73c83d55a8e697e47c021e9ba21287dfda7bb8a8a024"
+    },
+    "assets/PlinkoAztecMegaBlockBar-BCEsuLZV.js": {
+      "url": "https://megablock.inout.games/assets/PlinkoAztecMegaBlockBar-BCEsuLZV.js",
+      "bytes": 5400,
+      "sha256": "f816bf73d50b8ede6ed780b4c5e573a77dc40419d8712396226363cb75599176"
+    },
+    "assets/PlinkoAztecUiKitBar-BLAlZzrg.js": {
+      "url": "https://megablock.inout.games/assets/PlinkoAztecUiKitBar-BLAlZzrg.js",
+      "bytes": 2219,
+      "sha256": "c1664faeea13eac70a05bba50b0d261470053774a9ec6b7b92afedc7e9613f0c"
+    },
+    "assets/PressAnywhereToContinue-BAyb5i8y.js": {
+      "url": "https://megablock.inout.games/assets/PressAnywhereToContinue-BAyb5i8y.js",
+      "bytes": 2912,
+      "sha256": "ea40a72b5d20b4e172082675d0e10358582aef9e36ff583d066bc8f4dedddf1c"
+    },
+    "assets/PressAnywhereToContinue-CKvHn3Ix.css": {
+      "url": "https://megablock.inout.games/assets/PressAnywhereToContinue-CKvHn3Ix.css",
+      "bytes": 751,
+      "sha256": "66af6137c4c9989d038ff908a2ce83394385062072e8648f5cb04f942d0a4962"
+    },
+    "assets/ProvablyFairModal-CMNkcAx2.js": {
+      "url": "https://megablock.inout.games/assets/ProvablyFairModal-CMNkcAx2.js",
+      "bytes": 8693,
+      "sha256": "88fa5fdc33667554774ce7cfae12a03bfb5fa0e674c47b9520176089005732cd"
+    },
+    "assets/QAR-URV9oo4u.svg": {
+      "url": "https://megablock.inout.games/assets/QAR-URV9oo4u.svg",
+      "bytes": 2430,
+      "sha256": "2ea505c2774097ca74061f1b3199e5493f9b552e2b7e5abb4c7f071b51e330b2"
+    },
+    "assets/RON-Dr4WHaJ1.svg": {
+      "url": "https://megablock.inout.games/assets/RON-Dr4WHaJ1.svg",
+      "bytes": 1412,
+      "sha256": "cdc68bb51951ab394c1a784600876b2f76e8fb214b173aa3bcdde8cb7b393698"
+    },
+    "assets/RSD-BfRjHWy6.svg": {
+      "url": "https://megablock.inout.games/assets/RSD-BfRjHWy6.svg",
+      "bytes": 3111,
+      "sha256": "6eb9d58fe14ace696fa9329e530c537b42584e6d176ee722c399a338189a5df1"
+    },
+    "assets/RUB-DjAaeNxH.svg": {
+      "url": "https://megablock.inout.games/assets/RUB-DjAaeNxH.svg",
+      "bytes": 788,
+      "sha256": "4689e694db2d270a480fa0bfb4acd3d29293bd89337ae36fe061f82c9c6fff7e"
+    },
+    "assets/RWF-DO4dC6ke.svg": {
+      "url": "https://megablock.inout.games/assets/RWF-DO4dC6ke.svg",
+      "bytes": 2078,
+      "sha256": "4f269d2e275e278556fd1975999ed47a8e242c7fd77cdbcabdd91be47c854af0"
+    },
+    "assets/R_-y9HXu-Gz.svg": {
+      "url": "https://megablock.inout.games/assets/R_-y9HXu-Gz.svg",
+      "bytes": 2599,
+      "sha256": "aabbe90841b0c23b6381a0023c8f9fb654e5529062172bb14314fef0042c8793"
+    },
+    "assets/SAR-uAvnqKf2.svg": {
+      "url": "https://megablock.inout.games/assets/SAR-uAvnqKf2.svg",
+      "bytes": 2838,
+      "sha256": "6a7aca8ebc26eb9430927ed16ee265333dccec46248314882cc0c3e031be8446"
+    },
+    "assets/SBD-CjVvzJxH.svg": {
+      "url": "https://megablock.inout.games/assets/SBD-CjVvzJxH.svg",
+      "bytes": 3408,
+      "sha256": "9e6e84be5a3c7bcfef4ec8bec5997f293d60ed8e827517e500fe1276166e768d"
+    },
+    "assets/SC-Cvw-H2qN.svg": {
+      "url": "https://megablock.inout.games/assets/SC-Cvw-H2qN.svg",
+      "bytes": 3181,
+      "sha256": "3165786e3e71d838a8db8908ade8a0326a554156f153599a2b5df4875efbf3b3"
+    },
+    "assets/SCR-hKNK6OL1.svg": {
+      "url": "https://megablock.inout.games/assets/SCR-hKNK6OL1.svg",
+      "bytes": 3432,
+      "sha256": "3977c541a2270888a997f7df2ee8bcf7e3b31d98f11d75358d6f975d69d567a7"
+    },
+    "assets/SDG-CeQayy1E.svg": {
+      "url": "https://megablock.inout.games/assets/SDG-CeQayy1E.svg",
+      "bytes": 3411,
+      "sha256": "1e2ca41e804f91ac79d24a807d99bdba1b7a28c84cbb86647feb4abdd34a92eb"
+    },
+    "assets/SEK-DbS5foQX.svg": {
+      "url": "https://megablock.inout.games/assets/SEK-DbS5foQX.svg",
+      "bytes": 817,
+      "sha256": "a29eabb97fd8e2770608fc4d4c5e495a672b5747622d979df2af622813f2da14"
+    },
+    "assets/SGD-S1kM1XHJ.svg": {
+      "url": "https://megablock.inout.games/assets/SGD-S1kM1XHJ.svg",
+      "bytes": 3545,
+      "sha256": "671764ed9358dbc537973671f93eb19684639acc9b82ed8e55943d6a16a7a812"
+    },
+    "assets/SHP-RGiAQ2Ie.svg": {
+      "url": "https://megablock.inout.games/assets/SHP-RGiAQ2Ie.svg",
+      "bytes": 2548,
+      "sha256": "25a2f31955827e0c908cb19b9e8b8d5654926f0716b6dcb1ec67cf6bd488d382"
+    },
+    "assets/SLE-BvPmQBPP.svg": {
+      "url": "https://megablock.inout.games/assets/SLE-BvPmQBPP.svg",
+      "bytes": 2023,
+      "sha256": "4a4dad4a1cb587154ed90177d764b1f57931eeaf7861361f4c4c33cc7f0eac88"
+    },
+    "assets/SLL-Ch7posaf.svg": {
+      "url": "https://megablock.inout.games/assets/SLL-Ch7posaf.svg",
+      "bytes": 1981,
+      "sha256": "bf1b326fc5308969f73612bd79d5a870cfc1fc52b281fecb6e0a5a5ff82c4121"
+    },
+    "assets/SOS-apsqojke.svg": {
+      "url": "https://megablock.inout.games/assets/SOS-apsqojke.svg",
+      "bytes": 4594,
+      "sha256": "07b97e7b415b33a6dd626c5a6c6b6d45bed524d909a208ca0ac28a93d7a457f7"
+    },
+    "assets/SRD-Dmj8Gfkl.svg": {
+      "url": "https://megablock.inout.games/assets/SRD-Dmj8Gfkl.svg",
+      "bytes": 2978,
+      "sha256": "3db64a49e53a8bc53204c277d5003d323af808cb6ab110dab5036122c1737c69"
+    },
+    "assets/SSP-DjN21NS6.svg": {
+      "url": "https://megablock.inout.games/assets/SSP-DjN21NS6.svg",
+      "bytes": 3949,
+      "sha256": "0550c7f4dff2f2666031a15498ad023de9d2f573e73280c8d15710a7f794cd28"
+    },
+    "assets/STN-C4ttiiHX.svg": {
+      "url": "https://megablock.inout.games/assets/STN-C4ttiiHX.svg",
+      "bytes": 2191,
+      "sha256": "c0b5ea62c7e66a7b812dae90de0954d5646b4c4a18820b0a60e4af33333b9206"
+    },
+    "assets/SVC-DgFSsrS-.svg": {
+      "url": "https://megablock.inout.games/assets/SVC-DgFSsrS-.svg",
+      "bytes": 1605,
+      "sha256": "5d4a15f81a0dd4e6ab5c544ba572f2fab2101128a8a6534de971cf95138858da"
+    },
+    "assets/SYP-CcsSXIw2.svg": {
+      "url": "https://megablock.inout.games/assets/SYP-CcsSXIw2.svg",
+      "bytes": 2546,
+      "sha256": "8cb35e4a60cb8025ea53d5ed280a59718efd67ae38abe279f75584531e400731"
+    },
+    "assets/SZL-UYEFWul-.svg": {
+      "url": "https://megablock.inout.games/assets/SZL-UYEFWul-.svg",
+      "bytes": 2013,
+      "sha256": "5f4476b487e0e523b51f3f5c3238b4c9bf5acdbe56c5f5a1011534ddc7aa7e4f"
+    },
+    "assets/ScrollableValue-DTuJPMxY.js": {
+      "url": "https://megablock.inout.games/assets/ScrollableValue-DTuJPMxY.js",
+      "bytes": 373,
+      "sha256": "a1f5e7a7110c88d7a4975fcddcbcb07cd4a2347fca8a04d3693e0d5f86ce029f"
+    },
+    "assets/ShopModal-B_Fyebgt.js": {
+      "url": "https://megablock.inout.games/assets/ShopModal-B_Fyebgt.js",
+      "bytes": 32594,
+      "sha256": "a07a0c260d786c91f5da3075764cd60690c77717278e14aac3a53d91bfe799d0"
+    },
+    "assets/ShopModal-ByNqceea.css": {
+      "url": "https://megablock.inout.games/assets/ShopModal-ByNqceea.css",
+      "bytes": 20014,
+      "sha256": "23159f0826af2b62c79db2659fe69e18319be84a246998f571d8768a8f0eb8cf"
+    },
+    "assets/StartScreenModal-BCXpRbOn.js": {
+      "url": "https://megablock.inout.games/assets/StartScreenModal-BCXpRbOn.js",
+      "bytes": 14130,
+      "sha256": "35780556f7ae26fbc65cb42903c290c116d406ea7220ea5156342b961a6b8bc5"
+    },
+    "assets/StartScreenModal-DWlBVMzU.css": {
+      "url": "https://megablock.inout.games/assets/StartScreenModal-DWlBVMzU.css",
+      "bytes": 3701,
+      "sha256": "64447bf74e2eb027e532f632b5e1b605ae1f53452d4cea5ef01fa6df1eba1bb3"
+    },
+    "assets/StartupLoader-BtkKfK0j.js": {
+      "url": "https://megablock.inout.games/assets/StartupLoader-BtkKfK0j.js",
+      "bytes": 1186,
+      "sha256": "599bdba175cabd763a1c3bf6cacdf807151b268e777d07a2051083b939d9789b"
+    },
+    "assets/StartupLoader-slTs-0BA.css": {
+      "url": "https://megablock.inout.games/assets/StartupLoader-slTs-0BA.css",
+      "bytes": 1470,
+      "sha256": "f5be732cea879d088279b847274d34f826e0b2ada22fd29a506313992277ef6a"
+    },
+    "assets/SystemModalRoot-S2XbfBiX.js": {
+      "url": "https://megablock.inout.games/assets/SystemModalRoot-S2XbfBiX.js",
+      "bytes": 189,
+      "sha256": "00e950883446a67ca38296416a9368012b01b76a604f870579bda5fd2611f14e"
+    },
+    "assets/THB-BL4DWxnI.svg": {
+      "url": "https://megablock.inout.games/assets/THB-BL4DWxnI.svg",
+      "bytes": 1504,
+      "sha256": "af62d8e5246b0386ce0535cc0380a76099a1027e41932c7f1883174554691ee6"
+    },
+    "assets/TJS-Dy1iwTHP.svg": {
+      "url": "https://megablock.inout.games/assets/TJS-Dy1iwTHP.svg",
+      "bytes": 2450,
+      "sha256": "d14ee26ef3545f4542359f466d8759b91e7e796a64ecc711af7d74077d7209e2"
+    },
+    "assets/TND-BCxaeoLM.svg": {
+      "url": "https://megablock.inout.games/assets/TND-BCxaeoLM.svg",
+      "bytes": 1207,
+      "sha256": "21abe8ee277e6992eceb801b6e963071c9897cd880505f936ba65b9ee4005cf5"
+    },
+    "assets/TON-CLXU0cEU.svg": {
+      "url": "https://megablock.inout.games/assets/TON-CLXU0cEU.svg",
+      "bytes": 928,
+      "sha256": "4998aa5185ecf286c9808885a9fb102699aeb70bacfea50fa2e15c15a82a23b8"
+    },
+    "assets/TRY-BfKB4Vzq.svg": {
+      "url": "https://megablock.inout.games/assets/TRY-BfKB4Vzq.svg",
+      "bytes": 762,
+      "sha256": "9146185380ccaa936d6dd39ca68b49cb63cbf55081c043ceb80dd90a643baa99"
+    },
+    "assets/TWD-B_kD5IaL.svg": {
+      "url": "https://megablock.inout.games/assets/TWD-B_kD5IaL.svg",
+      "bytes": 2193,
+      "sha256": "7bcf1e6fbf20327d1ecbc26d4f32da05b53f76fc4587d95bcda6db805a1ef33c"
+    },
+    "assets/TZS-Co7Fdfrk.svg": {
+      "url": "https://megablock.inout.games/assets/TZS-Co7Fdfrk.svg",
+      "bytes": 2083,
+      "sha256": "71be49ba1fe0ec1c47fa7b555318fea967aa64890a17af06475857556459436a"
+    },
+    "assets/TacticSansUltra-BMhFJXg7.ttf": {
+      "url": "https://megablock.inout.games/assets/TacticSansUltra-BMhFJXg7.ttf",
+      "bytes": 132612,
+      "sha256": "b00a6d49aed0e36bfc5f2dc913bfb521c5b82ac51a05d23ee416679db43dcb24"
+    },
+    "assets/TwistAutoplayModal-Cvzv6kwk.js": {
+      "url": "https://megablock.inout.games/assets/TwistAutoplayModal-Cvzv6kwk.js",
+      "bytes": 9711,
+      "sha256": "72e6042c7e6dee50508fe2f7a96c3d7119719a665b86dac8d861e9b0e5fd4926"
+    },
+    "assets/TwistHowToPlay-7-7n7_iR.css": {
+      "url": "https://megablock.inout.games/assets/TwistHowToPlay-7-7n7_iR.css",
+      "bytes": 1161,
+      "sha256": "ccde5e203b24f9186206405e4d9fd407e7d59ba6edba4f0bb2d7e6d484c3d13c"
+    },
+    "assets/TwistHowToPlay-BNLOxadq.js": {
+      "url": "https://megablock.inout.games/assets/TwistHowToPlay-BNLOxadq.js",
+      "bytes": 4833,
+      "sha256": "7465c02eb74f7467ccfce223d4d3ec588e7313711d0375203dea2b40cb592657"
+    },
+    "assets/UAH-JYvsFXWh.svg": {
+      "url": "https://megablock.inout.games/assets/UAH-JYvsFXWh.svg",
+      "bytes": 2062,
+      "sha256": "cec0d335c53a4bbbcadc8d04d55d6df9f9f601482e3263b6c7aad72c8a1d8543"
+    },
+    "assets/UGX-BzWdyxtJ.svg": {
+      "url": "https://megablock.inout.games/assets/UGX-BzWdyxtJ.svg",
+      "bytes": 1753,
+      "sha256": "7c573c02dfadde0e30dfd5c98eff27a590a7a8fdcd7b6e184a2f7399ac42097e"
+    },
+    "assets/USD-BrIN1oBi.svg": {
+      "url": "https://megablock.inout.games/assets/USD-BrIN1oBi.svg",
+      "bytes": 1572,
+      "sha256": "993d0eee47c349ad42d1f73abf66aa73d108adf142a180c283f1238474e9ccf2"
+    },
+    "assets/UYU-D0611g1S.svg": {
+      "url": "https://megablock.inout.games/assets/UYU-D0611g1S.svg",
+      "bytes": 1884,
+      "sha256": "06d12893e222818a7804e157f073b22de03f19796328c5983a3ee41d2f2cf0a9"
+    },
+    "assets/UZS-LCGoL7m6.svg": {
+      "url": "https://megablock.inout.games/assets/UZS-LCGoL7m6.svg",
+      "bytes": 2095,
+      "sha256": "43be5b31312499f551391ac5b1021409cda3426bdda982c6c7ec260a8c7e8b02"
+    },
+    "assets/UiKitShellBar-MafAv_D6.js": {
+      "url": "https://megablock.inout.games/assets/UiKitShellBar-MafAv_D6.js",
+      "bytes": 10143,
+      "sha256": "7bf36bfd9e534ce108843ff654caba9c0aea19b15c2c61edbb735c1540f9a5ab"
+    },
+    "assets/VEF-CMLMIy4H.svg": {
+      "url": "https://megablock.inout.games/assets/VEF-CMLMIy4H.svg",
+      "bytes": 2728,
+      "sha256": "6a2ca5dda683718a5940970b2b6fac0414ac85276c207eb6ea053d3ef849a5ec"
+    },
+    "assets/VES-Cgy_czfW.svg": {
+      "url": "https://megablock.inout.games/assets/VES-Cgy_czfW.svg",
+      "bytes": 2401,
+      "sha256": "b5258157fdaa21d44a6989ce8dce305ce1f74dfaa8eae9b23819f708fc920614"
+    },
+    "assets/VND-Bud1h_88.svg": {
+      "url": "https://megablock.inout.games/assets/VND-Bud1h_88.svg",
+      "bytes": 1379,
+      "sha256": "ec2bd59ddc67109c40303253b57a08f4ab739535f3aba119e501c7edb3ef37bb"
+    },
+    "assets/WheelBarResult-8Pb1F7Kg.css": {
+      "url": "https://megablock.inout.games/assets/WheelBarResult-8Pb1F7Kg.css",
+      "bytes": 196,
+      "sha256": "d453824da4e6d19db917d44d9496792be281e9ade55cd7887c722564cedb6a6e"
+    },
+    "assets/WheelBarResult-CPA-ql7Z.js": {
+      "url": "https://megablock.inout.games/assets/WheelBarResult-CPA-ql7Z.js",
+      "bytes": 6835,
+      "sha256": "92e9aa2b48727cbb672fef80fba941a60ce26d7c68709d1bd7bccb2f5fc66dca"
+    },
+    "assets/XAF-Dm8iaHCX.svg": {
+      "url": "https://megablock.inout.games/assets/XAF-Dm8iaHCX.svg",
+      "bytes": 951,
+      "sha256": "04d3cd91385d6640009918cdee31a190362b67f1db3c4976743e23569c477891"
+    },
+    "assets/XOF-DKJeKOOc.svg": {
+      "url": "https://megablock.inout.games/assets/XOF-DKJeKOOc.svg",
+      "bytes": 1741,
+      "sha256": "9907ba548adb1f1cd8dd0f135764fc06bcfd5ab091ce17d5a5ff64a1cf1b60f5"
+    },
+    "assets/YouWinFreeGamesModal-Bla6HJ6U.css": {
+      "url": "https://megablock.inout.games/assets/YouWinFreeGamesModal-Bla6HJ6U.css",
+      "bytes": 1712,
+      "sha256": "53d97f05fc7a1c760a1d0a2065cc6fcf9200b9c3824ec3066441e396ab29bb93"
+    },
+    "assets/YouWinFreeGamesModal-CGrZrtjM.js": {
+      "url": "https://megablock.inout.games/assets/YouWinFreeGamesModal-CGrZrtjM.js",
+      "bytes": 8216,
+      "sha256": "ea1fe556814e5873f81130bdecddb215fa3daaf38e04738966425854d565d0b4"
+    },
+    "assets/ZAR-DdZwYKdL.svg": {
+      "url": "https://megablock.inout.games/assets/ZAR-DdZwYKdL.svg",
+      "bytes": 797,
+      "sha256": "912c63c57d0d9ede84f3466881aad1930c3e2d2d16cde5dbb897d361b1a9c1d3"
+    },
+    "assets/ZMW-0Tr-XLgu.svg": {
+      "url": "https://megablock.inout.games/assets/ZMW-0Tr-XLgu.svg",
+      "bytes": 602,
+      "sha256": "ddc5fb4af117b2357fecc94e95e8ca97bcd6f1ec760ad861acf98e815ae34279"
+    },
+    "assets/ZWL-DpvZd6o0.svg": {
+      "url": "https://megablock.inout.games/assets/ZWL-DpvZd6o0.svg",
+      "bytes": 1691,
+      "sha256": "e6ae9c09ac3b2702e9ee8673043dfe9225d2d297785ebf7c56f7c9aac8650e21"
+    },
+    "assets/autoplayStopControl-MYFAipE8.js": {
+      "url": "https://megablock.inout.games/assets/autoplayStopControl-MYFAipE8.js",
+      "bytes": 4765,
+      "sha256": "f4be85135bbe261d7ff7a9be75884ad333564f6ac9c6288fbe0c71c9ad61af74"
+    },
+    "assets/autoplayTexts-CwauszdV.js": {
+      "url": "https://megablock.inout.games/assets/autoplayTexts-CwauszdV.js",
+      "bytes": 589,
+      "sha256": "43a08aa299eb35cf22680b55df1a5c3977baf95ff47f040c6e7ce1ac85d699a7"
+    },
+    "assets/basis_transcoder-C4eQE5dj.wasm": {
+      "url": "https://megablock.inout.games/assets/basis_transcoder-C4eQE5dj.wasm",
+      "bytes": 499935,
+      "sha256": "79ae97d781e10a566659c689b7bb1de91726453f55f9f5e3bcc07a4e3904070f"
+    },
+    "assets/basis_transcoder-lJlJZTRg.js": {
+      "url": "https://megablock.inout.games/assets/basis_transcoder-lJlJZTRg.js",
+      "bytes": 62337,
+      "sha256": "48a0ef319a28bf0224ee88ded34f74eaf97c175bba9eb18b47fb9720510ad6c4"
+    },
+    "assets/betBarChunks-Bu2V03wC.js": {
+      "url": "https://megablock.inout.games/assets/betBarChunks-Bu2V03wC.js",
+      "bytes": 949,
+      "sha256": "39c255ff64627de48cd79edb30cb8caf791a7ee66e17bf28020858e893dfb8b6"
+    },
+    "assets/betBarLibrary-DkJoFLLY.js": {
+      "url": "https://megablock.inout.games/assets/betBarLibrary-DkJoFLLY.js",
+      "bytes": 648,
+      "sha256": "7423dbdb106aefce687cb7ccaea07ba5e0bbf0818dd9d5e8146eee49d89cd700"
+    },
+    "assets/betBarTexts-C6tFFdNg.js": {
+      "url": "https://megablock.inout.games/assets/betBarTexts-C6tFFdNg.js",
+      "bytes": 946,
+      "sha256": "f05e575c62972c44ef5859bc7718e0e810753e4b02239dd8e32b2fa4c197f801"
+    },
+    "assets/betDraftCommit-Brs6H0Kt.js": {
+      "url": "https://megablock.inout.games/assets/betDraftCommit-Brs6H0Kt.js",
+      "bytes": 6981,
+      "sha256": "cb63177d20fe2560519081f40dad5450def309b5e7b96e1c5571864469baa0e0"
+    },
+    "assets/betPresetsAvailability-C6EUox5e.js": {
+      "url": "https://megablock.inout.games/assets/betPresetsAvailability-C6EUox5e.js",
+      "bytes": 2673,
+      "sha256": "62b71920322f9e4e194af70b195a86eb13f4b23c9c977032f84a2963a1945efb"
+    },
+    "assets/bonusEvents-CVrZzhj_.js": {
+      "url": "https://megablock.inout.games/assets/bonusEvents-CVrZzhj_.js",
+      "bytes": 285,
+      "sha256": "5a6fed57b6363d11e11b53681cc0abca521ad7f7b5b4560aac5a7e82847fd0d7"
+    },
+    "assets/bonusPurchaseRefusal-CS9iu1Zl.js": {
+      "url": "https://megablock.inout.games/assets/bonusPurchaseRefusal-CS9iu1Zl.js",
+      "bytes": 877,
+      "sha256": "6f440f8a61f7af1fb8c816cba992633678fe3bfee21f23c2d450463283033c53"
+    },
+    "assets/constants-CYgaMIMl.js": {
+      "url": "https://megablock.inout.games/assets/constants-CYgaMIMl.js",
+      "bytes": 680,
+      "sha256": "86391f177233e8194f9a48b273b9976802a26da5ec3d875df9a7b406c68cd7ca"
+    },
+    "assets/contentBoxSize-CxWKS_5T.js": {
+      "url": "https://megablock.inout.games/assets/contentBoxSize-CxWKS_5T.js",
+      "bytes": 313,
+      "sha256": "e7c63c86d6c0317165b544ff9549a5e93e9dde73f8b7779929d6c093cfbab0f4"
+    },
+    "assets/deviceQuality-oGazoeXz.js": {
+      "url": "https://megablock.inout.games/assets/deviceQuality-oGazoeXz.js",
+      "bytes": 803,
+      "sha256": "c8a74e31f60f47d362d2361e0991874e22ac2c49cd76ea2f0cc014d83840489c"
+    },
+    "assets/domAnimations-D2ixMr3U.js": {
+      "url": "https://megablock.inout.games/assets/domAnimations-D2ixMr3U.js",
+      "bytes": 2312,
+      "sha256": "33d390196796206d9154803921bb6e9fc44d564e3d1fee721342ba889f25db77"
+    },
+    "assets/dropStake-V6foHrRk.js": {
+      "url": "https://megablock.inout.games/assets/dropStake-V6foHrRk.js",
+      "bytes": 681,
+      "sha256": "159f46011efda323859641efa3746e5d03cf372783b38c1009ade6f41290fd6e"
+    },
+    "assets/editModeState-DETuAR9N.js": {
+      "url": "https://megablock.inout.games/assets/editModeState-DETuAR9N.js",
+      "bytes": 75,
+      "sha256": "3d7f0c00239ba2190739a4d36641724218a3427d0b9c1cdff233d66780d81865"
+    },
+    "assets/engineBonusEvents-4vp3cBCV.js": {
+      "url": "https://megablock.inout.games/assets/engineBonusEvents-4vp3cBCV.js",
+      "bytes": 2611,
+      "sha256": "329edbf2343a8b04981b21d89ee882ae7b2c54b7b62bc28ce25136509ab8892e"
+    },
+    "assets/engineRequestAnswers-BuFqZDW4.js": {
+      "url": "https://megablock.inout.games/assets/engineRequestAnswers-BuFqZDW4.js",
+      "bytes": 255,
+      "sha256": "031146372a36587e80c1b0f1bfe90e3dc64dd020ba5b9789fbc8d82afae3a9ed"
+    },
+    "assets/fastGameSettings-COzypEmS.js": {
+      "url": "https://megablock.inout.games/assets/fastGameSettings-COzypEmS.js",
+      "bytes": 226,
+      "sha256": "930349ff25a590398e084076142453c4be0685fdf98e10d1d00ba22d2d743444"
+    },
+    "assets/framedBoxSize-DjJPw-8O.js": {
+      "url": "https://megablock.inout.games/assets/framedBoxSize-DjJPw-8O.js",
+      "bytes": 2461,
+      "sha256": "e45634b5d66b9ed17d2eaeb8ec2592e063679dcfd84af1a402bb0219d9f517fe"
+    },
+    "assets/fullCashout-D9GecPbA.js": {
+      "url": "https://megablock.inout.games/assets/fullCashout-D9GecPbA.js",
+      "bytes": 2818,
+      "sha256": "3b5894389e40457136f2e88d8d750d4ba106ab6efd829c0208b5370c3a6c77d2"
+    },
+    "assets/gameService-AqXngC8J.js": {
+      "url": "https://megablock.inout.games/assets/gameService-AqXngC8J.js",
+      "bytes": 322020,
+      "sha256": "aef19452a2ab83eed47b1968e1ac106e4855a477cb71084f0aa4589ca7ddabc2"
+    },
+    "assets/gameService-PRGhun5r.css": {
+      "url": "https://megablock.inout.games/assets/gameService-PRGhun5r.css",
+      "bytes": 90,
+      "sha256": "f5e3d7eae153b56039e83c5aca625be53122685c816143a641729556d9ab6552"
+    },
+    "assets/gameStageRoot-CgvV-WMQ.js": {
+      "url": "https://megablock.inout.games/assets/gameStageRoot-CgvV-WMQ.js",
+      "bytes": 301,
+      "sha256": "e839feecb669e575d6af5f1b03edb8d40be0829e779182da85bc5566bf8e8274"
+    },
+    "assets/historyAmountDisplay-BLJHaltf.js": {
+      "url": "https://megablock.inout.games/assets/historyAmountDisplay-BLJHaltf.js",
+      "bytes": 2241,
+      "sha256": "15c63831f00894c9f35cff7cca2261913d311306d9ca7b3d2c9adaa75ace19cf"
+    },
+    "assets/index-BkD_A2Pg.js": {
+      "url": "https://megablock.inout.games/assets/index-BkD_A2Pg.js",
+      "bytes": 7481,
+      "sha256": "23254198ed465eadafd3d38b86c698c228b09f4b6bfd3d18dd2c3d55091a3e85"
+    },
+    "assets/index-C9spAliN.css": {
+      "url": "https://megablock.inout.games/assets/index-C9spAliN.css",
+      "bytes": 14797,
+      "sha256": "d6b3d8dc052bba3c31d2908a41f80370be1efca2b3ae5fd7d292927b61e59625"
+    },
+    "assets/index-Cfb3WtZ9.css": {
+      "url": "https://megablock.inout.games/assets/index-Cfb3WtZ9.css",
+      "bytes": 846,
+      "sha256": "d3b39482e41e3a35ba2d593dd0f4e4b2a2936f47cefd01c727a7a8d5865b8c2a"
+    },
+    "assets/index-ClI_SYsS.js": {
+      "url": "https://megablock.inout.games/assets/index-ClI_SYsS.js",
+      "bytes": 15647,
+      "sha256": "d7a3874d212896be3c2c853f6a4406115b66fa767648eec7de1bd505d972e7c9"
+    },
+    "assets/index-CmUYsogZ.js": {
+      "url": "https://megablock.inout.games/assets/index-CmUYsogZ.js",
+      "bytes": 14462,
+      "sha256": "af02715c1c3b26cfacf6a4fa3d06e42934f2f021060fb773122ba085cac93618"
+    },
+    "assets/index-D4T8y_zd.js": {
+      "url": "https://megablock.inout.games/assets/index-D4T8y_zd.js",
+      "bytes": 24347,
+      "sha256": "d0d8d8c818788b47afdee22c55c5f2bed60ac1177dfbfb64436743bb2e80d020"
+    },
+    "assets/index-DFUxBP2a.js": {
+      "url": "https://megablock.inout.games/assets/index-DFUxBP2a.js",
+      "bytes": 22884,
+      "sha256": "d119926ecbae095b2aaee34105b9059227f9dc4fb776a1502b129e78a9751a68"
+    },
+    "assets/index-DlM2GR5T.js": {
+      "url": "https://megablock.inout.games/assets/index-DlM2GR5T.js",
+      "bytes": 1391,
+      "sha256": "9db1fc708f9835d0c81b41ee2d9cff5cfd5191f6ce88bda86068fc0a0b92cd0f"
+    },
+    "assets/index-KpK6AhtC.js": {
+      "url": "https://megablock.inout.games/assets/index-KpK6AhtC.js",
+      "bytes": 4680,
+      "sha256": "b94c8bfe90bd0337ac18e408f02c4f9e06cbf71e329940791a958154bb23dcfe"
+    },
+    "assets/index-YA2b8c4w.js": {
+      "url": "https://megablock.inout.games/assets/index-YA2b8c4w.js",
+      "bytes": 5072,
+      "sha256": "cfcdaef7692b31c8da5137319c4c77358ea861f36ab59026ac0f3d718d87ee52"
+    },
+    "assets/inoutLogo-CirvckR6.svg": {
+      "url": "https://megablock.inout.games/assets/inoutLogo-CirvckR6.svg",
+      "bytes": 7878,
+      "sha256": "375f4de966a42d3a7d86553d5f5281a44c5b771ffe23705d38ed50bfa3f9ac4a"
+    },
+    "assets/keyPrefix-DaYnXilX.js": {
+      "url": "https://megablock.inout.games/assets/keyPrefix-DaYnXilX.js",
+      "bytes": 230,
+      "sha256": "7fc922a71c9a1cf7e8fc6a0153bf0d19476405d0d75de3f0763d3cfe49c49160"
+    },
+    "assets/loadingScreenPresence-DSp7XNZE.js": {
+      "url": "https://megablock.inout.games/assets/loadingScreenPresence-DSp7XNZE.js",
+      "bytes": 210,
+      "sha256": "3e0711279d579dd86e046eb8ba00da343d25146038ea707752d8c4787d82fcf9"
+    },
+    "assets/maxSpinBet-e79n44Uq.js": {
+      "url": "https://megablock.inout.games/assets/maxSpinBet-e79n44Uq.js",
+      "bytes": 486,
+      "sha256": "df4b6318f52d5d42660309c9ca2f97877eb31f05a0923d09adbdba4b1ae17e12"
+    },
+    "assets/modalBackdrop-Df5UtVQf.js": {
+      "url": "https://megablock.inout.games/assets/modalBackdrop-Df5UtVQf.js",
+      "bytes": 28,
+      "sha256": "f48c67d0b44e9f425ab28fdd638bc29eacc51c4504ff16861c3bbd2e5d37d601"
+    },
+    "assets/modalLayers-CX690Hho.js": {
+      "url": "https://megablock.inout.games/assets/modalLayers-CX690Hho.js",
+      "bytes": 372,
+      "sha256": "f69d3971c4cc830c29a7e8137749b9f251cbc8f594787906df996c787b53aa8b"
+    },
+    "assets/nunito-cyrillic-CTI5J-Gh.woff2": {
+      "url": "https://megablock.inout.games/assets/nunito-cyrillic-CTI5J-Gh.woff2",
+      "bytes": 20780,
+      "sha256": "b63651df977d08650ff2e598a3979a490f114b59353605e091dd3fdb530f530e"
+    },
+    "assets/nunito-cyrillic-ext-HLlKQ7EQ.woff2": {
+      "url": "https://megablock.inout.games/assets/nunito-cyrillic-ext-HLlKQ7EQ.woff2",
+      "bytes": 28908,
+      "sha256": "2d06f2c340ecb52c55153ec56093dc70b167699d7206246570f8ad4800190825"
+    },
+    "assets/nunito-latin-CjueodBP.woff2": {
+      "url": "https://megablock.inout.games/assets/nunito-latin-CjueodBP.woff2",
+      "bytes": 39152,
+      "sha256": "20fc9b6fc618e7c3c68d3ac750a2a5dfbceb8521675458d2cea580b5693e4798"
+    },
+    "assets/nunito-latin-ext-euCJkQzq.woff2": {
+      "url": "https://megablock.inout.games/assets/nunito-latin-ext-euCJkQzq.woff2",
+      "bytes": 35464,
+      "sha256": "511ce967375fd2d924483d798f1086a533259fc675181f62944ec1176fe8786d"
+    },
+    "assets/perfFlags-81p5m44a.js": {
+      "url": "https://megablock.inout.games/assets/perfFlags-81p5m44a.js",
+      "bytes": 161,
+      "sha256": "e765b93ac48b3ec2d945e862b6a6971b13ee2de64a33e5916a1f9e67b40f6419"
+    },
+    "assets/platformSession-CAYoPUGe.js": {
+      "url": "https://megablock.inout.games/assets/platformSession-CAYoPUGe.js",
+      "bytes": 975,
+      "sha256": "14c02d50014aeaa8c3aa12165a8420973a66d588b9a6670d8245446a402c1f06"
+    },
+    "assets/playAction-Cg7P9Y9e.js": {
+      "url": "https://megablock.inout.games/assets/playAction-Cg7P9Y9e.js",
+      "bytes": 808,
+      "sha256": "3104422321d1d0fda2fbe8b0368ef9bb9f7f7cbd10a5f097a721c218ceb5915c"
+    },
+    "assets/playBtn-Bxjld6Ag.png": {
+      "url": "https://megablock.inout.games/assets/playBtn-Bxjld6Ag.png",
+      "bytes": 35785,
+      "sha256": "fa64adabf3f0022561f361a9f062fa072e527251385aca4b9caa42954804be9d"
+    },
+    "assets/playBtnEmpty-DyIoBidh.png": {
+      "url": "https://megablock.inout.games/assets/playBtnEmpty-DyIoBidh.png",
+      "bytes": 30496,
+      "sha256": "2630fd55493ee1d7a3ea13223f07e39b8a8e02813047f4fa0869d70b3c3cb738"
+    },
+    "assets/reducedMotion-Dcesr0Bx.js": {
+      "url": "https://megablock.inout.games/assets/reducedMotion-Dcesr0Bx.js",
+      "bytes": 113,
+      "sha256": "5b654da30089ee3f02a5004370c8c43a801f5c98f9318acf4a4090b6ac5e0e35"
+    },
+    "assets/roundBetRefusal-7jZO8cq4.js": {
+      "url": "https://megablock.inout.games/assets/roundBetRefusal-7jZO8cq4.js",
+      "bytes": 5504,
+      "sha256": "da64295740f0a462fe79ce150d0293cca6b9f1c3a1bfdf51828fcc031ab3ce34"
+    },
+    "assets/roundOpening-DaIWgdK2.js": {
+      "url": "https://megablock.inout.games/assets/roundOpening-DaIWgdK2.js",
+      "bytes": 2856,
+      "sha256": "9a10d5a4ab1f798e4ea04022e599250ad9f04e1720b83804a408b89734bf6687"
+    },
+    "assets/shellText-BV1Vug-s.js": {
+      "url": "https://megablock.inout.games/assets/shellText-BV1Vug-s.js",
+      "bytes": 4066,
+      "sha256": "2044bf6c8d5be74cccf2c81b712acdea6f3d45786d7a2c5e8b0c1767ec7c6b71"
+    },
+    "assets/silence-ln_-CJnq.m4a": {
+      "url": "https://megablock.inout.games/assets/silence-ln_-CJnq.m4a",
+      "bytes": 4168,
+      "sha256": "70624f67c8929ab8fa6c97db6a8b6503d8d62898797c72986e18ee325c97637b"
+    },
+    "assets/spinReadyRelease-D40YPdKC.js": {
+      "url": "https://megablock.inout.games/assets/spinReadyRelease-D40YPdKC.js",
+      "bytes": 42069,
+      "sha256": "8aa0e2eb2310da1cc72f265c8f237b67fe7b3681bbe73aa1143f761193f5c527"
+    },
+    "assets/spinReadyRelease-D6Qa8_8D.css": {
+      "url": "https://megablock.inout.games/assets/spinReadyRelease-D6Qa8_8D.css",
+      "bytes": 345,
+      "sha256": "2b2cdd4ee8223e7025e56b5995c9d2fd898144c42379b0785b3bc8d67572e110"
+    },
+    "assets/spineAnimation-BLjo7Ukc.js": {
+      "url": "https://megablock.inout.games/assets/spineAnimation-BLjo7Ukc.js",
+      "bytes": 295,
+      "sha256": "3bc4538bc6d276e6e366d06aea3daf3eedaee16755947f480b1eeac42ac89159"
+    },
+    "assets/startScreenAssets-2cEEeUN3.js": {
+      "url": "https://megablock.inout.games/assets/startScreenAssets-2cEEeUN3.js",
+      "bytes": 300,
+      "sha256": "26932227046b71576dc28c776330586b6ef7fde6a1387226ee22afc2c6cd71a8"
+    },
+    "assets/startScreenSettings-DoTPXNy7.js": {
+      "url": "https://megablock.inout.games/assets/startScreenSettings-DoTPXNy7.js",
+      "bytes": 83699,
+      "sha256": "a9b26720615220c462441db870c7f8b10df123b9428ebaaebc294764acbdbabf"
+    },
+    "assets/startupWhitelabelLogo-8zzq5s0J.svg": {
+      "url": "https://megablock.inout.games/assets/startupWhitelabelLogo-8zzq5s0J.svg",
+      "bytes": 4558,
+      "sha256": "046628d4e2fdfe82c88cbf5fb0299904a769725a2940912ba44ef6c2f607f16b"
+    },
+    "assets/statusTexts-CkebY52C.js": {
+      "url": "https://megablock.inout.games/assets/statusTexts-CkebY52C.js",
+      "bytes": 78,
+      "sha256": "532630fbd8a366983f3f5dd06258f3cbd84b88535c71dc2e10f7fad4f1520e62"
+    },
+    "assets/textStyleCss-BQ8GfPuU.js": {
+      "url": "https://megablock.inout.games/assets/textStyleCss-BQ8GfPuU.js",
+      "bytes": 2921,
+      "sha256": "0817008545979d406769d8f9779b2bde00ee8508d8cbd86733083d9dc31d9bdc"
+    },
+    "assets/timelinePause-C_OJTaOM.js": {
+      "url": "https://megablock.inout.games/assets/timelinePause-C_OJTaOM.js",
+      "bytes": 236,
+      "sha256": "8582aff38ff37f7a9987203bcfdfc7fc7c4a73d15dd54e6ff5470e78ae6d37cc"
+    },
+    "assets/timelinePress-wFPFmH3H.js": {
+      "url": "https://megablock.inout.games/assets/timelinePress-wFPFmH3H.js",
+      "bytes": 74,
+      "sha256": "eb5fbad31edb7a7e599c1bf50851b4c1d88ab43a3ae9b66ab9b833cbf283e32e"
+    },
+    "assets/timelineReplay-CBKN8JMv.js": {
+      "url": "https://megablock.inout.games/assets/timelineReplay-CBKN8JMv.js",
+      "bytes": 110,
+      "sha256": "42f5efd29b5b7daf91e228b560c2765411d05a8641780eecae4fd65a002e747f"
+    },
+    "assets/uiScale-aZoMKFqC.js": {
+      "url": "https://megablock.inout.games/assets/uiScale-aZoMKFqC.js",
+      "bytes": 638,
+      "sha256": "53464a5912a172baa05572341bfcacceb654c9a65387e033bd652e8b4869d2e2"
+    },
+    "assets/unityCanvasRect-Dqs5xbSh.js": {
+      "url": "https://megablock.inout.games/assets/unityCanvasRect-Dqs5xbSh.js",
+      "bytes": 351,
+      "sha256": "a3df5dc22503edd60892bb8e12900c5a4ec909ff4fd499b6759841b5cee546cf"
+    },
+    "assets/useAnimatedNumber-D7XXbxKd.js": {
+      "url": "https://megablock.inout.games/assets/useAnimatedNumber-D7XXbxKd.js",
+      "bytes": 864,
+      "sha256": "5212d42c0aba953703fad339c1978e99261718edcb7b5a1cd7ea4064aa25bac7"
+    },
+    "assets/useAutoFitText-lWVL65se.js": {
+      "url": "https://megablock.inout.games/assets/useAutoFitText-lWVL65se.js",
+      "bytes": 1943,
+      "sha256": "6bea175e76899710e454b6e59c3cfbd718a738ed7b6c920bd855ed4a87eeacdb"
+    },
+    "assets/useChangeGameAvatar-WbzuwS0f.js": {
+      "url": "https://megablock.inout.games/assets/useChangeGameAvatar-WbzuwS0f.js",
+      "bytes": 549,
+      "sha256": "29906e7b3bea1d715740d18f5d9d347590a9e3045aeefb834165935fb6e8b425"
+    },
+    "assets/useCustomizedElement-CwQoNR_i.js": {
+      "url": "https://megablock.inout.games/assets/useCustomizedElement-CwQoNR_i.js",
+      "bytes": 375,
+      "sha256": "675e5095ef71e1ba42756a4a143a3b4c1846b2321f47f6137431af9eb8ab03b9"
+    },
+    "assets/useEngineCanvas-CgKslRTW.js": {
+      "url": "https://megablock.inout.games/assets/useEngineCanvas-CgKslRTW.js",
+      "bytes": 113,
+      "sha256": "d09c8235e4ed7ce1e6960ff104b2ef408b12730f3ff55b0408614422245aef36"
+    },
+    "assets/useEngineCommands-DLqtYANI.js": {
+      "url": "https://megablock.inout.games/assets/useEngineCommands-DLqtYANI.js",
+      "bytes": 139,
+      "sha256": "3dff1738e2a4f1dc161c0a9b0111052a737915301c4829774744760ab7a78359"
+    },
+    "assets/useFairnessCopy-p22ay42O.js": {
+      "url": "https://megablock.inout.games/assets/useFairnessCopy-p22ay42O.js",
+      "bytes": 1864,
+      "sha256": "45dc3cc3d833b1c196295ab2bf96ef2480af357547e423b66be5a2df021f984e"
+    },
+    "assets/useFastGame-D1UZTdW4.js": {
+      "url": "https://megablock.inout.games/assets/useFastGame-D1UZTdW4.js",
+      "bytes": 214,
+      "sha256": "f12eab8e78f11f5008fb0adcb6498d7b644aa6459d22147290f787a0e9b65e76"
+    },
+    "assets/useFitToBoxScale-CW4QTIaA.js": {
+      "url": "https://megablock.inout.games/assets/useFitToBoxScale-CW4QTIaA.js",
+      "bytes": 833,
+      "sha256": "648c8fa79c65f8b8a612d3fa29f19f8bc5896a0702c19f57ffc9eb85f8a2c14f"
+    },
+    "assets/useMarkStartupPlayable-CDUUYtMm.css": {
+      "url": "https://megablock.inout.games/assets/useMarkStartupPlayable-CDUUYtMm.css",
+      "bytes": 1033,
+      "sha256": "648cd4d190eb4337605890b193b6842661246be4fd140e11f1a90635f7c6309d"
+    },
+    "assets/useMarkStartupPlayable-DUn5J4AY.js": {
+      "url": "https://megablock.inout.games/assets/useMarkStartupPlayable-DUn5J4AY.js",
+      "bytes": 6684,
+      "sha256": "2e34cdf97b06d1e3cd9cd6ca377b7daedd8c650f677c329459505793882ec2ef"
+    },
+    "assets/useWarmedImageUrl-CHe5Pg4F.js": {
+      "url": "https://megablock.inout.games/assets/useWarmedImageUrl-CHe5Pg4F.js",
+      "bytes": 304,
+      "sha256": "e65df37feddfd1bf2c753605a020b4453d28b159d14e36f99148dccdf4ca39fa"
+    },
+    "assets/vendor-react-C-8OP2cA.js": {
+      "url": "https://megablock.inout.games/assets/vendor-react-C-8OP2cA.js",
+      "bytes": 232245,
+      "sha256": "adb4287c977444017a8f0676b90669360206e0878ebb9de048923517f70deded"
+    },
+    "assets/vendor-socketio-Ds9AOPLi.js": {
+      "url": "https://megablock.inout.games/assets/vendor-socketio-Ds9AOPLi.js",
+      "bytes": 41229,
+      "sha256": "0453db8ac54a79232a1f36d46bc7630a5338922f7363fe586430e73b49fc6352"
+    },
+    "assets/vendor-unity-p_K_KuD0.js": {
+      "url": "https://megablock.inout.games/assets/vendor-unity-p_K_KuD0.js",
+      "bytes": 9891,
+      "sha256": "f9bd4908f5c039a94b852d643de403d90fdba4ad9e6f53ec2aeb9582f5eed651"
+    },
+    "ce331ecdb466-main.js": {
+      "url": "https://megablock.inout.games/ce331ecdb466-main.js",
+      "bytes": 447214,
+      "sha256": "dd7374a93c6eaab3738c3a6d446bbc29c2d953d76e19367f2ff16d5198d8d706"
+    },
+    "configuration.json": {
+      "url": "https://megablock.inout.games/configuration.json",
+      "bytes": 38811,
+      "sha256": "34c4cb3dcb1f97e532586b2d9ef617179d9582cec068899abcda39675c3b1081"
+    },
+    "content/fonts/russo-one/400.woff2": {
+      "url": "https://megablock.inout.games/content/fonts/russo-one/400.woff2",
+      "bytes": 12076,
+      "sha256": "9983568a728f025a5078100b4aab6310ca1deacb61c6f3871554bc8242ce2b7f"
+    },
+    "content/overlay/logo.png": {
+      "url": "https://megablock.inout.games/content/overlay/logo.png",
+      "bytes": 14760,
+      "sha256": "5c6ef7ecddf6534e7d0b4100b929e49160658f026b7e318254d1c0df00ca7e7c"
+    },
+    "content/sounds/Airplane.m4a": {
+      "url": "https://megablock.inout.games/content/sounds/Airplane.m4a",
+      "bytes": 32117,
+      "sha256": "800d545e1dfed071f2458913e696b50465294ec16995e5a6a1c0969bf0acd6b2"
+    },
+    "content/sounds/Airplane.mp3": {
+      "url": "https://megablock.inout.games/content/sounds/Airplane.mp3",
+      "bytes": 77256,
+      "sha256": "ce312246a1e78878507eb51209268294a923cff27bfbfc8c7ae4f9f9fe0257df"
+    },
+    "content/sounds/Airplane.webm": {
+      "url": "https://megablock.inout.games/content/sounds/Airplane.webm",
+      "bytes": 30625,
+      "sha256": "40a2bc26a4bb668e033e62e4f7c99ba4026a0f62427b22af19e56e2830f046b5"
+    },
+    "content/sounds/AngryRalf.m4a": {
+      "url": "https://megablock.inout.games/content/sounds/AngryRalf.m4a",
+      "bytes": 26034,
+      "sha256": "62c4f9131df745e4b1b004f7ce34d42f755c7e2d3ebb87653962dfe3dc88b719"
+    },
+    "content/sounds/AngryRalf.mp3": {
+      "url": "https://megablock.inout.games/content/sounds/AngryRalf.mp3",
+      "bytes": 62640,
+      "sha256": "4a1a5732c753c45a39f703b0ada302ace83dfcf2c3c15763a82c9b72e6645041"
+    },
+    "content/sounds/AngryRalf.webm": {
+      "url": "https://megablock.inout.games/content/sounds/AngryRalf.webm",
+      "bytes": 21170,
+      "sha256": "0308ca8e1b25b9ac535ca920a81074a43e65860574d41af3a240c6babafd9b46"
+    },
+    "content/sounds/CloudAppear.m4a": {
+      "url": "https://megablock.inout.games/content/sounds/CloudAppear.m4a",
+      "bytes": 6627,
+      "sha256": "1418f8b8ec688ac79d01eef5cd1b984f28d0cc2e4366a855ae3e5b86767c9ef0"
+    },
+    "content/sounds/CloudAppear.mp3": {
+      "url": "https://megablock.inout.games/content/sounds/CloudAppear.mp3",
+      "bytes": 17748,
+      "sha256": "16024d6afc6b34685e0f6f159b241b6dde8e9f134eefa6f5fcd64ae56b6116ad"
+    },
+    "content/sounds/CloudAppear.webm": {
+      "url": "https://megablock.inout.games/content/sounds/CloudAppear.webm",
+      "bytes": 9720,
+      "sha256": "8dedd4cbe3975903adfd7ede178eed33fd75e9a614cb8ea5545a2723bf2f4a26"
+    },
+    "content/sounds/CloudDisappear0.m4a": {
+      "url": "https://megablock.inout.games/content/sounds/CloudDisappear0.m4a",
+      "bytes": 10844,
+      "sha256": "c28c3265df2a937a67a89dbb93053f4da65a0cd686c2f72ad994dddec3127976"
+    },
+    "content/sounds/CloudDisappear0.mp3": {
+      "url": "https://megablock.inout.games/content/sounds/CloudDisappear0.mp3",
+      "bytes": 32364,
+      "sha256": "186b06fe19c8bc67d89229460930c245477165ead61e0afb76a39a6619f66ee7"
+    },
+    "content/sounds/CloudDisappear0.webm": {
+      "url": "https://megablock.inout.games/content/sounds/CloudDisappear0.webm",
+      "bytes": 20670,
+      "sha256": "2f39b8b4c57223d29977d761733f47bb09b8940f12e51ab0974d6b8ced521514"
+    },
+    "content/sounds/CloudDisappear1.m4a": {
+      "url": "https://megablock.inout.games/content/sounds/CloudDisappear1.m4a",
+      "bytes": 14780,
+      "sha256": "58473e5bccc6a22b216316d3081f7a7c2cc2259a9b8ec41c2dd2845e153df39b"
+    },
+    "content/sounds/CloudDisappear1.mp3": {
+      "url": "https://megablock.inout.games/content/sounds/CloudDisappear1.mp3",
+      "bytes": 35496,
+      "sha256": "4c953c44cfe81b20cd4109ab97ebd22fc8e162d3aae9cb5ac4d6714c52d93539"
+    },
+    "content/sounds/CloudDisappear1.webm": {
+      "url": "https://megablock.inout.games/content/sounds/CloudDisappear1.webm",
+      "bytes": 20197,
+      "sha256": "dbd19d5f8b50f343ad85466ed443f00fdb32f68c1d61b7157efa99c432375cac"
+    },
+    "content/sounds/CloudDisappearNone.m4a": {
+      "url": "https://megablock.inout.games/content/sounds/CloudDisappearNone.m4a",
+      "bytes": 11748,
+      "sha256": "5c1f004172da44f2ececf3bd1ad48b9656f90b2143ea3dd386aa7576869c5858"
+    },
+    "content/sounds/CloudDisappearNone.mp3": {
+      "url": "https://megablock.inout.games/content/sounds/CloudDisappearNone.mp3",
+      "bytes": 27144,
+      "sha256": "c45483fe6a0bf20d7c6961e6e1878d10f3d196785c611f3bf5b46ac32ab56c25"
+    },
+    "content/sounds/CloudDisappearNone.webm": {
+      "url": "https://megablock.inout.games/content/sounds/CloudDisappearNone.webm",
+      "bytes": 9789,
+      "sha256": "b9848844406d7d12fa1526522dabedd37216b850888c7672ddf6fc76ac88aa4c"
+    },
+    "content/sounds/CoinsCycle.m4a": {
+      "url": "https://megablock.inout.games/content/sounds/CoinsCycle.m4a",
+      "bytes": 24969,
+      "sha256": "a31359a323c6d0f0a8fe7d0765f08f5d3d938dd386659212cd77c617eb5b944f"
+    },
+    "content/sounds/CoinsCycle.mp3": {
+      "url": "https://megablock.inout.games/content/sounds/CoinsCycle.mp3",
+      "bytes": 60552,
+      "sha256": "2942b85fa2c371435187d91d925788ccc0291de3f36b643f0159c548949974c9"
+    },
+    "content/sounds/CoinsCycle.webm": {
+      "url": "https://megablock.inout.games/content/sounds/CoinsCycle.webm",
+      "bytes": 28028,
+      "sha256": "77731ec5f4011751b8978338cc49cd385c37220a2251cbf59a3587c983f2f6a4"
+    },
+    "content/sounds/Comet.m4a": {
+      "url": "https://megablock.inout.games/content/sounds/Comet.m4a",
+      "bytes": 31772,
+      "sha256": "7426d069ee64cc34fd48f3c65afdcbc3cf3d03a0766ffda0da0ecf44aafd1bd8"
+    },
+    "content/sounds/Comet.mp3": {
+      "url": "https://megablock.inout.games/content/sounds/Comet.mp3",
+      "bytes": 82476,
+      "sha256": "f4c514ffc685642caec6e06dafc6c7e604a2b6f41e836bc22c8e363321fdbb9d"
+    },
+    "content/sounds/Comet.webm": {
+      "url": "https://megablock.inout.games/content/sounds/Comet.webm",
+      "bytes": 33864,
+      "sha256": "3d7df4607b8dfa5edec598cfa7321bcf99e92cb6cb1c572a781cb21bd6dbe9f4"
+    },
+    "content/sounds/HappyRalf.m4a": {
+      "url": "https://megablock.inout.games/content/sounds/HappyRalf.m4a",
+      "bytes": 21799,
+      "sha256": "e800a0b09a32235d9c0527b22c2d15ca7f722019c7f660b0d4283134aa23ad74"
+    },
+    "content/sounds/HappyRalf.mp3": {
+      "url": "https://megablock.inout.games/content/sounds/HappyRalf.mp3",
+      "bytes": 52200,
+      "sha256": "9ac785ea52f437aa4cf801be23d4d0ce92ee50ea32de646c8252913b992c6664"
+    },
+    "content/sounds/HappyRalf.webm": {
+      "url": "https://megablock.inout.games/content/sounds/HappyRalf.webm",
+      "bytes": 17225,
+      "sha256": "d4da0c0c17c728ecf0cff2fc6cf93f013e80ba98abc7db4f27f6f8d5eb2385e2"
+    },
+    "content/sounds/RalfWalk.m4a": {
+      "url": "https://megablock.inout.games/content/sounds/RalfWalk.m4a",
+      "bytes": 18049,
+      "sha256": "52780d30408e66022d76fd9a62f27cecbcf2b654dcf1285a3f061f737b21d3cf"
+    },
+    "content/sounds/RalfWalk.mp3": {
+      "url": "https://megablock.inout.games/content/sounds/RalfWalk.mp3",
+      "bytes": 42804,
+      "sha256": "b8ab6ad22270710d719253731fbb9cee541eb6941313e736841b867f7202d9ae"
+    },
+    "content/sounds/RalfWalk.webm": {
+      "url": "https://megablock.inout.games/content/sounds/RalfWalk.webm",
+      "bytes": 19128,
+      "sha256": "9c5f5950feac8acb61566982f2efd163c69479f5b3405c9b7e3927407d1a4c48"
+    },
+    "content/sounds/SpaceShip.m4a": {
+      "url": "https://megablock.inout.games/content/sounds/SpaceShip.m4a",
+      "bytes": 43901,
+      "sha256": "e263adff5f73ac7d9b6190967aecc34327ec9c6c52fc7169d5386655f021b751"
+    },
+    "content/sounds/SpaceShip.mp3": {
+      "url": "https://megablock.inout.games/content/sounds/SpaceShip.mp3",
+      "bytes": 107532,
+      "sha256": "ebc927ebac5cef03d0a8205211ba61bd2a5f2cf2526a4790e5ecfa347b31564b"
+    },
+    "content/sounds/SpaceShip.webm": {
+      "url": "https://megablock.inout.games/content/sounds/SpaceShip.webm",
+      "bytes": 39793,
+      "sha256": "99a10c087c4d65d2e529dbf7071c21d243ab13c4c8c7680ca6618723996a294f"
+    },
+    "content/sounds/SpinLoose.m4a": {
+      "url": "https://megablock.inout.games/content/sounds/SpinLoose.m4a",
+      "bytes": 23982,
+      "sha256": "62546486c3ff7ab0fca075c84636f088d03619576d18bdf7dcf72c8ef8b2d3ac"
+    },
+    "content/sounds/SpinLoose.mp3": {
+      "url": "https://megablock.inout.games/content/sounds/SpinLoose.mp3",
+      "bytes": 80388,
+      "sha256": "41b6155c9f72b4a7037990c01edf339e2fcdb5d2acf8bd28f7fbf5593db423f6"
+    },
+    "content/sounds/SpinLoose.webm": {
+      "url": "https://megablock.inout.games/content/sounds/SpinLoose.webm",
+      "bytes": 37469,
+      "sha256": "e1e44570b776dbee7f8c01b91d473ee72ca016632da45700a8b3b4febbc88cfd"
+    },
+    "content/sounds/SpinRelease.m4a": {
+      "url": "https://megablock.inout.games/content/sounds/SpinRelease.m4a",
+      "bytes": 5928,
+      "sha256": "c72698dd25e9667fb3860d2e74f7ab2f464f09954aa7ef00c104034dbff9b3a0"
+    },
+    "content/sounds/SpinRelease.mp3": {
+      "url": "https://megablock.inout.games/content/sounds/SpinRelease.mp3",
+      "bytes": 13572,
+      "sha256": "eb7492d980d96c97a1df13992041fb4a4c23473cca67464025b7c89365ffd535"
+    },
+    "content/sounds/SpinRelease.webm": {
+      "url": "https://megablock.inout.games/content/sounds/SpinRelease.webm",
+      "bytes": 6854,
+      "sha256": "f9a7ed0356c71a0927eeecc09bd78ffb90c4b6d321dae7274fdc82e9686f0e2c"
+    },
+    "content/sounds/SpinWin.m4a": {
+      "url": "https://megablock.inout.games/content/sounds/SpinWin.m4a",
+      "bytes": 25089,
+      "sha256": "c723d0be0ebd30770221df8ff610714c5041cbb9b17f5d133c2fbe8549558626"
+    },
+    "content/sounds/SpinWin.mp3": {
+      "url": "https://megablock.inout.games/content/sounds/SpinWin.mp3",
+      "bytes": 82476,
+      "sha256": "b7b9482c1f112e49e0306ec859545e44ec32ada136d3a27511425a9b808b50d5"
+    },
+    "content/sounds/SpinWin.webm": {
+      "url": "https://megablock.inout.games/content/sounds/SpinWin.webm",
+      "bytes": 41156,
+      "sha256": "b95d36136d55116104e23695256a65bcdb70c5934a7ea1905a93587808351dad"
+    },
+    "content/sounds/WinTableSlide.m4a": {
+      "url": "https://megablock.inout.games/content/sounds/WinTableSlide.m4a",
+      "bytes": 23315,
+      "sha256": "2bd65c622a49bb93c8064e9268cc66d4c7944cd4ec4b9a4c7ceafc0995c49e17"
+    },
+    "content/sounds/WinTableSlide.mp3": {
+      "url": "https://megablock.inout.games/content/sounds/WinTableSlide.mp3",
+      "bytes": 57420,
+      "sha256": "a2051be79f1c63c315398ec0178ed3278b1d5f33562dd3ee47985f4e4fc4b887"
+    },
+    "content/sounds/WinTableSlide.webm": {
+      "url": "https://megablock.inout.games/content/sounds/WinTableSlide.webm",
+      "bytes": 24656,
+      "sha256": "0e25c23fb781fbafbc3d6627ba5e3bc694c242d274f3d30e1fc830123a8b7648"
+    },
+    "content/sounds/backgroundMusic.m4a": {
+      "url": "https://megablock.inout.games/content/sounds/backgroundMusic.m4a",
+      "bytes": 558100,
+      "sha256": "57bfdc048d861474fe629afbd566e1cee58334d3494cf367f3a6da0be3673de0"
+    },
+    "content/sounds/backgroundMusic.mp3": {
+      "url": "https://megablock.inout.games/content/sounds/backgroundMusic.mp3",
+      "bytes": 529806,
+      "sha256": "fa29bd65f37fd74d20cd264136ca5ab7f4f31f714b6b975f991f2cbff476d23e"
+    },
+    "content/sounds/backgroundMusic.webm": {
+      "url": "https://megablock.inout.games/content/sounds/backgroundMusic.webm",
+      "bytes": 550202,
+      "sha256": "9bfa1ba0cf5568e5d36f71bdd272baea727c6a958c7060ca873de33aa1c1ff20"
+    },
+    "content/sounds/cashout.m4a": {
+      "url": "https://megablock.inout.games/content/sounds/cashout.m4a",
+      "bytes": 57753,
+      "sha256": "406d6d2191cb34a4228a51c8bbcb5bcdd27aedfe891d0eb1702e22f6be0c8dda"
+    },
+    "content/sounds/cashout.mp3": {
+      "url": "https://megablock.inout.games/content/sounds/cashout.mp3",
+      "bytes": 141984,
+      "sha256": "07f9c1205b824b108569840182b50494604c3aadf4326246297b2a21a8a1364c"
+    },
+    "content/sounds/cashout.webm": {
+      "url": "https://megablock.inout.games/content/sounds/cashout.webm",
+      "bytes": 62855,
+      "sha256": "98dea209a14bffb34452d605d18ab61710ed78a448f15a3fe77a5e8e6a4eba54"
+    },
+    "content/sounds/megaWin.m4a": {
+      "url": "https://megablock.inout.games/content/sounds/megaWin.m4a",
+      "bytes": 78062,
+      "sha256": "8e8244a6991c084b08c496e55aa7e856fb3ffd5cfe848fd447d0a8408dc2a79e"
+    },
+    "content/sounds/megaWin.mp3": {
+      "url": "https://megablock.inout.games/content/sounds/megaWin.mp3",
+      "bytes": 196272,
+      "sha256": "3bed9c068c7df8a9b80b733e6ce194cb80063e591e3a9b6353a641735a6d1df9"
+    },
+    "content/sounds/megaWin.webm": {
+      "url": "https://megablock.inout.games/content/sounds/megaWin.webm",
+      "bytes": 69067,
+      "sha256": "fe3e601eb0edd36dbca7597cf687e23ef23400e1acd1b6f96b37174e15ee3b15"
+    },
+    "content/sounds/superWin.m4a": {
+      "url": "https://megablock.inout.games/content/sounds/superWin.m4a",
+      "bytes": 78062,
+      "sha256": "8e8244a6991c084b08c496e55aa7e856fb3ffd5cfe848fd447d0a8408dc2a79e"
+    },
+    "content/sounds/superWin.mp3": {
+      "url": "https://megablock.inout.games/content/sounds/superWin.mp3",
+      "bytes": 196272,
+      "sha256": "3bed9c068c7df8a9b80b733e6ce194cb80063e591e3a9b6353a641735a6d1df9"
+    },
+    "content/sounds/superWin.webm": {
+      "url": "https://megablock.inout.games/content/sounds/superWin.webm",
+      "bytes": 69067,
+      "sha256": "fe3e601eb0edd36dbca7597cf687e23ef23400e1acd1b6f96b37174e15ee3b15"
+    },
+    "content/spine/bigWin.window/Cashout.atlas": {
+      "url": "https://megablock.inout.games/content/spine/bigWin.window/Cashout.atlas",
+      "bytes": 8839,
+      "sha256": "13b51228043f638b6ef772c766367613f48474f98dd5f09bc8ab44b163ef6304"
+    },
+    "content/spine/bigWin.window/Cashout.ktx2": {
+      "url": "https://megablock.inout.games/content/spine/bigWin.window/Cashout.ktx2",
+      "bytes": 1676919,
+      "sha256": "86df3eb844115e076f8004c6c93653debf8b02d75ac67b01beaf571b42a09994"
+    },
+    "content/spine/bigWin.window/Cashout.png": {
+      "url": "https://megablock.inout.games/content/spine/bigWin.window/Cashout.png",
+      "bytes": 5489721,
+      "sha256": "461c19dabee2c1fd98911ae097f21c4d85cd11e36c793d56547598830326be9a"
+    },
+    "content/spine/bigWin.window/Cashout.skel": {
+      "url": "https://megablock.inout.games/content/spine/bigWin.window/Cashout.skel",
+      "bytes": 95070,
+      "sha256": "1c989b0b90a3cf6475ea0ce5cc0edaee0c24a19187412d47d136e046aa87ebec"
+    },
+    "content/spine/bigWin.window/Cashout.webp": {
+      "url": "https://megablock.inout.games/content/spine/bigWin.window/Cashout.webp",
+      "bytes": 2330126,
+      "sha256": "757c3faaeefe9be61960348923ca1e4b0857644cad659bfbb32e656e82798144"
+    },
+    "content/spine/cashout.window/Sign.atlas": {
+      "url": "https://megablock.inout.games/content/spine/cashout.window/Sign.atlas",
+      "bytes": 700,
+      "sha256": "7cd4042d3bddd4d414217b91117bef8091862a15ba67f1c49543c21de49370c7"
+    },
+    "content/spine/cashout.window/Sign.json": {
+      "url": "https://megablock.inout.games/content/spine/cashout.window/Sign.json",
+      "bytes": 88866,
+      "sha256": "5010abd5e66a1de98427463a8c6743fa31c07e3e85712e0547a55e7046be5511"
+    },
+    "content/spine/cashout.window/Sign.ktx2": {
+      "url": "https://megablock.inout.games/content/spine/cashout.window/Sign.ktx2",
+      "bytes": 213588,
+      "sha256": "42592348e8c05847af5f2bd94d7a9bc9d5f0561d11a79fd10823ecc72ebf5f3a"
+    },
+    "content/spine/cashout.window/Sign.png": {
+      "url": "https://megablock.inout.games/content/spine/cashout.window/Sign.png",
+      "bytes": 107189,
+      "sha256": "d9076de0771456206e1a207e3cfe649511b67717995e100b377c22f5b22a381f"
+    },
+    "content/spine/cashout.window/Sign.webp": {
+      "url": "https://megablock.inout.games/content/spine/cashout.window/Sign.webp",
+      "bytes": 92144,
+      "sha256": "ef2c10de103a8b8b4484aa91d50249d2095be68739463281d03e8db4194b0fcb"
+    },
+    "favicon.ico": {
+      "url": "https://megablock.inout.games/favicon.ico",
+      "bytes": 17542,
+      "sha256": "abb62aaf7afc5bab9db3d5475a51acf2cc5233f06ff73876bc56a1e73ca661ca"
+    },
+    "game/Build/test.data.br": {
+      "url": "https://megablock.inout.games/game/Build/test.data.br",
+      "bytes": 5115614,
+      "sha256": "e1455fbc9afa688709cea6c4c010a8113ccc7ff85bc52fa272df35e4aeb786aa"
+    },
+    "game/Build/test.framework.js.br": {
+      "url": "https://megablock.inout.games/game/Build/test.framework.js.br",
+      "bytes": 296252,
+      "sha256": "846698a964df87ae4a8c4b005956761669179513009a14e074d01deb3ea10fcb"
+    },
+    "game/Build/test.loader.js": {
+      "url": "https://megablock.inout.games/game/Build/test.loader.js",
+      "bytes": 26983,
+      "sha256": "f8c6c0a9b364c750e8ec39a50c4f135a173a444948d67cd567f80767e8ecd0b0"
+    },
+    "game/Build/test.wasm.br": {
+      "url": "https://megablock.inout.games/game/Build/test.wasm.br",
+      "bytes": 11754209,
+      "sha256": "9e3e47434fe4d2cf48922d49587d577b4d1f3daba9c68122976230723d5814bd"
+    },
+    "manifest.json": {
+      "url": "https://megablock.inout.games/manifest.json",
+      "bytes": 627,
+      "sha256": "b8efa931da65b0b809c7c77ff89c7c75697157216e79f21f325be7171a4d3be3"
+    }
+  },
+  "errors": {
+    "https://megablock.inout.games/Build/game.js": "HTTP fetch failed",
+    "https://megablock.inout.games/Cashout.png": "HTTP fetch failed",
+    "https://megablock.inout.games/Sign.png": "HTTP fetch failed",
+    "https://megablock.inout.games/assets/HeadBlack-CAOo_xE1.png": "HTTP fetch failed",
+    "https://megablock.inout.games/assets/HeadGreen-C_3YaQSv.png": "HTTP fetch failed",
+    "https://megablock.inout.games/assets/HeadRed-DSBd31n5.png": "HTTP fetch failed",
+    "https://megablock.inout.games/assets/HeadYellow-B6-sBrHM.png": "HTTP fetch failed",
+    "https://megablock.inout.games/assets/MultiplierPaths-DW-ueb7J.png": "HTTP fetch failed",
+    "https://megablock.inout.games/assets/Sp_YouWin-DT49iFjv.webp": "HTTP fetch failed",
+    "https://megablock.inout.games/assets/basis_transcoder.wasm": "HTTP fetch failed",
+    "https://megablock.inout.games/assets/buyBonusCoinBase-CLiuO2Gv.png": "HTTP fetch failed",
+    "https://megablock.inout.games/assets/currency-icons/AED.svg": "HTTP fetch failed",
+    "https://megablock.inout.games/assets/currency-icons/AFN.svg": "HTTP fetch failed",
+    "https://megablock.inout.games/assets/currency-icons/ALL.svg": "HTTP fetch failed",
+    "https://megablock.inout.games/assets/currency-icons/AMD.svg": "HTTP fetch failed",
+    "https://megablock.inout.games/assets/currency-icons/ANG.svg": "HTTP fetch failed",
+    "https://megablock.inout.games/assets/currency-icons/AOA.svg": "HTTP fetch failed",
+    "https://megablock.inout.games/assets/currency-icons/ARS.svg": "HTTP fetch failed",
+    "https://megablock.inout.games/assets/currency-icons/AUD.svg": "HTTP fetch failed",
+    "https://megablock.inout.games/assets/currency-icons/AWG.svg": "HTTP fetch failed",
+    "https://megablock.inout.games/assets/currency-icons/AZN.svg": "HTTP fetch failed",
+    "https://megablock.inout.games/assets/currency-icons/BAM.svg": "HTTP fetch failed",
+    "https://megablock.inout.games/assets/currency-icons/BBD.svg": "HTTP fetch failed",
+    "https://megablock.inout.games/assets/currency-icons/BDT.svg": "HTTP fetch failed",
+    "https://megablock.inout.games/assets/currency-icons/BGN.svg": "HTTP fetch failed",
+    "https://megablock.inout.games/assets/currency-icons/BHD.svg": "HTTP fetch failed",
+    "https://megablock.inout.games/assets/currency-icons/BIF.svg": "HTTP fetch failed",
+    "https://megablock.inout.games/assets/currency-icons/BMD.svg": "HTTP fetch failed",
+    "https://megablock.inout.games/assets/currency-icons/BND.svg": "HTTP fetch failed",
+    "https://megablock.inout.games/assets/currency-icons/BOB.svg": "HTTP fetch failed",
+    "https://megablock.inout.games/assets/currency-icons/BOV.svg": "HTTP fetch failed",
+    "https://megablock.inout.games/assets/currency-icons/BRL.svg": "HTTP fetch failed",
+    "https://megablock.inout.games/assets/currency-icons/BSD.svg": "HTTP fetch failed",
+    "https://megablock.inout.games/assets/currency-icons/BTN.svg": "HTTP fetch failed",
+    "https://megablock.inout.games/assets/currency-icons/BUSD.svg": "HTTP fetch failed",
+    "https://megablock.inout.games/assets/currency-icons/BWP.svg": "HTTP fetch failed",
+    "https://megablock.inout.games/assets/currency-icons/BYN.svg": "HTTP fetch failed",
+    "https://megablock.inout.games/assets/currency-icons/BZD.svg": "HTTP fetch failed",
+    "https://megablock.inout.games/assets/currency-icons/CAD.svg": "HTTP fetch failed",
+    "https://megablock.inout.games/assets/currency-icons/CDF.svg": "HTTP fetch failed",
+    "https://megablock.inout.games/assets/currency-icons/CHE.svg": "HTTP fetch failed",
+    "https://megablock.inout.games/assets/currency-icons/CHF.svg": "HTTP fetch failed",
+    "https://megablock.inout.games/assets/currency-icons/CHW.svg": "HTTP fetch failed",
+    "https://megablock.inout.games/assets/currency-icons/CLF.svg": "HTTP fetch failed",
+    "https://megablock.inout.games/assets/currency-icons/CLP.svg": "HTTP fetch failed",
+    "https://megablock.inout.games/assets/currency-icons/CNY.svg": "HTTP fetch failed",
+    "https://megablock.inout.games/assets/currency-icons/COP.svg": "HTTP fetch failed",
+    "https://megablock.inout.games/assets/currency-icons/COU.svg": "HTTP fetch failed",
+    "https://megablock.inout.games/assets/currency-icons/CRC.svg": "HTTP fetch failed",
+    "https://megablock.inout.games/assets/currency-icons/CSC.svg": "HTTP fetch failed",
+    "https://megablock.inout.games/assets/currency-icons/CUP.svg": "HTTP fetch failed",
+    "https://megablock.inout.games/assets/currency-icons/CVE.svg": "HTTP fetch failed",
+    "https://megablock.inout.games/assets/currency-icons/CZK.svg": "HTTP fetch failed",
+    "https://megablock.inout.games/assets/currency-icons/DEMO.svg": "HTTP fetch failed",
+    "https://megablock.inout.games/assets/currency-icons/DJF.svg": "HTTP fetch failed",
+    "https://megablock.inout.games/assets/currency-icons/DKK.svg": "HTTP fetch failed",
+    "https://megablock.inout.games/assets/currency-icons/DLS.svg": "HTTP fetch failed",
+    "https://megablock.inout.games/assets/currency-icons/DOP.svg": "HTTP fetch failed",
+    "https://megablock.inout.games/assets/currency-icons/DZD.svg": "HTTP fetch failed",
+    "https://megablock.inout.games/assets/currency-icons/EGP.svg": "HTTP fetch failed",
+    "https://megablock.inout.games/assets/currency-icons/ERN.svg": "HTTP fetch failed",
+    "https://megablock.inout.games/assets/currency-icons/ETB.svg": "HTTP fetch failed",
+    "https://megablock.inout.games/assets/currency-icons/EUR.svg": "HTTP fetch failed",
+    "https://megablock.inout.games/assets/currency-icons/FJD.svg": "HTTP fetch failed",
+    "https://megablock.inout.games/assets/currency-icons/FKP.svg": "HTTP fetch failed",
+    "https://megablock.inout.games/assets/currency-icons/GBP.svg": "HTTP fetch failed",
+    "https://megablock.inout.games/assets/currency-icons/GC.svg": "HTTP fetch failed",
+    "https://megablock.inout.games/assets/currency-icons/GEL.svg": "HTTP fetch failed",
+    "https://megablock.inout.games/assets/currency-icons/GHS.svg": "HTTP fetch failed",
+    "https://megablock.inout.games/assets/currency-icons/GIP.svg": "HTTP fetch failed",
+    "https://megablock.inout.games/assets/currency-icons/GMD.svg": "HTTP fetch failed",
+    "https://megablock.inout.games/assets/currency-icons/GMS.svg": "HTTP fetch failed",
+    "https://megablock.inout.games/assets/currency-icons/GNF.svg": "HTTP fetch failed",
+    "https://megablock.inout.games/assets/currency-icons/GTQ.svg": "HTTP fetch failed",
+    "https://megablock.inout.games/assets/currency-icons/GYD.svg": "HTTP fetch failed",
+    "https://megablock.inout.games/assets/currency-icons/HKD.svg": "HTTP fetch failed",
+    "https://megablock.inout.games/assets/currency-icons/HNL.svg": "HTTP fetch failed",
+    "https://megablock.inout.games/assets/currency-icons/HRK.svg": "HTTP fetch failed",
+    "https://megablock.inout.games/assets/currency-icons/HTG.svg": "HTTP fetch failed",
+    "https://megablock.inout.games/assets/currency-icons/HUF.svg": "HTTP fetch failed",
+    "https://megablock.inout.games/assets/currency-icons/IDR.svg": "HTTP fetch failed",
+    "https://megablock.inout.games/assets/currency-icons/ILS.svg": "HTTP fetch failed",
+    "https://megablock.inout.games/assets/currency-icons/INR.svg": "HTTP fetch failed",
+    "https://megablock.inout.games/assets/currency-icons/IQD.svg": "HTTP fetch failed",
+    "https://megablock.inout.games/assets/currency-icons/IRR.svg": "HTTP fetch failed",
+    "https://megablock.inout.games/assets/currency-icons/ISK.svg": "HTTP fetch failed",
+    "https://megablock.inout.games/assets/currency-icons/JMD.svg": "HTTP fetch failed",
+    "https://megablock.inout.games/assets/currency-icons/JOD.svg": "HTTP fetch failed",
+    "https://megablock.inout.games/assets/currency-icons/JPY.svg": "HTTP fetch failed",
+    "https://megablock.inout.games/assets/currency-icons/KES.svg": "HTTP fetch failed",
+    "https://megablock.inout.games/assets/currency-icons/KGS.svg": "HTTP fetch failed",
+    "https://megablock.inout.games/assets/currency-icons/KHR.svg": "HTTP fetch failed",
+    "https://megablock.inout.games/assets/currency-icons/KMF.svg": "HTTP fetch failed",
+    "https://megablock.inout.games/assets/currency-icons/KPW.svg": "HTTP fetch failed",
+    "https://megablock.inout.games/assets/currency-icons/KRW.svg": "HTTP fetch failed",
+    "https://megablock.inout.games/assets/currency-icons/KWD.svg": "HTTP fetch failed",
+    "https://megablock.inout.games/assets/currency-icons/KYD.svg": "HTTP fetch failed",
+    "https://megablock.inout.games/assets/currency-icons/KZT.svg": "HTTP fetch failed",
+    "https://megablock.inout.games/assets/currency-icons/LAK.svg": "HTTP fetch failed",
+    "https://megablock.inout.games/assets/currency-icons/LBP.svg": "HTTP fetch failed",
+    "https://megablock.inout.games/assets/currency-icons/LKR.svg": "HTTP fetch failed",
+    "https://megablock.inout.games/assets/currency-icons/LRD.svg": "HTTP fetch failed",
+    "https://megablock.inout.games/assets/currency-icons/LSL.svg": "HTTP fetch failed",
+    "https://megablock.inout.games/assets/currency-icons/LYD.svg": "HTTP fetch failed",
+    "https://megablock.inout.games/assets/currency-icons/MAD.svg": "HTTP fetch failed",
+    "https://megablock.inout.games/assets/currency-icons/MDL.svg": "HTTP fetch failed",
+    "https://megablock.inout.games/assets/currency-icons/MGA.svg": "HTTP fetch failed",
+    "https://megablock.inout.games/assets/currency-icons/MKD.svg": "HTTP fetch failed",
+    "https://megablock.inout.games/assets/currency-icons/MMK.svg": "HTTP fetch failed",
+    "https://megablock.inout.games/assets/currency-icons/MNT.svg": "HTTP fetch failed",
+    "https://megablock.inout.games/assets/currency-icons/MOP.svg": "HTTP fetch failed",
+    "https://megablock.inout.games/assets/currency-icons/MRU.svg": "HTTP fetch failed",
+    "https://megablock.inout.games/assets/currency-icons/MUR.svg": "HTTP fetch failed",
+    "https://megablock.inout.games/assets/currency-icons/MVR.svg": "HTTP fetch failed",
+    "https://megablock.inout.games/assets/currency-icons/MWK.svg": "HTTP fetch failed",
+    "https://megablock.inout.games/assets/currency-icons/MXN.svg": "HTTP fetch failed",
+    "https://megablock.inout.games/assets/currency-icons/MXV.svg": "HTTP fetch failed",
+    "https://megablock.inout.games/assets/currency-icons/MYR.svg": "HTTP fetch failed",
+    "https://megablock.inout.games/assets/currency-icons/MZN.svg": "HTTP fetch failed",
+    "https://megablock.inout.games/assets/currency-icons/NAD.svg": "HTTP fetch failed",
+    "https://megablock.inout.games/assets/currency-icons/NGN.svg": "HTTP fetch failed",
+    "https://megablock.inout.games/assets/currency-icons/NIO.svg": "HTTP fetch failed",
+    "https://megablock.inout.games/assets/currency-icons/NOK.svg": "HTTP fetch failed",
+    "https://megablock.inout.games/assets/currency-icons/NPR.svg": "HTTP fetch failed",
+    "https://megablock.inout.games/assets/currency-icons/NZD.svg": "HTTP fetch failed",
+    "https://megablock.inout.games/assets/currency-icons/OMR.svg": "HTTP fetch failed",
+    "https://megablock.inout.games/assets/currency-icons/PAB.svg": "HTTP fetch failed",
+    "https://megablock.inout.games/assets/currency-icons/PEN.svg": "HTTP fetch failed",
+    "https://megablock.inout.games/assets/currency-icons/PGK.svg": "HTTP fetch failed",
+    "https://megablock.inout.games/assets/currency-icons/PHP.svg": "HTTP fetch failed",
+    "https://megablock.inout.games/assets/currency-icons/PKR.svg": "HTTP fetch failed",
+    "https://megablock.inout.games/assets/currency-icons/PLN.svg": "HTTP fetch failed",
+    "https://megablock.inout.games/assets/currency-icons/PYG.svg": "HTTP fetch failed",
+    "https://megablock.inout.games/assets/currency-icons/QAR.svg": "HTTP fetch failed",
+    "https://megablock.inout.games/assets/currency-icons/R$.svg": "HTTP fetch failed",
+    "https://megablock.inout.games/assets/currency-icons/RON.svg": "HTTP fetch failed",
+    "https://megablock.inout.games/assets/currency-icons/RSD.svg": "HTTP fetch failed",
+    "https://megablock.inout.games/assets/currency-icons/RUB.svg": "HTTP fetch failed",
+    "https://megablock.inout.games/assets/currency-icons/RWF.svg": "HTTP fetch failed",
+    "https://megablock.inout.games/assets/currency-icons/SAR.svg": "HTTP fetch failed",
+    "https://megablock.inout.games/assets/currency-icons/SBD.svg": "HTTP fetch failed",
+    "https://megablock.inout.games/assets/currency-icons/SC.svg": "HTTP fetch failed",
+    "https://megablock.inout.games/assets/currency-icons/SCR.svg": "HTTP fetch failed",
+    "https://megablock.inout.games/assets/currency-icons/SDG.svg": "HTTP fetch failed",
+    "https://megablock.inout.games/assets/currency-icons/SEK.svg": "HTTP fetch failed",
+    "https://megablock.inout.games/assets/currency-icons/SGD.svg": "HTTP fetch failed",
+    "https://megablock.inout.games/assets/currency-icons/SHP.svg": "HTTP fetch failed",
+    "https://megablock.inout.games/assets/currency-icons/SLE.svg": "HTTP fetch failed",
+    "https://megablock.inout.games/assets/currency-icons/SLL.svg": "HTTP fetch failed",
+    "https://megablock.inout.games/assets/currency-icons/SOS.svg": "HTTP fetch failed",
+    "https://megablock.inout.games/assets/currency-icons/SRD.svg": "HTTP fetch failed",
+    "https://megablock.inout.games/assets/currency-icons/SSP.svg": "HTTP fetch failed",
+    "https://megablock.inout.games/assets/currency-icons/STN.svg": "HTTP fetch failed",
+    "https://megablock.inout.games/assets/currency-icons/SVC.svg": "HTTP fetch failed",
+    "https://megablock.inout.games/assets/currency-icons/SYP.svg": "HTTP fetch failed",
+    "https://megablock.inout.games/assets/currency-icons/SZL.svg": "HTTP fetch failed",
+    "https://megablock.inout.games/assets/currency-icons/THB.svg": "HTTP fetch failed",
+    "https://megablock.inout.games/assets/currency-icons/TJS.svg": "HTTP fetch failed",
+    "https://megablock.inout.games/assets/currency-icons/TND.svg": "HTTP fetch failed",
+    "https://megablock.inout.games/assets/currency-icons/TON.svg": "HTTP fetch failed",
+    "https://megablock.inout.games/assets/currency-icons/TRY.svg": "HTTP fetch failed",
+    "https://megablock.inout.games/assets/currency-icons/TWD.svg": "HTTP fetch failed",
+    "https://megablock.inout.games/assets/currency-icons/TZS.svg": "HTTP fetch failed",
+    "https://megablock.inout.games/assets/currency-icons/UAH.svg": "HTTP fetch failed",
+    "https://megablock.inout.games/assets/currency-icons/UGX.svg": "HTTP fetch failed",
+    "https://megablock.inout.games/assets/currency-icons/USD.svg": "HTTP fetch failed",
+    "https://megablock.inout.games/assets/currency-icons/UYU.svg": "HTTP fetch failed",
+    "https://megablock.inout.games/assets/currency-icons/UZS.svg": "HTTP fetch failed",
+    "https://megablock.inout.games/assets/currency-icons/VEF.svg": "HTTP fetch failed",
+    "https://megablock.inout.games/assets/currency-icons/VES.svg": "HTTP fetch failed",
+    "https://megablock.inout.games/assets/currency-icons/VND.svg": "HTTP fetch failed",
+    "https://megablock.inout.games/assets/currency-icons/XAF.svg": "HTTP fetch failed",
+    "https://megablock.inout.games/assets/currency-icons/XOF.svg": "HTTP fetch failed",
+    "https://megablock.inout.games/assets/currency-icons/ZAR.svg": "HTTP fetch failed",
+    "https://megablock.inout.games/assets/currency-icons/ZMW.svg": "HTTP fetch failed",
+    "https://megablock.inout.games/assets/currency-icons/ZWL.svg": "HTTP fetch failed",
+    "https://megablock.inout.games/assets/panel_cash-6rvx7KOp.png": "HTTP fetch failed",
+    "https://megablock.inout.games/assets/startScreenBoard-UTxDQbm3.webp": "HTTP fetch failed",
+    "https://megablock.inout.games/assets/startScreenPlayButton-BiTym8c5.png": "HTTP fetch failed",
+    "https://megablock.inout.games/game/Build/build.wasm": "HTTP fetch failed",
+    "https://megablock.inout.games/tolgee-in-context-tools.umd.min.js": "HTTP fetch failed"
+  },
+  "note": "Literal references only; runtime requests and cross-platform completeness not yet verified."
+}

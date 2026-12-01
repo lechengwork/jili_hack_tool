@@ -1,0 +1,1 @@
+import{d as e}from"./vendor-react-C-8OP2cA.js";import{af as s}from"../ce331ecdb466-main.js";import{am as m,z as o,an as r}from"./startScreenSettings-DoTPXNy7.js";const i=a=>{s();const t=a===null?void 0:m(a);return e.useEffect(()=>{a!==null&&t===void 0&&o(a)},[a,t]),a===null?null:r(a,t)};export{i as u};

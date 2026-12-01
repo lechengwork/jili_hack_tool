@@ -1,0 +1,88 @@
+{
+  "schema_version": 1,
+  "provider": "INOUT",
+  "game_code": "chicken-road",
+  "round_id": "6a2f1d1d-0f06-4cd7-a17b-ce5a71f79f8a",
+  "server_round_id": "6a2f1d1d-0f06-4cd7-a17b-ce5a71f79f8a",
+  "round_id_source": "Official get-my-bets-history id; chronological, timestamp, bet, currency and win matched",
+  "currency": "USD",
+  "complete": true,
+  "spinReq": {
+    "action": "bet",
+    "payload": {
+      "betAmount": "0.120000000",
+      "currency": "USD",
+      "difficulty": "EASY"
+    }
+  },
+  "data": {
+    "isFinished": true,
+    "isWin": true,
+    "coeff": "1.03",
+    "winAmount": "0.12",
+    "difficulty": "EASY",
+    "lineNumber": 0,
+    "collisionPositions": [
+      9
+    ],
+    "betAmount": "0.12",
+    "currency": "USD"
+  },
+  "finishReq": {
+    "action": "withdraw"
+  },
+  "substeps": [
+    {
+      "spinReq": {
+        "action": "bet",
+        "payload": {
+          "betAmount": "0.120000000",
+          "currency": "USD",
+          "difficulty": "EASY"
+        }
+      },
+      "data": {
+        "isFinished": false,
+        "coeff": "0.00",
+        "winAmount": "0",
+        "difficulty": "EASY",
+        "betAmount": "0.12",
+        "currency": "USD"
+      }
+    },
+    {
+      "spinReq": {
+        "action": "step",
+        "payload": {
+          "lineNumber": 0
+        }
+      },
+      "data": {
+        "isFinished": false,
+        "coeff": "1.03",
+        "winAmount": "0.12",
+        "difficulty": "EASY",
+        "lineNumber": 0,
+        "betAmount": "0.12",
+        "currency": "USD"
+      }
+    }
+  ],
+  "capture_round_id": "20261116T131756022489+0800-0001",
+  "fairness": {
+    "decimal": "4.174952417112199e+153",
+    "clientSeed": "55cc42c906093fd3",
+    "serverSeed": "c0f4f86cac616285d31a5d5a94182a347f5694d1",
+    "combinedHash": "4fb6be0932f5f73b3e055f012b8f1534a0653301f1f8dede64218d4c4700c266165a088f57aeb4a2f0815554a81562a73f52962bc12aeb44a34e8014b0fefafb",
+    "hashedServerSeed": "e17cf7ae23c86ec259735851a02723ecfa632305b76397bdd2d282de46a4090d1cb543a957056e8c8a38e98f4fb3c808e48522ad7c06071737cf0cc0adddaacf"
+  },
+  "history": {
+    "createdAt": "2026-11-16T05:17:58.684Z",
+    "betAmount": 0.12,
+    "win": 0.12,
+    "withdrawCoeff": 1.03,
+    "gameMeta": {
+      "coeff": "1.03"
+    }
+  }
+}

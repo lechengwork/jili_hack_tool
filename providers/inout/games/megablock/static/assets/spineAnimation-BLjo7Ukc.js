@@ -1,0 +1,1 @@
+import{bN as o,bO as r}from"../ce331ecdb466-main.js";import{c as e}from"./startScreenSettings-DoTPXNy7.js";const i=(t,s)=>{const a=new e(t);return a.defaultMix=s,new r(a)},n=t=>{t.updateWorldTransform(o.update)},m=(t,s,a)=>{s.update(a),s.apply(t),t.update(a),n(t)};export{i as c,m as s,n as u};

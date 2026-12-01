@@ -1,0 +1,1 @@
+import{d as t}from"./vendor-react-C-8OP2cA.js";import{af as r,cE as a}from"../ce331ecdb466-main.js";const n=()=>{r();const s=t.useCallback(e=>{a.value=e},[]);return{isEnabled:a.value,setEnabled:s}};export{n as u};

@@ -1,0 +1,1 @@
+const d={game:"game-modal-layer",system:"system-modal-layer"},o={game:1e3,system:2e3},s=t=>{if(typeof document>"u")return null;const n=d[t];let e=document.getElementById(n);return e||(e=document.createElement("div"),e.id=n,e.style.position="fixed",e.style.inset="0",e.style.zIndex=String(o[t]),e.style.pointerEvents="none",document.body.appendChild(e)),e};export{s as g};

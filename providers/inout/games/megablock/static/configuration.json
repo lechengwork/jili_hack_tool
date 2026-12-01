@@ -1,0 +1,1309 @@
+{
+  "gameId": "4f19edec-cb1a-4184-bf02-67fbd461513a",
+  "title": "MegaBlock",
+  "overlayAssets": {
+    "logo": {
+      "kind": "image",
+      "png": "./content/overlay/logo.png"
+    },
+    "bigWin.window": {
+      "kind": "spine",
+      "skeletonFormat": "binary",
+      "skeleton": "./content/spine/bigWin.window/Cashout.skel",
+      "atlas": "./content/spine/bigWin.window/Cashout.atlas",
+      "textures": [
+        {
+          "page": "Cashout.png",
+          "ktx2": "./content/spine/bigWin.window/Cashout.ktx2",
+          "webp": "./content/spine/bigWin.window/Cashout.webp",
+          "png": "./content/spine/bigWin.window/Cashout.png"
+        }
+      ],
+      "animationBounds": {
+        "maxX": 992.356727085819,
+        "maxY": 1692.0742025430336,
+        "minX": -965.7555943039371,
+        "minY": -163.61946265855866
+      },
+      "frame": {
+        "maxX": 763.6004028320312,
+        "maxY": 1503.8582763671875,
+        "minX": -797.2653198242188,
+        "minY": -98.54058837890625
+      }
+    },
+    "cashout.window": {
+      "kind": "spine",
+      "skeletonFormat": "json",
+      "skeleton": "./content/spine/cashout.window/Sign.json",
+      "atlas": "./content/spine/cashout.window/Sign.atlas",
+      "textures": [
+        {
+          "page": "Sign.png",
+          "ktx2": "./content/spine/cashout.window/Sign.ktx2",
+          "webp": "./content/spine/cashout.window/Sign.webp",
+          "png": "./content/spine/cashout.window/Sign.png"
+        }
+      ],
+      "animationBounds": {
+        "maxX": 533.7000027707304,
+        "maxY": 1704.2231750488272,
+        "minX": -506.9150882613019,
+        "minY": -968.2131347656243
+      },
+      "frame": {
+        "maxX": 402.3235778808594,
+        "maxY": 621.953125,
+        "minX": -368.1835632324219,
+        "minY": 1.44683837890625
+      }
+    },
+    "megaWin.window": {
+      "kind": "spine",
+      "skeletonFormat": "binary",
+      "skeleton": "./content/spine/bigWin.window/Cashout.skel",
+      "atlas": "./content/spine/bigWin.window/Cashout.atlas",
+      "textures": [
+        {
+          "page": "Cashout.png",
+          "ktx2": "./content/spine/bigWin.window/Cashout.ktx2",
+          "webp": "./content/spine/bigWin.window/Cashout.webp",
+          "png": "./content/spine/bigWin.window/Cashout.png"
+        }
+      ],
+      "animationBounds": {
+        "maxX": 992.356727085819,
+        "maxY": 1692.0742025430336,
+        "minX": -965.7555943039371,
+        "minY": -163.61946265855866
+      },
+      "frame": {
+        "maxX": 763.6004028320312,
+        "maxY": 1503.8582763671875,
+        "minX": -797.2653198242188,
+        "minY": -98.54058837890625
+      }
+    },
+    "superWin.window": {
+      "kind": "spine",
+      "skeletonFormat": "binary",
+      "skeleton": "./content/spine/bigWin.window/Cashout.skel",
+      "atlas": "./content/spine/bigWin.window/Cashout.atlas",
+      "textures": [
+        {
+          "page": "Cashout.png",
+          "ktx2": "./content/spine/bigWin.window/Cashout.ktx2",
+          "webp": "./content/spine/bigWin.window/Cashout.webp",
+          "png": "./content/spine/bigWin.window/Cashout.png"
+        }
+      ],
+      "animationBounds": {
+        "maxX": 992.356727085819,
+        "maxY": 1692.0742025430336,
+        "minX": -965.7555943039371,
+        "minY": -163.61946265855866
+      },
+      "frame": {
+        "maxX": 763.6004028320312,
+        "maxY": 1503.8582763671875,
+        "minX": -797.2653198242188,
+        "minY": -98.54058837890625
+      }
+    }
+  },
+  "soundAssets": {
+    "Comet": {
+      "kind": "audio",
+      "m4a": "./content/sounds/Comet.m4a",
+      "webm": "./content/sounds/Comet.webm",
+      "mp3": "./content/sounds/Comet.mp3",
+      "loadStrategy": "background"
+    },
+    "SpinWin": {
+      "kind": "audio",
+      "m4a": "./content/sounds/SpinWin.m4a",
+      "webm": "./content/sounds/SpinWin.webm",
+      "mp3": "./content/sounds/SpinWin.mp3"
+    },
+    "Airplane": {
+      "kind": "audio",
+      "m4a": "./content/sounds/Airplane.m4a",
+      "webm": "./content/sounds/Airplane.webm",
+      "mp3": "./content/sounds/Airplane.mp3",
+      "loadStrategy": "background"
+    },
+    "RalfWalk": {
+      "kind": "audio",
+      "m4a": "./content/sounds/RalfWalk.m4a",
+      "webm": "./content/sounds/RalfWalk.webm",
+      "mp3": "./content/sounds/RalfWalk.mp3"
+    },
+    "AngryRalf": {
+      "kind": "audio",
+      "m4a": "./content/sounds/AngryRalf.m4a",
+      "webm": "./content/sounds/AngryRalf.webm",
+      "mp3": "./content/sounds/AngryRalf.mp3"
+    },
+    "HappyRalf": {
+      "kind": "audio",
+      "m4a": "./content/sounds/HappyRalf.m4a",
+      "webm": "./content/sounds/HappyRalf.webm",
+      "mp3": "./content/sounds/HappyRalf.mp3"
+    },
+    "SpaceShip": {
+      "kind": "audio",
+      "m4a": "./content/sounds/SpaceShip.m4a",
+      "webm": "./content/sounds/SpaceShip.webm",
+      "mp3": "./content/sounds/SpaceShip.mp3",
+      "loadStrategy": "background"
+    },
+    "SpinLoose": {
+      "kind": "audio",
+      "m4a": "./content/sounds/SpinLoose.m4a",
+      "webm": "./content/sounds/SpinLoose.webm",
+      "mp3": "./content/sounds/SpinLoose.mp3"
+    },
+    "CoinsCycle": {
+      "kind": "audio",
+      "m4a": "./content/sounds/CoinsCycle.m4a",
+      "webm": "./content/sounds/CoinsCycle.webm",
+      "mp3": "./content/sounds/CoinsCycle.mp3"
+    },
+    "CloudAppear": {
+      "kind": "audio",
+      "m4a": "./content/sounds/CloudAppear.m4a",
+      "webm": "./content/sounds/CloudAppear.webm",
+      "mp3": "./content/sounds/CloudAppear.mp3",
+      "loadStrategy": "background"
+    },
+    "SpinRelease": {
+      "kind": "audio",
+      "m4a": "./content/sounds/SpinRelease.m4a",
+      "webm": "./content/sounds/SpinRelease.webm",
+      "mp3": "./content/sounds/SpinRelease.mp3"
+    },
+    "WinTableSlide": {
+      "kind": "audio",
+      "m4a": "./content/sounds/WinTableSlide.m4a",
+      "webm": "./content/sounds/WinTableSlide.webm",
+      "mp3": "./content/sounds/WinTableSlide.mp3"
+    },
+    "CloudDisappear0": {
+      "kind": "audio",
+      "m4a": "./content/sounds/CloudDisappear0.m4a",
+      "webm": "./content/sounds/CloudDisappear0.webm",
+      "mp3": "./content/sounds/CloudDisappear0.mp3",
+      "loadStrategy": "background"
+    },
+    "CloudDisappear1": {
+      "kind": "audio",
+      "m4a": "./content/sounds/CloudDisappear1.m4a",
+      "webm": "./content/sounds/CloudDisappear1.webm",
+      "mp3": "./content/sounds/CloudDisappear1.mp3",
+      "loadStrategy": "background"
+    },
+    "CloudDisappearNone": {
+      "kind": "audio",
+      "m4a": "./content/sounds/CloudDisappearNone.m4a",
+      "webm": "./content/sounds/CloudDisappearNone.webm",
+      "mp3": "./content/sounds/CloudDisappearNone.mp3",
+      "loadStrategy": "background"
+    },
+    "cashout": {
+      "kind": "audio",
+      "m4a": "./content/sounds/cashout.m4a",
+      "webm": "./content/sounds/cashout.webm",
+      "mp3": "./content/sounds/cashout.mp3"
+    },
+    "megaWin": {
+      "kind": "audio",
+      "m4a": "./content/sounds/megaWin.m4a",
+      "webm": "./content/sounds/megaWin.webm",
+      "mp3": "./content/sounds/megaWin.mp3"
+    },
+    "superWin": {
+      "kind": "audio",
+      "m4a": "./content/sounds/superWin.m4a",
+      "webm": "./content/sounds/superWin.webm",
+      "mp3": "./content/sounds/superWin.mp3"
+    },
+    "backgroundMusic": {
+      "kind": "audio",
+      "m4a": "./content/sounds/backgroundMusic.m4a",
+      "webm": "./content/sounds/backgroundMusic.webm",
+      "mp3": "./content/sounds/backgroundMusic.mp3"
+    }
+  },
+  "fontAssets": {
+    "russo-one": {
+      "400": "./content/fonts/russo-one/400.woff2"
+    }
+  },
+  "build": {
+    "engine": "unity",
+    "buildId": "test",
+    "baseUrl": "./game"
+  },
+  "settings": {
+    "betBar.variant": "megablock",
+    "cashout.enabled": true,
+    "liveWins.enabled": true,
+    "logo.loadStrategy": "blocking",
+    "liveWins.onlineMax": 17000,
+    "liveWins.onlineMin": 12000,
+    "logo.mobile.anchor": "top-left",
+    "bigWin.amountReveal": "duringIn",
+    "cashout.amount.bone": "kef_point",
+    "logo.desktop.anchor": "top-left",
+    "logo.mobile.widthPx": 210,
+    "megaWin.window.skin": "mega",
+    "startScreen.enabled": false,
+    "betBar.mobile.footer": "lastWin",
+    "bigWin.coins.enabled": false,
+    "cashout.amountReveal": "duringIn",
+    "cashout.backdropBlur": false,
+    "logo.desktop.widthPx": 293,
+    "logo.mobile.heightPx": 47,
+    "megaWin.amountReveal": "duringIn",
+    "megaWin.backdropBlur": false,
+    "superWin.window.skin": "super",
+    "betBar.shade.gradient": "#00000000 0%, #00000099 77%, #000000cc 100%",
+    "bigWin.enabled.normal": true,
+    "cashoutWindow.variant": "spine",
+    "logo.desktop.heightPx": 66,
+    "logo.mobile.offsetXPx": 21,
+    "logo.mobile.offsetYPx": 53,
+    "megaWin.coins.enabled": true,
+    "superWin.amountReveal": "duringIn",
+    "superWin.backdropBlur": false,
+    "bonusShop.loadStrategy": "background",
+    "cashout.backdropBlurPx": 12,
+    "liveWins.onlineTickSec": 10,
+    "logo.desktop.offsetXPx": 24,
+    "logo.desktop.offsetYPx": 17,
+    "megaWin.backdropBlurPx": 12,
+    "megaWin.enabled.normal": true,
+    "settingsWindow.variant": "megablock",
+    "superWin.coins.enabled": true,
+    "betBar.mobile.offsetYPx": 0,
+    "cashout.idleDurationSec": 2,
+    "fastGame.button.enabled": false,
+    "gameRulesWindow.variant": "megablock",
+    "howToPlayWindow.variant": "roadFrontend",
+    "liveWins.desktop.anchor": "top-left",
+    "superWin.backdropBlurPx": 12,
+    "superWin.enabled.normal": true,
+    "betBar.desktop.offsetYPx": 0,
+    "betDetailsWindow.variant": "megablock",
+    "betHistoryWindow.variant": "megablock",
+    "betPresetsWindow.enabled": false,
+    "bonusMegaWin.window.skin": "mega",
+    "startScreen.loadStrategy": "blocking",
+    "bigWinWindow.loadStrategy": "onDemand",
+    "bonusSuperWin.window.skin": "super",
+    "betBar.mobile.topLeftPanel": "balance",
+    "cashoutWindow.loadStrategy": "blocking",
+    "changeAvatarWindow.variant": "megablock",
+    "liveWins.desktop.offsetYPx": 151,
+    "megaWinWindow.loadStrategy": "blocking",
+    "provablyFairWindow.variant": "roadFrontend",
+    "betBar.mobile.topRightPanel": "cashout",
+    "bigWin.window.mobile.anchor": "center-center",
+    "megaWin.coefficient.enabled": false,
+    "quality.maxDevicePixelRatio": 2,
+    "superWinWindow.loadStrategy": "blocking",
+    "betBar.autoplay.movePauseSec": 0,
+    "bigWin.window.desktop.anchor": "center-center",
+    "bigWin.window.mobile.widthPx": 560,
+    "cashout.window.mobile.anchor": "center-center",
+    "megaWin.window.mobile.anchor": "center-center",
+    "quality.weakDevicePixelRatio": 1.5,
+    "superWin.coefficient.enabled": false,
+    "betBar.shade.desktop.gradient": "#00000000 0%, #00000080 100%",
+    "bigWin.window.desktop.widthPx": 560,
+    "bigWin.window.mobile.heightPx": 470,
+    "cashout.amount.font.fill.mode": "solid",
+    "cashout.amount.font.sizeMaxPx": 90,
+    "cashout.amount.mobile.widthPx": 340,
+    "cashout.window.desktop.anchor": "center-center",
+    "cashout.window.mobile.widthPx": 479,
+    "megaWin.amount.font.sizeMaxPx": 200,
+    "megaWin.amount.mobile.widthPx": 597,
+    "megaWin.window.desktop.anchor": "center-center",
+    "megaWin.window.mobile.widthPx": 644,
+    "superWin.window.mobile.anchor": "center-center",
+    "transitionScreen.loadStrategy": "background",
+    "betBar.mobile.centerRightPanel": "difficulty",
+    "bigWin.window.desktop.heightPx": 470,
+    "bigWin.window.mobile.offsetXPx": 0,
+    "bigWin.window.mobile.offsetYPx": 0,
+    "bonusBigWinWindow.loadStrategy": "onDemand",
+    "cashout.amount.desktop.widthPx": 376,
+    "cashout.amount.font.fill.color": "#ffffff",
+    "cashout.amount.mobile.heightPx": 120,
+    "cashout.window.desktop.widthPx": 550,
+    "cashout.window.mobile.heightPx": 386,
+    "megaWin.amount.desktop.widthPx": 606,
+    "megaWin.amount.mobile.heightPx": 148,
+    "megaWin.window.desktop.widthPx": 629,
+    "megaWin.window.mobile.heightPx": 661,
+    "superWin.amount.font.sizeMaxPx": 200,
+    "superWin.amount.mobile.widthPx": 605,
+    "superWin.window.desktop.anchor": "center-center",
+    "superWin.window.mobile.widthPx": 644,
+    "bigWin.window.desktop.offsetXPx": 0,
+    "bigWin.window.desktop.offsetYPx": 0,
+    "bonusMegaWinWindow.loadStrategy": "blocking",
+    "cashout.amount.desktop.heightPx": 111,
+    "cashout.amount.mobile.offsetYPx": -9,
+    "cashout.window.desktop.heightPx": 443,
+    "cashout.window.mobile.offsetXPx": 0,
+    "cashout.window.mobile.offsetYPx": -10,
+    "megaWin.amount.desktop.heightPx": 153,
+    "megaWin.amount.mobile.offsetXPx": -7,
+    "megaWin.amount.mobile.offsetYPx": -11,
+    "megaWin.window.desktop.heightPx": 646,
+    "megaWin.window.mobile.offsetXPx": -12,
+    "megaWin.window.mobile.offsetYPx": -16,
+    "superWin.amount.desktop.widthPx": 579,
+    "superWin.amount.mobile.heightPx": 147,
+    "superWin.window.desktop.widthPx": 630,
+    "superWin.window.mobile.heightPx": 661,
+    "betBar.desktop.speedCard.enabled": false,
+    "bigWin.amount.currency.gapSpaces": 0.5,
+    "bonusBigWin.window.mobile.anchor": "center-center",
+    "bonusSuperWinWindow.loadStrategy": "blocking",
+    "cashout.amount.desktop.offsetXPx": 0,
+    "cashout.amount.desktop.offsetYPx": -15,
+    "cashout.amount.font.stroke.color": "#f87c11",
+    "cashout.window.desktop.offsetXPx": 0,
+    "cashout.window.desktop.offsetYPx": -15,
+    "megaWin.amount.desktop.offsetXPx": 0,
+    "megaWin.amount.desktop.offsetYPx": -11,
+    "megaWin.window.desktop.offsetXPx": -12,
+    "megaWin.window.desktop.offsetYPx": -16,
+    "superWin.amount.desktop.heightPx": 149,
+    "superWin.amount.mobile.offsetXPx": 0,
+    "superWin.amount.mobile.offsetYPx": -12,
+    "superWin.window.desktop.heightPx": 630,
+    "superWin.window.mobile.offsetXPx": -15,
+    "superWin.window.mobile.offsetYPx": -18,
+    "betBar.autoplay.nextRoundPauseSec": 0.3,
+    "bigWin.amount.font.stroke.widthPx": 7.5,
+    "bonusBigWin.window.desktop.anchor": "center-center",
+    "bonusBigWin.window.mobile.widthPx": 560,
+    "bonusMegaWin.window.mobile.anchor": "center-center",
+    "cashout.amount.currency.fill.mode": "solid",
+    "cashout.amount.currency.gapSpaces": 0.5,
+    "cashout.amount.font.fill.gradient": "#fffce0 0%, #ffd84a 100%",
+    "megaWin.amount.currency.gapSpaces": 0.5,
+    "superWin.amount.desktop.offsetXPx": 0,
+    "superWin.amount.desktop.offsetYPx": -10,
+    "superWin.window.desktop.offsetXPx": -15,
+    "superWin.window.desktop.offsetYPx": -15,
+    "betBar.shade.desktop.extraHeightPx": 0,
+    "bonusBigWin.window.desktop.widthPx": 560,
+    "bonusBigWin.window.mobile.heightPx": 470,
+    "bonusMegaWin.amount.font.sizeMaxPx": 200,
+    "bonusMegaWin.amount.mobile.widthPx": 597,
+    "bonusMegaWin.window.desktop.anchor": "center-center",
+    "bonusMegaWin.window.mobile.widthPx": 609,
+    "bonusSuperWin.window.mobile.anchor": "center-center",
+    "cashout.amount.currency.fill.color": "#ffffff",
+    "cashout.amount.font.stroke.widthPx": 3.5,
+    "megaWin.amount.font.stroke.widthPx": 7.5,
+    "megaWin.coefficient.font.sizeMaxPx": 120,
+    "superWin.amount.currency.gapSpaces": 0.5,
+    "bigWin.coefficient.mobile.offsetYPx": 0,
+    "bonusBigWin.window.desktop.heightPx": 470,
+    "bonusBigWin.window.mobile.offsetXPx": 0,
+    "bonusBigWin.window.mobile.offsetYPx": 0,
+    "bonusMegaWin.amount.desktop.widthPx": 606,
+    "bonusMegaWin.amount.mobile.heightPx": 148,
+    "bonusMegaWin.window.desktop.widthPx": 682,
+    "bonusMegaWin.window.mobile.heightPx": 548,
+    "bonusSuperWin.amount.font.sizeMaxPx": 200,
+    "bonusSuperWin.amount.mobile.widthPx": 605,
+    "bonusSuperWin.window.desktop.anchor": "center-center",
+    "bonusSuperWin.window.mobile.widthPx": 609,
+    "cashout.amount.font.typeface.family": "russo-one",
+    "cashout.amount.font.typeface.weight": 400,
+    "megaWin.coefficient.desktop.widthPx": 430,
+    "superWin.amount.font.stroke.widthPx": 7.5,
+    "superWin.coefficient.font.sizeMaxPx": 120,
+    "bigWin.coefficient.desktop.offsetYPx": 0,
+    "bonusBigWin.window.desktop.offsetXPx": 0,
+    "bonusBigWin.window.desktop.offsetYPx": 0,
+    "bonusMegaWin.amount.desktop.heightPx": 153,
+    "bonusMegaWin.amount.mobile.offsetXPx": 0,
+    "bonusMegaWin.amount.mobile.offsetYPx": -11,
+    "bonusMegaWin.window.desktop.heightPx": 572,
+    "bonusMegaWin.window.mobile.offsetXPx": -13,
+    "bonusMegaWin.window.mobile.offsetYPx": 22,
+    "bonusSuperWin.amount.desktop.widthPx": 579,
+    "bonusSuperWin.amount.mobile.heightPx": 147,
+    "bonusSuperWin.window.desktop.widthPx": 588,
+    "bonusSuperWin.window.mobile.heightPx": 548,
+    "cashout.amount.currency.stroke.color": "#f87c11",
+    "megaWin.coefficient.desktop.heightPx": 144,
+    "megaWin.coefficient.mobile.offsetYPx": 0,
+    "superWin.coefficient.desktop.widthPx": 430,
+    "bigWin.amount.currency.stroke.widthPx": 7.5,
+    "bonusMegaWin.amount.desktop.offsetXPx": 0,
+    "bonusMegaWin.amount.desktop.offsetYPx": -11,
+    "bonusMegaWin.window.desktop.offsetXPx": -14,
+    "bonusMegaWin.window.desktop.offsetYPx": -14,
+    "bonusSuperWin.amount.desktop.heightPx": 149,
+    "bonusSuperWin.amount.mobile.offsetXPx": 0,
+    "bonusSuperWin.amount.mobile.offsetYPx": -12,
+    "bonusSuperWin.window.desktop.heightPx": 588,
+    "bonusSuperWin.window.mobile.offsetXPx": -10,
+    "bonusSuperWin.window.mobile.offsetYPx": 22,
+    "cashout.amount.currency.fill.gradient": "#fffce0 0%, #ffd84a 100%",
+    "megaWin.coefficient.desktop.offsetXPx": 0,
+    "megaWin.coefficient.desktop.offsetYPx": 27,
+    "superWin.coefficient.desktop.heightPx": 144,
+    "superWin.coefficient.mobile.offsetYPx": 0,
+    "bonusBigWin.amount.font.stroke.widthPx": 7.5,
+    "bonusSuperWin.amount.desktop.offsetXPx": 0,
+    "bonusSuperWin.amount.desktop.offsetYPx": -10,
+    "bonusSuperWin.window.desktop.offsetXPx": -16,
+    "bonusSuperWin.window.desktop.offsetYPx": 0,
+    "cashout.amount.currency.stroke.widthPx": 3.5,
+    "megaWin.amount.currency.stroke.widthPx": 7.5,
+    "superWin.coefficient.desktop.offsetXPx": 0,
+    "superWin.coefficient.desktop.offsetYPx": 24,
+    "bonusMegaWin.amount.font.stroke.widthPx": 7.5,
+    "bonusMegaWin.coefficient.font.sizeMaxPx": 120,
+    "cashout.amount.currency.typeface.family": "russo-one",
+    "cashout.amount.currency.typeface.weight": 400,
+    "superWin.amount.currency.stroke.widthPx": 7.5,
+    "bonusBigWin.coefficient.mobile.offsetYPx": 0,
+    "bonusMegaWin.coefficient.desktop.widthPx": 430,
+    "bonusSuperWin.amount.font.stroke.widthPx": 7.5,
+    "bonusSuperWin.coefficient.font.sizeMaxPx": 120,
+    "bonusBigWin.coefficient.desktop.offsetYPx": 0,
+    "bonusMegaWin.coefficient.desktop.heightPx": 144,
+    "bonusMegaWin.coefficient.mobile.offsetYPx": 0,
+    "bonusSuperWin.coefficient.desktop.widthPx": 430,
+    "bonusBigWin.amount.currency.stroke.widthPx": 7.5,
+    "bonusMegaWin.coefficient.desktop.offsetXPx": 0,
+    "bonusMegaWin.coefficient.desktop.offsetYPx": 27,
+    "bonusSuperWin.coefficient.desktop.heightPx": 144,
+    "bonusSuperWin.coefficient.mobile.offsetYPx": 0,
+    "bonusMegaWin.amount.currency.stroke.widthPx": 7.5,
+    "bonusSuperWin.coefficient.desktop.offsetXPx": 0,
+    "bonusSuperWin.coefficient.desktop.offsetYPx": 24,
+    "bigWin.showWhenCoefficientGreaterThan.normal": 777,
+    "bonusSuperWin.amount.currency.stroke.widthPx": 7.5,
+    "megaWin.showWhenCoefficientGreaterThan.normal": 5.1,
+    "superWin.showWhenCoefficientGreaterThan.normal": 10
+  },
+  "timelines": {
+    "bigWin": {
+      "schemaVersion": 1,
+      "steps": [
+        {
+          "id": "amount",
+          "start": "withPrevious",
+          "delaySec": 0,
+          "action": {
+            "kind": "event",
+            "event": "amount.show"
+          }
+        },
+        {
+          "id": "coefficient-show",
+          "start": "withPrevious",
+          "delaySec": 0,
+          "action": {
+            "kind": "event",
+            "event": "coefficient.show"
+          }
+        },
+        {
+          "id": "opening",
+          "start": "withPrevious",
+          "delaySec": 0,
+          "action": {
+            "kind": "spine",
+            "animation": "In",
+            "playback": {
+              "mode": "once"
+            },
+            "timeScale": 2
+          }
+        },
+        {
+          "id": "afe4c0d0-b6a4-4c84-b05f-9864cd8d10b8",
+          "start": "withPrevious",
+          "delaySec": 0,
+          "action": {
+            "kind": "sound",
+            "slot": "cashout"
+          }
+        },
+        {
+          "id": "idle",
+          "start": "afterPrevious",
+          "delaySec": 0,
+          "action": {
+            "kind": "spine",
+            "animation": "Idle",
+            "playback": {
+              "mode": "loop",
+              "durationSec": null
+            }
+          }
+        },
+        {
+          "id": "83057357-c856-4511-8981-c2f37c63a424",
+          "start": "afterPrevious",
+          "delaySec": 0,
+          "action": {
+            "kind": "wait",
+            "durationSec": 0.5
+          }
+        },
+        {
+          "id": "013d0054-a31e-40d7-b384-54cd0c0d705a",
+          "start": "afterPrevious",
+          "delaySec": 0,
+          "action": {
+            "kind": "spine",
+            "animation": "Out",
+            "playback": {
+              "mode": "once"
+            },
+            "timeScale": 2
+          }
+        },
+        {
+          "id": "round-release",
+          "start": "afterPrevious",
+          "delaySec": 0,
+          "action": {
+            "kind": "event",
+            "event": "round.release"
+          }
+        }
+      ]
+    },
+    "cashout": {
+      "schemaVersion": 1,
+      "steps": [
+        {
+          "id": "amount",
+          "start": "withPrevious",
+          "delaySec": 0,
+          "action": {
+            "kind": "event",
+            "event": "amount.show"
+          }
+        },
+        {
+          "id": "e4d1aa11-1dd7-4838-a477-99cba7a5842c",
+          "start": "withPrevious",
+          "delaySec": 0,
+          "action": {
+            "kind": "sound",
+            "slot": "cashout"
+          }
+        },
+        {
+          "id": "85d4d12a-c6c7-4956-b4d7-a600a435e7bc",
+          "start": "withPrevious",
+          "delaySec": 0,
+          "action": {
+            "kind": "spine",
+            "animation": "idle",
+            "playback": {
+              "mode": "loop",
+              "durationSec": null
+            }
+          }
+        },
+        {
+          "id": "762decc6-2f94-4c71-a742-dcc212d8cdd3",
+          "start": "withPrevious",
+          "delaySec": 0,
+          "action": {
+            "kind": "move",
+            "to": {
+              "target": "window",
+              "anchor": "top-center",
+              "offsetXPx": 0,
+              "offsetYPx": -250
+            },
+            "easing": "linear",
+            "durationSec": 0
+          }
+        },
+        {
+          "id": "b373fa34-10cc-430f-a2a5-4c84b1f9f474",
+          "start": "withPrevious",
+          "delaySec": 0,
+          "action": {
+            "kind": "move",
+            "to": {
+              "target": "window",
+              "anchor": "center-center",
+              "offsetXPx": 0,
+              "offsetYPx": 40
+            },
+            "easing": "linear",
+            "durationSec": 0.2
+          }
+        },
+        {
+          "id": "c41fbe06-1c9b-4eea-a16f-f661f65d0d9f",
+          "start": "afterPrevious",
+          "delaySec": 0,
+          "action": {
+            "kind": "signal",
+            "name": "MoveTowerCamera",
+            "value": {
+              "type": "float",
+              "value": 0.3
+            }
+          }
+        },
+        {
+          "id": "51fa9a6b-098a-420b-b33f-a587184fa00e",
+          "start": "withPrevious",
+          "delaySec": 0,
+          "action": {
+            "kind": "spine",
+            "animation": "fly",
+            "playback": {
+              "mode": "loop",
+              "durationSec": null
+            }
+          }
+        },
+        {
+          "id": "6e39e0fe-5a35-41b4-a6f4-82f02a8186a9",
+          "start": "withPrevious",
+          "delaySec": 0,
+          "action": {
+            "kind": "countUp",
+            "durationSec": 0.3
+          }
+        },
+        {
+          "id": "99eeb87f-ebc9-4def-af29-6365f823794e",
+          "start": "withPrevious",
+          "delaySec": 0,
+          "action": {
+            "kind": "wait",
+            "durationSec": 0.3
+          }
+        },
+        {
+          "id": "997afa1e-aedb-4b94-a841-6aaa72398db2",
+          "start": "afterPrevious",
+          "delaySec": 0,
+          "action": {
+            "kind": "spine",
+            "animation": "stop",
+            "playback": {
+              "mode": "once"
+            }
+          }
+        },
+        {
+          "id": "a92e979a-91b5-4141-bd44-c1360d48c713",
+          "start": "afterPrevious",
+          "delaySec": 0,
+          "action": {
+            "kind": "wait",
+            "durationSec": 0.3
+          }
+        },
+        {
+          "id": "6fc2e16f-941e-4c57-bc9d-bf3cfb4a38e8",
+          "start": "afterPrevious",
+          "delaySec": 0,
+          "action": {
+            "kind": "spine",
+            "animation": "exit",
+            "playback": {
+              "mode": "once"
+            },
+            "timeScale": 1.7
+          }
+        },
+        {
+          "id": "ed69197b-eac4-4272-82ae-f972a461dc76",
+          "start": "afterPrevious",
+          "delaySec": 0,
+          "action": {
+            "kind": "event",
+            "event": "round.release"
+          }
+        }
+      ]
+    },
+    "megaWin": {
+      "schemaVersion": 1,
+      "steps": [
+        {
+          "id": "amount",
+          "start": "withPrevious",
+          "delaySec": 0,
+          "action": {
+            "kind": "event",
+            "event": "amount.show"
+          }
+        },
+        {
+          "id": "coefficient-show",
+          "start": "withPrevious",
+          "delaySec": 0,
+          "action": {
+            "kind": "event",
+            "event": "coefficient.show"
+          }
+        },
+        {
+          "id": "opening",
+          "start": "withPrevious",
+          "delaySec": 0,
+          "action": {
+            "kind": "spine",
+            "animation": "In",
+            "playback": {
+              "mode": "once"
+            },
+            "timeScale": 2
+          }
+        },
+        {
+          "id": "2dcbd662-8fb7-4460-b03f-1e425bbb1fd7",
+          "start": "withPrevious",
+          "delaySec": 0,
+          "action": {
+            "kind": "sound",
+            "slot": "cashout"
+          }
+        },
+        {
+          "id": "9df554b4-0780-4f0d-88bf-45d5aab5cfbe",
+          "start": "afterPrevious",
+          "delaySec": 0,
+          "action": {
+            "kind": "signal",
+            "name": "MoveTowerCamera",
+            "value": {
+              "type": "float",
+              "value": 0.39
+            }
+          }
+        },
+        {
+          "id": "idle",
+          "start": "afterPrevious",
+          "delaySec": 0,
+          "action": {
+            "kind": "spine",
+            "animation": "Idle",
+            "playback": {
+              "mode": "loop",
+              "durationSec": null
+            }
+          }
+        },
+        {
+          "id": "22bdba01-43ab-4665-9fb7-b457cbbb3233",
+          "start": "afterPrevious",
+          "delaySec": 0,
+          "action": {
+            "kind": "countUp",
+            "durationSec": 0.7
+          }
+        },
+        {
+          "id": "3c436013-4dc3-4e48-8f30-125661759b92",
+          "start": "afterPrevious",
+          "delaySec": 0,
+          "action": {
+            "kind": "wait",
+            "durationSec": 1
+          }
+        },
+        {
+          "id": "96735b56-4c84-4494-8561-6d767fd0632b",
+          "start": "afterPrevious",
+          "delaySec": 0,
+          "action": {
+            "kind": "spine",
+            "animation": "Out",
+            "playback": {
+              "mode": "once"
+            },
+            "timeScale": 1.3
+          }
+        },
+        {
+          "id": "round-release",
+          "start": "afterPrevious",
+          "delaySec": 0,
+          "action": {
+            "kind": "event",
+            "event": "round.release"
+          }
+        }
+      ]
+    },
+    "superWin": {
+      "schemaVersion": 1,
+      "steps": [
+        {
+          "id": "amount",
+          "start": "withPrevious",
+          "delaySec": 0,
+          "action": {
+            "kind": "event",
+            "event": "amount.show"
+          }
+        },
+        {
+          "id": "coefficient-show",
+          "start": "withPrevious",
+          "delaySec": 0,
+          "action": {
+            "kind": "event",
+            "event": "coefficient.show"
+          }
+        },
+        {
+          "id": "opening",
+          "start": "withPrevious",
+          "delaySec": 0,
+          "action": {
+            "kind": "spine",
+            "animation": "In",
+            "playback": {
+              "mode": "once"
+            },
+            "timeScale": 2
+          }
+        },
+        {
+          "id": "a7d86994-5609-4c2c-a05f-c98758ede7fa",
+          "start": "withPrevious",
+          "delaySec": 0,
+          "action": {
+            "kind": "sound",
+            "slot": "cashout"
+          }
+        },
+        {
+          "id": "bc4f4182-c2d2-4d20-a53c-8f4dca325163",
+          "start": "afterPrevious",
+          "delaySec": 0,
+          "action": {
+            "kind": "signal",
+            "name": "MoveTowerCamera",
+            "value": {
+              "type": "float",
+              "value": 0.39
+            }
+          }
+        },
+        {
+          "id": "idle",
+          "start": "afterPrevious",
+          "delaySec": 0,
+          "action": {
+            "kind": "spine",
+            "animation": "Idle",
+            "playback": {
+              "mode": "loop",
+              "durationSec": null
+            }
+          }
+        },
+        {
+          "id": "countUp",
+          "start": "afterPrevious",
+          "delaySec": 0,
+          "action": {
+            "kind": "countUp",
+            "durationSec": 0.7
+          }
+        },
+        {
+          "id": "pause",
+          "start": "afterPrevious",
+          "delaySec": 0,
+          "action": {
+            "kind": "wait",
+            "durationSec": 1
+          }
+        },
+        {
+          "id": "8148e26e-9d5a-4a26-826a-7fc2bee0226f",
+          "start": "afterPrevious",
+          "delaySec": 0,
+          "action": {
+            "kind": "spine",
+            "animation": "Out",
+            "playback": {
+              "mode": "once"
+            },
+            "timeScale": 1.3
+          }
+        },
+        {
+          "id": "round-release",
+          "start": "afterPrevious",
+          "delaySec": 0,
+          "action": {
+            "kind": "event",
+            "event": "round.release"
+          }
+        }
+      ]
+    },
+    "bonusBigWin": {
+      "schemaVersion": 1,
+      "steps": [
+        {
+          "id": "amount",
+          "start": "withPrevious",
+          "delaySec": 0,
+          "action": {
+            "kind": "event",
+            "event": "amount.show"
+          }
+        },
+        {
+          "id": "coefficient-show",
+          "start": "withPrevious",
+          "delaySec": 0,
+          "action": {
+            "kind": "event",
+            "event": "coefficient.show"
+          }
+        },
+        {
+          "id": "opening",
+          "start": "withPrevious",
+          "delaySec": 0,
+          "action": {
+            "kind": "spine",
+            "animation": "In",
+            "playback": {
+              "mode": "once"
+            },
+            "timeScale": 2
+          }
+        },
+        {
+          "id": "afe4c0d0-b6a4-4c84-b05f-9864cd8d10b8",
+          "start": "withPrevious",
+          "delaySec": 0,
+          "action": {
+            "kind": "sound",
+            "slot": "cashout"
+          }
+        },
+        {
+          "id": "idle",
+          "start": "afterPrevious",
+          "delaySec": 0,
+          "action": {
+            "kind": "spine",
+            "animation": "Idle",
+            "playback": {
+              "mode": "loop",
+              "durationSec": null
+            }
+          }
+        },
+        {
+          "id": "83057357-c856-4511-8981-c2f37c63a424",
+          "start": "afterPrevious",
+          "delaySec": 0,
+          "action": {
+            "kind": "wait",
+            "durationSec": 0.5
+          }
+        },
+        {
+          "id": "013d0054-a31e-40d7-b384-54cd0c0d705a",
+          "start": "afterPrevious",
+          "delaySec": 0,
+          "action": {
+            "kind": "spine",
+            "animation": "Out",
+            "playback": {
+              "mode": "once"
+            },
+            "timeScale": 2
+          }
+        },
+        {
+          "id": "press-to-continue",
+          "start": "afterPrevious",
+          "delaySec": 0,
+          "action": {
+            "kind": "event",
+            "event": "press.continue"
+          }
+        },
+        {
+          "id": "round-release",
+          "start": "afterPrevious",
+          "delaySec": 0,
+          "action": {
+            "kind": "event",
+            "event": "round.release"
+          }
+        }
+      ]
+    },
+    "bonusMegaWin": {
+      "schemaVersion": 1,
+      "steps": [
+        {
+          "id": "amount",
+          "start": "withPrevious",
+          "delaySec": 0,
+          "action": {
+            "kind": "event",
+            "event": "amount.show"
+          }
+        },
+        {
+          "id": "coefficient-show",
+          "start": "withPrevious",
+          "delaySec": 0,
+          "action": {
+            "kind": "event",
+            "event": "coefficient.show"
+          }
+        },
+        {
+          "id": "opening",
+          "start": "withPrevious",
+          "delaySec": 0,
+          "action": {
+            "kind": "spine",
+            "animation": "In",
+            "playback": {
+              "mode": "once"
+            },
+            "timeScale": 2
+          }
+        },
+        {
+          "id": "2dcbd662-8fb7-4460-b03f-1e425bbb1fd7",
+          "start": "withPrevious",
+          "delaySec": 0,
+          "action": {
+            "kind": "sound",
+            "slot": "cashout"
+          }
+        },
+        {
+          "id": "9df554b4-0780-4f0d-88bf-45d5aab5cfbe",
+          "start": "afterPrevious",
+          "delaySec": 0,
+          "action": {
+            "kind": "signal",
+            "name": "MoveTowerCamera",
+            "value": {
+              "type": "float",
+              "value": 0.39
+            }
+          }
+        },
+        {
+          "id": "idle",
+          "start": "afterPrevious",
+          "delaySec": 0,
+          "action": {
+            "kind": "spine",
+            "animation": "Idle",
+            "playback": {
+              "mode": "loop",
+              "durationSec": null
+            }
+          }
+        },
+        {
+          "id": "22bdba01-43ab-4665-9fb7-b457cbbb3233",
+          "start": "afterPrevious",
+          "delaySec": 0,
+          "action": {
+            "kind": "countUp",
+            "durationSec": 0.7
+          }
+        },
+        {
+          "id": "3c436013-4dc3-4e48-8f30-125661759b92",
+          "start": "afterPrevious",
+          "delaySec": 0,
+          "action": {
+            "kind": "wait",
+            "durationSec": 1
+          }
+        },
+        {
+          "id": "96735b56-4c84-4494-8561-6d767fd0632b",
+          "start": "afterPrevious",
+          "delaySec": 0,
+          "action": {
+            "kind": "spine",
+            "animation": "Out",
+            "playback": {
+              "mode": "once"
+            },
+            "timeScale": 1.3
+          }
+        },
+        {
+          "id": "press-to-continue",
+          "start": "afterPrevious",
+          "delaySec": 0,
+          "action": {
+            "kind": "event",
+            "event": "press.continue"
+          }
+        },
+        {
+          "id": "round-release",
+          "start": "afterPrevious",
+          "delaySec": 0,
+          "action": {
+            "kind": "event",
+            "event": "round.release"
+          }
+        }
+      ]
+    },
+    "bonusSuperWin": {
+      "schemaVersion": 1,
+      "steps": [
+        {
+          "id": "amount",
+          "start": "withPrevious",
+          "delaySec": 0,
+          "action": {
+            "kind": "event",
+            "event": "amount.show"
+          }
+        },
+        {
+          "id": "coefficient-show",
+          "start": "withPrevious",
+          "delaySec": 0,
+          "action": {
+            "kind": "event",
+            "event": "coefficient.show"
+          }
+        },
+        {
+          "id": "opening",
+          "start": "withPrevious",
+          "delaySec": 0,
+          "action": {
+            "kind": "spine",
+            "animation": "In",
+            "playback": {
+              "mode": "once"
+            },
+            "timeScale": 2
+          }
+        },
+        {
+          "id": "a7d86994-5609-4c2c-a05f-c98758ede7fa",
+          "start": "withPrevious",
+          "delaySec": 0,
+          "action": {
+            "kind": "sound",
+            "slot": "cashout"
+          }
+        },
+        {
+          "id": "bc4f4182-c2d2-4d20-a53c-8f4dca325163",
+          "start": "afterPrevious",
+          "delaySec": 0,
+          "action": {
+            "kind": "signal",
+            "name": "MoveTowerCamera",
+            "value": {
+              "type": "float",
+              "value": 0.39
+            }
+          }
+        },
+        {
+          "id": "idle",
+          "start": "afterPrevious",
+          "delaySec": 0,
+          "action": {
+            "kind": "spine",
+            "animation": "Idle",
+            "playback": {
+              "mode": "loop",
+              "durationSec": null
+            }
+          }
+        },
+        {
+          "id": "countUp",
+          "start": "afterPrevious",
+          "delaySec": 0,
+          "action": {
+            "kind": "countUp",
+            "durationSec": 0.7
+          }
+        },
+        {
+          "id": "pause",
+          "start": "afterPrevious",
+          "delaySec": 0,
+          "action": {
+            "kind": "wait",
+            "durationSec": 1
+          }
+        },
+        {
+          "id": "8148e26e-9d5a-4a26-826a-7fc2bee0226f",
+          "start": "afterPrevious",
+          "delaySec": 0,
+          "action": {
+            "kind": "spine",
+            "animation": "Out",
+            "playback": {
+              "mode": "once"
+            },
+            "timeScale": 1.3
+          }
+        },
+        {
+          "id": "press-to-continue",
+          "start": "afterPrevious",
+          "delaySec": 0,
+          "action": {
+            "kind": "event",
+            "event": "press.continue"
+          }
+        },
+        {
+          "id": "round-release",
+          "start": "afterPrevious",
+          "delaySec": 0,
+          "action": {
+            "kind": "event",
+            "event": "round.release"
+          }
+        }
+      ]
+    }
+  },
+  "localization": null
+}

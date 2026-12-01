@@ -1,0 +1,480 @@
+{
+  "components": {
+    "active-free-bet": {
+      "text": "所有免费的投注都被花光了！您的赢奖："
+    }
+  },
+  "modals": {
+    "reality-check": {
+      "title": "REALITY CHECK"
+    },
+    "balloon": {
+      "how-to-play": {
+        "title": "游戏玩法",
+        "text1": "开启热气球之旅，赢取大奖！",
+        "text2": "只需点击并按住“加热”按钮，即可提高倍数。本游戏能够随时兑现。"
+      }
+    },
+    "mines": {
+      "mines-block-paytable": {
+        "text": "游戏的一个目标是揭开星星并避开地雷。随着每个星星的揭开，赔付倍增乘数会增加。可以通过选择某个方块，或单击“随机选择”按钮来揭开方块。"
+      }
+    },
+    "goal": {
+      "goal-block-paytable": {
+        "text": "进入场地并避开地雷。随着每个方块的揭开，赔付倍增乘数会增加。可以通过选择当前行中的某个方块，或单击“随机选择”按钮来揭开方块。"
+      }
+    },
+    "game-rules": {
+      "shared": {
+        "game-description": {
+          "text1": "此游戏很简单：进入场地并避开地雷。随着每个方块的揭开，赔付倍增乘数会增加。可以通过选择当前行中的某个方块，或单击“随机选择”按钮来揭开方块；",
+          "text2": "玩家可以随时点击“兑现”按钮兑现赢奖额；",
+          "text3": "场地的大小可以从下拉列表中调整。这会影响游戏的赔率和投注倍增乘数；",
+          "text4": "在 Hilo 中，玩家需猜测下一张牌会比当前牌更大（或相同）或更小（或相同）；",
+          "text5": "每次选择的倍增乘数都会显示在相应的按钮上；",
+          "text6": "每猜对一张牌，总投注的倍增乘数就会增加；",
+          "text7": "游戏的一个目标是揭开星星并避开地雷。随着每个星星的揭开，赔付倍增乘数会增加。可以通过选择某个方块，或单击“随机选择”按钮来揭开方块；",
+          "text8": "场地的地雷数量可以从下拉列表中调整。这会影响游戏的赔率和投注倍增乘数；",
+          "text9": "此游戏最大赢奖赔率为：{{maximumWinningOdds}}X。但是，最大赢奖受运营商限制，可以从菜单中的“游戏限额”部分访问。",
+          "text10": "此游戏最大赢奖赔率不受限制。但是，最大赢奖受运营商限制，可以从菜单中的“游戏限额”部分访问。"
+        },
+        "game-interface": {
+          "text1": "可以从投注面板进行投注，方法是选择预定义的投注金额，或输入您自己设置的投注金额。点击 (-) 和 (+) 按钮以在各投注选项之间移动；",
+          "text2": "玩家余额显示了可用于游戏的资金；",
+          "text3": "声音可以通过游戏菜单关闭和重新打开；",
+          "text4": "投注历史可以从游戏菜单访问；",
+          "text5": "游戏信息和规则可以从游戏菜单访问；",
+          "text6": "Provably Fair 设置可以从游戏菜单访问；",
+          "text7": "可在球选择面板中使用（-）和（+）按钮调整一次发射的球数量；"
+        },
+        "autoplay": {
+          "text1": "注意：此功能在某些娱乐场可能不可用。",
+          "text2": "按下“自动游戏”按钮可激活自动游戏面板。",
+          "text3": "在自动游戏面板中，如果余额减少了所设置金额，则“停止条件：现金减少”选项会停止自动游戏。",
+          "text4": "在自动游戏面板中，如果单次赢奖超过了所设置金额，则“停止条件：单次赢奖超过”选项会停止自动游戏。",
+          "text5": "在自动游戏面板中，如果余额增加了所设置金额，则“停止条件：现金增加”选项会停止自动游戏。",
+          "text6": "开始后，剩余回合数会显示在计数器上。玩家可以通过点击计数器随时停止自动游戏。",
+          "text7": "按下“自动游戏”按钮可激活自动游戏。要继续游戏，则需继续选择界面上的方块；",
+          "text8": "如果在界面上选择了方块，则通过按下“自动游戏”按钮可激活自动游戏的设置；",
+          "text9": "按下“自动游戏”按钮可激活自动游戏。",
+          "text10": "通过按下“自动游戏”按钮可激活自动游戏的设置；"
+        },
+        "rtp": "总体的玩家回报率：",
+        "additional-information": {
+          "text1": "如果游戏硬件/软件出现故障，所有受影响的游戏投注和赔付额均无效，所有受影响的投注将被退还。",
+          "text2": "如果在投注还有效的期间互联网连接中断，游戏将自动以当前的倍增乘数兑现，并且赢奖额将添加到您的余额中。",
+          "text3": "赢奖金额根据赔付表中的系数进行计算。",
+          "text4": "投注历史记录中显示的系数是用赢奖金额除以投注金额后，四舍五入到小数点后第二位。"
+        }
+      },
+      "games": {
+        "dice": {
+          "sections": {
+            "game-description": {
+              "text1": "Dice 是一款快速而直接的游戏，游戏速度快，且给出即时结果；",
+              "text2": "玩家的一个目标就是猜测：下一个结果会是大于还是小于所选的数字；",
+              "text3": "玩家可以投注于低于设定号码（绿色按钮）或投注于高于设定号码（蓝色按钮） 如果预测正确，则赢奖金额将为投注金额乘以支付倍数；",
+              "text4": "通过拖动赔付线或输入自定义的赔付值倍增乘数可以更改游戏的回合数量和赔率；",
+              "text5": "前几回合的结果出现在“最后结果”部分，位于目标数字的顶部；"
+            }
+          }
+        },
+        "hotline": {
+          "sections": {
+            "game-description": {
+              "text1": "在 Hotline 中，玩家可以投注在线的红色、黑色或火热部分。如果他猜到结果，他就赢了； ",
+              "text2": "玩家可以通过激活“高风险模式”来增加总倍增乘数和游戏风险；",
+              "text3": "前几回合的结果出现在“最后结果”部分。"
+            }
+          }
+        },
+        "keno": {
+          "sections": {
+            "game-description": {
+              "text1": "在此游戏中，玩家最多可以从 1 到 36 中选择 10 个数字。在下注后，游戏回合开始，10 个赢奖号码将显示在界面上； ",
+              "text2": "赔付值的倍增乘数取决于所选的和命中的数字；",
+              "text3": "可以在画面上选择数字。单击“随机选择”按钮可以进行随机选择。"
+            }
+          }
+        },
+        "mini-roulette": {
+          "sections": {
+            "game-description": {
+              "text1": "Mini Roulette 是一款几率的游戏，它有一个带 12 个数字的转轮，每个数字都有红色或黑色的背景；",
+              "text2": "玩家可以对一个数字、一组数字或不同的组合进行投注；",
+              "text3": "这是一个单人游戏。当玩家下注时，他可以点击旋转按钮开始游戏回合。 ",
+              "text4": "如果他选择的号码或组合之一与小球击中的号码相匹配，则玩家获胜；",
+              "text5": "赢奖的倍增乘数显示在赔率表中。"
+            }
+          }
+        },
+        "plinko": {
+          "sections": {
+            "game-description": {
+              "text1": "Plinko 是一款几率的游戏，玩家在下注在一个小球上，该小球沿着形状像金字塔的带针的面板向下移动。 不同系数的单元格位于面板的底部，即小球即将下落到达的位置；",
+              "text2": "玩家可以通过下注在绿球、黄球或红球上来选择难易程度（通过按下相应的投注按钮）。",
+              "text3": "当小球到达单元格时，该回合结束。游戏的赢奖额为投注额乘以单元格的系数。红球会落在红色的系数线上，绿球会落在绿色的系数线上，黄球会落在黄色的系数线上；",
+              "text4": "场地的针的数量可以从下拉列表中调整。这会影响游戏的赔率和投注倍增乘数；",
+              "text5": "前几回合的结果出现在“最后结果”部分，位于面板的顶部。",
+              "text6": "玩家可以选择同时投放多个球。点击绿色、黄色或红色按钮，将按该风险等级发射所选数量的球；"
+            }
+          }
+        },
+        "balloon": {
+          "sections": {
+            "game-description": {
+              "text1": "Balloon是一款单人游戏，有一个随时可以爆炸的充气热气球。当玩家按住“加热”按钮时，赢奖乘数增加；",
+              "text2": "当气球处于活动状态时，玩家可以随时提现他的奖金；"
+            }
+          }
+        },
+        "acro-chicken": {
+          "sections": {
+            "game-description": {
+              "text1": "游戏目标是帮助杂技鸡在马戏团穹顶下走钢丝时尽可能多地收集硬币。每走一步，你都能拿到一枚新硬币并提高你的赢奖额，但每次移动，跌落的风险都会增加！",
+              "text2": "玩家可以随时点击“兑现”按钮兑现赢奖额。",
+              "text3": "难度可以从下拉菜单中调整。这会影响游戏的赔率和赢奖倍增乘数。"
+            }
+          }
+        }
+      }
+    },
+    "how-to-play": {
+      "switch-text": "下次不再显示",
+      "games": {
+        "dice": {
+          "sections": {
+            "center": {
+              "text1": "骰子将掷出一个从 0.00 到 99.99 的数字。",
+              "text2": "使用赔付栏设置您的赔率，然后下注下一回合是否会低于或高于您的设定数字。"
+            }
+          }
+        },
+        "goal": {
+          "sections": {
+            "center": {
+              "text1": "每一列都是朝着进球迈出的一步，但每一列也隐藏着一个地雷。",
+              "text2": "避开地雷，同时每一步都增加您的赢奖额。更改场地大小以获得更好的赔率，并可随时兑现。"
+            }
+          }
+        },
+        "hilo": {
+          "sections": {
+            "center": {
+              "text1": "猜猜你的卡牌会比上次显示的大还是小。",
+              "text2": "每过一个回合，您的赢奖额都会增加，您可以在每一步后兑现，或者争取赢更多！"
+            }
+          }
+        },
+        "hotline": {
+          "sections": {
+            "center": {
+              "text1": "选择红色或黑色进行下注，出现下注结果则为获胜。如果您觉得运气不错，可以选择“高风险模式”和“爆赚”，赢取刺激的1056倍！"
+            }
+          }
+        },
+        "keno": {
+          "sections": {
+            "center": {
+              "text1": "每个回合，您可最多选择十个数字，或点击“随机”以进行随机选择。每抽出一个您的号码，您的赢奖额就会增加！"
+            }
+          }
+        },
+        "mines": {
+          "sections": {
+            "center": {
+              "text1": "每个方块都隐藏着一颗星星或一颗地雷。",
+              "text2": "增加星星总数以获得更大的几率和更高的奖励。您可以在每回合后兑现，或尝试增加赢奖额。"
+            }
+          }
+        },
+        "mini-roulette": {
+          "sections": {
+            "center": {
+              "text1": "就像经典的轮盘赌一样，但它赔率更高！选择您的筹码，然后将它们放在桌上您想要的位置并旋转轮盘！",
+              "text2": "您可以查看赔率表以了解赔率。"
+            }
+          }
+        },
+        "plinko": {
+          "sections": {
+            "center": {
+              "text1": "圆盘将落在底部的一块方块上。",
+              "text2": "随着您的投注倍增乘数增加，您可以选择不同数量的针设置，或者选择红色、黄色或绿色方块以获得更高的赔率！",
+              "text3": "单回合一次发射多个圆盘，加快游戏节奏！"
+            }
+          }
+        },
+        "acro-chicken": {
+          "sections": {
+            "center": {
+              "text1": "认识 Acro，我们勇敢的鸡正冲向终点！点击绿色按钮向前跳；点击黄色按钮兑现。",
+              "text2": "赢奖额每走一步都会增长——但要小心，它可能随时跌落！"
+            }
+          }
+        }
+      }
+    },
+    "bets-history": {
+      "title": "投注历史"
+    },
+    "free-bets": {
+      "title": "免费投注管理",
+      "No-active-Free-Bets": "没有有效的免费投注。暂时没有！",
+      "No archive Free Bets. Yet!": "没有档案的免费投注。暂时没有！"
+    },
+    "game-limits": {
+      "title": "游戏限制",
+      "text": "游戏限制由运营商管理。本游戏当前的限制如下："
+    },
+    "provably-fair-info": {
+      "title": "关于 PROVABLY FAIR",
+      "icon-text": "可证明公平",
+      "subtitle": "本游戏基于称为“Provably Fair”的加密技术。该技术保证了游戏结果的100%公平。有了这项技术，任何第三方都不可能干预游戏过程。",
+      "h4": "工作原理",
+      "p": {
+        "text1": "每回合的结果不会在我们的服务器上生成。它是在回合玩家（您）的帮助下生成的，并且是完全透明的。这样，任何人都不可能操纵游戏输出。此外，任何人都可以检查和确认游戏公平性。",
+        "text2": "通过结合服务器种子和客户端种子（带有随机数）生成回合的结果。"
+      },
+      "box1": {
+        "title": "服务器种子",
+        "p": {
+          "text1": "哈希值的前半部分是在我们的服务器上生成的。它每一回合都在变化。您还可以确保这部分是公平的 - 只需在 provably fair 的设置中检查哈希的下一个服务器种子。"
+        }
+      },
+      "box2": {
+        "title": "客户端种子",
+        "p": {
+          "text1": "这是哈希值的后半部分，它是在您的设备上生成的。您可以随时更改它。"
+        }
+      },
+      "box3": {
+        "title": "组合的字符串",
+        "p": {
+          "text1": "现在，让我们把上面两个值放在一起"
+        }
+      },
+      "box4": {
+        "title": "SHA512 哈希",
+        "p": {
+          "text1": "接下来，将组合的字符串转换为 SHA512 哈希。"
+        }
+      },
+      "box5": {
+        "title": "十进制数",
+        "p": {
+          "text1": "由于游戏结果是十进制数，因此首先将 SHA512 哈希转换为十进制。"
+        }
+      },
+      "box6": {
+        "title": "最终结果",
+        "p": {
+          "text1": "最后，将十进制数转换为实际的游戏结果。",
+          "text2": "每个游戏都是独一无二的，需要不同的结果生成。例如，在 Dice 中，最终结果只是一个数字，即 25.45，但在 Mines 中，结果应包含地雷的坐标。"
+        }
+      }
+    },
+    "provably-fair-settings": {
+      "title": "PROVABLY FAIR 设置",
+      "subtitle": "本游戏使用 Provably Fair 技术来确定游戏结果。此工具使您能够更改种子并检查游戏的公平性。",
+      "box1": {
+        "title": "下一个客户端种子：",
+        "subtitle": "在您的一端产生",
+        "switch1": "每次新游戏回合均是随机的",
+        "switch2": "添加随机数"
+      },
+      "box2": {
+        "title": "下一个服务器种子 SHA256：",
+        "subtitle": "加密种子，在我们这端生成"
+      },
+      "p-note": {
+        "text": "您可以从以下位置检查每个投注的公平性",
+        "text-btn": "游戏历史"
+      }
+    },
+    "round-details": {
+      "title": "回合详情",
+      "pf-info": {
+        "p-note": {
+          "text": "有关说明检查",
+          "text-btn": "什么是 Provably Fair"
+        }
+      }
+    },
+    "screen-too-small": {
+      "title": "屏幕太小",
+      "text1": "支持的最低分辨率为{{minWidth}}x{{minHeight}}像素。为了完整地享受游戏，请扩大您的浏览器窗口尺寸，或使用更大显示器的设备。",
+      "text2": "感谢您进行游戏！"
+    }
+  },
+  "connector-state": {
+    "reconnecting": "重新连接中",
+    "slowConnection": "连接缓慢",
+    "disconnected": "连接丢失"
+  },
+  "disconnect-reason": {
+    "network": "网络",
+    "loginError": "登入错误",
+    "kick": "被踢",
+    "ban": "被禁止",
+    "inactivity": "感谢您进行游戏。",
+    "realityCheck": "感谢您进行游戏。",
+    "For your region, the game can only be played with {{allowedCurrencies}} currency(ies)": "对于您所在的地区，只能使用{{allowedCurrencies}}货币进行游戏",
+    "Sorry, the game is not available in your region": "抱歉，该游戏在你所在的地区不可用"
+  },
+  "toast": {
+    "Your freebet was canceled by the administrator.": "您的免费投注被管理员取消了。",
+    "Your freebet was claimed by the administrator.": "您的免费投注已被管理员领取。",
+    "You've got a Free Bet!": "您获得了免费投注！",
+    "You have cashed-out!": "您已兑现！",
+    "You have reached the Max Win amount!": "你已达到最高赢奖额！",
+    "You have not been active for a while. Place a bet to avoid a disconnection.": "您已经有一段时间没有活动。请进行投注以避免连接中断。",
+    "Last chance to place a bet. Your session will be terminated due to inactivity.": "最后的投注机会。由于没有活动，您的游戏进程将被终止。"
+  },
+  "shared": {
+    "Time": "时间",
+    "Bet": "投注",
+    "Ball Cost": "球成本",
+    "Cash-out": "兑现",
+    "load-more": "加载更多",
+    "loading": "正在加载",
+    "data-not-found": "未发现数据",
+    "Play-with-cash": "以现金进行游戏",
+    "ARCHIVE": "存档",
+    "ACTIVE-FREE-BETS": "有效的免费投注",
+    "back": "返回",
+    "Archive": "存档",
+    "Quantity": "数量",
+    "Win": "赢奖",
+    "Expiration": "过期",
+    "End balance": "最终余额",
+    "Maximum-bet": "最大投注",
+    "Minimum-bet": "最小投注",
+    "Maximum-win-for-one-bet": "一个投注的最大赢奖",
+    "Rules-not-found": "未发现规则",
+    "Not-found": "未发现",
+    "Ok": "好的",
+    "What-is-Provably-Fair": "什么是 Provably Fair",
+    "ID": "编号",
+    "Freebets": "免费投注",
+    "Client-seed": "客户端种子",
+    "Generated-on-Your-side": "在您的一端产生",
+    "Server-seed": "服务器种子",
+    "Start balance": "初始余额",
+    "Generated-on-Our-side": "在我们的一端产生",
+    "Target": "目标",
+    "Result": "结果",
+    "Field-size": "场地大小",
+    "Color": "颜色",
+    "High-risk-mode": "高风险模式",
+    "Size": "尺寸",
+    "Bet-color": "投注颜色",
+    "pins": "针",
+    "FreeBet": "免费投注",
+    "Qnt": "数量",
+    "Claim": "领取",
+    "Approx": "大约",
+    "ROLL-UNDER": "点数小于",
+    "ROLL-OVER": "点数大于",
+    "GREEN": "绿色",
+    "YELLOW": "黄色",
+    "RED": "红色",
+    "HOT": "火热",
+    "BLACK": "黑色",
+    "AUTO-PLAY": "自动游戏",
+    "Direction": "方向",
+    "Under": "小于",
+    "Over": "大于",
+    "Number-of-rounds": "回合数",
+    "More-options": "更多选项",
+    "Stop-if-cash-increases-by": "停止条件：如果现金增加",
+    "If-I-lost": "如果我输掉",
+    "If-I-win": "如果我赢奖",
+    "Stop-if-cash-decreases-by": "停止条件：如果现金减少",
+    "Stop-if-single-win-exceeds": "停止条件：如果单次赢奖额超过",
+    "Return-to-initial-bet": "返回初始投注",
+    "Increase-bet-by": "增加投注",
+    "Decrease-bet-by": "减少投注",
+    "START-AUTO": "开始自动游戏",
+    "Sound": "声音",
+    "Free-Bets": "免费投注",
+    "Bet History": "投注历史",
+    "Game-Rules": "游戏规则",
+    "Game-Limits": "游戏限制",
+    "How-to-Play": "游戏玩法",
+    "Provably-Fair-Settings": "Provably Fair 设置",
+    "Back-to-Home": "返回主页",
+    "Provably-Fair-Game": "Provably Fair 游戏",
+    "Payout": "赔付值",
+    "Potential-win": "潜在赢奖额",
+    "Chance": "几率",
+    "Field": "场地",
+    "Small": "小",
+    "Medium": "中",
+    "Large": "大",
+    "Next": "下一个",
+    "RANDOM": "随机",
+    "CLEAR": "清空",
+    "PICK-NUMBERS-FOR-START": "选择起始的数字",
+    "Mines": "地雷",
+    "Paytable": "赔率表",
+    "Back": "返回",
+    "Clear": "清空",
+    "Rebet": "再次投注",
+    "Pins": "针",
+    "load-assets": "加载资产",
+    "connecting": "正在连接",
+    "Auto-Game": "自动游戏",
+    "LAST-RESULTS": "最后的结果",
+    "On": "开",
+    "Off": "关",
+    "Please-rotate-your-device": "请旋转您的设备",
+    "Stop": "停止",
+    "Continue": "继续",
+    "BAD_REQUEST": "错误请求",
+    "NOT_ENOUGH_BALANCE": "余额不足",
+    "SOMETHING_WENT_WRONG": "出现故障",
+    "VALIDATION_ERROR": "验证错误",
+    "free_bet_was_cancelled": "免费投注被取消",
+    "GAME-INTERFACE": "游戏界面",
+    "RETURN-TO-PLAYER": "玩家回报率",
+    "ADDITIONAL-INFORMATION": "其他信息",
+    "HEAT": "加热",
+    "TAKE": "提取",
+    "Press to bet!": "按下即可投注！",
+    "Pre-heating balloon...": "正在给气球预热……",
+    "Auto-cashout-in:": "距离自动提现还有：",
+    "Auto-cashout-in-sec:": "距离自动提现剩余秒数：",
+    "high": "高",
+    "low": "低",
+    "highOrSame": "高或相同",
+    "lowOrSame": "低或相同",
+    "same": "相同",
+    "Number": "号码",
+    "Split": "分注",
+    "Corner": "角注",
+    "Even": "双",
+    "Odd": "单",
+    "version": "版本",
+    "Music": "音乐",
+    "Max-win": "最高赢奖",
+    "max": "最大",
+    "Keep holding!": "保持按住！",
+    "Mines:": "地雷:",
+    "Stars revealed": "已揭开的星星",
+    "Multiplier": "倍数",
+    "PLAY NOW!": "立即开始游戏！",
+    "Odds": "赔率",
+    "Lost": "输",
+    "Difficulty": "难度",
+    "EASY": "简单",
+    "MEDIUM": "中等",
+    "HARD": "困难",
+    "Bet amount": "投注金额",
+    "Autoplay total amount:": "自动游戏总金额：",
+    "Challenge Tickets": "挑战券",
+    "BALLS": "球数",
+    "Bet:": "投注:"
+  }
+}

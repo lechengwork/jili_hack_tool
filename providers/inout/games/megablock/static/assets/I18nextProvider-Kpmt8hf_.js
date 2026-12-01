@@ -1,0 +1,1 @@
+import{d as o}from"./vendor-react-C-8OP2cA.js";import{I as m}from"./shellText-BV1Vug-s.js";function c({i18n:r,defaultNS:e,children:t}){const n=o.useMemo(()=>({i18n:r,defaultNS:e}),[r,e]);return o.createElement(m.Provider,{value:n},t)}export{c as I};

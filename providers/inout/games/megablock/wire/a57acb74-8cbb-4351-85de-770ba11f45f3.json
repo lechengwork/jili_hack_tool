@@ -1,0 +1,24 @@
+{
+  "schema_version": 1,
+  "round_id": "a57acb74-8cbb-4351-85de-770ba11f45f3",
+  "exchanges": [
+    {
+      "request_json": "[\"gameService\",{\"action\":\"play\",\"payload\":{\"amount\":0.12,\"currency\":\"USD\",\"value\":{\"difficulty\":\"EASY\"}}}]",
+      "response_json": "[{\"status\":\"in-game\",\"bet\":{\"amount\":\"0.12\",\"currency\":\"USD\",\"decimalPlaces\":2},\"isFinished\":false,\"coeff\":0,\"winAmount\":\"0\",\"difficulty\":\"EASY\"}]",
+      "request_sequence": 10,
+      "sequence": 12
+    },
+    {
+      "request_json": "[\"gameService\",{\"action\":\"step\",\"payload\":{\"lineNumber\":0}}]",
+      "response_json": "[{\"status\":\"in-game\",\"bet\":{\"amount\":\"0.12\",\"currency\":\"USD\",\"decimalPlaces\":2},\"isFinished\":false,\"coeff\":1.01,\"winAmount\":\"0.12\",\"difficulty\":\"EASY\",\"lineNumber\":0}]",
+      "request_sequence": 13,
+      "sequence": 14
+    },
+    {
+      "request_json": "[\"gameService\",{\"action\":\"payout\"}]",
+      "response_json": "[{\"status\":\"win\",\"bet\":{\"amount\":\"0.12\",\"currency\":\"USD\",\"decimalPlaces\":2},\"isFinished\":true,\"isWin\":true,\"coeff\":1.01,\"winAmount\":\"0.12\",\"difficulty\":\"EASY\",\"lineNumber\":0,\"collisionPositions\":[24]}]",
+      "request_sequence": 15,
+      "sequence": 17
+    }
+  ]
+}
