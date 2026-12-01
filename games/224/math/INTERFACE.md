@@ -25,3 +25,7 @@
 已確認原廠提供雙下注區、手動與自動兌現；尚未推導本款精確Crash分布、RTP、seed組合／hash演算法與server seed揭露驗證，不能宣稱provably-fair驗證已完成。少量實包也不能用來估計真實RTP。free-bet、未觀察的分次兌現或罕見模式維持拒絕發布，等待實包確認。
 
 2026-11-09 公平性補充：已有一筆server seed對下注前SHA-256承諾的精確驗證，尚未完成完整種子組合到倍率的獨立重算。排行榜本帳號雙注以總回收／總下注呈現rate，例如(160000+168000)/200000=1.64；這是兌現後的合併回收倍率，不是9.65677的墜落倍率。詳見上層analysis/rank_fairness_validation.json。
+
+## 新機率函式交接（2026-12-01）
+
+本目錄仍是原始逐局擷取格式，不改其 schema 或內容。給機率團隊實作的新結果產生器另在 [../crashmath/README.md](../crashmath/README.md)；單一入口為 `g4104.GetCrashResult(*CrashInput) (*CrashOutput, error)`，只輸入版本並回傳 raw EndRate。規則、雙方分工、相等邊界、畫面資料生成範圍與接線待辦見 [INTEGRATION.md](../crashmath/INTEGRATION.md)。這是待填的獨立核心，不代表原始 replay 已能呼叫新機率。

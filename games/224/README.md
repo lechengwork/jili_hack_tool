@@ -1,3 +1,7 @@
+## 機率團隊填寫入口（2026-12-01）
+
+獨立 Go 模組：[crashmath/README.md](crashmath/README.md)，型式比照七上七下 dicemath。機率填版本與爆點分布，工程端依 [串接約定](crashmath/INTEGRATION.md) 處理曲線、雙下注區與結算。目前只有可編譯骨架，正式分布尚未實作，也未接入既有 replay；未填時明確回錯誤。
+
 # Go Rush — 平台4104／JILI224
 
 已核對新 LoginGame 111000224 → /aviator/index.html?gameID=224，原始HTML內GameID=224；官方產品頁 https://jiligames.com/PlusIntro/224?showGame=false 。平台4104來自使用者指定。

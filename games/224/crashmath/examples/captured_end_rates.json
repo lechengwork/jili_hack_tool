@@ -1,0 +1,101 @@
+{
+  "purpose": "Original captured precision examples only; not a generator, RNG pool, approved limits or RTP estimate",
+  "rounds": [
+    {
+      "round_id": "644956768618727648",
+      "currency": "IDR",
+      "end_rate": 23.362868125905347,
+      "source": "games/224/math/644956768618727648.json"
+    },
+    {
+      "round_id": "644956847169652960",
+      "currency": "IDR",
+      "end_rate": 2.7943605958733024,
+      "source": "games/224/math/644956847169652960.json"
+    },
+    {
+      "round_id": "644956881395173600",
+      "currency": "IDR",
+      "end_rate": 1.0643332628181046,
+      "source": "games/224/math/644956881395173600.json"
+    },
+    {
+      "round_id": "644956896008128736",
+      "currency": "IDR",
+      "end_rate": 1.7141692199824756,
+      "source": "games/224/math/644956896008128736.json"
+    },
+    {
+      "round_id": "644956920821631200",
+      "currency": "IDR",
+      "end_rate": 2.195773840362838,
+      "source": "games/224/math/644956920821631200.json"
+    },
+    {
+      "round_id": "644956969374894304",
+      "currency": "IDR",
+      "end_rate": 2.5013108070456616,
+      "source": "games/224/math/644956969374894304.json"
+    },
+    {
+      "round_id": "644957002056911072",
+      "currency": "IDR",
+      "end_rate": 1.7667364281783524,
+      "source": "games/224/math/644957002056911072.json"
+    },
+    {
+      "round_id": "644957026618755296",
+      "currency": "IDR",
+      "end_rate": 42.15221475421615,
+      "source": "games/224/math/644957026618755296.json"
+    },
+    {
+      "round_id": "644957115655440608",
+      "currency": "IDR",
+      "end_rate": 3.223861569678428,
+      "source": "games/224/math/644957115655440608.json"
+    },
+    {
+      "round_id": "644957152464652512",
+      "currency": "IDR",
+      "end_rate": 2.9209895809836355,
+      "source": "games/224/math/644957152464652512.json"
+    },
+    {
+      "round_id": "644957187193489632",
+      "currency": "IDR",
+      "end_rate": 4.187094792013217,
+      "source": "games/224/math/644957187193489632.json"
+    },
+    {
+      "round_id": "644957229337856224",
+      "currency": "IDR",
+      "end_rate": 4.928183344061114,
+      "source": "games/224/math/644957229337856224.json"
+    },
+    {
+      "round_id": "645352571313115360",
+      "currency": "IDR",
+      "end_rate": 2.23881239513311,
+      "source": "games/224/math/645352571313115360.json"
+    },
+    {
+      "round_id": "645352646659592416",
+      "currency": "IDR",
+      "end_rate": 9.656772975902811,
+      "source": "games/224/math/645352646659592416.json"
+    },
+    {
+      "round_id": "645358493569700064",
+      "currency": "IDR",
+      "end_rate": 11.062128957294581,
+      "source": "games/224/math/645358493569700064.json"
+    },
+    {
+      "round_id": "645358645101514976",
+      "currency": "IDR",
+      "end_rate": 1.6497231084901645,
+      "source": "games/224/math/645358645101514976.json"
+    }
+  ]
+}
