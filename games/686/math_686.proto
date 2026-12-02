@@ -1,0 +1,95 @@
+syntax = "proto3";
+package fcuf_686;
+// Field numbers from verified real wire data; names from the 686 fcufProto string table (see math/INTERFACE.md).
+
+message Envelope {
+  SpinAck data = 1;
+  bytes service = 2;
+  double totalWin = 3;
+  double postMoney = 6;
+  uint64 roundIndexV2 = 20;
+  SpinReq spinReq = 23;
+}
+
+message SpinReq {
+  double bet = 1;
+  Purchase purchase = 23;
+  bytes context = 25;
+}
+
+message Purchase {
+  int32 f1 = 1;
+  int32 selector = 2;
+  double amount = 3;
+}
+
+message SpinAck {
+  repeated RoundInfo RoundQueue = 1;
+  double BonusTotalWin = 2;
+  double TotalWin = 3;
+  double RTP = 4;
+  int32 LID = 5;
+  int32 RID = 6;
+  int32 AckType = 7;
+}
+
+message RoundInfo {
+  repeated Column Symbol = 1;
+  repeated ColumnM Mul = 2;
+  repeated Column FinalSymbol = 3;
+  repeated ColumnM FinalMul = 4;
+  repeated AwardData AwardDataVec = 5;
+  double RoundWin = 6;
+  repeated PotSymbol PotList = 7;
+  int32 BonusRemainRound = 8;
+  int32 BonusTotalRound = 9;
+  bool GetBonus = 10;
+  int32 AwardTypeFlag = 11;
+  bool MaxFlag = 12;
+  repeated UFCoinResult UFCoinResultVec = 13;
+}
+
+message Column {
+  repeated int32 Col = 1;
+}
+
+message ColumnM {
+  repeated double Col = 1;
+}
+
+message AwardData {
+  int32 Atype = 1;
+  int32 Index = 2;
+  int32 Symbol = 3;
+  int32 Pos = 4;
+  double Mul = 5;
+  double Win = 6;
+}
+
+message PotSymbol {
+  int32 Pos = 1;
+  int32 Symbol = 2;
+  double Mul = 3;
+}
+
+message UFCoinResult {
+  int32 SourcePos = 1;
+  repeated UFCoinRound Rounds = 2;
+  double TotalMult = 3;
+  int32 f4 = 4;
+  int32 f5 = 5;
+  repeated UFCoinPosition Coins = 6;
+}
+
+message UFCoinRound {
+  int32 RemainRounds = 1;
+  int32 UnlockedStage = 2;
+  repeated UFCoinPosition NewCoins = 3;
+  repeated UFCoinPosition FakeCoins = 4;
+}
+
+message UFCoinPosition {
+  int32 Col = 1;
+  int32 Row = 2;
+  double CoinID = 3;
+}

@@ -1,0 +1,9 @@
+{
+  "date": "2026-11-23",
+  "method": "Decode each 686 SpinAck payload with the original 573 rcProto2 codec (protobufjs, extracted from the 573 bundle); compare toObject(defaults) with the 686 adapter's named data, and re-encode with the 573 codec. Script: analysis/compare_573_codec.cjs",
+  "spins_without_ufcoin": {"total": 96, "decoded": 96, "named_values_equal": 96, "reencode_bytes_equal": 96},
+  "spins_with_ufcoin": {"total": 2, "decoded_as_is": 0, "reason": "573 RoundInfo field 13 is int32 PlateChangeFlag; 686 field 13 is a length-delimited UFCoinResultVec message",
+                        "after_removing_field_13_only": {"decoded": 2, "named_values_equal": 2, "reencode_bytes_equal": 2}},
+  "conclusion": "Apart from RoundInfo field 13, every field number, type and name in the 686 schema is identical to the original 573 codec on all 98 real payloads.",
+  "not_proven_by_this_check": ["LID, RID, AckType, MaxFlag never appear in 686 payloads; their numbers/types follow 573", "UFCoin message internals (686-only) are not covered by the 573 codec"]
+}
