@@ -12,18 +12,7 @@ import (
 	"crashmath/randomNumber"
 )
 
-var testVersions = map[string]setting.VersionSetting{"test-only": {MinEndRate: 1, MaxEndRate: 100}}
-
-func TestScaffoldNeverReturnsFakeResult(t *testing.T) {
-	engine, err := New(testVersions)
-	if err != nil {
-		t.Fatal(err)
-	}
-	out, err := engine.GetCrashResult(&result.CrashInput{Version: "test-only"})
-	if out != nil || !errors.Is(err, ErrMathNotImplemented) {
-		t.Fatalf("unfilled math must return a typed error, got %+v / %v", out, err)
-	}
-}
+var testVersions = map[string]setting.VersionSetting{"test-only": {MinEndRate: 1, MaxEndRate: 100, RTP: 0.97}}
 
 func TestRejectInvalidInputAndConfiguration(t *testing.T) {
 	engine, _ := New(testVersions)
@@ -36,10 +25,15 @@ func TestRejectInvalidInputAndConfiguration(t *testing.T) {
 		t.Fatal(err)
 	}
 	for _, cfg := range []setting.VersionSetting{
-		{MinEndRate: 0.99, MaxEndRate: 10},
-		{MinEndRate: math.NaN(), MaxEndRate: 10},
-		{MinEndRate: 1, MaxEndRate: math.Inf(1)},
-		{MinEndRate: 2, MaxEndRate: 1},
+		{MinEndRate: 0.99, MaxEndRate: 10, RTP: 0.97},
+		{MinEndRate: math.NaN(), MaxEndRate: 10, RTP: 0.97},
+		{MinEndRate: 1, MaxEndRate: math.Inf(1), RTP: 0.97},
+		{MinEndRate: 2, MaxEndRate: 1, RTP: 0.97},
+		{MinEndRate: 1, MaxEndRate: 10, RTP: 0},
+		{MinEndRate: 1, MaxEndRate: 10, RTP: math.NaN()},
+		{MinEndRate: 1, MaxEndRate: 100, RTP: 0.97, GuaranteeRTPs: []setting.GuaranteeRTP{{Multiplier: 50, RTP: 0.98}}},
+		{MinEndRate: 1, MaxEndRate: 100, RTP: 0.97, GuaranteeRTPs: []setting.GuaranteeRTP{{Multiplier: 50, RTP: 0.9}, {Multiplier: 40, RTP: 0.8}}},
+		{MinEndRate: 1, MaxEndRate: 100, RTP: 0.97, GuaranteeRTPs: []setting.GuaranteeRTP{{Multiplier: 100, RTP: 0.9}}},
 	} {
 		if _, err := New(map[string]setting.VersionSetting{"bad": cfg}); err == nil {
 			t.Fatalf("accepted invalid settings %+v", cfg)
@@ -76,14 +70,14 @@ func TestRawPrecisionBoundsAndGeneratorFailure(t *testing.T) {
 
 func TestImmutableSettingsAndPerCallSources(t *testing.T) {
 	var sources atomic.Int64
-	versions := map[string]setting.VersionSetting{"test-only": {MinEndRate: 1, MaxEndRate: 100}}
+	versions := map[string]setting.VersionSetting{"test-only": {MinEndRate: 1, MaxEndRate: 100, RTP: 0.97}}
 	engine, _ := newWithDependencies(versions, func(setting.VersionSetting, randomNumber.Source) (float64, error) {
 		return 2.5, nil
 	}, func() randomNumber.Source {
 		sources.Add(1)
 		return randomNumber.CryptoSource{}
 	})
-	versions["test-only"] = setting.VersionSetting{MinEndRate: 1, MaxEndRate: 2}
+	versions["test-only"] = setting.VersionSetting{MinEndRate: 1, MaxEndRate: 2, RTP: 0.97}
 	var wg sync.WaitGroup
 	for i := 0; i < 64; i++ {
 		wg.Add(1)

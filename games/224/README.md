@@ -1,6 +1,6 @@
 ## 機率團隊填寫入口（2026-12-01）
 
-獨立 Go 模組：[crashmath/README.md](crashmath/README.md)，型式比照七上七下 dicemath。機率填版本與爆點分布，工程端依 [串接約定](crashmath/INTEGRATION.md) 處理曲線、雙下注區與結算。目前只有可編譯骨架，正式分布尚未實作，也未接入既有 replay；未填時明確回錯誤。
+獨立 Go 模組：[crashmath/README.md](crashmath/README.md)，型式比照七上七下 dicemath。機率填版本與爆點分布，工程端依 [串接約定](crashmath/INTEGRATION.md) 處理曲線、雙下注區與結算。2026-12-02 爆點分布已完成（照 aviator 5102，不截兩位，版本 0800/0920/0960/0970/1050）；尚未接入既有 replay。
 
 # Go Rush — 平台4104／JILI224
 

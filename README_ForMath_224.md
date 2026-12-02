@@ -7,7 +7,7 @@ out, err := g4104.GetCrashResult(&result.CrashInput{Version: approvedVersion})
 // out.EndRate：本局未截位的爆點；其他封包／演出／兌現／餘額由工程處理。
 ```
 
-機率主要完成 `game.Generate`、`entity/setting.VersionSetting` 的必要參數、`game/g4104.VersionSettings` 的實際版本，以及確定性測試／策略RTP依據。目前沒有任何正式版本或爆點分布，呼叫只會回錯誤；不要把骨架當成已完成機率。
+2026-12-02 機率已完成：爆點分布照公司 aviator 5102，不截兩位；版本 `0800/0920/0960/0970/1050`。分布、RTP 與模擬報表見 [crashmath/README.md](games/224/crashmath/README.md)「爆點分布」。
 
 共同規則：每母局只抽一次、雙下注區共用、raw EndRate保留float64精度。本專案v1明定兌現倍率嚴格小於爆點才成功、等於時失敗；這不是已驗證的原廠相等事件規則。UI裝飾可由工程產生，但倍率曲線、兌現、帳本、歷史與公平性資料不能各自亂數造值。
 
