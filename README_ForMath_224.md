@@ -1,9 +1,9 @@
-# Go Rush（平台4104／JILI224）爆點數學與後端注意事項
+# Go Rush（平台5103／JILI224）爆點數學與後端注意事項
 
-爆點數學在 `lc-game-math-slot/lib/aviator/game/g4104`，跟 aviator 5001/5002/5101/5102 同一套介面，由 Server 拉取。
+爆點數學在 `lc-game-math-slot/lib/aviator/game/g5103`，跟 aviator 5001/5002/5101/5102 同一套介面，由 Server 拉取。
 
 ```go
-m, err := aviator.NewAviatorMath(&aviator.NewAviatorRequest{MachineId: 4104, Version: "0970"})
+m, err := aviator.NewAviatorMath(&aviator.NewAviatorRequest{MachineId: 5103, Version: "0970"})
 odds, err := m.GetOdds(ctx) // 本局爆點，完整 float64，不截兩位
 ```
 
@@ -39,7 +39,7 @@ odds, err := m.GetOdds(ctx) // 本局爆點，完整 float64，不截兩位
 
 ### 不要把爆點截兩位再比較
 
-現有 aviator Server 會 `int32(math.Round(odds * 100))` 再用 `autoCashOut < GameKeyValue` 比較。4104 若沿用，須保持「兌現倍率 < 完整精度爆點」的結果，否則低倍率 RTP 會偏低。
+現有 aviator Server 會 `int32(math.Round(odds * 100))` 再用 `autoCashOut < GameKeyValue` 比較。5103 若沿用，須保持「兌現倍率 < 完整精度爆點」的結果，否則低倍率 RTP 會偏低。
 
 ## 原始擷取資料
 

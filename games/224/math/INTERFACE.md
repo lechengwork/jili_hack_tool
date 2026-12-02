@@ -1,4 +1,4 @@
-# Go Rush 機率介面 — 平台4104／JILI224
+# Go Rush 機率介面 — 平台5103／JILI224
 
 逐局入口：`math/<原始roundIndex>.json`；專用proto為上層`math_224.proto`，原始工程schema為`aviator_224.proto`。不另建ZIP或dist。
 
@@ -28,4 +28,4 @@
 
 ## 新機率函式交接（2026-12-01）
 
-本目錄仍是原始逐局擷取格式，不改其 schema 或內容。新局爆點數學在 `lc-game-math-slot/lib/aviator/game/g4104`（機台4104，由Server拉取），後端注意事項見根目錄 [README_ForMath_224.md](../../../README_ForMath_224.md)。原始 replay 未接新數學。
+本目錄仍是原始逐局擷取格式，不改其 schema 或內容。新局爆點數學在 `lc-game-math-slot/lib/aviator/game/g5103`（機台5103，由Server拉取），後端注意事項見根目錄 [README_ForMath_224.md](../../../README_ForMath_224.md)。原始 replay 未接新數學。

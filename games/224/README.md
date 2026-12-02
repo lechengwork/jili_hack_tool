@@ -1,10 +1,10 @@
 ## 機率團隊填寫入口（2026-12-01）
 
-2026-12-02 爆點數學在 `lc-game-math-slot/lib/aviator/game/g4104`（照 aviator 5102，不截兩位，版本 0800/0920/0960/0970/1050），由Server拉取；後端注意事項見根目錄 [README_ForMath_224.md](../../README_ForMath_224.md)。尚未接入既有 replay。
+2026-12-02 爆點數學在 `lc-game-math-slot/lib/aviator/game/g5103`（照 aviator 5102，不截兩位，版本 0800/0920/0960/0970/1050），由Server拉取；後端注意事項見根目錄 [README_ForMath_224.md](../../README_ForMath_224.md)。尚未接入既有 replay。
 
-# Go Rush — 平台4104／JILI224
+# Go Rush — 平台5103／JILI224
 
-已核對新 LoginGame 111000224 → /aviator/index.html?gameID=224，原始HTML內GameID=224；官方產品頁 https://jiligames.com/PlusIntro/224?showGame=false 。平台4104來自使用者指定。
+已核對新 LoginGame 111000224 → /aviator/index.html?gameID=224，原始HTML內GameID=224；官方產品頁 https://jiligames.com/PlusIntro/224?showGame=false 。平台編號原為使用者指定的4104，2026-12-02改為5103。
 
 帳號沿用專用保留 tryplayer003idr，IDR來源；不動共用config。已關VPN取新URL，再連Brazil São Paulo；獨立Chrome、8224本地collector與新webcap/session，不混用金鑰，不改hosts，不關閉憑證驗證，不開DevTools。
 

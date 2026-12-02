@@ -199,7 +199,7 @@
       "capture_module_status": "closed; 2 independent IDR sessions, 438 signed SPINs/math, original codec and full request/response roundtrip verified; normal388 with3 Bonuses, extra1.5x27, extra8x22, purchase1; 0 errors/conflicts"
     },
     {
-      "platform_id": 4104,
+      "platform_id": 5103,
       "jili_game_id": 224,
       "name": "Go Rush",
       "mapping_evidence": "Fresh LoginGame 111000224 -> /aviator/index.html?gameID=224; original HTML GameID=224; official PlusIntro/224",
@@ -255,6 +255,6 @@
       }
     ],
     "current_game_id": 224,
-    "current_purpose": "Go Rush / platform4104 / JILI224 capture"
+    "current_purpose": "Go Rush / platform5103 / JILI224 capture"
   }
 }
