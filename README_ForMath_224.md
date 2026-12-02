@@ -1,19 +1,46 @@
-# Go Rush（平台4104／JILI224）— 給機率團隊
+# Go Rush（平台4104／JILI224）爆點數學與後端注意事項
 
-請直接在 **[games/224/crashmath/](games/224/crashmath/README.md)** 填寫，形式與七上七下 `games/124/dicemath/` 相同：獨立Go module、零外部依賴、server只呼叫一個入口。
+爆點數學在 `lc-game-math-slot/lib/aviator/game/g4104`，跟 aviator 5001/5002/5101/5102 同一套介面，由 Server 拉取。
 
 ```go
-out, err := g4104.GetCrashResult(&result.CrashInput{Version: approvedVersion})
-// out.EndRate：本局未截位的爆點；其他封包／演出／兌現／餘額由工程處理。
+m, err := aviator.NewAviatorMath(&aviator.NewAviatorRequest{MachineId: 4104, Version: "0970"})
+odds, err := m.GetOdds(ctx) // 本局爆點，完整 float64，不截兩位
 ```
 
-2026-12-02 機率已完成：爆點分布照公司 aviator 5102，不截兩位；版本 `0800/0920/0960/0970/1050`。分布、RTP 與模擬報表見 [crashmath/README.md](games/224/crashmath/README.md)「爆點分布」。
+## 數學
 
-共同規則：每母局只抽一次、雙下注區共用、raw EndRate保留float64精度。本專案v1明定兌現倍率嚴格小於爆點才成功、等於時失敗；這不是已驗證的原廠相等事件規則。UI裝飾可由工程產生，但倍率曲線、兌現、帳本、歷史與公平性資料不能各自亂數造值。
+- 照 aviator 5102：`爆點 = RTP × 2^50 / (2^50 − r)`，小於 1 記為 1，上限 500,007.15，50／100／500／1000 倍以上分級打折。
+- 版本 `0800 / 0920 / 0960 / 0970 / 1050`。
+- 與 5102 唯一差別：不截小數兩位。後端以「兌現倍率 < 爆點」結算，截兩位會讓低倍率兌現 RTP 偏低（0970 版 1.01 倍只剩 96.05%）。不截位時每個兌現點的 RTP 等於版本 RTP（分級打折區除外）。
+- 5102 分級打折公式是近似，100 倍以上實際 RTP 略高於設計值，例如 0970 在 100~500 倍 93.03%、500~1000 倍 90.15%、1000 倍以上 80.86%（設計 93%／90%／80%）。照搬未修。
+- 1050 版最低爆點 1.05，兌現倍率低於 1.05 時每局都贏，RTP 等於兌現倍率。
 
-- [完整介面／待填位置](games/224/crashmath/README.md)
-- [封包分工、邊界與畫面生成規則](games/224/crashmath/INTEGRATION.md)
-- [交回與工程接線檢查表](games/224/crashmath/HANDOFF.md)
-- [原始16局math與封包欄位](games/224/math/INTERFACE.md)
+## 後端處理事項
 
-此交付未修改原始逐局資料、proto、adapter、replay或素材。機率完成後，工程仍須按合約另接新的產生器模式與房間／帳本狀態機。
+每局只抽一次爆點，所有玩家與雙下注區共用，結算前不送給前端。
+
+### 地區最高倍率與 isMax
+
+原廠前端 `getMaxOdds()` 依地區給最高倍率：224 一般地區 500，葡萄牙 100。前端用它限制飛行倍率顯示（到上限停住並顯示 `500x MAX`）、自動兌現可設定的上限，以及歷史／排行榜顯示範圍。
+
+- 後端依地區取上限 M，結算與 `FlyEnd.endRate` 用 `min(爆點, M)`；數學原始爆點另存，不覆寫。
+- `爆點 >= M` 時 `FlyEnd.isMax = true`。用 `>=` 是因為分級打折會產生剛好等於 100、500 的爆點。
+- 壓上限不影響 M 以下任何兌現點的 RTP。0970 版被壓的機率：M=500 約 0.18%，M=100 約 0.93%。
+
+### 自動兌現剛好等於上限
+
+依嚴格小於規則，爆點被壓成 M 時，自動兌現設 M 一定輸。擇一：自動兌現上限設 M − 0.01（例如 499.99），或另訂「到達上限時設定剛好等於上限的注單成功」的規則。
+
+### 顯示截位
+
+原廠前端顯示倍率用 `toThousandDecimalX(rate, 2)`，實際等於無條件捨去到兩位（9.656772975902811 顯示 9.65x、1.995 顯示 1.99x）。原廠 `FlyEnd.endRate` 送完整精度，後端照樣送完整精度。
+
+結算用完整精度，所以會出現「畫面爆在 2.00x，2.00 自動兌現成功」（爆點 2.004）。原廠同樣如此，客服以完整精度為準。
+
+### 不要把爆點截兩位再比較
+
+現有 aviator Server 會 `int32(math.Round(odds * 100))` 再用 `autoCashOut < GameKeyValue` 比較。4104 若沿用，須保持「兌現倍率 < 完整精度爆點」的結果，否則低倍率 RTP 會偏低。
+
+## 原始擷取資料
+
+原始 16 局逐局資料與封包欄位見 [games/224/math/INTERFACE.md](games/224/math/INTERFACE.md)；未修改原始資料、proto、adapter、replay 或素材。

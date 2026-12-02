@@ -28,4 +28,4 @@
 
 ## 新機率函式交接（2026-12-01）
 
-本目錄仍是原始逐局擷取格式，不改其 schema 或內容。給機率團隊實作的新結果產生器另在 [../crashmath/README.md](../crashmath/README.md)；單一入口為 `g4104.GetCrashResult(*CrashInput) (*CrashOutput, error)`，只輸入版本並回傳 raw EndRate。規則、雙方分工、相等邊界、畫面資料生成範圍與接線待辦見 [INTEGRATION.md](../crashmath/INTEGRATION.md)。這是待填的獨立核心，不代表原始 replay 已能呼叫新機率。
+本目錄仍是原始逐局擷取格式，不改其 schema 或內容。新局爆點數學在 `lc-game-math-slot/lib/aviator/game/g4104`（機台4104，由Server拉取），後端注意事項見根目錄 [README_ForMath_224.md](../../../README_ForMath_224.md)。原始 replay 未接新數學。
