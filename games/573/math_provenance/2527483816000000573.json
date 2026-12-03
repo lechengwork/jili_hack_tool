@@ -1,0 +1,11 @@
+{
+  "currency": "BRL",
+  "brand": "tada",
+  "session": "20261203-155349-c4209acd",
+  "codec_carrier_sha256": "6005233a6406cb2ef552d0d4838819cb3cb5830538c54849a32ca3675f1858b7",
+  "provider_game_id": 573,
+  "round_id": "2527483816000000573",
+  "payload_sha256": "a544a9e07e7c80f286e1e9ade83c7255b1df6dd9f26452a69a958385b6095d95",
+  "signature_verified": true,
+  "complete_payload_roundtrip": true
+}

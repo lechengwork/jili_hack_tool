@@ -1,3 +1,7 @@
+# 2026-12-03 最新購買批次
+
+50×／100×各30個新購買回合已完成，精確單號見 `../buyfeature_batch_20261203.json`；讀取說明見 `../BUYFEATURE_SAMPLES_20261203.md`，驗收見 `../buyfeature_validation_20261203.json`。本批基本下注1.2 BRL、購買實扣60／120；按同單號 `../request_math/` 與 `../math_provenance/` 配對，不依 Extra 或整個目錄檔數推算購買數。以下IDR及上午BRL記錄保留原批次範圍。
+
 # 573 幸運金幣2：逐局介面
 
 ## 本地回放與修改

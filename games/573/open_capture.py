@@ -16,7 +16,13 @@ if __name__=='__main__':
     ap=argparse.ArgumentParser()
     ap.add_argument('--profile',help='Reuse an existing capture profile after its Chrome exits')
     ap.add_argument('--wait-for-new-login',action='store_true',help='Signal ready and wait for a fresh login/server/VPN readiness marker')
+    ap.add_argument('--memory-limit-mib',type=int,default=2560,help='Aggregate Chrome process-group RSS limit, 512..4096 MiB (default 2560)')
+    ap.add_argument('--timeout-seconds',type=int,default=900,help='Browser hard timeout, 60..3600 seconds')
     args=ap.parse_args()
+    if not 512 <= args.memory_limit_mib <= 4096:
+        ap.error('--memory-limit-mib must be between 512 and 4096')
+    if not 60 <= args.timeout_seconds <= 3600:
+        ap.error('--timeout-seconds must be between 60 and 3600')
     if args.wait_for_new_login:
         old_launch=HERE/'login_session.local.json'
         previous=json.loads(old_launch.read_text())['capture_session'] if old_launch.exists() else None
@@ -51,25 +57,30 @@ if __name__=='__main__':
     ],stdout=subprocess.DEVNULL,stderr=subprocess.DEVNULL,start_new_session=True)
     (session/'chrome.pid').write_text(str(process.pid)+'\n')
     receipt={'task':'573 live UAT capture browser','started_at':datetime.now().astimezone().isoformat(),
-             'pid':process.pid,'pgid':process.pid,'profile':str(profile),'timeout_seconds':900,
-             'memory_limit_bytes':1536*1024**2,'cwd':str(HERE.parent.parent),'peak_resident_bytes':0}
+             'pid':process.pid,'pgid':process.pid,'profile':str(profile),'timeout_seconds':args.timeout_seconds,
+             'memory_limit_bytes':args.memory_limit_mib*1024**2,'cwd':str(HERE.parent.parent),'peak_resident_bytes':0}
     (session/'browser_run.json').write_text(json.dumps(receipt,indent=2)+'\n')
     print('Lucky Coin 2 capture Chrome pid=%s player=%s; certificate validation enabled' % (process.pid,result['player_id']),flush=True)
     def stop(signum,frame):raise KeyboardInterrupt
     signal.signal(signal.SIGTERM,stop)
     signal.signal(signal.SIGINT,stop)
     try:
-        deadline=time.monotonic()+900
+        deadline=time.monotonic()+args.timeout_seconds
         while process.poll() is None:
-            if time.monotonic()>deadline:raise subprocess.TimeoutExpired('573 capture Chrome',900)
+            if time.monotonic()>deadline:
+                receipt['stop_reason']='hard_timeout'
+                raise subprocess.TimeoutExpired('573 capture Chrome',args.timeout_seconds)
             usage=subprocess.check_output(['/bin/ps','-axo','pgid=,rss='],text=True)
             total=sum(int(row.split()[1])*1024 for row in usage.splitlines() if len(row.split())==2 and int(row.split()[0])==process.pid)
             receipt['peak_resident_bytes']=max(total,receipt['peak_resident_bytes'])
-            if total>receipt['memory_limit_bytes']:raise RuntimeError('Capture browser memory limit exceeded')
+            if total>receipt['memory_limit_bytes']:
+                receipt['stop_reason']='memory_limit_exceeded'
+                raise RuntimeError('Capture browser memory limit exceeded')
             try:process.wait(timeout=1)
             except subprocess.TimeoutExpired:pass
     except (KeyboardInterrupt,subprocess.TimeoutExpired):pass
     finally:
+        receipt.setdefault('stop_reason','browser_exited' if process.poll() is not None else 'launcher_interrupted_or_failed')
         try:os.killpg(process.pid,signal.SIGTERM)
         except ProcessLookupError:pass
         try:process.wait(timeout=5)

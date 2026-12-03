@@ -1,8 +1,8 @@
 {
   "game_id": 573,
   "platform_label": 1837,
-  "currency": "IDR",
-  "currency_evidence": "signed type=1 initialization payload f1",
+  "currency": null,
+  "currency_evidence": "Multiple currencies: use per-session source and math_provenance; never combine currencies for RTP or money calculations",
   "session": "20261106-105706",
   "credential_material": "excluded; local webcap only",
   "sessions": [
@@ -111,13 +111,222 @@
         "2489894627000010573",
         "2489896611000040573"
       ]
+    },
+    {
+      "session": "20261203-103121-8ef2975b",
+      "currency": "BRL",
+      "brand": "tada",
+      "successful_rounds": 15,
+      "round_ids": [
+        "2527176216000000573",
+        "2527176280000020573",
+        "2527176344000010573",
+        "2527176504000000573",
+        "2527176536000020573",
+        "2527176568000020573",
+        "2527176600000010573",
+        "2527178104000010573",
+        "2527178680000020573",
+        "2527180056000050573",
+        "2527180120000030573",
+        "2527181272000000573",
+        "2527182600000060573",
+        "2527182648000020573",
+        "2527182696000010573"
+      ],
+      "mode_counts": {
+        "normal": 10,
+        "extra": 3,
+        "buy_0": 1,
+        "buy_1": 1
+      },
+      "currency_evidence": "signed type=1 f1.f2",
+      "validation_report": "capture_validation_20261203.json"
+    },
+    {
+      "session": "20261203-144837-050c467a",
+      "currency": "BRL",
+      "brand": "tada",
+      "player_id": "tryplayer004brl",
+      "successful_rounds": 12,
+      "round_ids": [
+        "2527421528000040573",
+        "2527422856000000573",
+        "2527422904000010573",
+        "2527423000000010573",
+        "2527423048000020573",
+        "2527423112000010573",
+        "2527424408000020573",
+        "2527425880000020573",
+        "2527428232000050573",
+        "2527429496000010573",
+        "2527430792000010573",
+        "2527431800000010573"
+      ],
+      "mode_counts": {
+        "buy_0": 7,
+        "normal": 5
+      },
+      "currency_evidence": "signed type=1 f1.f2; independent raw-payload verification",
+      "validation_report": "buyfeature_validation_20261203.json"
+    },
+    {
+      "session": "20261203-150703-10613d53",
+      "currency": "BRL",
+      "brand": "tada",
+      "player_id": "tryplayer004brl",
+      "successful_rounds": 33,
+      "round_ids": [
+        "2527438696000020573",
+        "2527439960000010573",
+        "2527441272000000573",
+        "2527442600000010573",
+        "2527443896000040573",
+        "2527443928000030573",
+        "2527443992000010573",
+        "2527444856000040573",
+        "2527444904000000573",
+        "2527444936000020573",
+        "2527444968000040573",
+        "2527445032000010573",
+        "2527446168000010573",
+        "2527447128000020573",
+        "2527448392000010573",
+        "2527449384000020573",
+        "2527451528000010573",
+        "2527453656000030573",
+        "2527454648000000573",
+        "2527455784000020573",
+        "2527457528000030573",
+        "2527457592000040573",
+        "2527458760000040573",
+        "2527458840000010573",
+        "2527460088000040573",
+        "2527460152000010573",
+        "2527461016000010573",
+        "2527462984000050573",
+        "2527464808000030573",
+        "2527464888000000573",
+        "2527466024000000573",
+        "2527466936000040573",
+        "2527468232000030573"
+      ],
+      "mode_counts": {
+        "buy_0": 23,
+        "normal": 10
+      },
+      "currency_evidence": "signed type=1 f1.f2; independent raw-payload verification",
+      "validation_report": "buyfeature_validation_20261203.json"
+    },
+    {
+      "session": "20261203-154703-c0066647",
+      "currency": "BRL",
+      "brand": "tada",
+      "player_id": "tryplayer004brl",
+      "successful_rounds": 1,
+      "round_ids": [
+        "2527477352000000573"
+      ],
+      "mode_counts": {
+        "buy_1": 1
+      },
+      "currency_evidence": "signed type=1 f1.f2; independent raw-payload verification",
+      "validation_report": "buyfeature_validation_20261203.json"
+    },
+    {
+      "session": "20261203-155349-c4209acd",
+      "currency": "BRL",
+      "brand": "tada",
+      "player_id": "tryplayer004brl",
+      "successful_rounds": 1,
+      "round_ids": [
+        "2527483816000000573"
+      ],
+      "mode_counts": {
+        "buy_1": 1
+      },
+      "currency_evidence": "signed type=1 f1.f2; independent raw-payload verification",
+      "validation_report": "buyfeature_validation_20261203.json"
+    },
+    {
+      "session": "20261203-161822-6cc53835",
+      "currency": "BRL",
+      "brand": "tada",
+      "player_id": "cap573brl1203a7",
+      "successful_rounds": 34,
+      "round_ids": [
+        "2527507304000030573",
+        "2527509864000000573",
+        "2527509928000000573",
+        "2527511480000020573",
+        "2527511528000010573",
+        "2527511592000020573",
+        "2527513224000030573",
+        "2527515640000010573",
+        "2527517848000020573",
+        "2527518808000050573",
+        "2527520616000050573",
+        "2527523608000000573",
+        "2527523672000000573",
+        "2527524968000010573",
+        "2527526216000050573",
+        "2527537256000060573",
+        "2527538952000000573",
+        "2527540904000050573",
+        "2527540968000000573",
+        "2527541048000050573",
+        "2527541112000010573",
+        "2527541160000080573",
+        "2527543304000010573",
+        "2527543352000050573",
+        "2527545816000010573",
+        "2527547304000040573",
+        "2527547464000020573",
+        "2527549128000000573",
+        "2527550184000020573",
+        "2527551464000060573",
+        "2527552472000000573",
+        "2527554664000020573",
+        "2527556760000020573",
+        "2527558328000010573"
+      ],
+      "mode_counts": {
+        "buy_1": 24,
+        "normal": 10
+      },
+      "currency_evidence": "signed type=1 f1.f2; independent raw-payload verification",
+      "validation_report": "buyfeature_validation_20261203.json"
+    },
+    {
+      "session": "20261203-171659-e3172731",
+      "currency": "BRL",
+      "brand": "tada",
+      "player_id": "cap573brl1203a7",
+      "successful_rounds": 5,
+      "round_ids": [
+        "2527563432000040573",
+        "2527565208000080573",
+        "2527565272000000573",
+        "2527569128000010573",
+        "2527570232000020573"
+      ],
+      "mode_counts": {
+        "buy_1": 4,
+        "normal": 1
+      },
+      "currency_evidence": "signed type=1 f1.f2; independent raw-payload verification",
+      "validation_report": "buyfeature_validation_20261203.json"
     }
   ],
-  "total_successful_rounds": 187,
+  "total_successful_rounds": 288,
   "coverage_by_mode": {
-    "normal": 109,
-    "extra": 76,
-    "buy_0": 1,
-    "buy_1": 1
-  }
+    "normal": 145,
+    "extra": 79,
+    "buy_0": 32,
+    "buy_1": 32
+  },
+  "currencies": [
+    "BRL",
+    "IDR"
+  ]
 }

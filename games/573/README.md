@@ -1,3 +1,7 @@
+# 2026-12-03 後續：BuyFeature 50×／100×各30筆已補齊
+
+本次指定60個新購買回合清單見 `buyfeature_batch_20261203.json`；給機率AI的讀取入口見 `BUYFEATURE_SAMPLES_20261203.md`，驗收收據見 `buyfeature_validation_20261203.json`。每筆配對 math、request_math 與 math_provenance。BRL與歷史IDR分開，不混入舊IDR replay；pull後不需套舊patch。下方15局是上午較早的驗收快照。
+
 # 2026-12-03：BRL／TADA 新場次收包已驗收
 
 這是實際 UAT 新登入與新轉局，並非本地 replay。測試玩家 `tryplayer004brl`、代理 `zh1`、幣別 BRL；來源表為 account_registry.json 指向的 JF 表 JFS-BRL 列。測試點數已由使用者手動加值；本輪由使用者操作轉局及購買。
@@ -46,7 +50,7 @@ Path(launch['capture_session'], 'vpn_ready').touch()  # 僅在已實際確認 S�
 .venv/bin/python -B games/573/finish_capture.py
 ```
 
-finish 只重驗／補轉，不是首次輸出 math 的必要步驟。本機代理憑證檢查仍開啟；任何安全提示須由操作人員自行核對處理，不能加入 ignore-certificate-errors。server 預設 900 秒、512MiB 監控；Chrome 另有 900 秒及 1536MiB 群組監控，逾時會收尾，續抓須新登入。
+finish 只重驗／補轉，不是首次輸出 math 的必要步驟。本機代理憑證檢查仍開啟；任何安全提示須由操作人員自行核對處理，不能加入 ignore-certificate-errors。server 預設 900 秒、512MiB 監控；Chrome 另有 900 秒及 2560MiB 群組監控，逾時會收尾，續抓須新登入。
 
 ## v2／Windows 移植邊界
 

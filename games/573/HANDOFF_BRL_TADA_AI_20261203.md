@@ -142,7 +142,7 @@ git apply games/573/capture_tools_20261203.patch
 
 參考：[Windows Job Objects 官方說明](https://learn.microsoft.com/en-us/windows/win32/procthread/job-objects)、[Python os.link](https://docs.python.org/3/library/os.html#os.link)。
 
-受限執行預設沿用本輪：server 硬逾時 900 秒、512 MiB；Chrome 硬逾時 900 秒、程序群組總 RSS 1536 MiB、JS heap 512 MiB；同時只跑一組本款 capture。啟動前檢查可用記憶體及其他有效測試，記錄任務名、開始時間、PID／Job、cwd、log／產物位置。結束、逾時、失敗或中斷都必須回收自己擁有的完整程序樹及可重建 profile。
+受限執行預設沿用本輪：server 硬逾時 900 秒、512 MiB；Chrome 硬逾時 900 秒、程序群組總 RSS 2560 MiB、JS heap 512 MiB；同時只跑一組本款 capture。啟動前檢查可用記憶體及其他有效測試，記錄任務名、開始時間、PID／Job、cwd、log／產物位置。結束、逾時、失敗或中斷都必須回收自己擁有的完整程序樹及可重建 profile。
 
 Windows 可能請求 WebP，macOS 曾請求 ASTC；必須取原站**同 UUID／版本的真實格式**，不能改副檔名或用佔位檔。既有封存素材的 WebP 報告不能代替當前 TADA 全素材清單，也不能代替 Windows 演出驗收。
 

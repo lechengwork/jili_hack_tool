@@ -1,0 +1,462 @@
+{
+  "status": "passed_complete_buyfeature_capture",
+  "verified_at": "2026-12-03T17:27:46.644620+08:00",
+  "provider_game_id": 573,
+  "platform_id": 1837,
+  "aggregate_game_id": "111000573",
+  "currency": "BRL",
+  "new_purchase_targets": {
+    "buy50": 30,
+    "buy100": 30
+  },
+  "new_successful_spins": 86,
+  "new_mode_counts": {
+    "buy_0": 30,
+    "normal": 26,
+    "buy_1": 30
+  },
+  "signature_verified_responses": 331,
+  "rejected_spins_not_counted": [
+    {
+      "session": "20261203-154703-c0066647",
+      "ret": 304,
+      "signature_verified": true,
+      "counted_as_success": false
+    },
+    {
+      "session": "20261203-155349-c4209acd",
+      "ret": 304,
+      "signature_verified": true,
+      "counted_as_success": false
+    }
+  ],
+  "sessions": [
+    {
+      "session": "20261203-103121-8ef2975b",
+      "player_id": "tryplayer004brl",
+      "currency": "BRL",
+      "brand": "tada",
+      "signature_verified_responses": 69,
+      "successful_spins": 15,
+      "mode_counts": {
+        "normal": 10,
+        "buy_0": 1,
+        "buy_1": 1,
+        "extra": 3
+      },
+      "round_ids": [
+        "2527176216000000573",
+        "2527176280000020573",
+        "2527176344000010573",
+        "2527176504000000573",
+        "2527176536000020573",
+        "2527176568000020573",
+        "2527176600000010573",
+        "2527178104000010573",
+        "2527178680000020573",
+        "2527180056000050573",
+        "2527180120000030573",
+        "2527181272000000573",
+        "2527182600000060573",
+        "2527182648000020573",
+        "2527182696000010573"
+      ],
+      "full_request_roundtrips": 15,
+      "full_response_roundtrips": 15,
+      "independent_original_codec_rounds": 15,
+      "adjacent_balance_checks": 14,
+      "errors": 0
+    },
+    {
+      "session": "20261203-144837-050c467a",
+      "player_id": "tryplayer004brl",
+      "currency": "BRL",
+      "brand": "tada",
+      "signature_verified_responses": 63,
+      "successful_spins": 12,
+      "mode_counts": {
+        "buy_0": 7,
+        "normal": 5
+      },
+      "round_ids": [
+        "2527421528000040573",
+        "2527422856000000573",
+        "2527422904000010573",
+        "2527423000000010573",
+        "2527423048000020573",
+        "2527423112000010573",
+        "2527424408000020573",
+        "2527425880000020573",
+        "2527428232000050573",
+        "2527429496000010573",
+        "2527430792000010573",
+        "2527431800000010573"
+      ],
+      "full_request_roundtrips": 12,
+      "full_response_roundtrips": 12,
+      "independent_original_codec_rounds": 12,
+      "adjacent_balance_checks": 11,
+      "errors": 0
+    },
+    {
+      "session": "20261203-150703-10613d53",
+      "player_id": "tryplayer004brl",
+      "currency": "BRL",
+      "brand": "tada",
+      "signature_verified_responses": 89,
+      "successful_spins": 33,
+      "mode_counts": {
+        "buy_0": 23,
+        "normal": 10
+      },
+      "round_ids": [
+        "2527438696000020573",
+        "2527439960000010573",
+        "2527441272000000573",
+        "2527442600000010573",
+        "2527443896000040573",
+        "2527443928000030573",
+        "2527443992000010573",
+        "2527444856000040573",
+        "2527444904000000573",
+        "2527444936000020573",
+        "2527444968000040573",
+        "2527445032000010573",
+        "2527446168000010573",
+        "2527447128000020573",
+        "2527448392000010573",
+        "2527449384000020573",
+        "2527451528000010573",
+        "2527453656000030573",
+        "2527454648000000573",
+        "2527455784000020573",
+        "2527457528000030573",
+        "2527457592000040573",
+        "2527458760000040573",
+        "2527458840000010573",
+        "2527460088000040573",
+        "2527460152000010573",
+        "2527461016000010573",
+        "2527462984000050573",
+        "2527464808000030573",
+        "2527464888000000573",
+        "2527466024000000573",
+        "2527466936000040573",
+        "2527468232000030573"
+      ],
+      "full_request_roundtrips": 33,
+      "full_response_roundtrips": 33,
+      "independent_original_codec_rounds": 33,
+      "adjacent_balance_checks": 32,
+      "errors": 0
+    },
+    {
+      "session": "20261203-154703-c0066647",
+      "player_id": "tryplayer004brl",
+      "currency": "BRL",
+      "brand": "tada",
+      "signature_verified_responses": 18,
+      "successful_spins": 1,
+      "mode_counts": {
+        "buy_1": 1
+      },
+      "round_ids": [
+        "2527477352000000573"
+      ],
+      "full_request_roundtrips": 1,
+      "full_response_roundtrips": 1,
+      "independent_original_codec_rounds": 1,
+      "adjacent_balance_checks": 0,
+      "errors": 0
+    },
+    {
+      "session": "20261203-155349-c4209acd",
+      "player_id": "tryplayer004brl",
+      "currency": "BRL",
+      "brand": "tada",
+      "signature_verified_responses": 18,
+      "successful_spins": 1,
+      "mode_counts": {
+        "buy_1": 1
+      },
+      "round_ids": [
+        "2527483816000000573"
+      ],
+      "full_request_roundtrips": 1,
+      "full_response_roundtrips": 1,
+      "independent_original_codec_rounds": 1,
+      "adjacent_balance_checks": 0,
+      "errors": 0
+    },
+    {
+      "session": "20261203-161822-6cc53835",
+      "player_id": "cap573brl1203a7",
+      "currency": "BRL",
+      "brand": "tada",
+      "signature_verified_responses": 114,
+      "successful_spins": 34,
+      "mode_counts": {
+        "buy_1": 24,
+        "normal": 10
+      },
+      "round_ids": [
+        "2527507304000030573",
+        "2527509864000000573",
+        "2527509928000000573",
+        "2527511480000020573",
+        "2527511528000010573",
+        "2527511592000020573",
+        "2527513224000030573",
+        "2527515640000010573",
+        "2527517848000020573",
+        "2527518808000050573",
+        "2527520616000050573",
+        "2527523608000000573",
+        "2527523672000000573",
+        "2527524968000010573",
+        "2527526216000050573",
+        "2527537256000060573",
+        "2527538952000000573",
+        "2527540904000050573",
+        "2527540968000000573",
+        "2527541048000050573",
+        "2527541112000010573",
+        "2527541160000080573",
+        "2527543304000010573",
+        "2527543352000050573",
+        "2527545816000010573",
+        "2527547304000040573",
+        "2527547464000020573",
+        "2527549128000000573",
+        "2527550184000020573",
+        "2527551464000060573",
+        "2527552472000000573",
+        "2527554664000020573",
+        "2527556760000020573",
+        "2527558328000010573"
+      ],
+      "full_request_roundtrips": 34,
+      "full_response_roundtrips": 34,
+      "independent_original_codec_rounds": 34,
+      "adjacent_balance_checks": 33,
+      "errors": 0
+    },
+    {
+      "session": "20261203-171659-e3172731",
+      "player_id": "cap573brl1203a7",
+      "currency": "BRL",
+      "brand": "tada",
+      "signature_verified_responses": 29,
+      "successful_spins": 5,
+      "mode_counts": {
+        "buy_1": 4,
+        "normal": 1
+      },
+      "round_ids": [
+        "2527563432000040573",
+        "2527565208000080573",
+        "2527565272000000573",
+        "2527569128000010573",
+        "2527570232000020573"
+      ],
+      "full_request_roundtrips": 5,
+      "full_response_roundtrips": 5,
+      "independent_original_codec_rounds": 5,
+      "adjacent_balance_checks": 4,
+      "errors": 0
+    }
+  ],
+  "operator_final_settlement_confirmed": true,
+  "original_codec": "current TADA rcProto2, 7 messages / 36 fields; original factory verified separately per session",
+  "live_export": "Each success published before finish; original session math and public math compared without overwriting edited files",
+  "credential_material": "Private sessions, keys, SSO URLs, encrypted transport and GRV excluded from publication",
+  "limits": [
+    "macOS live UAT capture; no Windows validation",
+    "No new full asset dependency or replay animation audit",
+    "IDR and BRL source money must remain separate"
+  ],
+  "resource_cleanup": {
+    "owned_groups_checked": [
+      {
+        "session": "20261203-144348-1ece92cf",
+        "kind": "run_receipt.json",
+        "pid": 29626,
+        "pgid": 29626,
+        "group_alive": false,
+        "peak_resident_bytes": 125534208
+      },
+      {
+        "session": "20261203-144348-1ece92cf",
+        "kind": "browser_run.json",
+        "pid": 29884,
+        "pgid": 29884,
+        "group_alive": false,
+        "peak_resident_bytes": 1618231296
+      },
+      {
+        "session": "20261203-144837-050c467a",
+        "kind": "run_receipt.json",
+        "pid": 30523,
+        "pgid": 30523,
+        "group_alive": false,
+        "peak_resident_bytes": 261734400
+      },
+      {
+        "session": "20261203-144837-050c467a",
+        "kind": "browser_run.json",
+        "pid": 30616,
+        "pgid": 30616,
+        "group_alive": false,
+        "peak_resident_bytes": 0
+      },
+      {
+        "session": "20261203-150703-10613d53",
+        "kind": "run_receipt.json",
+        "pid": 40182,
+        "pgid": 40182,
+        "group_alive": false,
+        "peak_resident_bytes": 261554176
+      },
+      {
+        "session": "20261203-150703-10613d53",
+        "kind": "browser_run.json",
+        "pid": 40647,
+        "pgid": 40647,
+        "group_alive": false,
+        "peak_resident_bytes": 1741029376
+      },
+      {
+        "session": "20261203-154157-2ea5794c",
+        "kind": "run_receipt.json",
+        "pid": 59905,
+        "pgid": 59905,
+        "group_alive": false,
+        "peak_resident_bytes": 115916800
+      },
+      {
+        "session": "20261203-154157-2ea5794c",
+        "kind": "browser_run.json",
+        "pid": 60007,
+        "pgid": 60007,
+        "group_alive": false,
+        "peak_resident_bytes": 1197686784
+      },
+      {
+        "session": "20261203-154703-c0066647",
+        "kind": "run_receipt.json",
+        "pid": 60953,
+        "pgid": 60953,
+        "group_alive": false,
+        "peak_resident_bytes": 227328000
+      },
+      {
+        "session": "20261203-154703-c0066647",
+        "kind": "browser_run.json",
+        "pid": 61080,
+        "pgid": 61080,
+        "group_alive": false,
+        "peak_resident_bytes": 1492779008
+      },
+      {
+        "session": "20261203-155349-c4209acd",
+        "kind": "run_receipt.json",
+        "pid": 61967,
+        "pgid": 61967,
+        "group_alive": false,
+        "peak_resident_bytes": 262078464
+      },
+      {
+        "session": "20261203-155349-c4209acd",
+        "kind": "browser_run.json",
+        "pid": 62076,
+        "pgid": 62076,
+        "group_alive": false,
+        "peak_resident_bytes": 1476968448
+      },
+      {
+        "session": "20261203-161822-6cc53835",
+        "kind": "run_receipt.json",
+        "pid": 64320,
+        "pgid": 64320,
+        "group_alive": false,
+        "peak_resident_bytes": 261881856
+      },
+      {
+        "session": "20261203-161822-6cc53835",
+        "kind": "browser_run.json",
+        "pid": 64505,
+        "pgid": 64505,
+        "group_alive": false,
+        "peak_resident_bytes": 1538981888
+      },
+      {
+        "session": "20261203-171659-e3172731",
+        "kind": "run_receipt.json",
+        "pid": 72829,
+        "pgid": 72829,
+        "group_alive": false,
+        "peak_resident_bytes": 161087488
+      },
+      {
+        "session": "20261203-171659-e3172731",
+        "kind": "browser_run.json",
+        "pid": 72919,
+        "pgid": 72919,
+        "group_alive": false,
+        "peak_resident_bytes": 1502724096
+      }
+    ],
+    "remaining_owned_capture_processes": [],
+    "removed_rebuildable_profiles": [
+      "webcap/20261203-154157-2ea5794c/chrome-profile",
+      "webcap/20261203-144348-1ece92cf/chrome-profile",
+      "webcap/20261203-144837-050c467a/chrome-profile",
+      "webcap/20261203-150703-10613d53/chrome-profile"
+    ],
+    "raw_packets_static_sources_logs_and_receipts_preserved": true,
+    "before": {
+      "page_size_bytes": 16384,
+      "free_pages": 5566,
+      "inactive_pages": 643157,
+      "swap_used_mib": 0
+    },
+    "after": {
+      "vm_stat": {
+        "Pages free": 118384,
+        "Pages active": 564313,
+        "Pages inactive": 586234,
+        "Pages wired down": 147897,
+        "Pages occupied by compressor": 117991
+      },
+      "swap": "vm.swapusage: total = 0.00M  used = 0.00M  free = 0.00M  (encrypted)"
+    },
+    "swap_used_difference_mib": 0,
+    "global_memory_delta": {
+      "free_bytes": 1848410112,
+      "inactive_bytes": -932626432,
+      "note": "Global host counters; other applications may also have changed during capture."
+    },
+    "vpn_exit_country": "TW"
+  },
+  "publication_secret_scan": {
+    "files": 312,
+    "private_string_candidates": 16,
+    "private_binary_candidates": 35,
+    "matches": 0,
+    "checks": [
+      "actual configured bearer JWT",
+      "actual SSO keys",
+      "session AES keys",
+      "request authentication fields",
+      "recorded GRV candidates",
+      "JWT pattern"
+    ]
+  },
+  "final_account_check": {
+    "player_id": "cap573brl1203a7",
+    "currency": "BRL",
+    "total_credit": 4715.6,
+    "vpn_exit_country": "TW",
+    "operation": "read-only GetPlayer"
+  }
+}

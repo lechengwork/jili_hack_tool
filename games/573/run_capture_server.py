@@ -1,5 +1,6 @@
 """Bounded local capture service. Fresh prepared session; no browser auto-launch."""
 import ctypes
+import argparse
 import datetime
 import json
 import os
@@ -10,11 +11,16 @@ import sys
 import time
 
 HERE = Path(__file__).resolve().parent
+parser = argparse.ArgumentParser()
+parser.add_argument('--timeout-seconds',type=int,default=900,help='Server hard timeout, 60..3600 seconds')
+args = parser.parse_args()
+if not 60 <= args.timeout_seconds <= 3600:
+    parser.error('--timeout-seconds must be between 60 and 3600')
 launch = json.loads((HERE / 'login_session.local.json').read_text())
 session = Path(launch['capture_session'])
 stop_file = session / 'stop'
 record = {'task': '573 BRL TADA new-session capture', 'started_at': datetime.datetime.now().astimezone().isoformat(),
-          'cwd': str(HERE.parent.parent), 'session': str(session), 'timeout_seconds': 900,
+          'cwd': str(HERE.parent.parent), 'session': str(session), 'timeout_seconds': args.timeout_seconds,
           'server_memory_limit': 512 * 1024**2, 'concurrency': 1, 'log': str(session / 'server.log')}
 libproc = ctypes.CDLL('/usr/lib/libproc.dylib', use_errno=True)
 
@@ -23,14 +29,14 @@ def interrupt(signum, frame):
 
 for signum in (signal.SIGINT, signal.SIGTERM, signal.SIGALRM):
     signal.signal(signum, interrupt)
-signal.alarm(900)
+signal.alarm(args.timeout_seconds)
 
 with (session / 'server.log').open('w') as log:
     proc = subprocess.Popen([sys.executable, '-B', '-u', str(HERE / 'capture_server.py')],
                             cwd=HERE.parent.parent, stdout=log, stderr=log, start_new_session=True)
     record.update(pid=proc.pid, pgid=proc.pid)
     (session / 'run_receipt.json').write_text(json.dumps(record, indent=2) + '\n')
-    print('573 capture started pid=%d; timeout=900s; session=%s' % (proc.pid, session), flush=True)
+    print('573 capture started pid=%d; timeout=%ds; session=%s' % (proc.pid, args.timeout_seconds, session), flush=True)
     try:
         while proc.poll() is None and not stop_file.exists():
             memory = ctypes.create_string_buffer(256)

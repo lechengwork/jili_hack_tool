@@ -1,0 +1,391 @@
+{
+  "task": "573 BRL new BuyFeature samples",
+  "updated_at": "2026-12-03T17:26:15.742007+08:00",
+  "currency": "BRL",
+  "target_each": 30,
+  "status": "complete",
+  "buy50": [
+    {
+      "round_id": "2527423112000010573",
+      "session": "20261203-144837-050c467a",
+      "stages": 8,
+      "last_bonus_remaining": 0
+    },
+    {
+      "round_id": "2527431800000010573",
+      "session": "20261203-144837-050c467a",
+      "stages": 11,
+      "last_bonus_remaining": 0
+    },
+    {
+      "round_id": "2527428232000050573",
+      "session": "20261203-144837-050c467a",
+      "stages": 15,
+      "last_bonus_remaining": 0
+    },
+    {
+      "round_id": "2527429496000010573",
+      "session": "20261203-144837-050c467a",
+      "stages": 13,
+      "last_bonus_remaining": 0
+    },
+    {
+      "round_id": "2527430792000010573",
+      "session": "20261203-144837-050c467a",
+      "stages": 7,
+      "last_bonus_remaining": 0
+    },
+    {
+      "round_id": "2527425880000020573",
+      "session": "20261203-144837-050c467a",
+      "stages": 8,
+      "last_bonus_remaining": 0
+    },
+    {
+      "round_id": "2527421528000040573",
+      "session": "20261203-144837-050c467a",
+      "stages": 9,
+      "last_bonus_remaining": 0
+    },
+    {
+      "round_id": "2527457592000040573",
+      "session": "20261203-150703-10613d53",
+      "stages": 12,
+      "last_bonus_remaining": 0
+    },
+    {
+      "round_id": "2527468232000030573",
+      "session": "20261203-150703-10613d53",
+      "stages": 8,
+      "last_bonus_remaining": 0
+    },
+    {
+      "round_id": "2527443992000010573",
+      "session": "20261203-150703-10613d53",
+      "stages": 6,
+      "last_bonus_remaining": 0
+    },
+    {
+      "round_id": "2527441272000000573",
+      "session": "20261203-150703-10613d53",
+      "stages": 10,
+      "last_bonus_remaining": 0
+    },
+    {
+      "round_id": "2527451528000010573",
+      "session": "20261203-150703-10613d53",
+      "stages": 19,
+      "last_bonus_remaining": 0
+    },
+    {
+      "round_id": "2527462984000050573",
+      "session": "20261203-150703-10613d53",
+      "stages": 17,
+      "last_bonus_remaining": 0
+    },
+    {
+      "round_id": "2527446168000010573",
+      "session": "20261203-150703-10613d53",
+      "stages": 8,
+      "last_bonus_remaining": 0
+    },
+    {
+      "round_id": "2527453656000030573",
+      "session": "20261203-150703-10613d53",
+      "stages": 8,
+      "last_bonus_remaining": 0
+    },
+    {
+      "round_id": "2527454648000000573",
+      "session": "20261203-150703-10613d53",
+      "stages": 10,
+      "last_bonus_remaining": 0
+    },
+    {
+      "round_id": "2527439960000010573",
+      "session": "20261203-150703-10613d53",
+      "stages": 14,
+      "last_bonus_remaining": 0
+    },
+    {
+      "round_id": "2527448392000010573",
+      "session": "20261203-150703-10613d53",
+      "stages": 6,
+      "last_bonus_remaining": 0
+    },
+    {
+      "round_id": "2527466024000000573",
+      "session": "20261203-150703-10613d53",
+      "stages": 7,
+      "last_bonus_remaining": 0
+    },
+    {
+      "round_id": "2527460152000010573",
+      "session": "20261203-150703-10613d53",
+      "stages": 5,
+      "last_bonus_remaining": 0
+    },
+    {
+      "round_id": "2527458840000010573",
+      "session": "20261203-150703-10613d53",
+      "stages": 12,
+      "last_bonus_remaining": 0
+    },
+    {
+      "round_id": "2527438696000020573",
+      "session": "20261203-150703-10613d53",
+      "stages": 15,
+      "last_bonus_remaining": 0
+    },
+    {
+      "round_id": "2527449384000020573",
+      "session": "20261203-150703-10613d53",
+      "stages": 13,
+      "last_bonus_remaining": 0
+    },
+    {
+      "round_id": "2527447128000020573",
+      "session": "20261203-150703-10613d53",
+      "stages": 14,
+      "last_bonus_remaining": 0
+    },
+    {
+      "round_id": "2527466936000040573",
+      "session": "20261203-150703-10613d53",
+      "stages": 8,
+      "last_bonus_remaining": 0
+    },
+    {
+      "round_id": "2527461016000010573",
+      "session": "20261203-150703-10613d53",
+      "stages": 11,
+      "last_bonus_remaining": 0
+    },
+    {
+      "round_id": "2527445032000010573",
+      "session": "20261203-150703-10613d53",
+      "stages": 8,
+      "last_bonus_remaining": 0
+    },
+    {
+      "round_id": "2527464888000000573",
+      "session": "20261203-150703-10613d53",
+      "stages": 11,
+      "last_bonus_remaining": 0
+    },
+    {
+      "round_id": "2527442600000010573",
+      "session": "20261203-150703-10613d53",
+      "stages": 9,
+      "last_bonus_remaining": 0
+    },
+    {
+      "round_id": "2527455784000020573",
+      "session": "20261203-150703-10613d53",
+      "stages": 13,
+      "last_bonus_remaining": 0
+    }
+  ],
+  "buy100": [
+    {
+      "round_id": "2527477352000000573",
+      "session": "20261203-154703-c0066647",
+      "stages": 8,
+      "last_bonus_remaining": 0
+    },
+    {
+      "round_id": "2527483816000000573",
+      "session": "20261203-155349-c4209acd",
+      "stages": 7,
+      "last_bonus_remaining": 0
+    },
+    {
+      "round_id": "2527513224000030573",
+      "session": "20261203-161822-6cc53835",
+      "stages": 8,
+      "last_bonus_remaining": 0
+    },
+    {
+      "round_id": "2527507304000030573",
+      "session": "20261203-161822-6cc53835",
+      "stages": 12,
+      "last_bonus_remaining": 0
+    },
+    {
+      "round_id": "2527554664000020573",
+      "session": "20261203-161822-6cc53835",
+      "stages": 18,
+      "last_bonus_remaining": 0
+    },
+    {
+      "round_id": "2527552472000000573",
+      "session": "20261203-161822-6cc53835",
+      "stages": 12,
+      "last_bonus_remaining": 0
+    },
+    {
+      "round_id": "2527547464000020573",
+      "session": "20261203-161822-6cc53835",
+      "stages": 8,
+      "last_bonus_remaining": 0
+    },
+    {
+      "round_id": "2527550184000020573",
+      "session": "20261203-161822-6cc53835",
+      "stages": 7,
+      "last_bonus_remaining": 0
+    },
+    {
+      "round_id": "2527511592000020573",
+      "session": "20261203-161822-6cc53835",
+      "stages": 11,
+      "last_bonus_remaining": 0
+    },
+    {
+      "round_id": "2527518808000050573",
+      "session": "20261203-161822-6cc53835",
+      "stages": 11,
+      "last_bonus_remaining": 0
+    },
+    {
+      "round_id": "2527524968000010573",
+      "session": "20261203-161822-6cc53835",
+      "stages": 8,
+      "last_bonus_remaining": 0
+    },
+    {
+      "round_id": "2527517848000020573",
+      "session": "20261203-161822-6cc53835",
+      "stages": 5,
+      "last_bonus_remaining": 0
+    },
+    {
+      "round_id": "2527558328000010573",
+      "session": "20261203-161822-6cc53835",
+      "stages": 8,
+      "last_bonus_remaining": 0
+    },
+    {
+      "round_id": "2527537256000060573",
+      "session": "20261203-161822-6cc53835",
+      "stages": 14,
+      "last_bonus_remaining": 0
+    },
+    {
+      "round_id": "2527541160000080573",
+      "session": "20261203-161822-6cc53835",
+      "stages": 17,
+      "last_bonus_remaining": 0
+    },
+    {
+      "round_id": "2527545816000010573",
+      "session": "20261203-161822-6cc53835",
+      "stages": 7,
+      "last_bonus_remaining": 0
+    },
+    {
+      "round_id": "2527551464000060573",
+      "session": "20261203-161822-6cc53835",
+      "stages": 5,
+      "last_bonus_remaining": 0
+    },
+    {
+      "round_id": "2527515640000010573",
+      "session": "20261203-161822-6cc53835",
+      "stages": 9,
+      "last_bonus_remaining": 0
+    },
+    {
+      "round_id": "2527538952000000573",
+      "session": "20261203-161822-6cc53835",
+      "stages": 10,
+      "last_bonus_remaining": 0
+    },
+    {
+      "round_id": "2527543352000050573",
+      "session": "20261203-161822-6cc53835",
+      "stages": 19,
+      "last_bonus_remaining": 0
+    },
+    {
+      "round_id": "2527520616000050573",
+      "session": "20261203-161822-6cc53835",
+      "stages": 23,
+      "last_bonus_remaining": 0
+    },
+    {
+      "round_id": "2527556760000020573",
+      "session": "20261203-161822-6cc53835",
+      "stages": 7,
+      "last_bonus_remaining": 0
+    },
+    {
+      "round_id": "2527526216000050573",
+      "session": "20261203-161822-6cc53835",
+      "stages": 8,
+      "last_bonus_remaining": 0
+    },
+    {
+      "round_id": "2527509928000000573",
+      "session": "20261203-161822-6cc53835",
+      "stages": 11,
+      "last_bonus_remaining": 0
+    },
+    {
+      "round_id": "2527523672000000573",
+      "session": "20261203-161822-6cc53835",
+      "stages": 8,
+      "last_bonus_remaining": 0
+    },
+    {
+      "round_id": "2527549128000000573",
+      "session": "20261203-161822-6cc53835",
+      "stages": 7,
+      "last_bonus_remaining": 0
+    },
+    {
+      "round_id": "2527570232000020573",
+      "session": "20261203-171659-e3172731",
+      "stages": 8,
+      "last_bonus_remaining": 0
+    },
+    {
+      "round_id": "2527563432000040573",
+      "session": "20261203-171659-e3172731",
+      "stages": 8,
+      "last_bonus_remaining": 0
+    },
+    {
+      "round_id": "2527569128000010573",
+      "session": "20261203-171659-e3172731",
+      "stages": 10,
+      "last_bonus_remaining": 0
+    },
+    {
+      "round_id": "2527565272000000573",
+      "session": "20261203-171659-e3172731",
+      "stages": 11,
+      "last_bonus_remaining": 0
+    }
+  ],
+  "other_spins": 26,
+  "incomplete": [],
+  "errors": 0,
+  "rejected_spins": [
+    {
+      "session": "20261203-154703-c0066647",
+      "ret": 304,
+      "signature_verified": true,
+      "counted_as_success": false
+    },
+    {
+      "session": "20261203-155349-c4209acd",
+      "ret": 304,
+      "signature_verified": true,
+      "counted_as_success": false
+    }
+  ],
+  "scope": "New rounds in this batch only; original signed packets remain private. Browser animation validation recorded separately.",
+  "operator_final_settlement_confirmed": true,
+  "validation_report": "buyfeature_validation_20261203.json"
+}
