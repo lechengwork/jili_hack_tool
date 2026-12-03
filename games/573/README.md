@@ -1,3 +1,63 @@
+# 2026-12-03：BRL／TADA 新場次收包已驗收
+
+這是實際 UAT 新登入與新轉局，並非本地 replay。測試玩家 `tryplayer004brl`、代理 `zh1`、幣別 BRL；來源表為 account_registry.json 指向的 JF 表 JFS-BRL 列。測試點數已由使用者手動加值；本輪由使用者操作轉局及購買。
+
+實測 15 局：一般 10、extra bet 3、50倍／100倍內購各 1。69 筆回應重新驗章／解密通過，15 局在 finish 前已即時寫出 math；原始請求、完整回應及本次原始 rcProto2 均完成 byte round-trip，錯誤 0。兩筆購買均演出結束，末段剩餘次數為 0。去憑證收據為 `capture_validation_20261203.json`。
+
+## 給接收方本地 AI 的設定與操作
+
+程式差異檔為 `capture_tools_20261203.patch`，只包含相關程式、說明與無憑證範例，不含私人設定、sessions、金鑰或本次 math 資料。v2 結構可能不同，先讓 AI 核對路徑及既有改動再移植，不能未審閱就強制套用。
+
+1. 複製 `capture_config.brl.example.json` 為同目錄的 `capture_config.brl.local.json`，從來源表取 JFS-BRL 的現有 Token 填入私有設定。不要改根目錄共用 config.json，也不要把 Token、SSO URL、key、GRV 或 webcap 內容交付或提交版本庫。這個範例的完整 game_id 為 `111000573`，不是平台編號 1837。
+2. 本次實際路由：document `uat-wbgame.tadagaming.com/rc2/`、be `uat-wbwebapi.tadagaming.com`、gs `uat-wbslot-fd.tadagaming.com`、platform `uat-platform.tadagaming.com`。`capture_profile.py` 逐項核對 LoginGame 原樣回傳值，未知路由拒絕；不能沿用舊 JILI/IDR 的固定 host。
+3. 每次新登入建立獨立 webcap session、素材目錄及金鑰。新前端從該次 document origin 的入口、版本表與 config 取得；本次實際為 SDK `0e5f5`、other `8f015`、tadaMain `f95a7`。**真站收包沒有套用下方的封存 replay 日期補丁**，而是使用當前原站版本。每次準備會抽出該版原始 codec，逐欄比對 573 schema；不符就保留來源、阻止 math。
+4. 必須先關 VPN／確認台灣出口，取得全新 URL，再準備素材與 server，最後連 São Paulo／確認成功，立刻開專用視窗。不要反覆使用舊 URL。前兩輪延遲後停在 MSG103；第三輪待命視窗快速啟動，在取 URL 約 62 秒後成功 SSO。這支持縮短等待，但不是量測出的固定 Token 有效期限，也沒有證明所有 MSG103 都是過期。
+
+macOS 本機已驗收的指令（都在專案根目錄）：
+
+```sh
+# 操作人員先開此待命程式；會等待下一次新登入與 vpn_ready，不會立即開頁。
+.venv/bin/python -B games/573/open_capture.py --wait-for-new-login
+```
+
+另一個受管理的終端／AI 工作：
+
+```sh
+# 確認 VPN 關閉後
+LOGIN_RETRIES=1 .venv/bin/python -B games/573/login_capture.py
+.venv/bin/python -B games/573/refresh_capture_assets.py
+# 若已留有相同 TADA 版本的前次 session，可在上一條加 --reuse-session <session絕對路徑>
+# 工具仍會重新取得入口／版本／遊戲 config 及 codec，逐項驗來源與 SHA，絕不重用登入金鑰。
+.venv/bin/python -B games/573/run_capture_server.py
+```
+
+確認 São Paulo 已連線後，在本次 session 建立 `vpn_ready`，待命程式才會自動開啟新 URL。沒有使用待命程式時，可在確認 VPN 後直接執行 `open_capture.py`，但應盡快開啟。所有程式都以這次 `login_session.local.json` 指向的 session 為準，不能混用 `current_session.txt` 或舊金鑰。建立 marker 的等效 Python：
+
+```python
+import json
+from pathlib import Path
+launch = json.loads(Path('games/573/login_session.local.json').read_text())
+Path(launch['capture_session'], 'vpn_ready').touch()  # 僅在已實際確認 São Paulo 後
+```
+
+進場後由操作人員轉局。觀察 `webcap/<session>/capture_status.json`：actual_currency 必須為 BRL、verified_success_spins 與 published 應同步增加、errors 應為 0。每局立即產生 `math/<單號>.json`，新程式另寫 `request_math/<單號>.json` 與 `math_provenance/<單號>.json`。已被機率修改的同單號檔不覆寫，衝突與原始結果留在 session。結束時關專用 Chrome，在該 session 建立 stop 或停止 bounded server，再執行：
+
+```sh
+.venv/bin/python -B games/573/finish_capture.py
+```
+
+finish 只重驗／補轉，不是首次輸出 math 的必要步驟。本機代理憑證檢查仍開啟；任何安全提示須由操作人員自行核對處理，不能加入 ignore-certificate-errors。server 預設 900 秒、512MiB 監控；Chrome 另有 900 秒及 1536MiB 群組監控，逾時會收尾，續抓須新登入。
+
+## v2／Windows 移植邊界
+
+對方的 jili_hack_tool_v2 不在本機，不能宣稱已直接修改或在其 Windows 驗收。請其 AI 沿用 v2 的本機代理及瀏覽器生命週期工具，移植本款 `capture_profile.py`、新登入／前端刷新、`capture_server.py`、`capture_network.js`、即時 exporter、request adapter 及 finish 的驗證邏輯。`open_capture.py` 的 Chrome 路徑／ps／程序群組與 `run_capture_server.py` 的 Darwin libproc 必須換成該系統的等效受限機制，不能原樣貼到 Windows。
+
+前端分析使用 `analysis/decode_strings.cjs`、`extract_codec.cjs`、`verify_current_codec.cjs`、`check_current_payloads.cjs`，需要專案現有 acorn 與 protobufjs/minimal。此處 protobufjs 只是共用 runtime，不使用 545 的遊戲 schema。若 v2 模組位置不同，調整 require 路徑，仍用 573 的原始 codec 與 schema。
+
+新舊幣別來源見 math/INTERFACE.md；BRL 新局不會自動加入歷史 IDR replay。這次驗收的是 macOS Chrome 新場次收包，不代表 Windows 或當前 TADA 全素材依賴圖已驗收。
+
+---
+
 # 幸運金幣2 — JILI 573／需求平台標籤 1837
 
 2026-11-06 在 Joyfun CMS 以「幸运金币2」精確查詢，唯一結果為 `111000573`；新 LoginGame 回傳 `/rc2/?gameID=573`。證據見 mapping.json。平台標籤 1837 來自本次需求，不能把其他同名 ID 714 視為本款。
@@ -101,3 +161,26 @@ Login config, authenticated captures, current_session pointers, profiles, logs a
 本輪累計補回 1156 個有原始 UUID／版本／副檔名或已驗證同檔來源的素材；未覆寫既有檔案。來源、SHA256及下載失敗記錄見 `asset_repairs.json`，剩餘逐檔清單見 `asset_unresolved.json`。原始清單仍缺 257 項；包含可選／歷史 bundle，不能直接視為當前模式必然會觸發的錯誤。
 
 實際 replay HTTP：4512 項有效、0 項錯誤；WebP 325/325 通過格式、尺寸與 HTTP 核對。另有 220 筆未覆蓋項目（含未解析 binary packs／副檔名），所以未宣稱完整素材或 Windows 實機驗收。本輪未重跑瀏覽器長時間演出。
+# 573 SDK 日期鎖相容修正（2026-12-03）
+
+這版沿用 696 的 `_h` 環境旗標及 `_j` 原始來源還原方式；已通過使用者原生 Chrome 進場與至少 9 局一般連轉確認，replay 預設啟用。`--sdk-compat` 保留相容，診斷原始過期版本用 `--no-sdk-compat`。完整收據見 `sdk_validation.json`；這次不是 Windows 或新版 TADA 收包驗收。
+
+給本地 AI 的操作與限制：
+
+1. 先讀專案 AGENTS.md、RUNBOOK.md 及本款素材報告。平台 1837 對應 JILI **573**，入口為 `/rc2/`；不要混用其他款的 schema、幣別或登入 session。
+2. 本次實際驗收的是封存入口： `rc2/index.badd3.js`、`application.49cb1.js`、`assets/main/index.ade01.js`。3.8 `versions.json` 指向 `bundle.83950.js`、`other/index.5a234.js`、`jiliMain/index.0c080.js`。三份 SDK 的來源 SHA256、精確判斷式及來源讀取位置在 `sdk_sources.json`；已逐檔與 1836 的既有方案核對為相同來源。
+3. 在專案根目錄執行下列命令。Windows 將 `python3` 換成 `python`；靜態檢查還需要已安裝的 Node.js。不要執行其他遊戲的 prepare.py 覆蓋本款資源。
+
+```sh
+python3 -B games/573/verify_sdk.py
+python3 -B replay_573.py --sdk-compat
+```
+
+4. `sdk_compat.py` 先驗全部來源雜湊，才生成 `games/573/replay/sdk_compat/` 的可重建私有副本。修正等長、可還原；不改 `static` 原檔、不改系統時間、Date 或全域 Function.prototype.toString。修正只限定 `/rc2/`、該次指定的本機 HTTP port 與列明主機；不適用 HTTPS 真站。載入 query 增加 `rc2_sdk=20261203-datefix1`，SDK HTTP 回應另設 no-store。
+5. 使用啟動器開啟的專用原生 Chrome；不要拿普通 localhost 分頁通過／失敗替代此驗收。先確認主遊戲、實際 SDK 請求版本及錯誤紀錄，再測一般與已收的 extra Bonus、兩種購買回放。這些全部為離線 mock；不需要真 token、VPN 或真站點數。完成後關閉專用 Chrome，停止本次 server。
+6. 若仍有 `j-002-00003`，先保存實際載入 URL 路徑（去掉登入憑證）、SHA256、console／server 記錄，查是否還有未覆蓋 SDK。若出現 `j-016-00079`，保留為另一個防護問題，不能宣稱日期鎖已驗收。不要把日期判斷全部改 true、修改全域 Date，或在未知版本上猜替換位置。
+7. 本修正**沒有**處理 BRL／TADA 最新前端。此前 TADA 入口曾觀察到 `bundle.0e5f5.js`，不在本修正白名單內；對方若載入這版，須按該版原始檔重新定位與驗證，不能改檔名套用 83950，也不能把本地 IDR 樣本當成 BRL 實包。
+
+本次驗證：三份來源完整還原與語法檢查通過，7 個環境範圍案例通過，未知來源拒絕；三份 SDK 的本機 HTTP 200、MIME、完整 bytes／SHA256 通過。187 局 math 與 wire 各測 191 次加密回放，協定／餘額／循環檢查通過。內建瀏覽器只載入第一份 SDK 後失去回應，server 留有 `j-016-00079`，不列為通過。另由使用者執行啟動器開啟專用原生 Chrome，三份 SDK 均載入，使用者確認進轉盤並提供 v_124_15 遊戲及轉局日誌截圖，後端至少 9 局成功一般轉局、unsupported=0、missing=[]。原生測試保留一筆無詳細內容的 generic error，未妨礙進場及連轉，原因尚未定位；extra Bonus 與兩種購買演出未於這次重驗，舊驗收不改日期。
+
+素材另查：WebP 325/325 有效且 HTTP 通過；完整清單仍列 257 缺項、220 未覆蓋項，已存在資源的 replay HTTP 4512/4512 通過。清單缺項含歷史／可選依賴，不能推定全部會在當前模式觸發；亦不能稱完整素材或 Windows 實機已驗收。

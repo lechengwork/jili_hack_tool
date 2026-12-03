@@ -1,0 +1,168 @@
+{
+  "verified_at": "2026-12-03T10:48:52.530334+08:00",
+  "status": "passed_live_uat_capture_and_immediate_math",
+  "provider_game_id": 573,
+  "platform_id": 1837,
+  "aggregate_game_id": "111000573",
+  "player": "tryplayer004brl",
+  "agent": "zh1",
+  "brand": "tada",
+  "currency": "BRL",
+  "currency_evidence": "signed type=1 payload f1.f2 equals BRL",
+  "session": "20261203-103121-8ef2975b",
+  "route": {
+    "document_host": "uat-wbgame.tadagaming.com",
+    "backend_host": "uat-wbwebapi.tadagaming.com",
+    "game_host": "uat-wbslot-fd.tadagaming.com",
+    "platform_host": "uat-platform.tadagaming.com"
+  },
+  "sdk_version": "0e5f5",
+  "codec_validation": {
+    "ok": true,
+    "method": "field-by-field original protobuf decoder AST comparison",
+    "messages": 7,
+    "fields": 36,
+    "factory_sha256": "806d38a9207ddeb392683bbf6cbb0ecb048e061808dd71e6763a9aa3828b1898",
+    "schema_sha256": "b8b39699518b378152195fbc80f0c09065a5b199870577fa6656b15a67ad65a0",
+    "carrier_sha256": "6005233a6406cb2ef552d0d4838819cb3cb5830538c54849a32ca3675f1858b7"
+  },
+  "signature_verified_responses": 69,
+  "successful_spins": 15,
+  "mode_counts": {
+    "normal": 10,
+    "extra": 3,
+    "buy_0": 1,
+    "buy_1": 1
+  },
+  "live_export_before_finish": {
+    "observed_at": "2026-12-03T10:43:22.382305+08:00",
+    "status": {
+      "provider_game_id": 573,
+      "brand": "tada",
+      "expected_currency": "BRL",
+      "actual_currency": "BRL",
+      "verified_responses": 69,
+      "verified_success_spins": 15,
+      "published": 15,
+      "errors": 0,
+      "current_codec_verified": true
+    },
+    "session_math_files": 15,
+    "public_math_already_present": true,
+    "finish_not_yet_run": true,
+    "key_file_exists": true
+  },
+  "finish_revalidation": {
+    "responses": 69,
+    "verified_success_spins": 15,
+    "published": 15,
+    "errors": 0,
+    "offset": 45019
+  },
+  "independent_current_codec": {
+    "verified_rounds": 15,
+    "factory_sha256": "806d38a9207ddeb392683bbf6cbb0ecb048e061808dd71e6763a9aa3828b1898"
+  },
+  "request_roundtrips": 15,
+  "full_response_roundtrips": 15,
+  "all_public_math_matches_session": true,
+  "initial_balance": 1000000.0,
+  "last_balance": 999923.8,
+  "observed_deductions_by_mode": {
+    "normal": [
+      1.2
+    ],
+    "extra": [
+      1.8
+    ],
+    "buy_0": [
+      60.0
+    ],
+    "buy_1": [
+      120.0
+    ]
+  },
+  "purchases": [
+    {
+      "round_id": "2527178680000020573",
+      "mode": "buy_0",
+      "base_bet": 1.2,
+      "purchase_amount": 60.0,
+      "observed_deduction": 60.0,
+      "total_win": 75.6,
+      "stage_count": 13,
+      "last_bonus_remaining": 0
+    },
+    {
+      "round_id": "2527180120000030573",
+      "mode": "buy_1",
+      "base_bet": 1.2,
+      "purchase_amount": 120.0,
+      "observed_deduction": 120.0,
+      "total_win": 45.6,
+      "stage_count": 7,
+      "last_bonus_remaining": 0
+    }
+  ],
+  "round_ids": [
+    "2527176216000000573",
+    "2527176280000020573",
+    "2527176344000010573",
+    "2527176504000000573",
+    "2527176536000020573",
+    "2527176568000020573",
+    "2527176600000010573",
+    "2527178104000010573",
+    "2527178680000020573",
+    "2527180056000050573",
+    "2527180120000030573",
+    "2527181272000000573",
+    "2527182600000060573",
+    "2527182648000020573",
+    "2527182696000010573"
+  ],
+  "launch_to_sso_seconds": 62.339027,
+  "timing_note": "Earlier delayed attempts stopped at MSG103; expiry duration/root cause was not directly measured. Fresh ready-launch succeeded.",
+  "wagers_performed_by_agent": 0,
+  "operator_confirmation": "User confirmed entry and completed normal/extra/buy50/buy100 in nonredeemable UAT",
+  "raw_credentials_and_keys": "kept only in ignored local sessions; not included",
+  "limits": [
+    "macOS and regular Chrome tested; Windows capture not executed",
+    "fresh TADA frontend obtained; archived date SDK patch not applied to live traffic",
+    "capture assets are request-driven; full fresh TADA asset graph not audited",
+    "new BRL rounds are not added to the historical IDR replay snapshot"
+  ],
+  "cleanup": {
+    "task": "573 BRL TADA new-session capture",
+    "timeout_seconds": 900,
+    "server_memory_limit": 536870912,
+    "concurrency": 1,
+    "peak_resident_bytes": 253509632,
+    "stopped_at": "2026-12-03T10:43:22.901523+08:00",
+    "exit_code": -15,
+    "server_group_gone": true,
+    "all_capture_test_groups_checked": [
+      81271,
+      81512,
+      83946,
+      84801,
+      85761,
+      85897
+    ],
+    "remaining_capture_test_processes": 0,
+    "browser_profiles_removed": [
+      "20261203-101348-5fcc93bb",
+      "20261203-102443-a194a193",
+      "20261203-103121-8ef2975b"
+    ],
+    "vpn_restored_to_initial_disconnected_state": true,
+    "system_swap_after_MiB": 397.19,
+    "system_free_pages_after": 126965,
+    "system_page_size": 16384
+  },
+  "credential_scan": {
+    "new_public_files_checked": 45,
+    "request_and_response_wire_checked": 30,
+    "live_token_key_or_grv_matches": 0
+  }
+}

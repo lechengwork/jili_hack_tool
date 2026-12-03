@@ -12,14 +12,18 @@ os.environ.update(STATIC=str(HERE/'static'),HOST='127.0.0.1',PORT=str(PORT),TLS=
 sys.path.insert(0,str(ROOT/'routex'));import server,fg5
 sys.path.insert(0,str(HERE));from math_adapter import records,fields,field,varint,decode_message
 from replay_pool import ReplayPool,action_key
+from sdk_compat import prepare as prepare_sdk, helper as sdk_helper, VERSION as SDK_VERSION
+SDK_ENABLED=os.environ.get('REPLAY_SDK_COMPAT','1')=='1'
+SDK_OUTPUT,SDK_REPORT=prepare_sdk() if SDK_ENABLED else ({},{'enabled':False})
 ROWS=json.loads((HERE/'replay_samples.json').read_text());server.SAMPLES={}
 for r in ROWS:server.SAMPLES.setdefault(r['type'],bytes.fromhex(r['raw_hex']))
 server.SHARED_ROOT=server.STATIC_ROOT
 server.origin_fetch_and_cache=lambda path:None
-server.WASM_SHIM=(HERE/'replay_transport.js').read_text()+'\n'+(ROOT/'routex/err_probe_shim.js').read_text()+'\n'+(HERE/'replay_crypto.js').read_text()
+server.WASM_SHIM=(HERE/'replay_transport.js').read_text()+'\n'+(sdk_helper(PORT) if SDK_ENABLED else '')+'\n'+(ROOT/'routex/err_probe_shim.js').read_text()+'\n'+(HERE/'replay_crypto.js').read_text()
 POOL=ReplayPool(ROWS,SOURCE,os.environ.get('MATH_DIR'),os.environ.get('SELECT_ROUNDS',''),os.environ.get('WATCH_MATH','1')!='0',os.environ.get('BONUS_FIRST','0')=='1')
 STATE={'source':SOURCE,'network':'local-only; no upstream fallback','spins':0,'unsupported':0,'missing':[],'frontend_errors':[],'recent_spins':[], 'texture_format':TEXTURE_FORMAT,'texture_policy_applied':False,'texture_requests':{}}
 clients={};lock=threading.Lock()
+STATE['sdk_compat']={**SDK_REPORT,'requests':{}}
 
 def replace(buf,n,w,value):
  replacement=field(n,w,value);out=bytearray();found=False
@@ -60,6 +64,11 @@ server.SSO_JSON['profile'].update(id='573',aid=573,siteId=0,account='local-repla
 
 class Handler(server.Handler):
  def _send(self,code,body=b'',ctype='application/octet-stream',extra=None):
+  sdk_path=urlsplit(self.path).path.lstrip('/')
+  if code==200 and sdk_path in SDK_OUTPUT:
+   body=SDK_OUTPUT[sdk_path]
+   STATE['sdk_compat']['requests'][sdk_path]=STATE['sdk_compat']['requests'].get(sdk_path,0)+1
+   extra={**(extra or {}),'Cache-Control':'no-store','X-RC2-SDK':SDK_VERSION}
   if TEXTURE_FORMAT!='auto' and 'javascript' in ctype and b'SUPPORT_TEXTURE_FORMATS:[' in body:
    formats=['.webp','.jpg','.jpeg','.bmp','.png'] if TEXTURE_FORMAT=='webp' else ['.png','.jpg','.jpeg','.bmp','.webp']
    body,n=re.subn(rb'SUPPORT_TEXTURE_FORMATS:\[[^\]]+\]',b'SUPPORT_TEXTURE_FORMATS:'+json.dumps(formats,separators=(',',':')).encode(),body)
@@ -74,12 +83,14 @@ class Handler(server.Handler):
   if ctype.startswith('text/')or'javascript'in ctype or'json'in ctype:
    if 'charset='not in ctype:ctype+='; charset=utf-8'
   if 'text/html'in ctype and body:
+   if SDK_ENABLED:body=body.replace(b'polyfills.bundle.5adbf.js"',('polyfills.bundle.5adbf.js?rc2_sdk='+SDK_VERSION+'"').encode())
    badge='<div style="position:fixed;top:0;right:0;z-index:2147483647;background:#243545;color:#fff;font:12px sans-serif;padding:4px;pointer-events:none">573 本地重播 · 原局結果與餘額</div>'.encode()
    body=body.replace(b'</body>',badge+b'</body>')
   try:super()._send(code,body,ctype,extra)
   except (BrokenPipeError,ConnectionResetError):pass
  def status(self):
-  self._send(200,json.dumps({**STATE,'pool_count':len(POOL.pools),'sample_count':sum(map(len,POOL.pools.values()))}).encode(),'application/json')
+  self._send(200,json.dumps({**STATE,'pool_count':len(POOL.pools),'sample_count':sum(map(len,POOL.pools.values())),
+                           'new_brl_captures_outside_idr_replay_snapshot':len(POOL.excluded_verified_captures)}).encode(),'application/json')
  def auxiliary(self):
   path=urlsplit(self.path).path
   if path.startswith(('/vipservice/','/favoriteservice/','/rankingservice/','/subagentservice/','/promotionservice/','/longhu/','/smartnotice/','/eventservice/','/tournamentservice/')):

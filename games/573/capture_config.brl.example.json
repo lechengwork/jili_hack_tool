@@ -1,0 +1,25 @@
+{
+  "capture_currency": "BRL",
+  "capture_account": {
+    "player_id": "tryplayer004brl",
+    "currency": "BRL",
+    "agent": "zh1",
+    "provider_game_id": 573
+  },
+  "login": {
+    "enabled": true,
+    "url": "https://aggregate.gamejar.cc/api/LoginGame",
+    "method": "POST",
+    "headers": {
+      "Content-Type": "application/json",
+      "authorization": "bearer <JFS_BRL_TOKEN>"
+    },
+    "body": {
+      "device": 1,
+      "language": "zh-CN",
+      "player_id": "tryplayer004brl",
+      "game_id": "111{gameid:06d}"
+    },
+    "token_path": "data.game_url"
+  }
+}

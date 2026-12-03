@@ -1,0 +1,35 @@
+{
+  "astarte2/3.8/web-mobile/src/chunks/bundle.83950.js": {
+    "sha256": "c6096b671e01cf0eca664241ae0746734d7b13716b052af83eac4c6955d23239",
+    "root_end": 874,
+    "reader": "c$9.call(k0v)",
+    "replacement": "_j(c$9,k0v)",
+    "date_lock": {
+      "reader": "U1t=T6D(G_h)",
+      "replacement": "U1t=_h",
+      "scope": "573 local replay only; exact source SHA256; no live endpoints"
+    }
+  },
+  "astarte2/3.8/web-mobile/assets/other/index.5a234.js": {
+    "sha256": "101f81cffbc2f1d12b332f5ffd54547deaea06d71050ba5bfa2a0acd1b6a160b",
+    "root_end": 874,
+    "reader": "Q_v.call(D$l)",
+    "replacement": "_j(Q_v,D$l)",
+    "date_lock": {
+      "reader": "k_r=v$R(s6v)",
+      "replacement": "k_r=_h",
+      "scope": "573 local replay only; exact source SHA256; no live endpoints"
+    }
+  },
+  "astarte2/3.8/web-mobile/assets/jiliMain/index.0c080.js": {
+    "sha256": "0cacca2d3107a072be161a146ba6a6ec1461edbd43e3286f6b6d7d6f394c459a",
+    "root_end": 848,
+    "reader": "F8h.call(H3E)",
+    "replacement": "_j(F8h,H3E)",
+    "date_lock": {
+      "reader": "D8I=H5j(k_M)",
+      "replacement": "D8I=_h",
+      "scope": "573 local replay only; exact source SHA256; no live endpoints"
+    }
+  }
+}

@@ -1,11 +1,9 @@
 """Write verified game-specific SPIN results immediately, without a finish step."""
-import ctypes
-import errno
-import sys
 import json
 import os
 from pathlib import Path
 import tempfile
+import hashlib
 
 
 def _write_json(path, value):
@@ -24,22 +22,17 @@ def _write_json(path, value):
             f.write('\n')
             f.flush()
             os.fsync(f.fileno())
-        # RENAME_EXCL makes publication atomic without replacing an editor's file.
-        if sys.platform != 'darwin':
-            raise RuntimeError('573 capture requires atomic no-replace rename on macOS')
-        libc = ctypes.CDLL(None, use_errno=True)
-        rename = libc.renamex_np
-        rename.argtypes = [ctypes.c_char_p, ctypes.c_char_p, ctypes.c_uint]
-        rename.restype = ctypes.c_int
-        if rename(os.fsencode(temporary), os.fsencode(path), 4):
-            code = ctypes.get_errno()
-            raise OSError(code, os.strerror(code), str(path))
+        # Publish the fully flushed inode atomically, without replacing a file
+        # created by an editor or another exporter since the existence check.
+        # Both paths are on the same filesystem. Unsupported hard links fail
+        # closed; never fall back to a replacing rename or a partial copy.
+        os.link(temporary, path)
     finally:
         if temporary is not None:
             temporary.unlink(missing_ok=True)
 
 
-def export_spin(decoded, game_dir, session, decode, encode):
+def export_spin(decoded, game_dir, session, decode, encode, provenance=None, input_math=None):
     """Return None for non-SPIN/error/unverified replies, else an ok/error report.
 
     Unknown schemas stay in the raw capture and math_errors.jsonl; they must not
@@ -58,8 +51,17 @@ def export_spin(decoded, game_dir, session, decode, encode):
         if encode(result) != payload:
             raise ValueError('Math codec did not preserve the complete SPIN payload')
         _write_json(session / 'math' / (rid + '.json'), result)
+        if input_math is not None:
+            _write_json(session / 'request_math' / (rid + '.json'), input_math)
         target = game_dir / 'math' / (rid + '.json')
         _write_json(target, result)
+        if input_math is not None:
+            _write_json(game_dir / 'request_math' / (rid + '.json'), input_math)
+        if provenance is not None:
+            _write_json(game_dir / 'math_provenance' / (rid + '.json'), {
+                **provenance, 'provider_game_id': int(game_dir.name), 'round_id': rid,
+                'payload_sha256': hashlib.sha256(payload).hexdigest(),
+                'signature_verified': True, 'complete_payload_roundtrip': True})
         return {'ok': True, 'round_id': rid, 'path': str(target)}
     except Exception as error:
         report = {'ok': False, 'idx': decoded.get('idx'),

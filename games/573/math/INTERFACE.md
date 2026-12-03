@@ -35,3 +35,14 @@
 ## 實扣與 Bonus 覆蓋
 
 104 局一般下注中，103 組相鄰餘額核對均為基本 bet 的 1 倍；75 局 extra bet 中，74 組相鄰餘額核對均為基本 bet 的 1.5 倍。核對式為前局 postMoney + 本局 data.TotalWin - 本局 postMoney；各 session 首局未納入。extra bet 計算實扣與 RTP 分母不可只使用基本 bet。第二批有一筆多段 RoundQueue／GetBonus／BonusTotalRound／BonusTotalWin 樣本，具體末段狀態與局號見 ../coverage.json。這是有限樣本的實測，不代表所有特殊模式或理論機率已覆蓋。
+# 2026-12-03 BRL 新場次補充
+
+已在 TADA UAT 的獨立新登入擷取 15 局：一般 10、extra bet 3、50倍／100倍內購各 1。15 局均在 finish 前即時寫入 math，並通過簽章、完整回應 payload round-trip、原始請求 round-trip 及本次 TADA 原始 rcProto2 的獨立重編碼比對。schema 與本款既有 7 個 message／36 個欄位相同；保留未知欄位及原始表示。
+
+現在本目錄同時包含歷史 IDR 187 局與新 BRL 15 局，**不得把整個資料夾視為同一幣別做金額或 RTP 計算**。新局幣別由已驗章 type=1 初始化 f1.f2 確認為 BRL；來源見 `../math_provenance/<單號>.json`、`../math_sources.json` 與 `../capture_validation_20261203.json`。
+
+原始 SPIN 請求另有 `../request_math/<單號>.json`，由 `request_adapter.py` 雙向轉換並完整 byte round-trip。extra bet 的回應下注回顯仍可能省略請求欄位；需要真實輸入時讀這份請求，不把稀疏回顯誤當作關閉 extra bet。請求檔只有遊戲業務 action，不含登入 Token 或加密信封。
+
+本批基本 bet=1.2；觀察到一般實扣 1.2、extra 實扣 1.8、兩種購買實扣 60／120。這是本批原幣別實包與相鄰餘額的核對結果，不是通用倍率假設。兩筆購買的 RoundQueue 為 13／7 段，最後 BonusRemainRound 均為 0。
+
+既有本地 replay 維持歷史 IDR 的 187 局及其初始化／請求池，明確排除有來源標記的新 BRL 局；本次沒有把 BRL 局混入 IDR replay。新 BRL 批次的專用 replay 尚未建立，抓包／即時 math 可獨立使用。

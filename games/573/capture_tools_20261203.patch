@@ -1,0 +1,1378 @@
+diff --git a/games/573/capture_profile.py b/games/573/capture_profile.py
+new file mode 100644
+index 00000000..02a75a89
+--- /dev/null
++++ b/games/573/capture_profile.py
+@@ -0,0 +1,33 @@
++"""Validate an explicitly configured 573 UAT launch; never infer currency."""
++from urllib.parse import parse_qs, urlsplit
++
++ROUTES = {
++    'uat-wbgame.tadagaming.com': ('tada', 'uat-wbwebapi.tadagaming.com',
++                                'uat-wbslot-fd.tadagaming.com',
++                                ('uat-platform.tadagaming.com', 'uat-wbslot-fd.tadagaming.com')),
++    'uat-wbgame.jlfafafa3.com': ('jili', 'uat-wbwebapi.jlfafafa2.com',
++                              'uat-wbslot-fd.jlfafafa1.com', 'uat-wbslot-platform.jlfafafa3.com'),
++}
++
++
++def launch_profile(launch):
++    if str(launch.get('game_id')) != '111000573':
++        raise ValueError('Unexpected aggregate game ID')
++    u = urlsplit(launch['game_url'])
++    q = parse_qs(u.query)
++    if (u.scheme != 'https' or u.hostname not in ROUTES or u.port not in (None, 443)
++            or u.username or u.password or u.path != '/rc2/' or q.get('gameID') != ['573']):
++        raise ValueError('Unexpected 573 UAT document destination')
++    brand, backend, game, platform_options = ROUTES[u.hostname]
++    for field, expected in [('be', backend), ('gs', game), ('domain_platform', platform_options)]:
++        if len(q.get(field, [])) != 1 or q[field][0][::-1] not in (expected if isinstance(expected, tuple) else (expected,)):
++            raise ValueError('Unexpected 573 UAT routing field: ' + field)
++    platform = q['domain_platform'][0][::-1]
++    currency = launch.get('capture_currency')
++    if currency not in ('BRL', 'IDR', 'THB', 'USD', 'PHP'):
++        raise ValueError('Capture currency must be explicitly configured')
++    return {'provider_game_id': 573, 'aggregate_game_id': launch.get('game_id'),
++            'player_id': launch['player_id'], 'expected_currency': currency,
++            'actual_currency': None, 'brand': brand, 'document_host': u.hostname,
++            'backend_host': backend, 'game_host': game, 'platform_host': platform,
++            'origin': 'https://' + u.hostname}
+diff --git a/games/573/login_capture.py b/games/573/login_capture.py
+index b1d88d10..622a15ee 100644
+--- a/games/573/login_capture.py
++++ b/games/573/login_capture.py
+@@ -1,5 +1,8 @@
+ """Create a fresh 573 login without changing shared config or reusing keys."""
+ import json
++import argparse
++import uuid
++from datetime import datetime
+ import sys
+ from pathlib import Path
+ from urllib.parse import urlsplit, parse_qs
+@@ -7,16 +10,35 @@ from urllib.parse import urlsplit, parse_qs
+ HERE = Path(__file__).resolve().parent
+ sys.path.insert(0, str(HERE.parent.parent))
+ import jili_login
++from capture_profile import launch_profile
+ 
+ if __name__ == '__main__':
+-    # The previously reserved capture account, isolated from shared math accounts.
+-    jili_login.CONFIG_PATH = HERE.parent / '200' / 'capture_config.local.json'
++    ap = argparse.ArgumentParser()
++    ap.add_argument('--config', type=Path, default=HERE / 'capture_config.brl.local.json')
++    args = ap.parse_args()
++    config = json.loads(args.config.read_text())
++    currency = config['capture_currency']
++    jili_login.CONFIG_PATH = args.config
+     result = jili_login.login('573', verbose=False)
+-    url = urlsplit(result['game_url'])
+-    if url.hostname != 'uat-wbgame.jlfafafa3.com' or parse_qs(url.query).get('gameID') != ['573']:
+-        raise ValueError('Unexpected 573 launch destination')
++    result['capture_currency'] = currency
++    pending = HERE / 'pending_launch.local.json'
++    pending.touch(mode=0o600, exist_ok=True)
++    pending.chmod(0o600)
++    pending.write_text(json.dumps(result) + '\n')
++    profile = launch_profile(result)
++    session = HERE / 'webcap' / (datetime.now().strftime('%Y%m%d-%H%M%S') + '-' + uuid.uuid4().hex[:8])
++    session.mkdir(parents=True, mode=0o700)
++    result['capture_session'] = str(session)
++    for name, value in [('launch.local.json', result), ('source.json', profile)]:
++        path = session / name
++        path.touch(mode=0o600)
++        path.write_text(json.dumps(value, ensure_ascii=False) + '\n')
+     target = HERE / 'login_session.local.json'
+-    target.touch(mode=0o600, exist_ok=True)
+-    target.chmod(0o600)
+-    target.write_text(json.dumps(result, ensure_ascii=False) + '\n')
+-    print('LoginGame OK player=%s path=%s gameID=573' % (result['player_id'], url.path))
++    temporary = target.with_name('login_session.pending.local.json')
++    temporary.touch(mode=0o600, exist_ok=True)
++    temporary.chmod(0o600)
++    temporary.write_text(json.dumps(result, ensure_ascii=False) + '\n')
++    temporary.replace(target)
++    pending.unlink()
++    print('LoginGame OK player=%s currency=%s brand=%s gameID=573 session=%s' % (
++        result['player_id'], currency, profile['brand'], session))
+diff --git a/games/573/refresh_capture_assets.py b/games/573/refresh_capture_assets.py
+new file mode 100644
+index 00000000..c110ad37
+--- /dev/null
++++ b/games/573/refresh_capture_assets.py
+@@ -0,0 +1,128 @@
++"""Refresh current UAT bootstrap into THIS login's isolated static directory."""
++import hashlib
++import argparse
++import json
++from pathlib import Path
++import re
++import shutil
++import subprocess
++import urllib.request
++from urllib.parse import urlsplit
++from capture_profile import launch_profile
++
++HERE = Path(__file__).resolve().parent
++
++
++def refresh(launch, cache_session=None):
++    profile = launch_profile(launch)
++    session = Path(launch['capture_session'])
++    static = session / 'static'
++    manifest = {}
++
++    def fetch(relative):
++        if not re.fullmatch(r'[A-Za-z0-9_./-]+', relative) or '..' in relative.split('/'):
++            raise ValueError('Invalid asset path')
++        request = urllib.request.Request(profile['origin'] + '/' + relative,
++                                         headers={'User-Agent': 'Mozilla/5.0', 'Cache-Control': 'no-cache'})
++        with urllib.request.urlopen(request, timeout=25) as response:
++            if response.status != 200 or urlsplit(response.url).hostname != profile['document_host']:
++                raise ValueError('Unexpected asset destination')
++            data = response.read(32 * 1024**2 + 1)
++            if len(data) > 32 * 1024**2:
++                raise ValueError('Asset exceeds size limit')
++            mime = response.headers.get('Content-Type', '')
++        target = static / (relative + 'index.html' if relative.endswith('/') else relative)
++        target.parent.mkdir(parents=True, exist_ok=True)
++        target.write_bytes(data)
++        manifest[relative] = {'sha256': hashlib.sha256(data).hexdigest(), 'bytes': len(data), 'mime': mime}
++        return data
++
++    html = fetch('rc2/').decode('utf-8')
++    bootstrap = re.search(r"System.import\('\./([^']+\.js)'\)", html)
++    if not bootstrap:
++        raise ValueError('Unrecognized current entry bootstrap')
++    index = fetch('rc2/' + bootstrap[1]).decode('utf-8')
++    for script in re.findall(r'<script[^>]+src="([^"?]+)"', html):
++        if script.startswith(('src/', './src/')):
++            fetch('rc2/' + script.removeprefix('./'))
++    for application in re.findall(r"['\"]\./(application\.[a-zA-Z0-9_-]+\.js)['\"]", index):
++        app = fetch('rc2/' + application).decode('utf-8')
++        for settings in set(re.findall(r'src/settings\.[a-zA-Z0-9_-]+\.json', app)):
++            setting = json.loads(fetch('rc2/' + settings))
++            main = setting['assets']['bundleVers']['main']
++            fetch('rc2/assets/main/config.' + main + '.json')
++            fetch('rc2/assets/main/index.' + main + '.js')
++    versions = json.loads(fetch('astarte2/3.8/web-mobile/assets/versions.json'))
++    version = versions['bundle.js']
++    if not re.fullmatch(r'[a-zA-Z0-9_-]+', version):
++        raise ValueError('Invalid current SDK version')
++    fetch('astarte2/3.8/web-mobile/src/chunks/bundle.' + version + '.js')
++    carriers = [p for p in manifest if re.fullmatch(r'rc2/assets/main/index\.[a-zA-Z0-9_-]+\.js', p)]
++    if len(carriers) != 1:
++        raise ValueError('Current game codec carrier unresolved')
++    codec = session / 'codec'
++    codec.mkdir(exist_ok=True)
++    carrier = static / carriers[0]
++    commands = [
++        ['node','--max-old-space-size=384',str(HERE/'analysis/decode_strings.cjs'),str(carrier),str(codec/'main.decoded.js')],
++        ['node','--max-old-space-size=384',str(HERE/'analysis/extract_codec.cjs'),str(codec/'main.decoded.js'),str(codec/'rcProto2.factory.js')],
++        ['node','--max-old-space-size=192',str(HERE/'analysis/verify_current_codec.cjs'),str(codec/'rcProto2.factory.js'),str(session/'codec_validation.json'),str(carrier)],
++    ]
++    for command in commands:
++        completed = subprocess.run(command, capture_output=True, text=True, timeout=90)
++        if completed.returncode:
++            (session/'codec_error.txt').write_text(completed.stderr)
++            raise ValueError('Current codec validation failed; source retained, math blocked')
++    reused = []
++    if cache_session:
++        cache_session = Path(cache_session).resolve()
++        old = json.loads((cache_session / 'frontend_refresh.json').read_text())
++        if old['origin'] != profile['origin'] or old['sdk_version'] != version:
++            raise ValueError('Refusing cache from another brand or SDK version')
++        # Same origin alone is insufficient: compare freshly obtained game
++        # configuration/code with the exact cached bytes before reuse.
++        main_paths = [p for p in manifest if p.startswith('rc2/assets/main/')]
++        if len(main_paths) != 2:
++            raise ValueError('Cannot verify current game build for asset reuse')
++        for relative in main_paths:
++            cached = cache_session / 'static' / relative
++            if hashlib.sha256(cached.read_bytes()).hexdigest() != manifest[relative]['sha256']:
++                raise ValueError('Current game build differs from asset cache')
++        evidence = []
++        path = cache_session / 'asset_sources.jsonl'
++        if path.exists():
++            evidence = [json.loads(line) for line in path.read_text().splitlines() if line]
++        for item in evidence:
++            relative = item['path']
++            if item['origin'] != profile['origin'] or not re.fullmatch(r'[A-Za-z0-9_./-]+', relative):
++                continue
++            if '..' in relative.split('/') or not re.search(r'\.[0-9a-f]{5,}(?:[./]|$)', relative):
++                continue
++            source = cache_session / 'static' / relative
++            destination = static / relative
++            if destination.exists():
++                continue
++            if hashlib.sha256(source.read_bytes()).hexdigest() != item['sha256']:
++                raise ValueError('Asset cache hash mismatch')
++            destination.parent.mkdir(parents=True, exist_ok=True)
++            shutil.copyfile(source, destination)
++            reused.append(item)
++        with (session / 'asset_sources.jsonl').open('a') as output:
++            for item in reused:
++                output.write(json.dumps({**item, 'cache_source_session': str(cache_session)}) + '\n')
++    report = {'brand': profile['brand'], 'origin': profile['origin'], 'sdk_version': version,
++              'source': 'fresh upstream entry and version manifest', 'files': manifest,
++              'verified_same_build_cached_assets': len(reused),
++              'archive_sdk_patch_applied': False, 'complete_asset_audit': False}
++    (session / 'frontend_refresh.json').write_text(json.dumps(report, indent=2) + '\n')
++    return report
++
++
++if __name__ == '__main__':
++    ap = argparse.ArgumentParser()
++    ap.add_argument('--reuse-session', type=Path)
++    args = ap.parse_args()
++    launch = json.loads((HERE / 'login_session.local.json').read_text())
++    report = refresh(launch, args.reuse_session)
++    print('Refreshed current %s SDK %s into isolated login assets (%d bootstrap files)' % (
++        report['brand'], report['sdk_version'], len(report['files'])))
+diff --git a/games/573/capture_server.py b/games/573/capture_server.py
+index 832a5b1c..75503e4d 100644
+--- a/games/573/capture_server.py
++++ b/games/573/capture_server.py
+@@ -7,22 +7,37 @@ import ssl
+ import sys
+ import threading
+ import mimetypes
++import hashlib
+ import urllib.request
+ from datetime import datetime
++from urllib.parse import urlsplit
+ 
+ HERE = Path(__file__).resolve().parent
+ ROOT = HERE.parent.parent
+-SESSION = HERE / 'webcap' / datetime.now().strftime('%Y%m%d-%H%M%S')
+-SESSION.mkdir(parents=True, exist_ok=False)
+-SESSION.chmod(0o700)
++sys.path.insert(0, str(HERE))
++from capture_profile import launch_profile
+ login_file = HERE / 'login_session.local.json'
+-if login_file.exists():
+-    launch = json.loads(login_file.read_text())
+-    (SESSION / 'source.json').write_text(json.dumps({'player_id': launch.get('player_id'), 'game_id': launch.get('game_id'), 'currency': 'IDR', 'provider_game_id': 573}))
++launch = json.loads(login_file.read_text())
++profile = launch_profile(launch)
++SESSION = Path(launch['capture_session']).resolve()
++if SESSION.parent != HERE / 'webcap' or not (SESSION / 'launch.local.json').is_file():
++    raise ValueError('Capture requires its own fresh login session')
++if (SESSION / 'capture.claim').exists():
++    raise ValueError('Login session already consumed; obtain a fresh login instead of reusing keys')
++STATIC = SESSION / 'static'
++if not (SESSION / 'frontend_refresh.json').exists():
++    raise ValueError('Refresh the current login frontend before capture')
++codec_proof = json.loads((SESSION / 'codec_validation.json').read_text())
++if not codec_proof.get('ok') or codec_proof.get('schema_sha256') != hashlib.sha256((HERE / 'math_schema.json').read_bytes()).hexdigest():
++    raise ValueError('Current original codec/schema confirmation required')
++frontend = json.loads((SESSION / 'frontend_refresh.json').read_text())
++carriers = [p for p in frontend['files'] if p.startswith('rc2/assets/main/index.') and p.endswith('.js')]
++if len(carriers) != 1 or hashlib.sha256((STATIC / carriers[0]).read_bytes()).hexdigest() != codec_proof.get('carrier_sha256'):
++    raise ValueError('Current game carrier differs from verified codec')
+ resume = None  # Every login gets independent random values and keys
+ resume_key = json.loads((Path(resume) / 'key.json').read_text()) if resume else None
+ os.environ.update({
+-    'STATIC': str(HERE / 'static'), 'HOST': '127.0.0.1',
++    'STATIC': str(STATIC), 'HOST': '127.0.0.1',
+     'PORT': '8573', 'TLS': '1', 'GAME_PATH': '/rc2/',
+     'VERBOSE': '1', 'CAPTURE': '1', 'INJECT_BUNDLE': '1', 'LIVE_DECODE': '1',
+     'CAP_OUT': str(SESSION / 'exchanges.jsonl'),
+@@ -32,14 +47,19 @@ os.environ.update({
+     'RESPONSES': str(SESSION / 'unused-responses.jsonl'),
+     'INIT_SEQ': str(SESSION / 'unused-init.jsonl'),
+     'ASSET_FALLBACK': '1',
+-    'ASSET_ORIGIN': 'uat-wbgame.jlfafafa3.com',
++    'ASSET_ORIGIN': profile['document_host'],
++    'DOC_HOST': profile['document_host'], 'BE_HOST': profile['backend_host'],
++    'GS_HOST': profile['game_host'], 'PLAT_HOST': profile['platform_host'],
+ })
+ sys.path.insert(0, str(ROOT / 'routex'))
+ import server
+ import decrypt_capture as dc
+ import fg5
++server.SHARED_ROOT = server.STATIC_ROOT  # Never borrow another brand/build's shared cache.
++server.WEBPAGE_REPORT_PATH = str(SESSION / 'webpage_report.jsonl')
+ sys.path.insert(0, str(HERE))
+ from live_math_573 import export_spin, format_status
++from request_adapter import request_to_math
+ sys.path.insert(0, str(HERE))
+ def wire_to_math(payload):
+     from math_adapter import wire_to_math as decode
+@@ -56,7 +76,19 @@ def math_to_wire(value):
+ server.WASM_SHIM = server.WASM_SHIM.replace('/fg5/req', '/rc2/req')
+ if 'getRandomValues hooked' not in server.WASM_SHIM or 'patchBytes' in server.WASM_SHIM:
+     raise RuntimeError('573 requires passive capture shim; refusing a mock key patch')
++server.WASM_SHIM += '\n' + (HERE / 'capture_network.js').read_text()
+ lock = threading.Lock()
++status = {'provider_game_id': 573, 'brand': profile['brand'],
++          'expected_currency': profile['expected_currency'], 'actual_currency': None,
++          'verified_responses': 0, 'verified_success_spins': 0, 'published': 0, 'errors': 0,
++          'current_codec_verified': True}
++
++def save_status():
++    temporary = SESSION / 'capture_status.json.tmp'
++    temporary.write_text(json.dumps(status, indent=2) + '\n')
++    temporary.replace(SESSION / 'capture_status.json')
++
++save_status()
+ if resume_key:
+     server._cap_key = bytes.fromhex(resume_key['key'])
+     (SESSION / 'key.json').write_text(json.dumps(resume_key))
+@@ -67,21 +99,28 @@ def asset_fallback(path):
+     # The original fallback only permits fg5/. Also, its backend-host fallback
+     # can return an empty JSON response for a missing asset. Use the document CDN only.
+     rel = path.lstrip('/')
+-    dest = (HERE / 'static' / rel).resolve()
++    dest = (STATIC / rel).resolve()
+     if not rel.startswith(('rc2/', 'astarte2/', 'smallicon/')):
+         return None
+-    if HERE / 'static' not in dest.parents:
++    if STATIC not in dest.parents:
+         return None
+     try:
+-        req = urllib.request.Request('https://uat-wbgame.jlfafafa3.com/' + rel,
++        req = urllib.request.Request(profile['origin'] + '/' + rel,
+                                      headers={'User-Agent': 'Mozilla/5.0'})
+         with urllib.request.urlopen(req, timeout=20) as response:
+-            if response.status != 200:
++            if response.status != 200 or urlsplit(response.url).hostname != profile['document_host']:
+                 return None
+-            data = response.read()
++            data = response.read(32 * 1024**2 + 1)
++            if len(data) > 32 * 1024**2:
++                raise ValueError('Asset exceeds limit')
+             ctype = response.headers.get('Content-Type') or mimetypes.guess_type(rel)[0]
+         dest.parent.mkdir(parents=True, exist_ok=True)
++        if dest.exists() and dest.read_bytes() != data:
++            raise ValueError('Asset collision; existing bytes preserved')
+         dest.write_bytes(data)
++        with (SESSION / 'asset_sources.jsonl').open('a') as evidence:
++            evidence.write(json.dumps({'path': rel, 'origin': profile['origin'],
++                                       'sha256': hashlib.sha256(data).hexdigest(), 'bytes': len(data)}) + '\n')
+         print('[573 asset] %s %sB' % (path, len(data)), flush=True)
+         if path.endswith('.js') and server.BUNDLE_TARGET in path:
+             data = (server.WASM_SHIM + '\n;\n').encode('utf-8') + data
+@@ -125,20 +164,65 @@ def live_decode(rec):
+         d['kind'] = dc.kind_of(fg5.parse_fields(req.get(2, b'')))
+         with (SESSION / 'exchanges_ordered.jsonl').open('a') as f:
+             f.write(json.dumps(d, ensure_ascii=False) + '\n')
+-        math_status = format_status(export_spin(d, HERE, SESSION, wire_to_math, math_to_wire))
++        status['verified_responses'] += 1
++        if d['type'] == 1 and d['ret'] == 0:
++            core = fg5.parse_fields(bytes(d['raw'])).get(1)
++            if isinstance(core, bytes):
++                currency = fg5.parse_fields(core).get(2)
++                if isinstance(currency, bytes):
++                    status['actual_currency'] = currency.decode('ascii', 'strict')
++                    profile['actual_currency'] = status['actual_currency']
++                    (SESSION / 'source.json').write_text(json.dumps(profile, indent=2) + '\n')
++        result = None
++        if d['type'] == 0 and d['ret'] == 0:
++            status['verified_success_spins'] += 1
++            if status['actual_currency'] != profile['expected_currency']:
++                raise ValueError('Actual signed init currency unconfirmed or mismatched; no math exported')
++            result = export_spin(d, HERE, SESSION, wire_to_math, math_to_wire, provenance={
++                'currency': status['actual_currency'], 'brand': profile['brand'],
++                'session': SESSION.name, 'codec_carrier_sha256': codec_proof['carrier_sha256']},
++                input_math=request_to_math(req.get(2, b'')))
++            status['published' if result and result['ok'] else 'errors'] += 1
++        save_status()
++        math_status = format_status(result)
+         return '[573 decode] seq=%s type=%s ret=%s payload=%sB signature=OK' % (
+             d['idx'], d['type'], d['ret'], d['len']) + math_status
+ 
+ 
+-server._live_decode = live_decode
++def guarded_decode(rec):
++    try:
++        return live_decode(rec)
++    except Exception as error:
++        with lock:
++            status['errors'] += 1
++            save_status()
++        with (SESSION / 'decode_errors.jsonl').open('a') as target:
++            target.write(json.dumps({'seq': rec.get('seq'), 'error': str(error)}) + '\n')
++        raise
++
++server._live_decode = guarded_decode
++
++class CaptureHandler(server.Handler):
++    def do_POST(self):
++        if urlsplit(self.path).path == '/__capture_net__':
++            body = json.loads(self._read_body())
++            # Only diagnostics generated by this game-specific passive shim.
++            record = {k: body[k] for k in ('host','path','method','transport','status','error','result','content_type','content_length','json_parse_error','diagnostic_error') if k in body}
++            record['observed_at'] = datetime.now().astimezone().isoformat()
++            with (SESSION / 'network_status.jsonl').open('a') as evidence:
++                evidence.write(json.dumps(record) + '\n')
++            return self._send(200, b'{}', 'application/json')
++        return super().do_POST()
+ 
+ if __name__ == '__main__':
+     from http.server import ThreadingHTTPServer
+     ThreadingHTTPServer.request_queue_size = 128
+-    httpd = ThreadingHTTPServer(('127.0.0.1', 8573), server.Handler)
++    httpd = ThreadingHTTPServer(('127.0.0.1', 8573), CaptureHandler)
+     ctx = ssl.SSLContext(ssl.PROTOCOL_TLS_SERVER)
+     ctx.load_cert_chain(str(ROOT / 'dist124/cert.pem'), str(ROOT / 'dist124/key.pem'))
+     httpd.socket = ctx.wrap_socket(httpd.socket, server_side=True)
++    with (SESSION / 'capture.claim').open('x') as claim:
++        claim.write(str(os.getpid()))
+     (HERE / 'current_session.txt').write_text(str(SESSION) + '\n')
+     (SESSION / 'server.pid').write_text(str(os.getpid()) + '\n')
+     print('[573 capture] session=%s; listen=https://127.0.0.1:8573' % SESSION, flush=True)
+diff --git a/games/573/capture_network.js b/games/573/capture_network.js
+new file mode 100644
+index 00000000..0493d56c
+--- /dev/null
++++ b/games/573/capture_network.js
+@@ -0,0 +1,25 @@
++// Passive connection diagnostics. No token, request body, or response body logging.
++(function(){
++ var sendFetch=window.fetch,limit=0;
++ function target(value){try{var u=new URL(String(value),location.href);return {host:u.hostname,path:u.pathname};}catch(e){return {host:'',path:''};}}
++ function send(row){if(limit++>250)return;try{sendFetch('/__capture_net__',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(row)}).catch(function(){});}catch(e){}}
++ function wanted(row){return /sso-login|\/rc2\/req$|\/time\//.test(row.path);}
++ window.fetch=function(input,init){
++  var row=target(typeof input==='string'?input:input&&input.url);row.transport='fetch';row.method=init&&init.method||input&&input.method||'GET';
++  return sendFetch.apply(this,arguments).then(function(response){
++   if(wanted(row)){
++    send(Object.assign({},row,{status:response.status,content_type:response.headers.get('Content-Type'),content_length:response.headers.get('Content-Length')}));
++    if(/sso-login/.test(row.path))try{response.clone().json().then(function(value){
++     function safe(object){if(!object||typeof object!=='object')return {};var result={keys:Object.keys(object),token_present:typeof object.token==='string'&&object.token.length>0};['code','ret','status','success','errorCode','statusCode'].forEach(function(k){if(typeof object[k]==='number'||typeof object[k]==='boolean')result[k]=object[k];else if(typeof object[k]==='string'&&/^[a-zA-Z0-9_-]{1,24}$/.test(object[k]))result[k]=object[k];});return result;}
++     var result=safe(value);result.response=safe(value.response);result.data=safe(value.data);send(Object.assign({},row,{status:response.status,result:result}));
++    }).catch(function(error){send(Object.assign({},row,{status:response.status,json_parse_error:typeof error.name==='string'?error.name:'unknown'}));});}catch(error){send(Object.assign({},row,{status:response.status,diagnostic_error:true}));}
++   }
++   return response;
++  },function(error){if(wanted(row))send(Object.assign({},row,{status:0,error:String(error&&error.message||error).split('?')[0].slice(0,200)}));throw error;});
++ };
++ var open=XMLHttpRequest.prototype.open;
++ XMLHttpRequest.prototype.open=function(method,url){var row=target(url);row.transport='xhr';row.method=method;
++  if(wanted(row)){var xhr=this;this.addEventListener('loadend',function(){send(Object.assign({},row,{status:xhr.status}));});}
++  return open.apply(this,arguments);
++ };
++})();
+diff --git a/games/573/open_capture.py b/games/573/open_capture.py
+index 981015eb..fca0cb25 100644
+--- a/games/573/open_capture.py
++++ b/games/573/open_capture.py
+@@ -4,27 +4,77 @@ import json
+ import argparse
+ from pathlib import Path
+ import subprocess
++import os
++import signal
++import time
++from datetime import datetime
++from capture_profile import launch_profile
+ from urllib.parse import urlsplit,parse_qs
+ 
+ HERE=Path(__file__).resolve().parent
+ if __name__=='__main__':
+     ap=argparse.ArgumentParser()
+     ap.add_argument('--profile',help='Reuse an existing capture profile after its Chrome exits')
++    ap.add_argument('--wait-for-new-login',action='store_true',help='Signal ready and wait for a fresh login/server/VPN readiness marker')
+     args=ap.parse_args()
++    if args.wait_for_new_login:
++        old_launch=HERE/'login_session.local.json'
++        previous=json.loads(old_launch.read_text())['capture_session'] if old_launch.exists() else None
++        ready=HERE/'capture_browser_ready.local.json'
++        ready.touch(mode=0o600,exist_ok=True);ready.chmod(0o600)
++        ready.write_text(json.dumps({'pid':os.getpid(),'previous_session':previous,'started_at':datetime.now().astimezone().isoformat()})+'\n')
++        print('573 browser ready; waiting for a NEW login and confirmed VPN (max 900s)',flush=True)
++        deadline=time.monotonic()+900
++        while time.monotonic()<deadline:
++            try:
++                candidate=json.loads((HERE/'login_session.local.json').read_text())
++                current=Path(candidate['capture_session'])
++                if str(current)!=previous and (current/'vpn_ready').exists() and (HERE/'current_session.txt').read_text().strip()==str(current):break
++            except (OSError,ValueError,KeyError):pass
++            time.sleep(.5)
++        else:raise RuntimeError('Fresh login readiness timed out; no browser launched')
++        ready.unlink(missing_ok=True)
+     result=json.loads((HERE/'login_session.local.json').read_text())
+-    u=urlsplit(result['game_url'])
+-    if u.hostname!='uat-wbgame.jlfafafa3.com' or u.path!='/rc2/' or parse_qs(u.query).get('gameID')!=['573']:
+-        raise ValueError('Refusing unexpected launch URL')
++    validated=launch_profile(result)
+     session=Path((HERE/'current_session.txt').read_text().strip())
++    if session.resolve()!=Path(result['capture_session']).resolve():
++        raise ValueError('Capture server/login session mismatch')
+     profile=Path(args.profile).resolve() if args.profile else session/'chrome-profile'
+     (session/'chrome_profile.txt').write_text(str(profile)+'\n')
+     process=subprocess.Popen([
+         '/Applications/Google Chrome.app/Contents/MacOS/Google Chrome',
+         '--user-data-dir='+str(profile),
+-        '--host-resolver-rules=MAP uat-wbgame.jlfafafa3.com 127.0.0.1:8573',
++        '--host-resolver-rules=MAP '+validated['document_host']+' 127.0.0.1:8573',
+         '--disable-quic','--no-first-run','--no-default-browser-check',
++        '--disable-background-networking','--js-flags=--max-old-space-size=512',
+         '--disable-features=ChromeWhatsNewUI',result['game_url'],
+-    ],stdout=subprocess.DEVNULL,stderr=subprocess.DEVNULL)
++    ],stdout=subprocess.DEVNULL,stderr=subprocess.DEVNULL,start_new_session=True)
+     (session/'chrome.pid').write_text(str(process.pid)+'\n')
++    receipt={'task':'573 live UAT capture browser','started_at':datetime.now().astimezone().isoformat(),
++             'pid':process.pid,'pgid':process.pid,'profile':str(profile),'timeout_seconds':900,
++             'memory_limit_bytes':1536*1024**2,'cwd':str(HERE.parent.parent),'peak_resident_bytes':0}
++    (session/'browser_run.json').write_text(json.dumps(receipt,indent=2)+'\n')
+     print('Lucky Coin 2 capture Chrome pid=%s player=%s; certificate validation enabled' % (process.pid,result['player_id']),flush=True)
+-    process.wait()
++    def stop(signum,frame):raise KeyboardInterrupt
++    signal.signal(signal.SIGTERM,stop)
++    signal.signal(signal.SIGINT,stop)
++    try:
++        deadline=time.monotonic()+900
++        while process.poll() is None:
++            if time.monotonic()>deadline:raise subprocess.TimeoutExpired('573 capture Chrome',900)
++            usage=subprocess.check_output(['/bin/ps','-axo','pgid=,rss='],text=True)
++            total=sum(int(row.split()[1])*1024 for row in usage.splitlines() if len(row.split())==2 and int(row.split()[0])==process.pid)
++            receipt['peak_resident_bytes']=max(total,receipt['peak_resident_bytes'])
++            if total>receipt['memory_limit_bytes']:raise RuntimeError('Capture browser memory limit exceeded')
++            try:process.wait(timeout=1)
++            except subprocess.TimeoutExpired:pass
++    except (KeyboardInterrupt,subprocess.TimeoutExpired):pass
++    finally:
++        try:os.killpg(process.pid,signal.SIGTERM)
++        except ProcessLookupError:pass
++        try:process.wait(timeout=5)
++        except subprocess.TimeoutExpired:
++            os.killpg(process.pid,signal.SIGKILL);process.wait(timeout=5)
++        (session/'browser_closed.json').write_text(json.dumps({'pid':process.pid,'exit_code':process.returncode})+'\n')
++        receipt.update(stopped_at=datetime.now().astimezone().isoformat(),exit_code=process.returncode)
++        (session/'browser_run.json').write_text(json.dumps(receipt,indent=2)+'\n')
+diff --git a/games/573/run_capture_server.py b/games/573/run_capture_server.py
+new file mode 100644
+index 00000000..7baace01
+--- /dev/null
++++ b/games/573/run_capture_server.py
+@@ -0,0 +1,67 @@
++"""Bounded local capture service. Fresh prepared session; no browser auto-launch."""
++import ctypes
++import datetime
++import json
++import os
++from pathlib import Path
++import signal
++import subprocess
++import sys
++import time
++
++HERE = Path(__file__).resolve().parent
++launch = json.loads((HERE / 'login_session.local.json').read_text())
++session = Path(launch['capture_session'])
++stop_file = session / 'stop'
++record = {'task': '573 BRL TADA new-session capture', 'started_at': datetime.datetime.now().astimezone().isoformat(),
++          'cwd': str(HERE.parent.parent), 'session': str(session), 'timeout_seconds': 900,
++          'server_memory_limit': 512 * 1024**2, 'concurrency': 1, 'log': str(session / 'server.log')}
++libproc = ctypes.CDLL('/usr/lib/libproc.dylib', use_errno=True)
++
++def interrupt(signum, frame):
++    raise KeyboardInterrupt
++
++for signum in (signal.SIGINT, signal.SIGTERM, signal.SIGALRM):
++    signal.signal(signum, interrupt)
++signal.alarm(900)
++
++with (session / 'server.log').open('w') as log:
++    proc = subprocess.Popen([sys.executable, '-B', '-u', str(HERE / 'capture_server.py')],
++                            cwd=HERE.parent.parent, stdout=log, stderr=log, start_new_session=True)
++    record.update(pid=proc.pid, pgid=proc.pid)
++    (session / 'run_receipt.json').write_text(json.dumps(record, indent=2) + '\n')
++    print('573 capture started pid=%d; timeout=900s; session=%s' % (proc.pid, session), flush=True)
++    try:
++        while proc.poll() is None and not stop_file.exists():
++            memory = ctypes.create_string_buffer(256)
++            n = libproc.proc_pidinfo(proc.pid, 4, 0, memory, len(memory))
++            if n < 16:
++                raise RuntimeError('Cannot monitor capture memory')
++            rss = ctypes.c_uint64.from_buffer(memory, 8).value
++            record['peak_resident_bytes'] = max(record.get('peak_resident_bytes', 0), rss)
++            if rss > record['server_memory_limit']:
++                raise RuntimeError('Capture memory limit exceeded')
++            time.sleep(.5)
++    except KeyboardInterrupt:
++        pass
++    finally:
++        browser_pid = session / 'chrome.pid'
++        if browser_pid.exists():
++            pid = int(browser_pid.read_text())
++            check = subprocess.run(['/bin/ps', '-p', str(pid), '-o', 'command='], capture_output=True, text=True)
++            if check.returncode == 0 and '--user-data-dir=' + str(session / 'chrome-profile') in check.stdout:
++                try:os.killpg(pid, signal.SIGTERM)
++                except ProcessLookupError:pass
++        try:os.killpg(proc.pid, signal.SIGTERM)
++        except ProcessLookupError:pass
++        try:proc.wait(timeout=5)
++        except subprocess.TimeoutExpired:
++            os.killpg(proc.pid, signal.SIGKILL);proc.wait(timeout=5)
++        record.update(stopped_at=datetime.datetime.now().astimezone().isoformat(), exit_code=proc.returncode)
++        try:
++            os.killpg(proc.pid, 0)
++            record['server_group_gone'] = False
++        except ProcessLookupError:
++            record['server_group_gone'] = True
++        (session / 'run_receipt.json').write_text(json.dumps(record, indent=2) + '\n')
++        print('573 capture cleaned up; exit=%s' % proc.returncode, flush=True)
+diff --git a/games/573/finish_capture.py b/games/573/finish_capture.py
+index 49e9846b..f316cf1a 100644
+--- a/games/573/finish_capture.py
++++ b/games/573/finish_capture.py
+@@ -9,8 +9,16 @@ import decrypt_capture as dc
+ sys.path.insert(0, str(HERE))
+ from math_adapter import wire_to_math, math_to_wire
+ from live_math_573 import export_spin
++from request_adapter import request_to_math
++import fg5
+ 
+ def scan(session, offset=0):
++    metadata = json.loads((session / 'source.json').read_text()) if (session / 'source.json').exists() else {}
++    expected = metadata.get('expected_currency')
++    proof = json.loads((session / 'codec_validation.json').read_text()) if (session / 'codec_validation.json').exists() else {}
++    provenance = ({'currency': metadata['actual_currency'], 'brand': metadata['brand'],
++                   'session': session.name, 'codec_carrier_sha256': proof['carrier_sha256']}
++                  if expected and metadata.get('actual_currency') == expected and proof.get('ok') else None)
+     key_path = session / 'key.json'
+     source = session / 'exchanges.jsonl'
+     stats = {'responses': 0, 'verified_success_spins': 0, 'published': 0, 'errors': 0, 'offset': offset}
+@@ -32,8 +40,12 @@ def scan(session, offset=0):
+             if decoded.get('_sig_ok') is not True:
+                 raise ValueError('Response signature invalid')
+             if decoded.get('type') == 0 and decoded.get('ret') == 0:
++                if expected and metadata.get('actual_currency') != expected:
++                    raise ValueError('Signed currency unconfirmed or mismatched; preserving raw without math')
+                 stats['verified_success_spins'] += 1
+-                report = export_spin(decoded, HERE, session, wire_to_math, math_to_wire)
++                request = fg5.parse_fields(bytes.fromhex(record['req_body_hex']))
++                report = export_spin(decoded, HERE, session, wire_to_math, math_to_wire, provenance=provenance,
++                                     input_math=request_to_math(request.get(2, b'')))
+                 stats['published' if report and report['ok'] else 'errors'] += 1
+         except Exception as error:
+             stats['errors'] += 1
+diff --git a/games/573/live_math_573.py b/games/573/live_math_573.py
+index 143e12c0..98ef7d5a 100644
+--- a/games/573/live_math_573.py
++++ b/games/573/live_math_573.py
+@@ -1,11 +1,9 @@
+ """Write verified game-specific SPIN results immediately, without a finish step."""
+-import ctypes
+-import errno
+-import sys
+ import json
+ import os
+ from pathlib import Path
+ import tempfile
++import hashlib
+ 
+ 
+ def _write_json(path, value):
+@@ -24,22 +22,17 @@ def _write_json(path, value):
+             f.write('\n')
+             f.flush()
+             os.fsync(f.fileno())
+-        # RENAME_EXCL makes publication atomic without replacing an editor's file.
+-        if sys.platform != 'darwin':
+-            raise RuntimeError('573 capture requires atomic no-replace rename on macOS')
+-        libc = ctypes.CDLL(None, use_errno=True)
+-        rename = libc.renamex_np
+-        rename.argtypes = [ctypes.c_char_p, ctypes.c_char_p, ctypes.c_uint]
+-        rename.restype = ctypes.c_int
+-        if rename(os.fsencode(temporary), os.fsencode(path), 4):
+-            code = ctypes.get_errno()
+-            raise OSError(code, os.strerror(code), str(path))
++        # Publish the fully flushed inode atomically, without replacing a file
++        # created by an editor or another exporter since the existence check.
++        # Both paths are on the same filesystem. Unsupported hard links fail
++        # closed; never fall back to a replacing rename or a partial copy.
++        os.link(temporary, path)
+     finally:
+         if temporary is not None:
+             temporary.unlink(missing_ok=True)
+ 
+ 
+-def export_spin(decoded, game_dir, session, decode, encode):
++def export_spin(decoded, game_dir, session, decode, encode, provenance=None, input_math=None):
+     """Return None for non-SPIN/error/unverified replies, else an ok/error report.
+ 
+     Unknown schemas stay in the raw capture and math_errors.jsonl; they must not
+@@ -58,8 +51,17 @@ def export_spin(decoded, game_dir, session, decode, encode):
+         if encode(result) != payload:
+             raise ValueError('Math codec did not preserve the complete SPIN payload')
+         _write_json(session / 'math' / (rid + '.json'), result)
++        if input_math is not None:
++            _write_json(session / 'request_math' / (rid + '.json'), input_math)
+         target = game_dir / 'math' / (rid + '.json')
+         _write_json(target, result)
++        if input_math is not None:
++            _write_json(game_dir / 'request_math' / (rid + '.json'), input_math)
++        if provenance is not None:
++            _write_json(game_dir / 'math_provenance' / (rid + '.json'), {
++                **provenance, 'provider_game_id': int(game_dir.name), 'round_id': rid,
++                'payload_sha256': hashlib.sha256(payload).hexdigest(),
++                'signature_verified': True, 'complete_payload_roundtrip': True})
+         return {'ok': True, 'round_id': rid, 'path': str(target)}
+     except Exception as error:
+         report = {'ok': False, 'idx': decoded.get('idx'),
+diff --git a/games/573/capture_config.brl.example.json b/games/573/capture_config.brl.example.json
+new file mode 100644
+index 00000000..dcb52b1a
+--- /dev/null
++++ b/games/573/capture_config.brl.example.json
+@@ -0,0 +1,25 @@
++{
++  "capture_currency": "BRL",
++  "capture_account": {
++    "player_id": "tryplayer004brl",
++    "currency": "BRL",
++    "agent": "zh1",
++    "provider_game_id": 573
++  },
++  "login": {
++    "enabled": true,
++    "url": "https://aggregate.gamejar.cc/api/LoginGame",
++    "method": "POST",
++    "headers": {
++      "Content-Type": "application/json",
++      "authorization": "bearer <JFS_BRL_TOKEN>"
++    },
++    "body": {
++      "device": 1,
++      "language": "zh-CN",
++      "player_id": "tryplayer004brl",
++      "game_id": "111{gameid:06d}"
++    },
++    "token_path": "data.game_url"
++  }
++}
+diff --git a/games/573/analysis/decode_strings.cjs b/games/573/analysis/decode_strings.cjs
+index e31d6c35..1bb93efd 100644
+--- a/games/573/analysis/decode_strings.cjs
++++ b/games/573/analysis/decode_strings.cjs
+@@ -7,28 +7,32 @@ const source=fs.readFileSync(file,'utf8');
+ const ast=acorn.parse(source,{ecmaVersion:'latest'});
+ const ctx=vm.createContext({System:{register(){}}});
+ vm.runInContext(source,ctx,{timeout:3000});
+-const names=new Set();
++const aliases=new Map();
+ for(const match of source.matchAll(/(_0x[\da-f]+)\s*=\s*(_0x[\da-f]+)\s*[,;]/g)) {
+- try {if(vm.runInContext('typeof '+match[2],ctx)==='function')names.add(match[1]);}catch{}
++ if(!aliases.has(match[1]))aliases.set(match[1],new Set());aliases.get(match[1]).add(match[2]);
++}
++function mapper(name,seen=new Set()){
++ if(seen.has(name))return null;seen.add(name);
++ const choices=aliases.get(name);
++ if(choices){if(choices.size!==1)return null;return mapper([...choices][0],seen);}
++ try {return vm.runInContext('typeof '+name,ctx)==='function'?name:null;}catch{return null;}
+ }
+-for(const item of ast.body)if(item.type==='FunctionDeclaration')names.add(item.id.name);
+-let added=true;
+-while(added){added=false;for(const m of source.matchAll(/(_0x[\da-f]+)\s*=\s*(_0x[\da-f]+)\s*[,;]/g)){if(names.has(m[2])&&!names.has(m[1])){names.add(m[1]);added=true;}}}
+ const replacements=[];
+ function visit(n){
+  if(!n||typeof n!=='object')return;
+- if(n.type==='CallExpression'&&n.callee.type==='Identifier'&&names.has(n.callee.name)&&n.arguments.length===1&&n.arguments[0].type==='Literal'&&typeof n.arguments[0].value==='number'){
+-  // local aliases resolve to the primary string mapper in this obfuscator family
+-  const candidates=[n.callee.name,...names];
+-  for(const candidate of candidates){try{
++ if(n.type==='CallExpression'&&n.callee.type==='Identifier'&&n.arguments.length===1&&n.arguments[0].type==='Literal'&&typeof n.arguments[0].value==='number'){
++  // Multiple independent tables now coexist. Guessing the first mapper that
++  // returns a string silently corrupts field names; follow unique aliases only.
++  const candidate=mapper(n.callee.name);
++  if(candidate)try{
+    const value=vm.runInContext(candidate+'('+n.arguments[0].value+')',ctx,{timeout:30});
+-   if(typeof value==='string'){replacements.push([n.start,n.end,JSON.stringify(value)]);break;}
+-  }catch{}}
++   if(typeof value==='string')replacements.push([n.start,n.end,JSON.stringify(value)]);
++  }catch{}
+  }
+  for(const value of Object.values(n)){if(Array.isArray(value))value.forEach(visit);else if(value&&typeof value==='object')visit(value);}
+ }
+ visit(ast);
+ let result=source;
+ for(const [start,end,value] of replacements.sort((a,b)=>b[0]-a[0]))result=result.slice(0,start)+value+result.slice(end);
+-const out=path.join(__dirname,path.basename(file)+'.decoded.js');fs.writeFileSync(out,result);
++const out=process.argv[3]||path.join(__dirname,path.basename(file)+'.decoded.js');fs.writeFileSync(out,result);
+ console.log(JSON.stringify({file,out,replacements:replacements.length}));
+diff --git a/games/573/analysis/extract_codec.cjs b/games/573/analysis/extract_codec.cjs
+index 409474c0..43cdb8ba 100644
+--- a/games/573/analysis/extract_codec.cjs
++++ b/games/573/analysis/extract_codec.cjs
+@@ -1,5 +1,5 @@
+ const fs=require('fs'),acorn=require('../../../node_modules/acorn');
+-const source=fs.readFileSync(__dirname+'/index.ade01.js.decoded.js','utf8');
++const source=fs.readFileSync(process.argv[2]||__dirname+'/index.ade01.js.decoded.js','utf8');
+ const ast=acorn.parse(source,{ecmaVersion:'latest'});let factory;
+ function visit(n){
+  if(!n||typeof n!=='object')return;
+@@ -10,5 +10,5 @@ function visit(n){
+  for(const value of Object.values(n)){if(Array.isArray(value))value.forEach(visit);else if(value&&typeof value==='object')visit(value);}
+ }
+ visit(ast);if(!factory)throw Error('rcProto2 module factory not found');
+-fs.writeFileSync(__dirname+'/rcProto2.factory.js',factory+'\n');
++fs.writeFileSync(process.argv[3]||__dirname+'/rcProto2.factory.js',factory+'\n');
+ console.log('Extracted rcProto2 factory '+factory.length+' bytes');
+diff --git a/games/573/analysis/verify_current_codec.cjs b/games/573/analysis/verify_current_codec.cjs
+new file mode 100644
+index 00000000..7072e934
+--- /dev/null
++++ b/games/573/analysis/verify_current_codec.cjs
+@@ -0,0 +1,34 @@
++// Inspect only the extracted protobuf factory, never System.register gameplay.
++const fs=require('fs'),vm=require('vm'),assert=require('node:assert/strict'),crypto=require('crypto');
++const acorn=require('../../../node_modules/acorn'),pb=require('../../545/runtime/node_modules/protobufjs/minimal');
++const source=fs.readFileSync(process.argv[2],'utf8');
++function walk(n,fn){if(!n||typeof n!=='object')return;fn(n);for(const v of Object.values(n)){if(Array.isArray(v))v.forEach(x=>walk(x,fn));else if(v&&typeof v==='object')walk(v,fn);}}
++const ctx={};walk(acorn.parse('('+source+')',{ecmaVersion:'latest'}),n=>{if(n.type==='Identifier'&&/^_0x[0-9a-f]+$/.test(n.name))ctx[n.name]=function(){};});
++const factory=vm.runInNewContext('('+source+')',ctx,{timeout:1000});
++const mod={exports:{}},localpb=Object.assign({},pb,{roots:{}});
++factory({},name=>{assert.equal(name,'protobufjs/minimal');return localpb;},mod,{},{});
++const prop=n=>n?.type==='MemberExpression'?(n.computed?n.property.value:n.property.name):undefined;
++const schema={};
++for(const [name,codec] of Object.entries(mod.exports.rcProto2)){
++ const ast=acorn.parse('('+codec.decode.toString()+')',{ecmaVersion:'latest'});let sw;
++ walk(ast,n=>{if(n.type==='SwitchStatement')sw=n;});assert(sw,name);
++ schema[name]=[];
++ for(const cs of sw.cases){if(!cs.test)continue;let field,type,repeated=false;
++  walk(cs,n=>{
++   if(n.type==='MemberExpression'&&Object.hasOwn(codec.prototype,prop(n))&&prop(n)!=='toJSON')field??=prop(n);
++   if(n.type==='CallExpression'){
++    const p=prop(n.callee);if(p==='push')repeated=true;
++    if(['int32','double','bool','string'].includes(p))type=p;
++    if(p==='decode')type=prop(n.callee.object);
++   }
++  });assert(field&&type,'Unresolved '+name+'.'+cs.test.value);
++  schema[name].push({number:cs.test.value,name:field,type,repeated});
++ }
++}
++const expected=JSON.parse(fs.readFileSync(__dirname+'/../math_schema.json','utf8'));
++assert.deepEqual(schema,expected,'Current original rcProto2 differs from the math schema');
++const report={ok:true,method:'field-by-field original protobuf decoder AST comparison',messages:Object.keys(schema).length,
++ fields:Object.values(schema).reduce((sum,fields)=>sum+fields.length,0),factory_sha256:crypto.createHash('sha256').update(source).digest('hex'),
++ schema_sha256:crypto.createHash('sha256').update(fs.readFileSync(__dirname+'/../math_schema.json')).digest('hex')};
++if(process.argv[4])report.carrier_sha256=crypto.createHash('sha256').update(fs.readFileSync(process.argv[4])).digest('hex');
++fs.writeFileSync(process.argv[3],JSON.stringify(report,null,2)+'\n');console.log(JSON.stringify(report));
+diff --git a/games/573/analysis/check_current_payloads.cjs b/games/573/analysis/check_current_payloads.cjs
+new file mode 100644
+index 00000000..9e52785e
+--- /dev/null
++++ b/games/573/analysis/check_current_payloads.cjs
+@@ -0,0 +1,23 @@
++// Independent current TADA rcProto2 encode/decode against newly captured math.
++const fs=require('fs'),path=require('path'),vm=require('vm'),assert=require('node:assert/strict'),crypto=require('crypto');
++const acorn=require('../../../node_modules/acorn'),pb=require('../../545/runtime/node_modules/protobufjs/minimal');
++const factorySource=fs.readFileSync(process.argv[2],'utf8'),context={};
++function walk(n){if(!n||typeof n!=='object')return;if(n.type==='Identifier'&&/^_0x[0-9a-f]+$/.test(n.name))context[n.name]=function(){};for(const v of Object.values(n)){if(Array.isArray(v))v.forEach(walk);else if(v&&typeof v==='object')walk(v);}}
++walk(acorn.parse('('+factorySource+')',{ecmaVersion:'latest'}));
++const factory=vm.runInNewContext('('+factorySource+')',context,{timeout:1000}),mod={exports:{}};
++factory({},name=>{assert.equal(name,'protobufjs/minimal');return Object.assign({},pb,{roots:{}});},mod,{},{});
++const codec=mod.exports.rcProto2;
++const clean=v=>Array.isArray(v)?v.map(clean):v&&typeof v==='object'?Object.fromEntries(Object.entries(v).filter(([k])=>k!=='_wire').map(([k,v])=>[k,clean(v)])):v;
++const report={ok:true,method:'current original rcProto2 decode/encode and named field comparison',factory_sha256:crypto.createHash('sha256').update(factorySource).digest('hex'),rounds:[]};
++for(const file of fs.readdirSync(process.argv[3]).filter(x=>/^\d+\.json$/.test(x)).sort()){
++ const obj=JSON.parse(fs.readFileSync(path.join(process.argv[3],file),'utf8'));
++ const reader=pb.Reader.create(Buffer.from(obj._wire));let payload;
++ while(reader.pos<reader.len){const tag=reader.uint32();if(tag>>>3===1)payload=reader.bytes();else reader.skipType(tag&7);}
++ assert(payload,'Missing game payload');
++ const decoded=codec.SpinAck.decode(payload);
++ assert.deepEqual(JSON.parse(JSON.stringify(codec.SpinAck.toObject(decoded,{defaults:true,arrays:true}))),clean(obj.data));
++ assert(Buffer.from(codec.SpinAck.encode(decoded).finish()).equals(payload),'Current original codec byte mismatch');
++ report.rounds.push(obj.roundIndexV2);
++}
++report.verified_rounds=report.rounds.length;assert(report.verified_rounds>0,'No new rounds captured');
++fs.writeFileSync(process.argv[4],JSON.stringify(report,null,2)+'\n');console.log(JSON.stringify(report));
+diff --git a/games/573/replay_pool.py b/games/573/replay_pool.py
+index d8693043..47833171 100644
+--- a/games/573/replay_pool.py
++++ b/games/573/replay_pool.py
+@@ -63,6 +63,7 @@ class ReplayPool:
+         self.selected = rounds.split(',') if rounds else []
+         self.watch, self.bonus_first = watch, bonus_first
+         self.signature, self.pools, self.metadata = None, {}, {}
++        self.excluded_verified_captures = []
+         self.refresh()
+ 
+     def refresh(self):
+@@ -70,6 +71,24 @@ class ReplayPool:
+             return self.pools
+         ids = self.selected or (sorted(p.stem for p in self.directory.glob('[0-9]*.json')
+                                       if p.stem.isdigit()) if self.source == 'math' else sorted(self.rows))
++        self.excluded_verified_captures = []
++        if not self.selected and self.source == 'math':
++            retained = []
++            for rid in ids:
++                if rid in self.rows:
++                    retained.append(rid)
++                    continue
++                origin = Path(__file__).parent / 'math_provenance' / (rid + '.json')
++                info = json.loads(origin.read_text()) if origin.exists() else {}
++                if (info.get('provider_game_id') == 573 and info.get('round_id') == rid
++                        and info.get('signature_verified') is True and info.get('complete_payload_roundtrip') is True
++                        and info.get('currency') == 'BRL'):
++                    # New BRL captures require their own init and captured request
++                    # pool; do not insert them into the historical IDR replay.
++                    self.excluded_verified_captures.append(rid)
++                else:
++                    raise ValueError('Unknown captured input/provenance for round ' + rid)
++            ids = retained
+         paths = [self.directory / (rid + '.json') for rid in ids]
+         signature = tuple((str(p), p.stat().st_mtime_ns, p.stat().st_size) for p in paths) if self.source == 'math' else tuple(ids)
+         if self.pools and self.signature == signature:
+diff --git a/games/573/replay_server.py b/games/573/replay_server.py
+index 489435ac..ad273698 100644
+--- a/games/573/replay_server.py
++++ b/games/573/replay_server.py
+@@ -12,14 +12,18 @@ os.environ.update(STATIC=str(HERE/'static'),HOST='127.0.0.1',PORT=str(PORT),TLS=
+ sys.path.insert(0,str(ROOT/'routex'));import server,fg5
+ sys.path.insert(0,str(HERE));from math_adapter import records,fields,field,varint,decode_message
+ from replay_pool import ReplayPool,action_key
++from sdk_compat import prepare as prepare_sdk, helper as sdk_helper, VERSION as SDK_VERSION
++SDK_ENABLED=os.environ.get('REPLAY_SDK_COMPAT','1')=='1'
++SDK_OUTPUT,SDK_REPORT=prepare_sdk() if SDK_ENABLED else ({},{'enabled':False})
+ ROWS=json.loads((HERE/'replay_samples.json').read_text());server.SAMPLES={}
+ for r in ROWS:server.SAMPLES.setdefault(r['type'],bytes.fromhex(r['raw_hex']))
+ server.SHARED_ROOT=server.STATIC_ROOT
+ server.origin_fetch_and_cache=lambda path:None
+-server.WASM_SHIM=(HERE/'replay_transport.js').read_text()+'\n'+(ROOT/'routex/err_probe_shim.js').read_text()+'\n'+(HERE/'replay_crypto.js').read_text()
++server.WASM_SHIM=(HERE/'replay_transport.js').read_text()+'\n'+(sdk_helper(PORT) if SDK_ENABLED else '')+'\n'+(ROOT/'routex/err_probe_shim.js').read_text()+'\n'+(HERE/'replay_crypto.js').read_text()
+ POOL=ReplayPool(ROWS,SOURCE,os.environ.get('MATH_DIR'),os.environ.get('SELECT_ROUNDS',''),os.environ.get('WATCH_MATH','1')!='0',os.environ.get('BONUS_FIRST','0')=='1')
+ STATE={'source':SOURCE,'network':'local-only; no upstream fallback','spins':0,'unsupported':0,'missing':[],'frontend_errors':[],'recent_spins':[], 'texture_format':TEXTURE_FORMAT,'texture_policy_applied':False,'texture_requests':{}}
+ clients={};lock=threading.Lock()
++STATE['sdk_compat']={**SDK_REPORT,'requests':{}}
+ 
+ def replace(buf,n,w,value):
+  replacement=field(n,w,value);out=bytearray();found=False
+@@ -60,6 +64,11 @@ server.SSO_JSON['profile'].update(id='573',aid=573,siteId=0,account='local-repla
+ 
+ class Handler(server.Handler):
+  def _send(self,code,body=b'',ctype='application/octet-stream',extra=None):
++  sdk_path=urlsplit(self.path).path.lstrip('/')
++  if code==200 and sdk_path in SDK_OUTPUT:
++   body=SDK_OUTPUT[sdk_path]
++   STATE['sdk_compat']['requests'][sdk_path]=STATE['sdk_compat']['requests'].get(sdk_path,0)+1
++   extra={**(extra or {}),'Cache-Control':'no-store','X-RC2-SDK':SDK_VERSION}
+   if TEXTURE_FORMAT!='auto' and 'javascript' in ctype and b'SUPPORT_TEXTURE_FORMATS:[' in body:
+    formats=['.webp','.jpg','.jpeg','.bmp','.png'] if TEXTURE_FORMAT=='webp' else ['.png','.jpg','.jpeg','.bmp','.webp']
+    body,n=re.subn(rb'SUPPORT_TEXTURE_FORMATS:\[[^\]]+\]',b'SUPPORT_TEXTURE_FORMATS:'+json.dumps(formats,separators=(',',':')).encode(),body)
+@@ -74,12 +83,14 @@ class Handler(server.Handler):
+   if ctype.startswith('text/')or'javascript'in ctype or'json'in ctype:
+    if 'charset='not in ctype:ctype+='; charset=utf-8'
+   if 'text/html'in ctype and body:
++   if SDK_ENABLED:body=body.replace(b'polyfills.bundle.5adbf.js"',('polyfills.bundle.5adbf.js?rc2_sdk='+SDK_VERSION+'"').encode())
+    badge='<div style="position:fixed;top:0;right:0;z-index:2147483647;background:#243545;color:#fff;font:12px sans-serif;padding:4px;pointer-events:none">573 本地重播 · 原局結果與餘額</div>'.encode()
+    body=body.replace(b'</body>',badge+b'</body>')
+   try:super()._send(code,body,ctype,extra)
+   except (BrokenPipeError,ConnectionResetError):pass
+  def status(self):
+-  self._send(200,json.dumps({**STATE,'pool_count':len(POOL.pools),'sample_count':sum(map(len,POOL.pools.values()))}).encode(),'application/json')
++  self._send(200,json.dumps({**STATE,'pool_count':len(POOL.pools),'sample_count':sum(map(len,POOL.pools.values())),
++                           'new_brl_captures_outside_idr_replay_snapshot':len(POOL.excluded_verified_captures)}).encode(),'application/json')
+  def auxiliary(self):
+   path=urlsplit(self.path).path
+   if path.startswith(('/vipservice/','/favoriteservice/','/rankingservice/','/subagentservice/','/promotionservice/','/longhu/','/smartnotice/','/eventservice/','/tournamentservice/')):
+diff --git a/games/573/sdk_compat.py b/games/573/sdk_compat.py
+new file mode 100644
+index 00000000..ccce6a52
+--- /dev/null
++++ b/games/573/sdk_compat.py
+@@ -0,0 +1,84 @@
++"""573 offline SDK compatibility: hash-pinned, reversible, game-scoped copies."""
++import hashlib
++import json
++from pathlib import Path
++
++HERE = Path(__file__).resolve().parent
++PLANS = json.loads((HERE / 'sdk_sources.json').read_text())
++VERSION = '20261203-datefix1'
++
++
++def sha(data):
++    return hashlib.sha256(data).hexdigest()
++
++
++def adapt(relative, data):
++    plan = PLANS[relative]
++    if sha(data) != plan['sha256']:
++        raise ValueError('Unsupported 573 SDK source: ' + relative)
++    source = data.decode('utf-8')
++    end = plan['root_end']
++    if source[:end].count('globalThis') != 2:
++        raise ValueError('SDK root marker mismatch')
++    pairs = [(plan['reader'], plan['replacement']),
++             (plan['date_lock']['reader'], plan['date_lock']['replacement'])]
++    out = source[:end].replace('globalThis', '__rc2RootX') + source[end:]
++    for before, after in pairs:
++        if out.count(before) != 1 or len(after) > len(before):
++            raise ValueError('SDK marker mismatch: ' + relative)
++        out = out.replace(before, after.ljust(len(before)))
++    if len(out.encode('utf-16-le')) != len(source.encode('utf-16-le')):
++        raise ValueError('Protected source length changed')
++    restored = out
++    for before, after in reversed(pairs):
++        restored = restored.replace(after.ljust(len(before)), before)
++    restored = restored.replace('__rc2RootX', 'globalThis')
++    if restored != source:
++        raise ValueError('SDK source restoration failed')
++    return out.encode('utf-8')
++
++
++def prepare():
++    """Validate all inputs before writing only reproducible private copies."""
++    output = {rel: adapt(rel, (HERE / 'static' / rel).read_bytes()) for rel in PLANS}
++    report = {'version': VERSION, 'scope': '573 localhost replay only', 'files': {}}
++    for relative, data in output.items():
++        target = HERE / 'replay/sdk_compat' / relative
++        target.parent.mkdir(parents=True, exist_ok=True)
++        target.write_bytes(data)
++        report['files'][relative] = {'source_sha256': PLANS[relative]['sha256'],
++                                     'output_sha256': sha(data), 'bytes': len(data)}
++    return output, report
++
++
++def helper(port):
++    # UAT-named documents work only when served by this explicit local port.
++    # No prototype-wide Function.toString or Date replacement.
++    gate = ("location.protocol==='http:'&&location.port===" + json.dumps(str(port)) +
++            "&&['127.0.0.1','localhost','uat-wbgame.jlfafafa3.com'].indexOf(location.hostname)!==-1" +
++            "&&/^\\/rc2(?:\\/|$)/.test(location.pathname)")
++    pairs = [('__rc2RootX', 'globalThis')]
++    for plan in PLANS.values():
++        for before, after in [(plan['reader'], plan['replacement']),
++                              (plan['date_lock']['reader'], plan['date_lock']['replacement'])]:
++            pairs.append((after.ljust(len(before)), before))
++    code = 'var _h=' + gate + ';\n'
++    code += "var __rc2RootX=(function(){var real=globalThis;if(!_h||location.hostname==='uat-wbgame.jlfafafa3.com')return real;var get=Reflect.get,set=Reflect.set;"
++    code += "var loc=new Proxy(real.location,{get:function(t,k){if(k==='hostname')return 'uat-wbgame.jlfafafa3.com';var v=get(t,k,t);return typeof v==='function'?v.bind(t):v;}});var bound=new Map(),keys=new Set(['addEventListener','removeEventListener','dispatchEvent','fetch','btoa','atob','getComputedStyle','matchMedia','postMessage','setTimeout','setInterval','clearTimeout','clearInterval','requestAnimationFrame','cancelAnimationFrame','queueMicrotask']);"
++    code += "return new Proxy(real,{get:function(t,k){var v=get(t,k,t);if(v===real.location)return loc;if(typeof v==='function'&&(keys.has(k)||(!Object.prototype.hasOwnProperty.call(v,'prototype')&&Function.prototype.toString.call(v).indexOf('[native code]')!==-1))){if(!bound.has(v))bound.set(v,v.bind(t));return bound.get(v);}return v;},set:function(t,k,v){return set(t,k,v,t);}});})();\n"
++    code += 'var _j=function(f,o){var s=f.call(o);'
++    for after, before in pairs:
++        code += 's=s.split(' + json.dumps(after) + ').join(' + json.dumps(before) + ');'
++    code += 'return s;};\n'
++    # Query version also invalidates immutable cached originals.
++    code += '(function(){if(!_h)return;var paths=' + json.dumps(['/' + x for x in PLANS]) + ';'
++    code += "function fix(v){try{var u=new URL(v,location.href);if(u.origin===location.origin&&paths.indexOf(u.pathname)!==-1){u.searchParams.set('rc2_sdk'," + json.dumps(VERSION) + ");return u.href;}}catch(e){}return v;}"
++    code += "var p=HTMLScriptElement.prototype,d=Object.getOwnPropertyDescriptor(p,'src');if(d&&d.set&&d.configurable)Object.defineProperty(p,'src',Object.assign({},d,{set:function(v){d.set.call(this,fix(v));}}));"
++    code += "var o=XMLHttpRequest.prototype.open;XMLHttpRequest.prototype.open=function(m,u){arguments[1]=fix(u);return o.apply(this,arguments)};"
++    code += "var f=window.fetch;if(f)window.fetch=function(i,n){if(typeof i==='string')i=fix(i);else if(i&&i.url){var u=fix(i.url);if(u!==i.url)i=new Request(u,i);}return f.call(this,i,n);};})();\n"
++    return code
++
++
++if __name__ == '__main__':
++    _, report = prepare()
++    print(json.dumps(report, indent=2))
+diff --git a/games/573/sdk_sources.json b/games/573/sdk_sources.json
+new file mode 100644
+index 00000000..fb711c0d
+--- /dev/null
++++ b/games/573/sdk_sources.json
+@@ -0,0 +1,35 @@
++{
++  "astarte2/3.8/web-mobile/src/chunks/bundle.83950.js": {
++    "sha256": "c6096b671e01cf0eca664241ae0746734d7b13716b052af83eac4c6955d23239",
++    "root_end": 874,
++    "reader": "c$9.call(k0v)",
++    "replacement": "_j(c$9,k0v)",
++    "date_lock": {
++      "reader": "U1t=T6D(G_h)",
++      "replacement": "U1t=_h",
++      "scope": "573 local replay only; exact source SHA256; no live endpoints"
++    }
++  },
++  "astarte2/3.8/web-mobile/assets/other/index.5a234.js": {
++    "sha256": "101f81cffbc2f1d12b332f5ffd54547deaea06d71050ba5bfa2a0acd1b6a160b",
++    "root_end": 874,
++    "reader": "Q_v.call(D$l)",
++    "replacement": "_j(Q_v,D$l)",
++    "date_lock": {
++      "reader": "k_r=v$R(s6v)",
++      "replacement": "k_r=_h",
++      "scope": "573 local replay only; exact source SHA256; no live endpoints"
++    }
++  },
++  "astarte2/3.8/web-mobile/assets/jiliMain/index.0c080.js": {
++    "sha256": "0cacca2d3107a072be161a146ba6a6ec1461edbd43e3286f6b6d7d6f394c459a",
++    "root_end": 848,
++    "reader": "F8h.call(H3E)",
++    "replacement": "_j(F8h,H3E)",
++    "date_lock": {
++      "reader": "D8I=H5j(k_M)",
++      "replacement": "D8I=_h",
++      "scope": "573 local replay only; exact source SHA256; no live endpoints"
++    }
++  }
++}
+diff --git a/games/573/verify_sdk.py b/games/573/verify_sdk.py
+new file mode 100644
+index 00000000..aba5d73b
+--- /dev/null
++++ b/games/573/verify_sdk.py
+@@ -0,0 +1,61 @@
++"""Offline SDK source/guard checks. Does not execute protected SDK bodies."""
++import json
++from pathlib import Path
++import subprocess
++import tempfile
++from sdk_compat import HERE, PLANS, adapt, helper, prepare
++
++output, report = prepare()
++rows = []
++for relative, data in output.items():
++    original = (HERE / 'static' / relative).read_bytes()
++    try:
++        adapt(relative, original + b' ')
++    except ValueError:
++        pass
++    else:
++        raise AssertionError('Unknown source was accepted')
++    rows.append({'original': original.decode(), 'patched': data.decode()})
++
++test = r'''
++const vm=require('node:vm'),assert=require('node:assert/strict'),fs=require('node:fs');
++const fixture=JSON.parse(fs.readFileSync(process.argv[2],'utf8'));
++function context(host,path,port,protocol='http:') {
++ const c=vm.createContext({URL,location:{hostname:host,pathname:path,port,protocol,origin:protocol+'//'+host+':'+port,href:protocol+'//'+host+':'+port+path}});
++ vm.runInContext(`var window=globalThis;function HTMLScriptElement(){};Object.defineProperty(HTMLScriptElement.prototype,'src',{configurable:true,get:function(){return this._src},set:function(v){this._src=v}});function XMLHttpRequest(){};XMLHttpRequest.prototype.open=function(){};var nativeDate=Date,nativeToString=Function.prototype.toString;`,c);
++ vm.runInContext(fixture.helper,c,{timeout:1000});return c;
++}
++for(const [h,p,port,proto,allowed] of [
++ ['127.0.0.1','/rc2/','8574','http:',true],['localhost','/rc2/','8574','http:',true],
++ ['uat-wbgame.jlfafafa3.com','/rc2/','8574','http:',true],
++ ['example.com','/rc2/','8574','http:',false],['127.0.0.1','/fg5/','8574','http:',false],
++ ['127.0.0.1','/rc2/','8575','http:',false],['127.0.0.1','/rc2/','8574','https:',false]]) {
++ const c=context(h,p,port,proto);assert.equal(c._h,allowed);
++ assert(vm.runInContext('nativeDate===Date&&nativeToString===Function.prototype.toString',c));
++}
++const c=context('127.0.0.1','/rc2/','8574');
++for(const row of fixture.rows) {
++ c.reader=()=>row.patched;
++ assert.equal(vm.runInContext('_j(reader,null)',c),row.original);
++ new vm.Script(row.patched); // syntax only, never runs destructive original code
++}
++console.log(JSON.stringify({scope_cases:7,source_restorations:fixture.rows.length,syntax_checks:fixture.rows.length,global_Date_and_toString_unchanged:true}));
++'''
++with tempfile.TemporaryDirectory(prefix='573-sdk-') as temp:
++    directory = Path(temp)
++    script, fixture = directory / 'check.cjs', directory / 'fixture.json'
++    script.write_text(test)
++    fixture.write_text(json.dumps({'helper': helper(8574), 'rows': rows}))
++    done = subprocess.run(['node', '--max-old-space-size=192', str(script), str(fixture)],
++                          capture_output=True, text=True, timeout=30, check=True)
++    report['checks'] = json.loads(done.stdout)
++report['unknown_sources_rejected'] = len(rows)
++report['protected_bodies_executed'] = False
++target = HERE / 'sdk_validation.json'
++if target.exists():
++    previous = json.loads(target.read_text())
++    if previous.get('version') == report['version'] and previous.get('files') == report['files']:
++        # Retain separately collected acceptance only for the exact same build.
++        report = {**previous, **report}
++target.write_text(json.dumps(report, indent=2) + '\n')
++print(json.dumps(report['checks']))
+diff --git a/games/573/bounded_sdk_check.py b/games/573/bounded_sdk_check.py
+new file mode 100644
+index 00000000..a0f2b0be
+--- /dev/null
++++ b/games/573/bounded_sdk_check.py
+@@ -0,0 +1,69 @@
++"""One local replay server, 900-second hard limit, exact process-group cleanup."""
++import datetime
++import ctypes
++import json
++import os
++from pathlib import Path
++import signal
++import subprocess
++import sys
++import time
++
++HERE = Path(__file__).resolve().parent
++RUN = HERE / 'replay/datecheck'
++RUN.mkdir(parents=True, exist_ok=True)
++stop = RUN / 'stop'
++stop.unlink(missing_ok=True)
++record = {'task': '573 offline SDK acceptance', 'started_at': datetime.datetime.now().astimezone().isoformat(),
++          'cwd': str(HERE.parent.parent), 'timeout_seconds': 900, 'server_memory_bytes': 512 * 1024**2,
++          'concurrency': 1, 'upstream': False, 'log': str(RUN / 'server.log')}
++
++libproc = ctypes.CDLL('/usr/lib/libproc.dylib', use_errno=True)
++def resident_bytes(pid):
++    # Darwin proc_taskinfo begins with virtual_size and resident_size (uint64).
++    buffer = ctypes.create_string_buffer(256)
++    count = libproc.proc_pidinfo(pid, 4, 0, buffer, len(buffer))
++    if count < 16:
++        raise RuntimeError('Cannot monitor child memory; stopping acceptance')
++    return ctypes.c_uint64.from_buffer(buffer, 8).value
++
++def interrupted(signum, frame):
++    raise KeyboardInterrupt
++
++for sig in [signal.SIGTERM, signal.SIGINT, signal.SIGALRM]:
++    signal.signal(sig, interrupted)
++signal.alarm(900)
++with (RUN / 'server.log').open('w') as log:
++    proc = subprocess.Popen([sys.executable, '-B', '-u', str(HERE / 'replay_server.py')],
++                            cwd=HERE.parent.parent, env=dict(os.environ, REPLAY_PORT='8574', REPLAY_SDK_COMPAT='1'),
++                            stdout=log, stderr=log, start_new_session=True)
++    record.update(pid=proc.pid, pgid=proc.pid)
++    (RUN / 'receipt.json').write_text(json.dumps(record, indent=2) + '\n')
++    print('573 bounded server started, pid=%d, hard timeout=900s' % proc.pid, flush=True)
++    try:
++        while proc.poll() is None and not stop.exists():
++            rss = resident_bytes(proc.pid)
++            record['peak_resident_bytes'] = max(rss, record.get('peak_resident_bytes', 0))
++            if rss > record['server_memory_bytes']:
++                raise RuntimeError('Server exceeded memory limit')
++            time.sleep(.5)
++    except KeyboardInterrupt:
++        pass
++    finally:
++        try:
++            os.killpg(proc.pid, signal.SIGTERM)
++        except ProcessLookupError:
++            pass
++        try:
++            proc.wait(timeout=5)
++        except subprocess.TimeoutExpired:
++            os.killpg(proc.pid, signal.SIGKILL)
++            proc.wait(timeout=5)
++        record.update(stopped_at=datetime.datetime.now().astimezone().isoformat(), exit_code=proc.returncode)
++        try:
++            os.killpg(proc.pid, 0)
++            record['process_group_gone'] = False
++        except ProcessLookupError:
++            record['process_group_gone'] = True
++        (RUN / 'receipt.json').write_text(json.dumps(record, indent=2) + '\n')
++        print('573 cleanup: ' + json.dumps(record), flush=True)
+diff --git a/replay_573.py b/replay_573.py
+index 1058a407..5798b034 100644
+--- a/replay_573.py
++++ b/replay_573.py
+@@ -4,13 +4,13 @@ import argparse,json,os,socket,subprocess,sys,time,urllib.request
+ from pathlib import Path
+ ROOT=Path(__file__).resolve().parent;GAME=ROOT/'games/573'
+ if __name__=='__main__':
+- ap=argparse.ArgumentParser();ap.add_argument('--source',choices=['math','wire'],default='math');ap.add_argument('--port',type=int,default=8574);ap.add_argument('--rounds',default='');ap.add_argument('--bonus-first',action='store_true');ap.add_argument('--math-dir');ap.add_argument('--no-watch-math',action='store_true');ap.add_argument('--no-browser',action='store_true');ap.add_argument('--texture-format',choices=['auto','webp','png'],default='auto',help='Test uncompressed/browser fallback without ASTC; original files stay unchanged');args=ap.parse_args()
++ ap=argparse.ArgumentParser();ap.add_argument('--source',choices=['math','wire'],default='math');ap.add_argument('--port',type=int,default=8574);ap.add_argument('--rounds',default='');ap.add_argument('--bonus-first',action='store_true');ap.add_argument('--math-dir');ap.add_argument('--no-watch-math',action='store_true');ap.add_argument('--no-browser',action='store_true');ap.add_argument('--sdk-compat',action='store_true',default=True,help='Enable hash-pinned local SDK compatibility (default)');ap.add_argument('--no-sdk-compat',dest='sdk_compat',action='store_false',help='Use archived unmodified SDKs for diagnosis');ap.add_argument('--texture-format',choices=['auto','webp','png'],default='auto',help='Test uncompressed/browser fallback without ASTC; original files stay unchanged');args=ap.parse_args()
+  if not(GAME/'replay_samples.json').exists():subprocess.run([sys.executable,'-B',str(GAME/'build_replay_samples.py')],check=True)
+  with socket.socket()as sock:
+   if sock.connect_ex(('127.0.0.1',args.port))==0:raise SystemExit('Replay port occupied. Use --port or stop its existing replay.')
+  rounds=args.rounds
+ 
+- env=dict(os.environ,REPLAY_PORT=str(args.port),REPLAY_SOURCE=args.source,SELECT_ROUNDS=rounds,WATCH_MATH='0'if args.no_watch_math else '1',BONUS_FIRST='1'if args.bonus_first else '0',REPLAY_TEXTURE_FORMAT=args.texture_format)
++ env=dict(os.environ,REPLAY_PORT=str(args.port),REPLAY_SOURCE=args.source,SELECT_ROUNDS=rounds,WATCH_MATH='0'if args.no_watch_math else '1',BONUS_FIRST='1'if args.bonus_first else '0',REPLAY_TEXTURE_FORMAT=args.texture_format,REPLAY_SDK_COMPAT='1'if args.sdk_compat else '0')
+  if args.math_dir:env['MATH_DIR']=str(Path(args.math_dir).resolve())
+  server=subprocess.Popen([sys.executable,'-B','-u',str(GAME/'replay_server.py')],env=env);browser=None
+  try:
+diff --git a/games/573/README.md b/games/573/README.md
+index 01a2c717..93253eae 100644
+--- a/games/573/README.md
++++ b/games/573/README.md
+@@ -1,3 +1,63 @@
++# 2026-12-03：BRL／TADA 新場次收包已驗收
++
++這是實際 UAT 新登入與新轉局，並非本地 replay。測試玩家 `tryplayer004brl`、代理 `zh1`、幣別 BRL；來源表為 account_registry.json 指向的 JF 表 JFS-BRL 列。測試點數已由使用者手動加值；本輪由使用者操作轉局及購買。
++
++實測 15 局：一般 10、extra bet 3、50倍／100倍內購各 1。69 筆回應重新驗章／解密通過，15 局在 finish 前已即時寫出 math；原始請求、完整回應及本次原始 rcProto2 均完成 byte round-trip，錯誤 0。兩筆購買均演出結束，末段剩餘次數為 0。去憑證收據為 `capture_validation_20261203.json`。
++
++## 給接收方本地 AI 的設定與操作
++
++程式差異檔為 `capture_tools_20261203.patch`，只包含相關程式、說明與無憑證範例，不含私人設定、sessions、金鑰或本次 math 資料。v2 結構可能不同，先讓 AI 核對路徑及既有改動再移植，不能未審閱就強制套用。
++
++1. 複製 `capture_config.brl.example.json` 為同目錄的 `capture_config.brl.local.json`，從來源表取 JFS-BRL 的現有 Token 填入私有設定。不要改根目錄共用 config.json，也不要把 Token、SSO URL、key、GRV 或 webcap 內容交付或提交版本庫。這個範例的完整 game_id 為 `111000573`，不是平台編號 1837。
++2. 本次實際路由：document `uat-wbgame.tadagaming.com/rc2/`、be `uat-wbwebapi.tadagaming.com`、gs `uat-wbslot-fd.tadagaming.com`、platform `uat-platform.tadagaming.com`。`capture_profile.py` 逐項核對 LoginGame 原樣回傳值，未知路由拒絕；不能沿用舊 JILI/IDR 的固定 host。
++3. 每次新登入建立獨立 webcap session、素材目錄及金鑰。新前端從該次 document origin 的入口、版本表與 config 取得；本次實際為 SDK `0e5f5`、other `8f015`、tadaMain `f95a7`。**真站收包沒有套用下方的封存 replay 日期補丁**，而是使用當前原站版本。每次準備會抽出該版原始 codec，逐欄比對 573 schema；不符就保留來源、阻止 math。
++4. 必須先關 VPN／確認台灣出口，取得全新 URL，再準備素材與 server，最後連 São Paulo／確認成功，立刻開專用視窗。不要反覆使用舊 URL。前兩輪延遲後停在 MSG103；第三輪待命視窗快速啟動，在取 URL 約 62 秒後成功 SSO。這支持縮短等待，但不是量測出的固定 Token 有效期限，也沒有證明所有 MSG103 都是過期。
++
++macOS 本機已驗收的指令（都在專案根目錄）：
++
++```sh
++# 操作人員先開此待命程式；會等待下一次新登入與 vpn_ready，不會立即開頁。
++.venv/bin/python -B games/573/open_capture.py --wait-for-new-login
++```
++
++另一個受管理的終端／AI 工作：
++
++```sh
++# 確認 VPN 關閉後
++LOGIN_RETRIES=1 .venv/bin/python -B games/573/login_capture.py
++.venv/bin/python -B games/573/refresh_capture_assets.py
++# 若已留有相同 TADA 版本的前次 session，可在上一條加 --reuse-session <session絕對路徑>
++# 工具仍會重新取得入口／版本／遊戲 config 及 codec，逐項驗來源與 SHA，絕不重用登入金鑰。
++.venv/bin/python -B games/573/run_capture_server.py
++```
++
++確認 São Paulo 已連線後，在本次 session 建立 `vpn_ready`，待命程式才會自動開啟新 URL。沒有使用待命程式時，可在確認 VPN 後直接執行 `open_capture.py`，但應盡快開啟。所有程式都以這次 `login_session.local.json` 指向的 session 為準，不能混用 `current_session.txt` 或舊金鑰。建立 marker 的等效 Python：
++
++```python
++import json
++from pathlib import Path
++launch = json.loads(Path('games/573/login_session.local.json').read_text())
++Path(launch['capture_session'], 'vpn_ready').touch()  # 僅在已實際確認 São Paulo 後
++```
++
++進場後由操作人員轉局。觀察 `webcap/<session>/capture_status.json`：actual_currency 必須為 BRL、verified_success_spins 與 published 應同步增加、errors 應為 0。每局立即產生 `math/<單號>.json`，新程式另寫 `request_math/<單號>.json` 與 `math_provenance/<單號>.json`。已被機率修改的同單號檔不覆寫，衝突與原始結果留在 session。結束時關專用 Chrome，在該 session 建立 stop 或停止 bounded server，再執行：
++
++```sh
++.venv/bin/python -B games/573/finish_capture.py
++```
++
++finish 只重驗／補轉，不是首次輸出 math 的必要步驟。本機代理憑證檢查仍開啟；任何安全提示須由操作人員自行核對處理，不能加入 ignore-certificate-errors。server 預設 900 秒、512MiB 監控；Chrome 另有 900 秒及 1536MiB 群組監控，逾時會收尾，續抓須新登入。
++
++## v2／Windows 移植邊界
++
++對方的 jili_hack_tool_v2 不在本機，不能宣稱已直接修改或在其 Windows 驗收。請其 AI 沿用 v2 的本機代理及瀏覽器生命週期工具，移植本款 `capture_profile.py`、新登入／前端刷新、`capture_server.py`、`capture_network.js`、即時 exporter、request adapter 及 finish 的驗證邏輯。`open_capture.py` 的 Chrome 路徑／ps／程序群組與 `run_capture_server.py` 的 Darwin libproc 必須換成該系統的等效受限機制，不能原樣貼到 Windows。
++
++前端分析使用 `analysis/decode_strings.cjs`、`extract_codec.cjs`、`verify_current_codec.cjs`、`check_current_payloads.cjs`，需要專案現有 acorn 與 protobufjs/minimal。此處 protobufjs 只是共用 runtime，不使用 545 的遊戲 schema。若 v2 模組位置不同，調整 require 路徑，仍用 573 的原始 codec 與 schema。
++
++新舊幣別來源見 math/INTERFACE.md；BRL 新局不會自動加入歷史 IDR replay。這次驗收的是 macOS Chrome 新場次收包，不代表 Windows 或當前 TADA 全素材依賴圖已驗收。
++
++---
++
+ # 幸運金幣2 — JILI 573／需求平台標籤 1837
+ 
+ 2026-11-06 在 Joyfun CMS 以「幸运金币2」精確查詢，唯一結果為 `111000573`；新 LoginGame 回傳 `/rc2/?gameID=573`。證據見 mapping.json。平台標籤 1837 來自本次需求，不能把其他同名 ID 714 視為本款。
+@@ -101,3 +161,26 @@ Login config, authenticated captures, current_session pointers, profiles, logs a
+ 本輪累計補回 1156 個有原始 UUID／版本／副檔名或已驗證同檔來源的素材；未覆寫既有檔案。來源、SHA256及下載失敗記錄見 `asset_repairs.json`，剩餘逐檔清單見 `asset_unresolved.json`。原始清單仍缺 257 項；包含可選／歷史 bundle，不能直接視為當前模式必然會觸發的錯誤。
+ 
+ 實際 replay HTTP：4512 項有效、0 項錯誤；WebP 325/325 通過格式、尺寸與 HTTP 核對。另有 220 筆未覆蓋項目（含未解析 binary packs／副檔名），所以未宣稱完整素材或 Windows 實機驗收。本輪未重跑瀏覽器長時間演出。
++# 573 SDK 日期鎖相容修正（2026-12-03）
++
++這版沿用 696 的 `_h` 環境旗標及 `_j` 原始來源還原方式；已通過使用者原生 Chrome 進場與至少 9 局一般連轉確認，replay 預設啟用。`--sdk-compat` 保留相容，診斷原始過期版本用 `--no-sdk-compat`。完整收據見 `sdk_validation.json`；這次不是 Windows 或新版 TADA 收包驗收。
++
++給本地 AI 的操作與限制：
++
++1. 先讀專案 AGENTS.md、RUNBOOK.md 及本款素材報告。平台 1837 對應 JILI **573**，入口為 `/rc2/`；不要混用其他款的 schema、幣別或登入 session。
++2. 本次實際驗收的是封存入口： `rc2/index.badd3.js`、`application.49cb1.js`、`assets/main/index.ade01.js`。3.8 `versions.json` 指向 `bundle.83950.js`、`other/index.5a234.js`、`jiliMain/index.0c080.js`。三份 SDK 的來源 SHA256、精確判斷式及來源讀取位置在 `sdk_sources.json`；已逐檔與 1836 的既有方案核對為相同來源。
++3. 在專案根目錄執行下列命令。Windows 將 `python3` 換成 `python`；靜態檢查還需要已安裝的 Node.js。不要執行其他遊戲的 prepare.py 覆蓋本款資源。
++
++```sh
++python3 -B games/573/verify_sdk.py
++python3 -B replay_573.py --sdk-compat
++```
++
++4. `sdk_compat.py` 先驗全部來源雜湊，才生成 `games/573/replay/sdk_compat/` 的可重建私有副本。修正等長、可還原；不改 `static` 原檔、不改系統時間、Date 或全域 Function.prototype.toString。修正只限定 `/rc2/`、該次指定的本機 HTTP port 與列明主機；不適用 HTTPS 真站。載入 query 增加 `rc2_sdk=20261203-datefix1`，SDK HTTP 回應另設 no-store。
++5. 使用啟動器開啟的專用原生 Chrome；不要拿普通 localhost 分頁通過／失敗替代此驗收。先確認主遊戲、實際 SDK 請求版本及錯誤紀錄，再測一般與已收的 extra Bonus、兩種購買回放。這些全部為離線 mock；不需要真 token、VPN 或真站點數。完成後關閉專用 Chrome，停止本次 server。
++6. 若仍有 `j-002-00003`，先保存實際載入 URL 路徑（去掉登入憑證）、SHA256、console／server 記錄，查是否還有未覆蓋 SDK。若出現 `j-016-00079`，保留為另一個防護問題，不能宣稱日期鎖已驗收。不要把日期判斷全部改 true、修改全域 Date，或在未知版本上猜替換位置。
++7. 本修正**沒有**處理 BRL／TADA 最新前端。此前 TADA 入口曾觀察到 `bundle.0e5f5.js`，不在本修正白名單內；對方若載入這版，須按該版原始檔重新定位與驗證，不能改檔名套用 83950，也不能把本地 IDR 樣本當成 BRL 實包。
++
++本次驗證：三份來源完整還原與語法檢查通過，7 個環境範圍案例通過，未知來源拒絕；三份 SDK 的本機 HTTP 200、MIME、完整 bytes／SHA256 通過。187 局 math 與 wire 各測 191 次加密回放，協定／餘額／循環檢查通過。內建瀏覽器只載入第一份 SDK 後失去回應，server 留有 `j-016-00079`，不列為通過。另由使用者執行啟動器開啟專用原生 Chrome，三份 SDK 均載入，使用者確認進轉盤並提供 v_124_15 遊戲及轉局日誌截圖，後端至少 9 局成功一般轉局、unsupported=0、missing=[]。原生測試保留一筆無詳細內容的 generic error，未妨礙進場及連轉，原因尚未定位；extra Bonus 與兩種購買演出未於這次重驗，舊驗收不改日期。
++
++素材另查：WebP 325/325 有效且 HTTP 通過；完整清單仍列 257 缺項、220 未覆蓋項，已存在資源的 replay HTTP 4512/4512 通過。清單缺項含歷史／可選依賴，不能推定全部會在當前模式觸發；亦不能稱完整素材或 Windows 實機已驗收。
+diff --git a/games/573/math/INTERFACE.md b/games/573/math/INTERFACE.md
+index 23051031..ddf9aaf2 100644
+--- a/games/573/math/INTERFACE.md
++++ b/games/573/math/INTERFACE.md
+@@ -35,3 +35,14 @@
+ ## 實扣與 Bonus 覆蓋
+ 
+ 104 局一般下注中，103 組相鄰餘額核對均為基本 bet 的 1 倍；75 局 extra bet 中，74 組相鄰餘額核對均為基本 bet 的 1.5 倍。核對式為前局 postMoney + 本局 data.TotalWin - 本局 postMoney；各 session 首局未納入。extra bet 計算實扣與 RTP 分母不可只使用基本 bet。第二批有一筆多段 RoundQueue／GetBonus／BonusTotalRound／BonusTotalWin 樣本，具體末段狀態與局號見 ../coverage.json。這是有限樣本的實測，不代表所有特殊模式或理論機率已覆蓋。
++# 2026-12-03 BRL 新場次補充
++
++已在 TADA UAT 的獨立新登入擷取 15 局：一般 10、extra bet 3、50倍／100倍內購各 1。15 局均在 finish 前即時寫入 math，並通過簽章、完整回應 payload round-trip、原始請求 round-trip 及本次 TADA 原始 rcProto2 的獨立重編碼比對。schema 與本款既有 7 個 message／36 個欄位相同；保留未知欄位及原始表示。
++
++現在本目錄同時包含歷史 IDR 187 局與新 BRL 15 局，**不得把整個資料夾視為同一幣別做金額或 RTP 計算**。新局幣別由已驗章 type=1 初始化 f1.f2 確認為 BRL；來源見 `../math_provenance/<單號>.json`、`../math_sources.json` 與 `../capture_validation_20261203.json`。
++
++原始 SPIN 請求另有 `../request_math/<單號>.json`，由 `request_adapter.py` 雙向轉換並完整 byte round-trip。extra bet 的回應下注回顯仍可能省略請求欄位；需要真實輸入時讀這份請求，不把稀疏回顯誤當作關閉 extra bet。請求檔只有遊戲業務 action，不含登入 Token 或加密信封。
++
++本批基本 bet=1.2；觀察到一般實扣 1.2、extra 實扣 1.8、兩種購買實扣 60／120。這是本批原幣別實包與相鄰餘額的核對結果，不是通用倍率假設。兩筆購買的 RoundQueue 為 13／7 段，最後 BonusRemainRound 均為 0。
++
++既有本地 replay 維持歷史 IDR 的 187 局及其初始化／請求池，明確排除有來源標記的新 BRL 局；本次沒有把 BRL 局混入 IDR replay。新 BRL 批次的專用 replay 尚未建立，抓包／即時 math 可獨立使用。

@@ -63,6 +63,7 @@ class ReplayPool:
         self.selected = rounds.split(',') if rounds else []
         self.watch, self.bonus_first = watch, bonus_first
         self.signature, self.pools, self.metadata = None, {}, {}
+        self.excluded_verified_captures = []
         self.refresh()
 
     def refresh(self):
@@ -70,6 +71,24 @@ class ReplayPool:
             return self.pools
         ids = self.selected or (sorted(p.stem for p in self.directory.glob('[0-9]*.json')
                                       if p.stem.isdigit()) if self.source == 'math' else sorted(self.rows))
+        self.excluded_verified_captures = []
+        if not self.selected and self.source == 'math':
+            retained = []
+            for rid in ids:
+                if rid in self.rows:
+                    retained.append(rid)
+                    continue
+                origin = Path(__file__).parent / 'math_provenance' / (rid + '.json')
+                info = json.loads(origin.read_text()) if origin.exists() else {}
+                if (info.get('provider_game_id') == 573 and info.get('round_id') == rid
+                        and info.get('signature_verified') is True and info.get('complete_payload_roundtrip') is True
+                        and info.get('currency') == 'BRL'):
+                    # New BRL captures require their own init and captured request
+                    # pool; do not insert them into the historical IDR replay.
+                    self.excluded_verified_captures.append(rid)
+                else:
+                    raise ValueError('Unknown captured input/provenance for round ' + rid)
+            ids = retained
         paths = [self.directory / (rid + '.json') for rid in ids]
         signature = tuple((str(p), p.stat().st_mtime_ns, p.stat().st_size) for p in paths) if self.source == 'math' else tuple(ids)
         if self.pools and self.signature == signature:
