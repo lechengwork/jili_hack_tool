@@ -108,6 +108,8 @@ git apply games/573/capture_tools_20261203.patch
 | shared SDK | `bundle.0e5f5.js` |
 | 其他版本 | other `8f015`、tadaMain `f95a7`、extra `ed9ff` |
 
+**region 與實際遊戲 endpoint 補充（13:37 回報後核對）：** 上午成功 session 的入口也是 `region=na`。上表 `gs` 是入口 query 解碼值；瀏覽器實際送出的 69 筆遊戲請求全部為 `https://uat-wbslot-fd-na.tadagaming.com/rc2/req`，均 HTTP 200 並完成簽章驗證。不要因實際 host 多了 `-na` 就改回無區域 host，更不要把 `region=na` 自行改成 br。region 參數與 São Paulo VPN 出口是不同層次；保留原站回傳與 SDK 選路結果。
+
 `capture_profile.py` 會解析並核對回傳 query 的路由（包含反轉 host 表示），拒絕未知路由及重複關鍵參數。不要沿用舊 IDR／JILI 固定 host，也不要自行把 apiId 改成另一個帳號的值。
 
 `refresh_capture_assets.py` 依本次入口取得版本表、config、shared bundles、main carrier，抽出原始 `rcProto2`，逐欄比對本款 schema。相同檔名不代表相同內容。本輪 `rc2/assets/main/index.ade01.js` 的 SHA256 為：

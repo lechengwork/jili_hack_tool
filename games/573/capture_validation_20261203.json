@@ -14,7 +14,11 @@
     "document_host": "uat-wbgame.tadagaming.com",
     "backend_host": "uat-wbwebapi.tadagaming.com",
     "game_host": "uat-wbslot-fd.tadagaming.com",
-    "platform_host": "uat-platform.tadagaming.com"
+    "platform_host": "uat-platform.tadagaming.com",
+    "region": "na",
+    "observed_game_request_host": "uat-wbslot-fd-na.tadagaming.com",
+    "observed_game_request_path": "/rc2/req",
+    "observed_game_request_count": 69
   },
   "sdk_version": "0e5f5",
   "codec_validation": {
