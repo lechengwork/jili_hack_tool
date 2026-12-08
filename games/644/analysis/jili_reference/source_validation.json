@@ -1,0 +1,14 @@
+{
+  "origin": "https://uat-wbgame.jlfafafa3.com",
+  "files": {
+    "gme": {
+      "sha256": "e781755770cfefb00a21c8ba9c2b3b84ccdac856a2db6c58d0954cd62afdc149",
+      "bytes": 46678,
+      "url": "https://uat-wbgame.jlfafafa3.com/gme/"
+    }
+  },
+  "reference_only": true,
+  "interchangeability_verified": false,
+  "status": "blocked",
+  "error": "FileExistsError: [Errno 17] File exists: '/Users/dyson/Downloads/jili_hack_tool/games/644/analysis/jili_reference/gme'"
+}

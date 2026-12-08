@@ -1,0 +1,18 @@
+{
+  "game_id": 644,
+  "source": "math",
+  "captured_rounds": 39,
+  "exact_request_pools": 2,
+  "encrypted_spin_responses": 78,
+  "two_cycles_each_pool": true,
+  "original_payload_preserved_except_monotonic_round": true,
+  "ed25519_and_aesgcm_verified": true,
+  "client_isolation": true,
+  "uncaptured_request_and_type_rejected": true,
+  "synthetic_sso": true,
+  "isolated_math_symbol_hot_reload": true,
+  "invalid_math_rejected": true,
+  "math_edit_scope": "temporary copy only; original working math untouched",
+  "wallet_balance_semantics_verified": false,
+  "browser_visual_validation": false
+}

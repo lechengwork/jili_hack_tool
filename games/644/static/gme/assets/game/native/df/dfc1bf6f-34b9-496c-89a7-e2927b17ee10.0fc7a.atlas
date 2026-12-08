@@ -1,0 +1,181 @@
+
+Symbol_Collect.png
+size: 844,844
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+FX/Add_Particles
+  rotate: false
+  xy: 1, 358
+  size: 246, 228
+  orig: 300, 300
+  offset: 25, 42
+  index: -1
+FX/Add_Particles0
+  rotate: false
+  xy: 302, 346
+  size: 260, 242
+  orig: 300, 300
+  offset: 18, 35
+  index: -1
+FX/B
+  rotate: false
+  xy: 681, 27
+  size: 31, 101
+  orig: 31, 101
+  offset: 0, 0
+  index: -1
+FX/Circle_04
+  rotate: false
+  xy: 1, 74
+  size: 226, 225
+  orig: 256, 256
+  offset: 15, 16
+  index: -1
+FX/G
+  rotate: false
+  xy: 713, 27
+  size: 31, 101
+  orig: 31, 101
+  offset: 0, 0
+  index: -1
+FX/Lineing01
+  rotate: false
+  xy: 586, 594
+  size: 250, 249
+  orig: 256, 256
+  offset: 2, 7
+  index: -1
+FX/Luminous
+  rotate: false
+  xy: 302, 589
+  size: 283, 254
+  orig: 300, 262
+  offset: 12, 7
+  index: -1
+FX/P
+  rotate: false
+  xy: 745, 27
+  size: 31, 101
+  orig: 31, 101
+  offset: 0, 0
+  index: -1
+FX/R
+  rotate: false
+  xy: 777, 128
+  size: 31, 101
+  orig: 31, 101
+  offset: 0, 0
+  index: -1
+FX/Star_08
+  rotate: false
+  xy: 586, 344
+  size: 249, 249
+  orig: 256, 256
+  offset: 3, 4
+  index: -1
+FX/TX_EXP
+  rotate: false
+  xy: 544, 129
+  size: 214, 214
+  orig: 256, 256
+  offset: 21, 21
+  index: -1
+FX/Y
+  rotate: true
+  xy: 228, 116
+  size: 31, 101
+  orig: 31, 101
+  offset: 0, 0
+  index: -1
+FX/dd
+  rotate: false
+  xy: 314, 1
+  size: 111, 114
+  orig: 128, 128
+  offset: 7, 8
+  index: -1
+FX/dust
+  rotate: false
+  xy: 1, 587
+  size: 300, 256
+  orig: 300, 256
+  offset: 0, 0
+  index: -1
+Fly_Score/2X
+  rotate: false
+  xy: 1, 2
+  size: 111, 71
+  orig: 116, 77
+  offset: 3, 3
+  index: -1
+Fly_Score/3X
+  rotate: true
+  xy: 759, 230
+  size: 113, 75
+  orig: 116, 77
+  offset: 3, 1
+  index: -1
+Fly_Score/4X
+  rotate: true
+  xy: 502, 9
+  size: 114, 75
+  orig: 116, 76
+  offset: 1, 0
+  index: -1
+Fly_Score/5X
+  rotate: true
+  xy: 426, 8
+  size: 115, 75
+  orig: 116, 77
+  offset: 1, 1
+  index: -1
+Fly_Score/Grand
+  rotate: false
+  xy: 1, 300
+  size: 236, 57
+  orig: 238, 59
+  offset: 0, 1
+  index: -1
+Fly_Score/Major
+  rotate: true
+  xy: 248, 374
+  size: 212, 52
+  orig: 216, 54
+  offset: 2, 1
+  index: -1
+Fly_Score/Mini
+  rotate: false
+  xy: 152, 24
+  size: 161, 49
+  orig: 164, 50
+  offset: 1, 1
+  index: -1
+Fly_Score/Minor
+  rotate: true
+  xy: 248, 148
+  size: 225, 51
+  orig: 226, 51
+  offset: 1, 0
+  index: -1
+Gold/01
+  rotate: true
+  xy: 578, 20
+  size: 108, 102
+  orig: 150, 150
+  offset: 22, 26
+  index: -1
+Gold/Rock1
+  rotate: false
+  xy: 113, 9
+  size: 38, 64
+  orig: 80, 80
+  offset: 19, 7
+  index: -1
+Symbol_12/FX_Mss
+  rotate: true
+  xy: 330, 124
+  size: 219, 213
+  orig: 226, 218
+  offset: 6, 2
+  index: -1

@@ -1,0 +1,21 @@
+{
+  "task": "new-game source preparation",
+  "started_at": "2026-12-03T13:21:49+0800",
+  "pid": 2535,
+  "cwd": "/Users/dyson/Downloads/jili_hack_tool",
+  "timeout_seconds": 150,
+  "memory_limit_bytes": 536870912,
+  "concurrency": 1,
+  "platform_id": 1843,
+  "provider_game_id": 588,
+  "name": "3 Super Ace",
+  "capture_started": false,
+  "math_ready": false,
+  "complete_asset_audit": false,
+  "files": {},
+  "login_http_status": 200,
+  "login_code": 0,
+  "status": "blocked",
+  "error": "ValueError: Login returned no URL or unexpected game destination",
+  "finished_at": "2026-12-03T13:21:50+0800"
+}

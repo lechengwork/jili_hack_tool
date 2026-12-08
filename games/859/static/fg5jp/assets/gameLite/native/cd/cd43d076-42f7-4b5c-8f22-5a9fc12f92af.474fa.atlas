@@ -1,0 +1,209 @@
+
+BigWin.png
+size: 1984,1584
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+BigWin
+  rotate: false
+  xy: 1220, 436
+  size: 321, 173
+  orig: 564, 175
+  offset: 122, 1
+  index: -1
+BigWin_2
+  rotate: false
+  xy: 1220, 297
+  size: 300, 135
+  orig: 303, 137
+  offset: 1, 1
+  index: -1
+CoinFlip/Coin_01
+  rotate: true
+  xy: 154, 46
+  size: 48, 150
+  orig: 160, 160
+  offset: 56, 5
+  index: -1
+CoinFlip/Coin_02
+  rotate: true
+  xy: 2, 18
+  size: 76, 148
+  orig: 160, 160
+  offset: 42, 6
+  index: -1
+CoinFlip/Coin_03
+  rotate: true
+  xy: 1507, 152
+  size: 105, 148
+  orig: 160, 160
+  offset: 27, 6
+  index: -1
+CoinFlip/Coin_04
+  rotate: false
+  xy: 1425, 2
+  size: 133, 146
+  orig: 160, 160
+  offset: 14, 7
+  index: -1
+CoinFlip/Coin_05
+  rotate: false
+  xy: 1562, 2
+  size: 131, 146
+  orig: 160, 160
+  offset: 15, 8
+  index: -1
+Fx/1f_star_6
+  rotate: false
+  xy: 1780, 149
+  size: 128, 128
+  orig: 128, 128
+  offset: 0, 0
+  index: -1
+Fx/1f_star_7
+  rotate: false
+  xy: 645, 679
+  size: 130, 128
+  orig: 200, 200
+  offset: 34, 37
+  index: -1
+Fx/Black_Fx
+  rotate: false
+  xy: 645, 973
+  size: 756, 609
+  orig: 784, 642
+  offset: 13, 7
+  index: -1
+Fx/Circle_02
+  rotate: false
+  xy: 784, 72
+  size: 242, 242
+  orig: 256, 256
+  offset: 7, 7
+  index: -1
+Fx/Exp_Light
+  rotate: false
+  xy: 1203, 25
+  size: 218, 128
+  orig: 218, 128
+  offset: 0, 0
+  index: -1
+Fx/FX_Colours
+  rotate: true
+  xy: 1780, 281
+  size: 188, 173
+  orig: 188, 173
+  offset: 0, 0
+  index: -1
+Fx/FX_Glow
+  rotate: false
+  xy: 1659, 200
+  size: 57, 57
+  orig: 57, 57
+  offset: 0, 0
+  index: -1
+Fx/FX_Light_4
+  rotate: true
+  xy: 1030, 97
+  size: 254, 169
+  orig: 256, 186
+  offset: 1, 10
+  index: -1
+Fx/FX_ray_num_01
+  rotate: false
+  xy: 962, 355
+  size: 254, 254
+  orig: 254, 254
+  offset: 0, 0
+  index: -1
+Fx/FX_ray_star_01
+  rotate: false
+  xy: 1697, 17
+  size: 128, 128
+  orig: 128, 128
+  offset: 0, 0
+  index: -1
+Fx/Light_02
+  rotate: false
+  xy: 1829, 17
+  size: 128, 128
+  orig: 128, 128
+  offset: 0, 0
+  index: -1
+Fx/Light_07
+  rotate: false
+  xy: 2, 98
+  size: 778, 577
+  orig: 778, 577
+  offset: 0, 0
+  index: -1
+Fx/Light_07_blue
+  rotate: true
+  xy: 1405, 804
+  size: 778, 577
+  orig: 778, 577
+  offset: 0, 0
+  index: -1
+Fx/Light_08
+  rotate: false
+  xy: 2, 679
+  size: 639, 903
+  orig: 639, 903
+  offset: 0, 0
+  index: -1
+Fx/xingxing_1
+  rotate: true
+  xy: 1211, 804
+  size: 165, 144
+  orig: 165, 144
+  offset: 0, 0
+  index: -1
+Fx/xingxing_2
+  rotate: false
+  xy: 1849, 477
+  size: 124, 132
+  orig: 165, 144
+  offset: 28, 12
+  index: -1
+MegaWin
+  rotate: true
+  xy: 784, 318
+  size: 489, 174
+  orig: 564, 175
+  offset: 37, 0
+  index: -1
+MegaWin_2
+  rotate: false
+  xy: 1545, 473
+  size: 300, 136
+  orig: 303, 137
+  offset: 1, 0
+  index: -1
+Num_BG
+  rotate: false
+  xy: 962, 613
+  size: 978, 187
+  orig: 980, 187
+  offset: 1, 0
+  index: -1
+SuperWin
+  rotate: false
+  xy: 645, 811
+  size: 562, 158
+  orig: 564, 175
+  offset: 1, 16
+  index: -1
+SuperWin_2
+  rotate: false
+  xy: 1203, 157
+  size: 300, 136
+  orig: 303, 137
+  offset: 1, 0
+  index: -1
+Win_Icon
+  rotate: false
+  xy: 1545, 261
+  size: 231, 208
+  orig: 231, 208
+  offset: 0, 0
+  index: -1

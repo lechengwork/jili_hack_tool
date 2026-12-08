@@ -1,0 +1,133 @@
+{
+  "task": "new-game source preparation",
+  "started_at": "2026-12-03T13:32:22+0800",
+  "pid": 3093,
+  "cwd": "/Users/dyson/Downloads/jili_hack_tool",
+  "timeout_seconds": 150,
+  "memory_limit_bytes": 536870912,
+  "concurrency": 1,
+  "platform_id": 1843,
+  "provider_game_id": 588,
+  "name": "3 Super Ace",
+  "capture_started": false,
+  "math_ready": false,
+  "complete_asset_audit": false,
+  "files": {
+    "fullhouse9/index.html": {
+      "url": "https://uat-wbgame.jlfafafa3.com/fullhouse9/",
+      "bytes": 35065,
+      "sha256": "14e32c77f1c68fef9a97284093b00eda2d69b5c37a4726df532fe41bc0701a9f",
+      "mime": "text/html"
+    },
+    "fullhouse9/src/polyfills.bundle.5adbf.js": {
+      "url": "https://uat-wbgame.jlfafafa3.com/fullhouse9/src/polyfills.bundle.5adbf.js",
+      "bytes": 14750,
+      "sha256": "f1e4ced3322168d6b9915e782e4c1cf1055d75f66f2b38e7fcd60f48cf89082b",
+      "mime": "text/javascript"
+    },
+    "fullhouse9/src/system.bundle.692e9.js": {
+      "url": "https://uat-wbgame.jlfafafa3.com/fullhouse9/src/system.bundle.692e9.js",
+      "bytes": 12028,
+      "sha256": "f2c184ae5bfab28d52006d71c514f194360c18f51f32de916818973f7e680b07",
+      "mime": "text/javascript"
+    },
+    "fullhouse9/src/import-map.0021a.json": {
+      "url": "https://uat-wbgame.jlfafafa3.com/fullhouse9/src/import-map.0021a.json",
+      "bytes": 46,
+      "sha256": "3b0ade5c47bd14d8cf634f6d30cae846924a8e8e0c4e71b1e23478896db935aa",
+      "mime": "application/json"
+    },
+    "fullhouse9/index.2bf29.js": {
+      "url": "https://uat-wbgame.jlfafafa3.com/fullhouse9/index.2bf29.js",
+      "bytes": 836,
+      "sha256": "8dcec1e9ec0422e6698d666e71f6bcdff940a91c7c3a50cbf77619f44cec1cd9",
+      "mime": "application/javascript"
+    },
+    "fullhouse9/application.dcdc9.js": {
+      "url": "https://uat-wbgame.jlfafafa3.com/fullhouse9/application.dcdc9.js",
+      "bytes": 3587,
+      "sha256": "8d280b57ad7df43f6005d643599c371d8cd6b4fe5247585251b9aa90b56af272",
+      "mime": "application/javascript"
+    },
+    "fullhouse9/src/settings.1e62c.json": {
+      "url": "https://uat-wbgame.jlfafafa3.com/fullhouse9/src/settings.1e62c.json",
+      "bytes": 33060,
+      "sha256": "8f21ca0146c7a7359eaa1c5da1e05ecdec82d67a6509d12fd80af3f8e5f031ee",
+      "mime": "application/json"
+    },
+    "fullhouse9/assets/game/config.074e9.json": {
+      "url": "https://uat-wbgame.jlfafafa3.com/fullhouse9/assets/game/config.074e9.json",
+      "bytes": 412185,
+      "sha256": "fa5a1f0a13470df4171a1ac5119afd7d85b4aeaddac4153189213d14ce2b85cc",
+      "mime": "application/json"
+    },
+    "fullhouse9/assets/game/index.074e9.js": {
+      "url": "https://uat-wbgame.jlfafafa3.com/fullhouse9/assets/game/index.074e9.js",
+      "bytes": 1000394,
+      "sha256": "3830c4aeb9ef0be1f135019d1dd24f62ac16c82d209d8affb62342324e37025a",
+      "mime": "application/javascript"
+    },
+    "fullhouse9/assets/internal/config.41b5e.json": {
+      "url": "https://uat-wbgame.jlfafafa3.com/fullhouse9/assets/internal/config.41b5e.json",
+      "bytes": 2740,
+      "sha256": "d8b9a4d55d37040d39e69bf5ed84ab9080e0ff4c137a1b3907741dbe9eb4fb7a",
+      "mime": "application/json"
+    },
+    "fullhouse9/assets/internal/index.41b5e.js": {
+      "url": "https://uat-wbgame.jlfafafa3.com/fullhouse9/assets/internal/index.41b5e.js",
+      "bytes": 603,
+      "sha256": "3d55f338580aae8f67ca7d0f71dfa8d1460696b7f7a3a93266fc539cda98ea26",
+      "mime": "text/javascript"
+    },
+    "fullhouse9/assets/main/config.76835.json": {
+      "url": "https://uat-wbgame.jlfafafa3.com/fullhouse9/assets/main/config.76835.json",
+      "bytes": 1581,
+      "sha256": "5d2ee6f11065c58b5d7a61927e59ec02193f606e597def64e3007dd41ca470e6",
+      "mime": "application/json"
+    },
+    "fullhouse9/assets/main/index.76835.js": {
+      "url": "https://uat-wbgame.jlfafafa3.com/fullhouse9/assets/main/index.76835.js",
+      "bytes": 270480,
+      "sha256": "2d1fe971e2591c5ceceb21e65a01130f0a11497dc6e5641b2ef17d6c9d2e0656",
+      "mime": "application/javascript"
+    },
+    "fullhouse9/assets/main/import/01/0148ae23b.cdefa.json": {
+      "url": "https://uat-wbgame.jlfafafa3.com/fullhouse9/assets/main/import/01/0148ae23b.cdefa.json",
+      "bytes": 13550,
+      "sha256": "20c9de74b46e230c67b76354387df6b7fcafe4d5721666dc1c6ed9e57e07a9c8",
+      "mime": "application/json"
+    }
+  },
+  "login_http_status": 200,
+  "login_code": 0,
+  "login_url_present": true,
+  "returned_host": "uat-wbgame.jlfafafa3.com",
+  "returned_path": "/fullhouse9/",
+  "returned_gameID": [
+    "588"
+  ],
+  "origin": "https://uat-wbgame.jlfafafa3.com",
+  "entry_path": "/fullhouse9/",
+  "launch_game_id": "588",
+  "currency_configured": "THB",
+  "actual_currency": null,
+  "entry_scripts": [
+    "https://www.googletagmanager.com/gtag/js?id=G-MTXM3DWCZJ",
+    "src/polyfills.bundle.5adbf.js",
+    "src/system.bundle.692e9.js",
+    "src/import-map.0021a.json"
+  ],
+  "entry_imports": [
+    "./index.2bf29.js"
+  ],
+  "status": "entry_sources_saved",
+  "finished_at": "2026-12-03T13:32:23+0800",
+  "bundle_versions": {
+    "game": "074e9",
+    "internal": "41b5e",
+    "main": "76835"
+  },
+  "codec_source_status": "game bundles saved; schema and extraction pending",
+  "source_preparation_pid": 3156,
+  "source_preparation_finished_at": "2026-12-03T13:33:21+0800"
+}

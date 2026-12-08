@@ -1,0 +1,328 @@
+
+JP_Declare.png
+size: 1324,1324
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+Collect_Frame
+  rotate: true
+  xy: 2, 354
+  size: 594, 161
+  orig: 596, 163
+  offset: 1, 1
+  index: -1
+Collect_FrameShadow
+  rotate: true
+  xy: 165, 397
+  size: 551, 118
+  orig: 555, 122
+  offset: 2, 2
+  index: -1
+Collect_GRAND
+  rotate: false
+  xy: 531, 198
+  size: 408, 92
+  orig: 410, 95
+  offset: 1, 2
+  index: -1
+Collect_GoldShadow_L
+  rotate: false
+  xy: 302, 61
+  size: 202, 91
+  orig: 213, 107
+  offset: 7, 10
+  index: -1
+Collect_GoldShadow_R
+  rotate: false
+  xy: 747, 8
+  size: 176, 103
+  orig: 195, 115
+  offset: 1, 5
+  index: -1
+Collect_MAJOR
+  rotate: false
+  xy: 531, 113
+  size: 383, 83
+  orig: 386, 85
+  offset: 1, 1
+  index: -1
+Collect_MINI
+  rotate: false
+  xy: 506, 29
+  size: 239, 82
+  orig: 243, 84
+  offset: 2, 1
+  index: -1
+Collect_MINOR
+  rotate: true
+  xy: 1176, 990
+  size: 332, 76
+  orig: 334, 78
+  offset: 1, 1
+  index: -1
+Collect_YOU WIN
+  rotate: true
+  xy: 1254, 1065
+  size: 257, 54
+  orig: 260, 57
+  offset: 2, 2
+  index: -1
+FX/FX_Circle
+  rotate: false
+  xy: 814, 962
+  size: 360, 360
+  orig: 360, 360
+  offset: 0, 0
+  index: -1
+FX/FX_Fog_1
+  rotate: true
+  xy: 2, 52
+  size: 300, 298
+  orig: 300, 298
+  offset: 0, 0
+  index: -1
+FX/FX_Glow_1
+  rotate: false
+  xy: 1123, 276
+  size: 83, 83
+  orig: 100, 100
+  offset: 9, 7
+  index: -1
+FX/FX_Glow_2
+  rotate: false
+  xy: 941, 148
+  size: 180, 191
+  orig: 183, 196
+  offset: 2, 4
+  index: -1
+FX/FX_Glow_4
+  rotate: false
+  xy: 833, 341
+  size: 246, 251
+  orig: 300, 300
+  offset: 28, 25
+  index: -1
+FX/FX_LT_1
+  rotate: false
+  xy: 425, 956
+  size: 387, 366
+  orig: 400, 400
+  offset: 0, 26
+  index: -1
+FX/FX_Light_0
+  rotate: false
+  xy: 876, 603
+  size: 355, 357
+  orig: 360, 360
+  offset: 5, 0
+  index: -1
+FX/FX_Light_2
+  rotate: true
+  xy: 285, 552
+  size: 396, 227
+  orig: 418, 245
+  offset: 11, 8
+  index: -1
+FX/FX_Light_2_1
+  rotate: true
+  xy: 302, 154
+  size: 396, 227
+  orig: 418, 245
+  offset: 11, 8
+  index: -1
+FX/FX_Light_5
+  rotate: false
+  xy: 1081, 361
+  size: 240, 240
+  orig: 240, 240
+  offset: 0, 0
+  index: -1
+FX/FX_Particle_1
+  rotate: false
+  xy: 514, 594
+  size: 360, 360
+  orig: 360, 360
+  offset: 0, 0
+  index: -1
+FX/FX_Rainbow_3
+  rotate: false
+  xy: 2, 950
+  size: 421, 372
+  orig: 441, 386
+  offset: 11, 7
+  index: -1
+FX/Fx_Swirl2
+  rotate: false
+  xy: 531, 292
+  size: 300, 300
+  orig: 300, 300
+  offset: 0, 0
+  index: -1
+Gold_L_1
+  rotate: false
+  xy: 1176, 962
+  size: 36, 26
+  orig: 38, 28
+  offset: 1, 1
+  index: -1
+Gold_L_2
+  rotate: false
+  xy: 165, 354
+  size: 49, 41
+  orig: 51, 43
+  offset: 1, 1
+  index: -1
+Gold_L_3
+  rotate: true
+  xy: 252, 358
+  size: 37, 31
+  orig: 39, 33
+  offset: 1, 1
+  index: -1
+Gold_L_4
+  rotate: false
+  xy: 1123, 235
+  size: 71, 39
+  orig: 73, 41
+  offset: 1, 1
+  index: -1
+Gold_L_5
+  rotate: false
+  xy: 39, 10
+  size: 39, 40
+  orig: 41, 43
+  offset: 1, 2
+  index: -1
+Gold_L_6
+  rotate: true
+  xy: 1167, 203
+  size: 30, 27
+  orig: 32, 29
+  offset: 1, 1
+  index: -1
+Gold_L_7
+  rotate: false
+  xy: 80, 19
+  size: 42, 31
+  orig: 44, 33
+  offset: 1, 1
+  index: -1
+Gold_L_8
+  rotate: true
+  xy: 2, 2
+  size: 48, 35
+  orig: 50, 37
+  offset: 1, 1
+  index: -1
+Gold_L_9
+  rotate: false
+  xy: 1208, 321
+  size: 53, 38
+  orig: 55, 40
+  offset: 1, 1
+  index: -1
+Gold_R_1
+  rotate: true
+  xy: 1254, 998
+  size: 65, 52
+  orig: 67, 54
+  offset: 1, 1
+  index: -1
+Gold_R_10
+  rotate: false
+  xy: 1123, 197
+  size: 42, 36
+  orig: 45, 39
+  offset: 2, 2
+  index: -1
+Gold_R_11
+  rotate: false
+  xy: 874, 295
+  size: 46, 44
+  orig: 48, 47
+  offset: 1, 2
+  index: -1
+Gold_R_12
+  rotate: false
+  xy: 1208, 282
+  size: 39, 37
+  orig: 41, 39
+  offset: 1, 1
+  index: -1
+Gold_R_13
+  rotate: true
+  xy: 506, 125
+  size: 27, 23
+  orig: 30, 25
+  offset: 2, 1
+  index: -1
+Gold_R_14
+  rotate: false
+  xy: 1263, 325
+  size: 40, 34
+  orig: 43, 37
+  offset: 1, 1
+  index: -1
+Gold_R_15
+  rotate: true
+  xy: 124, 18
+  size: 32, 35
+  orig: 34, 37
+  offset: 1, 1
+  index: -1
+Gold_R_2
+  rotate: false
+  xy: 1123, 164
+  size: 37, 31
+  orig: 39, 33
+  offset: 1, 1
+  index: -1
+Gold_R_3
+  rotate: true
+  xy: 833, 292
+  size: 47, 39
+  orig: 49, 41
+  offset: 1, 1
+  index: -1
+Gold_R_4
+  rotate: false
+  xy: 264, 26
+  size: 28, 24
+  orig: 30, 26
+  offset: 1, 1
+  index: -1
+Gold_R_5
+  rotate: false
+  xy: 232, 22
+  size: 30, 28
+  orig: 32, 30
+  offset: 1, 1
+  index: -1
+Gold_R_6
+  rotate: false
+  xy: 161, 22
+  size: 36, 28
+  orig: 38, 30
+  offset: 1, 1
+  index: -1
+Gold_R_7
+  rotate: false
+  xy: 199, 19
+  size: 31, 31
+  orig: 33, 34
+  offset: 1, 2
+  index: -1
+Gold_R_8
+  rotate: true
+  xy: 216, 354
+  size: 41, 34
+  orig: 43, 36
+  offset: 1, 1
+  index: -1
+Gold_R_9
+  rotate: true
+  xy: 1214, 963
+  size: 25, 30
+  orig: 27, 32
+  offset: 1, 1
+  index: -1

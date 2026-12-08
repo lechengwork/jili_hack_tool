@@ -1,0 +1,30 @@
+{
+  "provider_game_id": 644,
+  "currency": "THB",
+  "sessions": [
+    {
+      "session": "20261204-093558-55212f9c",
+      "currency": "THB",
+      "responses_reverified": 55,
+      "successful_unique_rounds": 0,
+      "errors": [],
+      "conflicts": [],
+      "independent_key_rederivation": true
+    },
+    {
+      "session": "20261204-094222-f98d239a",
+      "currency": "THB",
+      "responses_reverified": 90,
+      "successful_unique_rounds": 39,
+      "errors": [],
+      "conflicts": [],
+      "independent_key_rederivation": true
+    }
+  ],
+  "successful_unique_rounds": 39,
+  "math_files": 39,
+  "request_math_files": 39,
+  "complete_asset_audit": false,
+  "replay_browser_validation": false,
+  "windows_validation": false
+}

@@ -1,0 +1,139 @@
+
+JP_Bar.png
+size: 496,496
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+01_FX_glow
+  rotate: false
+  xy: 462, 125
+  size: 30, 30
+  orig: 32, 32
+  offset: 1, 1
+  index: -1
+FX/Add_Particles0
+  rotate: false
+  xy: 4, 100
+  size: 188, 181
+  orig: 220, 220
+  offset: 12, 22
+  index: -1
+FX/CrackRock01_00000
+  rotate: false
+  xy: 254, 176
+  size: 120, 120
+  orig: 120, 120
+  offset: 0, 0
+  index: -1
+FX/CrackRock01a_add
+  rotate: false
+  xy: 254, 52
+  size: 120, 120
+  orig: 120, 120
+  offset: 0, 0
+  index: -1
+FX/Frame_Fill_W
+  rotate: false
+  xy: 181, 32
+  size: 64, 64
+  orig: 70, 70
+  offset: 3, 3
+  index: -1
+FX/Frame_Glow_W
+  rotate: false
+  xy: 378, 75
+  size: 80, 80
+  orig: 80, 80
+  offset: 0, 0
+  index: -1
+FX/SunLight
+  rotate: false
+  xy: 4, 285
+  size: 207, 207
+  orig: 227, 227
+  offset: 10, 10
+  index: -1
+FX/mask4
+  rotate: false
+  xy: 215, 364
+  size: 227, 128
+  orig: 227, 128
+  offset: 0, 0
+  index: -1
+JP_Bar/Countdown
+  rotate: true
+  xy: 249, 25
+  size: 23, 28
+  orig: 23, 28
+  offset: 0, 0
+  index: -1
+JP_Bar/JP_Garuda_BG
+  rotate: false
+  xy: 215, 300
+  size: 274, 60
+  orig: 274, 60
+  offset: 0, 0
+  index: -1
+JP_Bar/JP_Grand_BG
+  rotate: false
+  xy: 4, 42
+  size: 173, 54
+  orig: 173, 54
+  offset: 0, 0
+  index: -1
+JP_Bar/JP_Major_BG
+  rotate: true
+  xy: 196, 108
+  size: 173, 54
+  orig: 173, 54
+  offset: 0, 0
+  index: -1
+JP_Bar/JP_Mini_BG
+  rotate: true
+  xy: 378, 159
+  size: 137, 48
+  orig: 137, 48
+  offset: 0, 0
+  index: -1
+JP_Bar/JP_Minor_BG
+  rotate: true
+  xy: 430, 159
+  size: 137, 48
+  orig: 137, 48
+  offset: 0, 0
+  index: -1
+JP_Bar/TXT_JP_Garuda
+  rotate: true
+  xy: 446, 378
+  size: 114, 25
+  orig: 114, 25
+  offset: 0, 0
+  index: -1
+JP_Bar/TXT_JP_Grand
+  rotate: false
+  xy: 4, 16
+  size: 84, 22
+  orig: 84, 22
+  offset: 0, 0
+  index: -1
+JP_Bar/TXT_JP_Major
+  rotate: false
+  xy: 92, 15
+  size: 81, 23
+  orig: 81, 23
+  offset: 0, 0
+  index: -1
+JP_Bar/TXT_JP_Mini
+  rotate: true
+  xy: 462, 71
+  size: 50, 19
+  orig: 50, 19
+  offset: 0, 0
+  index: -1
+JP_Bar/TXT_JP_Minor
+  rotate: false
+  xy: 378, 52
+  size: 67, 19
+  orig: 67, 19
+  offset: 0, 0
+  index: -1

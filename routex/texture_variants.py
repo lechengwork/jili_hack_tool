@@ -18,10 +18,12 @@ ALPHABET = 'ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789+/'
 
 
 def expand_uuid(value):
-    if len(value) != 22:
+    base, separator, suffix = value.partition('@')
+    if len(base) != 22:
         return value
-    digits = value[:2] + ''.join('%03x' % ((ALPHABET.index(value[i]) << 6) | ALPHABET.index(value[i+1])) for i in range(2, 22, 2))
-    return '-'.join((digits[:8], digits[8:12], digits[12:16], digits[16:20], digits[20:]))
+    digits = base[:2] + ''.join('%03x' % ((ALPHABET.index(base[i]) << 6) | ALPHABET.index(base[i+1])) for i in range(2, 22, 2))
+    expanded = '-'.join((digits[:8], digits[8:12], digits[12:16], digits[16:20], digits[20:]))
+    return expanded + (separator + suffix if separator else '')
 
 
 def image_records(value):
@@ -35,7 +37,7 @@ def image_records(value):
             yield from image_records(item)
 
 
-def declared_webps(root):
+def declared_webps(root, decoded_packs=None):
     targets = {}
     missing_packs = []
     binary_packs = []
@@ -62,17 +64,32 @@ def declared_webps(root):
                 raise ValueError('Ambiguous import pack revision: ' + str(config_path) + ': ' + pack)
             if not files:
                 binary = list((config_path.parent / 'import' / pack[:2]).glob(pack + '.*.bin'))
-                if binary:
+                if len(binary) == 1 and binary[0].read_bytes()[:4] == b'BINP':
+                    from ccon_metadata import decode_pack
+                    raw = binary[0].read_bytes()
+                    container = decode_pack(raw)
+                    records = [member['document'] for member in container['members']]
+                    if len(records) != len(ids):
+                        raise ValueError('BINP UUID/member count mismatch: ' + str(binary[0]))
+                    files = binary
+                    if decoded_packs is not None:
+                        decoded_packs.append({'path': str(binary[0].relative_to(root)),
+                                              'sha256': hashlib.sha256(raw).hexdigest(),
+                                              'version': container['version'], 'members': len(records),
+                                              'image_records': sum(len(list(image_records(r))) for r in records)})
+                elif binary:
                     data = binary[0].read_bytes()
                     binary_packs.append({'path': str(binary[0].relative_to(root)),
                                          'image_asset_type_present': b'cc.ImageAsset' in data,
                                          'note': 'binary pack; not decoded by this texture audit'})
+                    continue
                 else:
                     missing_packs.append(str((config_path.parent / 'import' / pack).relative_to(root)))
-                continue
-            data = json.loads(files[0].read_text())
-            # Cocos exports both compact mixed packs and homogeneous typed packs.
-            records = data['data'] if isinstance(data, dict) and 'type' in data else data[5]
+                    continue
+            else:
+                data = json.loads(files[0].read_text())
+                # Cocos exports both compact mixed packs and homogeneous typed packs.
+                records = data['data'] if isinstance(data, dict) and 'type' in data else data[5]
             if len(records) != len(ids):
                 raise ValueError('Pack UUID/record count mismatch: ' + str(files[0]))
             for uid_index, record in zip(ids, records):
@@ -120,7 +137,8 @@ def audit(root, fetch=False, host='uat-wbgame.jlfafafa3.com', base_url=None):
         if (endpoint.scheme not in ('http', 'https') or endpoint.hostname not in ('localhost', '127.0.0.1', '::1')
                 or endpoint.username or endpoint.password or endpoint.query or endpoint.fragment or endpoint.path not in ('', '/')):
             raise ValueError('--base-url must be a loopback HTTP origin')
-    targets, missing_packs, binary_packs = declared_webps(root)
+    decoded_packs = []
+    targets, missing_packs, binary_packs = declared_webps(root, decoded_packs)
     def check(pair):
         path, expected = pair
         relative = path.relative_to(root).as_posix()
@@ -174,7 +192,8 @@ def audit(root, fetch=False, host='uat-wbgame.jlfafafa3.com', base_url=None):
             'historical_asset_errors': historical_errors,
             'local_http_origin': base_url, 'http_verified': sum(row.get('http_verified', False) for row in rows),
             'scope': 'ASTC/WebP variants in available Cocos packs and captured ASTC; not a complete Windows visual test',
-            'unavailable_import_packs': missing_packs, 'binary_import_packs': binary_packs, 'assets': rows}
+            'unavailable_import_packs': missing_packs, 'binary_import_packs': binary_packs,
+            'decoded_binary_packs': decoded_packs, 'assets': rows}
 
 
 def main():

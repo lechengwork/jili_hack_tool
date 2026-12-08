@@ -1,0 +1,33 @@
+{
+  "provider_game_id": 644,
+  "currency": "THB",
+  "session": "20261204-093558-55212f9c",
+  "responses_reverified": 55,
+  "response_types": {
+    "1": 1,
+    "69": 1,
+    "51": 1,
+    "60": 1,
+    "58": 2,
+    "19": 1,
+    "10": 1,
+    "71": 42,
+    "33": 1,
+    "21": 1,
+    "27": 1,
+    "25": 2
+  },
+  "independent_key_rederivation": true,
+  "successful_unique_rounds": 0,
+  "published_unique_rounds": 0,
+  "errors": [],
+  "conflicts": [],
+  "rounds": [],
+  "incomplete_final_line": false,
+  "original_SpinAck_codec_verified": true,
+  "full_request_and_application_roundtrip": true,
+  "sdk_metadata_semantics": "neutral; unknown field wire representations retained read-only",
+  "complete_asset_audit": false,
+  "replay_browser_validation": false,
+  "windows_validation": false
+}

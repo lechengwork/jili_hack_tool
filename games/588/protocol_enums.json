@@ -1,0 +1,24 @@
+{
+  "Symbol": {
+    "None": 0,
+    "Symbol1": 1,
+    "Symbol2": 2,
+    "Symbol3": 3,
+    "Symbol4": 4,
+    "Symbol5": 5,
+    "Symbol6": 6,
+    "Symbol7": 7,
+    "Symbol8": 8,
+    "SmallGhost": 9,
+    "BigGhost": 10,
+    "Symbol_Bonus_A": 11,
+    "Symbol_Bonus_B": 12,
+    "Symbol_Bonus_C": 13
+  },
+  "BonusType": {
+    "Bonus_None": 0,
+    "Bonus_A": 1,
+    "Bonus_B": 2,
+    "Bonus_C": 3
+  }
+}

@@ -220,12 +220,48 @@
       "platform_id_source": "user supplied batch list",
       "mapping_evidence": "Existing per-game math interface and original codec/capture validation",
       "capture_module_status": "existing captured/math dataset; see game validation files"
+    },
+    {
+      "platform_id": 1841,
+      "jili_game_id": 859,
+      "name": "Fortune Garuda 500 JACKPOT",
+      "mapping_evidence": "THB GetGameList 111000859 and fresh /fg5jp/?gameID=859",
+      "capture_module_status": "closed; 73 signed THB math rounds; own original codec and full request/application byte roundtrip verified; zero errors/conflicts",
+      "capture_currency": "THB",
+      "mapping_report": "games/859/mapping.json",
+      "math_interface": "games/859/math/INTERFACE.md",
+      "replay_module_status": "wire/math encrypted replay, hot reload and known metadata/all-file HTTP/WebP passed; browser entry/spin confirmed, visible-mode scope in per-game report; dynamic/SDK-wallet/Windows limitations retained",
+      "acceptance_report": "games/859/acceptance_summary_20261204.json"
+    },
+    {
+      "platform_id": 1842,
+      "jili_game_id": 644,
+      "name": "Gold Mine Express",
+      "mapping_evidence": "THB GetGameList 111000644 and fresh /gme/?gameID=644",
+      "capture_module_status": "closed; 39 signed THB math rounds; own original codec and full request/application byte roundtrip verified; zero errors/conflicts",
+      "capture_currency": "THB",
+      "mapping_report": "games/644/mapping.json",
+      "math_interface": "games/644/math/INTERFACE.md",
+      "replay_module_status": "wire/math encrypted replay, hot reload and known metadata/all-file HTTP/WebP passed; browser entry/spin confirmed, visible-mode scope in per-game report; dynamic/SDK-wallet/Windows limitations retained",
+      "acceptance_report": "games/644/acceptance_summary_20261204.json"
+    },
+    {
+      "platform_id": 1843,
+      "jili_game_id": 588,
+      "name": "3 Super Ace",
+      "mapping_evidence": "THB GetGameList 111000588 and fresh /fullhouse9/?gameID=588",
+      "capture_module_status": "closed; 30 signed THB math rounds; own original codec and full request/application byte roundtrip verified; zero errors/conflicts",
+      "capture_currency": "THB",
+      "mapping_report": "games/588/mapping.json",
+      "math_interface": "games/588/math/INTERFACE.md",
+      "replay_module_status": "wire/math encrypted replay, hot reload and known metadata/all-file HTTP/WebP passed; browser entry/spin confirmed, visible-mode scope in per-game report; dynamic/SDK-wallet/Windows limitations retained",
+      "acceptance_report": "games/588/acceptance_summary_20261204.json"
     }
   ],
   "capture_policy": {
     "new_login": "new independent session; never mix keys",
     "currency": "Record actual response currency; do not combine currencies for money/RTP calculations",
-    "account_choice": "Avoid INR default tool account and USD Stephen account noted in Sheet; actual probability-team account and idle account remain unconfirmed."
+    "account_choice": "Avoid INR default tool account, USD Stephen account, and probability-team reserved tryplayer004brl. This batch uses user-specified THB try2/player001; signed THB initialization was verified for 588/644/859. Every future session must independently recheck its source currency."
   },
   "capture_reservation": {
     "player_id": "tryplayer003idr",
@@ -256,5 +292,16 @@
     ],
     "current_game_id": 224,
     "current_purpose": "Go Rush / platform5103 / JILI224 capture"
-  }
+  },
+  "account_usage_restrictions": [
+    {
+      "player_id": "tryplayer004brl",
+      "currency": "BRL",
+      "assigned_to": "probability team",
+      "automation_login_allowed": false,
+      "automation_capture_allowed": false,
+      "source": "User explicitly reserved this account for the probability team on 2026-12-03; do not use it for LoginGame, URL preparation or capture.",
+      "recorded_at": "2026-12-03"
+    }
+  ]
 }

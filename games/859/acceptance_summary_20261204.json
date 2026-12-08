@@ -1,0 +1,20 @@
+{
+  "game_id": 859,
+  "currency": "THB",
+  "successful_math_rounds": 73,
+  "signed_capture_and_full_request_application_roundtrip": true,
+  "original_game_codec_verified": true,
+  "wire_and_math_encrypted_replay": true,
+  "temporary_math_hot_reload_verified": true,
+  "known_metadata_and_all_mirror_http_passed": true,
+  "mirrored_files_http": 3174,
+  "webp_verified": 219,
+  "browser_report": "replay_browser_validation.json",
+  "source_and_secret_exclusion_report": "analysis/credential_exclusion_validation.json",
+  "all_platform_acceptance_complete": false,
+  "remaining": [
+    "Arbitrary computed/dynamic URLs and all random outcomes are not exhaustively proven",
+    "Full SDK wallet/balance polling semantics remain unnormalized",
+    "Windows actual device verification"
+  ]
+}

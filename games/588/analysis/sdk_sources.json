@@ -1,0 +1,16 @@
+{
+  "source": "588 main LoadVersion implementation, scene m_isRemote=true/m_isRSA=true, Cocos 3.6.2",
+  "scope": "default route only; future launch routing flags must be rechecked",
+  "files": {
+    "astarte2/3.6/web-mobile/assets/versions.json": {
+      "url": "https://uat-wbgame.jlfafafa3.com/astarte2/3.6/web-mobile/assets/versions.json",
+      "sha256": "c8fa4517f98e322e56afcbe40023a2d740c3f3590cbdee128bdcc8bd42311d7e",
+      "bytes": 520
+    },
+    "astarte2/3.6/web-mobile/src/chunks/bundle.83310.js": {
+      "url": "https://uat-wbgame.jlfafafa3.com/astarte2/3.6/web-mobile/src/chunks/bundle.83310.js",
+      "sha256": "30228883611422182d5c9c0f3690b8ade1dc36847c4285c45117f3d816dfbbd1",
+      "bytes": 905037
+    }
+  }
+}

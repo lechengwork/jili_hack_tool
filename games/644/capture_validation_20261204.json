@@ -1,0 +1,542 @@
+{
+  "provider_game_id": 644,
+  "currency": "THB",
+  "session": "20261204-094222-f98d239a",
+  "responses_reverified": 90,
+  "response_types": {
+    "1": 1,
+    "60": 1,
+    "69": 1,
+    "58": 2,
+    "51": 1,
+    "19": 1,
+    "10": 3,
+    "25": 5,
+    "21": 1,
+    "27": 1,
+    "33": 1,
+    "71": 31,
+    "0": 39,
+    "49": 2
+  },
+  "independent_key_rederivation": true,
+  "successful_unique_rounds": 39,
+  "published_unique_rounds": 39,
+  "errors": [],
+  "conflicts": [],
+  "rounds": [
+    {
+      "round_id": "2528508420000100644",
+      "request_sha256": "1b482e356073ef4c539742f01c6758571d81c5b5ebd4e43fb7fabbbfbad7c7c9",
+      "response_payload_sha256": "dfab16e3664f90dcaaa96c621c9601a7bda2fc69105d00ec458744004cc64237",
+      "response_payload_bytes": 683,
+      "native_RoundQueue_count": 1,
+      "native_AwardTypeFlag_values": [
+        1
+      ],
+      "request_unknown_field_numbers": [],
+      "response_unknown_field_numbers": [
+        3
+      ]
+    },
+    {
+      "round_id": "2528508564000120644",
+      "request_sha256": "1b482e356073ef4c539742f01c6758571d81c5b5ebd4e43fb7fabbbfbad7c7c9",
+      "response_payload_sha256": "7fc004543110cbfe405ed402dcd100417689e30cd307cf3ff29ad245afe2fd93",
+      "response_payload_bytes": 681,
+      "native_RoundQueue_count": 1,
+      "native_AwardTypeFlag_values": [
+        1
+      ],
+      "request_unknown_field_numbers": [],
+      "response_unknown_field_numbers": [
+        3
+      ]
+    },
+    {
+      "round_id": "2528508660000010644",
+      "request_sha256": "1b482e356073ef4c539742f01c6758571d81c5b5ebd4e43fb7fabbbfbad7c7c9",
+      "response_payload_sha256": "60a034fde0ce23eb92bf7f200e294c455478c02792447f93cefc08b21b706bf8",
+      "response_payload_bytes": 492,
+      "native_RoundQueue_count": 1,
+      "native_AwardTypeFlag_values": [
+        0
+      ],
+      "request_unknown_field_numbers": [],
+      "response_unknown_field_numbers": []
+    },
+    {
+      "round_id": "2528509028000120644",
+      "request_sha256": "1b482e356073ef4c539742f01c6758571d81c5b5ebd4e43fb7fabbbfbad7c7c9",
+      "response_payload_sha256": "cec2e37d93d71486c6a5cddf6cd05d0ef3dd52ade0c8fb1a522b06f30c337d90",
+      "response_payload_bytes": 492,
+      "native_RoundQueue_count": 1,
+      "native_AwardTypeFlag_values": [
+        0
+      ],
+      "request_unknown_field_numbers": [],
+      "response_unknown_field_numbers": []
+    },
+    {
+      "round_id": "2528512468000030644",
+      "request_sha256": "1b482e356073ef4c539742f01c6758571d81c5b5ebd4e43fb7fabbbfbad7c7c9",
+      "response_payload_sha256": "bfcdb947a65ba8124108b8827daed5e61f4d1a10a9622731a121ea122c7a5a76",
+      "response_payload_bytes": 783,
+      "native_RoundQueue_count": 1,
+      "native_AwardTypeFlag_values": [
+        1
+      ],
+      "request_unknown_field_numbers": [],
+      "response_unknown_field_numbers": [
+        3
+      ]
+    },
+    {
+      "round_id": "2528512596000050644",
+      "request_sha256": "db91101c78805abbc2ed9f3057231a3ccc8216f60b1a5383c21cd2709fb39318",
+      "response_payload_sha256": "e4948eb9a219328281bb95f87b7858eb9f67cf136a36f37ff1101954f8463449",
+      "response_payload_bytes": 5365,
+      "native_RoundQueue_count": 11,
+      "native_AwardTypeFlag_values": [
+        2,
+        4,
+        5,
+        12,
+        20
+      ],
+      "request_unknown_field_numbers": [
+        23
+      ],
+      "response_unknown_field_numbers": [
+        3
+      ]
+    },
+    {
+      "round_id": "2528514228000010644",
+      "request_sha256": "1b482e356073ef4c539742f01c6758571d81c5b5ebd4e43fb7fabbbfbad7c7c9",
+      "response_payload_sha256": "2bb8dfd078583f1319dfe098d74cbc48c49b24fe794d756bdc67c9bb15cc81c0",
+      "response_payload_bytes": 563,
+      "native_RoundQueue_count": 1,
+      "native_AwardTypeFlag_values": [
+        16
+      ],
+      "request_unknown_field_numbers": [],
+      "response_unknown_field_numbers": [
+        3
+      ]
+    },
+    {
+      "round_id": "2528514468000120644",
+      "request_sha256": "1b482e356073ef4c539742f01c6758571d81c5b5ebd4e43fb7fabbbfbad7c7c9",
+      "response_payload_sha256": "14b1e859f983c1025132c25fe378d1830eb11788d330607e1e7161a99014dd0e",
+      "response_payload_bytes": 492,
+      "native_RoundQueue_count": 1,
+      "native_AwardTypeFlag_values": [
+        0
+      ],
+      "request_unknown_field_numbers": [],
+      "response_unknown_field_numbers": []
+    },
+    {
+      "round_id": "2528514548000000644",
+      "request_sha256": "1b482e356073ef4c539742f01c6758571d81c5b5ebd4e43fb7fabbbfbad7c7c9",
+      "response_payload_sha256": "594886be986ca781ef48e6318f2a7325355ab081474e5b6126c7e1c00cd80590",
+      "response_payload_bytes": 492,
+      "native_RoundQueue_count": 1,
+      "native_AwardTypeFlag_values": [
+        0
+      ],
+      "request_unknown_field_numbers": [],
+      "response_unknown_field_numbers": []
+    },
+    {
+      "round_id": "2528514644000070644",
+      "request_sha256": "1b482e356073ef4c539742f01c6758571d81c5b5ebd4e43fb7fabbbfbad7c7c9",
+      "response_payload_sha256": "fb9b81949a1285d2bb3fa608190158902cede46dd3d4e093367721d6b37290d0",
+      "response_payload_bytes": 492,
+      "native_RoundQueue_count": 1,
+      "native_AwardTypeFlag_values": [
+        0
+      ],
+      "request_unknown_field_numbers": [],
+      "response_unknown_field_numbers": []
+    },
+    {
+      "round_id": "2528514692000010644",
+      "request_sha256": "1b482e356073ef4c539742f01c6758571d81c5b5ebd4e43fb7fabbbfbad7c7c9",
+      "response_payload_sha256": "51dac7d18467077661e485b22a4f2a78e9fc213df3c585a68f73d45a6bc0a3ea",
+      "response_payload_bytes": 564,
+      "native_RoundQueue_count": 1,
+      "native_AwardTypeFlag_values": [
+        1
+      ],
+      "request_unknown_field_numbers": [],
+      "response_unknown_field_numbers": [
+        3
+      ]
+    },
+    {
+      "round_id": "2528514772000070644",
+      "request_sha256": "1b482e356073ef4c539742f01c6758571d81c5b5ebd4e43fb7fabbbfbad7c7c9",
+      "response_payload_sha256": "2c54f85d87c152e5b17055cd5e0f30cbfb9bb792346c49db6709fecd3f0f2a13",
+      "response_payload_bytes": 615,
+      "native_RoundQueue_count": 1,
+      "native_AwardTypeFlag_values": [
+        1
+      ],
+      "request_unknown_field_numbers": [],
+      "response_unknown_field_numbers": [
+        3
+      ]
+    },
+    {
+      "round_id": "2528514900000050644",
+      "request_sha256": "1b482e356073ef4c539742f01c6758571d81c5b5ebd4e43fb7fabbbfbad7c7c9",
+      "response_payload_sha256": "b53f571083fa789cdcc4c9ab3013072bb3af4300c27dea43fc89423fdd9b85c8",
+      "response_payload_bytes": 509,
+      "native_RoundQueue_count": 1,
+      "native_AwardTypeFlag_values": [
+        16
+      ],
+      "request_unknown_field_numbers": [],
+      "response_unknown_field_numbers": []
+    },
+    {
+      "round_id": "2528515060000080644",
+      "request_sha256": "1b482e356073ef4c539742f01c6758571d81c5b5ebd4e43fb7fabbbfbad7c7c9",
+      "response_payload_sha256": "d0f0625b60bd7b8002df7c00ae8dd0dad2316fffcb9efd36382fca368f85bcd2",
+      "response_payload_bytes": 711,
+      "native_RoundQueue_count": 1,
+      "native_AwardTypeFlag_values": [
+        1
+      ],
+      "request_unknown_field_numbers": [],
+      "response_unknown_field_numbers": [
+        3
+      ]
+    },
+    {
+      "round_id": "2528515124000120644",
+      "request_sha256": "1b482e356073ef4c539742f01c6758571d81c5b5ebd4e43fb7fabbbfbad7c7c9",
+      "response_payload_sha256": "8e3c2c2a711b7205886d7520b9beacca88c2325976b5ca272b30d8e3669e80f0",
+      "response_payload_bytes": 769,
+      "native_RoundQueue_count": 1,
+      "native_AwardTypeFlag_values": [
+        1
+      ],
+      "request_unknown_field_numbers": [],
+      "response_unknown_field_numbers": [
+        3
+      ]
+    },
+    {
+      "round_id": "2528515236000040644",
+      "request_sha256": "1b482e356073ef4c539742f01c6758571d81c5b5ebd4e43fb7fabbbfbad7c7c9",
+      "response_payload_sha256": "42a0f34fa127ef327a5d72a5f8c46a74679d32c5c862916e0e148d780bd6ab7e",
+      "response_payload_bytes": 492,
+      "native_RoundQueue_count": 1,
+      "native_AwardTypeFlag_values": [
+        0
+      ],
+      "request_unknown_field_numbers": [],
+      "response_unknown_field_numbers": []
+    },
+    {
+      "round_id": "2528515300000070644",
+      "request_sha256": "1b482e356073ef4c539742f01c6758571d81c5b5ebd4e43fb7fabbbfbad7c7c9",
+      "response_payload_sha256": "b00ccc30b38dbece2ae5b7f2eec688a09930cfad399015b85f53999cb299e24d",
+      "response_payload_bytes": 492,
+      "native_RoundQueue_count": 1,
+      "native_AwardTypeFlag_values": [
+        0
+      ],
+      "request_unknown_field_numbers": [],
+      "response_unknown_field_numbers": []
+    },
+    {
+      "round_id": "2528515332000210644",
+      "request_sha256": "1b482e356073ef4c539742f01c6758571d81c5b5ebd4e43fb7fabbbfbad7c7c9",
+      "response_payload_sha256": "a1aad502d73007ec108c96519de49dd2dfbeca015710496d2f69550d7214caf4",
+      "response_payload_bytes": 492,
+      "native_RoundQueue_count": 1,
+      "native_AwardTypeFlag_values": [
+        0
+      ],
+      "request_unknown_field_numbers": [],
+      "response_unknown_field_numbers": []
+    },
+    {
+      "round_id": "2528515396000040644",
+      "request_sha256": "1b482e356073ef4c539742f01c6758571d81c5b5ebd4e43fb7fabbbfbad7c7c9",
+      "response_payload_sha256": "6116f3344c533d871b5d89b3fc52f14e7c11c7aec25fc22fcbccf23fdf86b701",
+      "response_payload_bytes": 492,
+      "native_RoundQueue_count": 1,
+      "native_AwardTypeFlag_values": [
+        0
+      ],
+      "request_unknown_field_numbers": [],
+      "response_unknown_field_numbers": []
+    },
+    {
+      "round_id": "2528515428000080644",
+      "request_sha256": "1b482e356073ef4c539742f01c6758571d81c5b5ebd4e43fb7fabbbfbad7c7c9",
+      "response_payload_sha256": "7636345e992b2beb70b322d2b9a3451d2db3f504e39711a7d854925db478eac8",
+      "response_payload_bytes": 547,
+      "native_RoundQueue_count": 1,
+      "native_AwardTypeFlag_values": [
+        1
+      ],
+      "request_unknown_field_numbers": [],
+      "response_unknown_field_numbers": [
+        3
+      ]
+    },
+    {
+      "round_id": "2528515492000130644",
+      "request_sha256": "1b482e356073ef4c539742f01c6758571d81c5b5ebd4e43fb7fabbbfbad7c7c9",
+      "response_payload_sha256": "f4ca028bc16b624b0ac6d95e6178c45ef9f14e63bd39c696751958138399fe6e",
+      "response_payload_bytes": 492,
+      "native_RoundQueue_count": 1,
+      "native_AwardTypeFlag_values": [
+        0
+      ],
+      "request_unknown_field_numbers": [],
+      "response_unknown_field_numbers": []
+    },
+    {
+      "round_id": "2528515556000030644",
+      "request_sha256": "1b482e356073ef4c539742f01c6758571d81c5b5ebd4e43fb7fabbbfbad7c7c9",
+      "response_payload_sha256": "09a7dcfdcd81e6c6b68785bb6c1a529bc591276aef98e9ffb50b215fb0a24b52",
+      "response_payload_bytes": 492,
+      "native_RoundQueue_count": 1,
+      "native_AwardTypeFlag_values": [
+        0
+      ],
+      "request_unknown_field_numbers": [],
+      "response_unknown_field_numbers": []
+    },
+    {
+      "round_id": "2528515588000120644",
+      "request_sha256": "1b482e356073ef4c539742f01c6758571d81c5b5ebd4e43fb7fabbbfbad7c7c9",
+      "response_payload_sha256": "1c4cb678b382bee1fda7e6edd4a78f8dd2bb215fa4ce7b84931233426426bf0e",
+      "response_payload_bytes": 492,
+      "native_RoundQueue_count": 1,
+      "native_AwardTypeFlag_values": [
+        0
+      ],
+      "request_unknown_field_numbers": [],
+      "response_unknown_field_numbers": []
+    },
+    {
+      "round_id": "2528515636000040644",
+      "request_sha256": "1b482e356073ef4c539742f01c6758571d81c5b5ebd4e43fb7fabbbfbad7c7c9",
+      "response_payload_sha256": "a9fea5e4e69a9affd85d665e4bd4eefc946860364888a773b285edab650f103e",
+      "response_payload_bytes": 509,
+      "native_RoundQueue_count": 1,
+      "native_AwardTypeFlag_values": [
+        16
+      ],
+      "request_unknown_field_numbers": [],
+      "response_unknown_field_numbers": []
+    },
+    {
+      "round_id": "2528515668000130644",
+      "request_sha256": "1b482e356073ef4c539742f01c6758571d81c5b5ebd4e43fb7fabbbfbad7c7c9",
+      "response_payload_sha256": "fee6bdf3d4e41be607e28ba34f40b99ea4548a1aaa07c50b50d03f889265bcf2",
+      "response_payload_bytes": 492,
+      "native_RoundQueue_count": 1,
+      "native_AwardTypeFlag_values": [
+        0
+      ],
+      "request_unknown_field_numbers": [],
+      "response_unknown_field_numbers": []
+    },
+    {
+      "round_id": "2528515732000110644",
+      "request_sha256": "1b482e356073ef4c539742f01c6758571d81c5b5ebd4e43fb7fabbbfbad7c7c9",
+      "response_payload_sha256": "3532efc07f0effaec53c1599c97b882b78e269fe6519149a18ff770a48e4e36f",
+      "response_payload_bytes": 492,
+      "native_RoundQueue_count": 1,
+      "native_AwardTypeFlag_values": [
+        0
+      ],
+      "request_unknown_field_numbers": [],
+      "response_unknown_field_numbers": []
+    },
+    {
+      "round_id": "2528515876000100644",
+      "request_sha256": "1b482e356073ef4c539742f01c6758571d81c5b5ebd4e43fb7fabbbfbad7c7c9",
+      "response_payload_sha256": "f3215f129efb2e071e14bc8475d75d3589c1e6cc1c93553d7d1fa8041d34cf5f",
+      "response_payload_bytes": 492,
+      "native_RoundQueue_count": 1,
+      "native_AwardTypeFlag_values": [
+        0
+      ],
+      "request_unknown_field_numbers": [],
+      "response_unknown_field_numbers": []
+    },
+    {
+      "round_id": "2528515924000110644",
+      "request_sha256": "1b482e356073ef4c539742f01c6758571d81c5b5ebd4e43fb7fabbbfbad7c7c9",
+      "response_payload_sha256": "6672b27312826fd8f64dd260d0ad9632ba093b9b94077522191021be6e4e2357",
+      "response_payload_bytes": 492,
+      "native_RoundQueue_count": 1,
+      "native_AwardTypeFlag_values": [
+        0
+      ],
+      "request_unknown_field_numbers": [],
+      "response_unknown_field_numbers": []
+    },
+    {
+      "round_id": "2528515972000090644",
+      "request_sha256": "1b482e356073ef4c539742f01c6758571d81c5b5ebd4e43fb7fabbbfbad7c7c9",
+      "response_payload_sha256": "a7b609d0f597400ad16522c65f95eb54231c9dfdea61759338da94259b0986c2",
+      "response_payload_bytes": 509,
+      "native_RoundQueue_count": 1,
+      "native_AwardTypeFlag_values": [
+        16
+      ],
+      "request_unknown_field_numbers": [],
+      "response_unknown_field_numbers": []
+    },
+    {
+      "round_id": "2528516036000030644",
+      "request_sha256": "1b482e356073ef4c539742f01c6758571d81c5b5ebd4e43fb7fabbbfbad7c7c9",
+      "response_payload_sha256": "1e756bb427b6ed3b628747172c823d75004d5267ec3e6fd1080feb1a812f0561",
+      "response_payload_bytes": 492,
+      "native_RoundQueue_count": 1,
+      "native_AwardTypeFlag_values": [
+        0
+      ],
+      "request_unknown_field_numbers": [],
+      "response_unknown_field_numbers": []
+    },
+    {
+      "round_id": "2528516100000020644",
+      "request_sha256": "1b482e356073ef4c539742f01c6758571d81c5b5ebd4e43fb7fabbbfbad7c7c9",
+      "response_payload_sha256": "1288c4c1b3254def996a18f22dcf3fce9af2cee15b547bf37a6c2be3b3eac77c",
+      "response_payload_bytes": 649,
+      "native_RoundQueue_count": 1,
+      "native_AwardTypeFlag_values": [
+        1
+      ],
+      "request_unknown_field_numbers": [],
+      "response_unknown_field_numbers": [
+        3
+      ]
+    },
+    {
+      "round_id": "2528516180000000644",
+      "request_sha256": "1b482e356073ef4c539742f01c6758571d81c5b5ebd4e43fb7fabbbfbad7c7c9",
+      "response_payload_sha256": "c98915bfb17134c5333331912e36192c9d491d2f5341d5f72dcd12a46be9e56f",
+      "response_payload_bytes": 547,
+      "native_RoundQueue_count": 1,
+      "native_AwardTypeFlag_values": [
+        1
+      ],
+      "request_unknown_field_numbers": [],
+      "response_unknown_field_numbers": [
+        3
+      ]
+    },
+    {
+      "round_id": "2528516244000160644",
+      "request_sha256": "1b482e356073ef4c539742f01c6758571d81c5b5ebd4e43fb7fabbbfbad7c7c9",
+      "response_payload_sha256": "45ce5f12837771b1ddecb5a7b0288c82891c46f593fa831b67e7ab345e100415",
+      "response_payload_bytes": 492,
+      "native_RoundQueue_count": 1,
+      "native_AwardTypeFlag_values": [
+        0
+      ],
+      "request_unknown_field_numbers": [],
+      "response_unknown_field_numbers": []
+    },
+    {
+      "round_id": "2528516292000090644",
+      "request_sha256": "1b482e356073ef4c539742f01c6758571d81c5b5ebd4e43fb7fabbbfbad7c7c9",
+      "response_payload_sha256": "cb791c5d188b1b96998694149fa56c86d2ad399e8dc9baf3f5221e335b51558b",
+      "response_payload_bytes": 666,
+      "native_RoundQueue_count": 1,
+      "native_AwardTypeFlag_values": [
+        1
+      ],
+      "request_unknown_field_numbers": [],
+      "response_unknown_field_numbers": [
+        3
+      ]
+    },
+    {
+      "round_id": "2528516484000090644",
+      "request_sha256": "1b482e356073ef4c539742f01c6758571d81c5b5ebd4e43fb7fabbbfbad7c7c9",
+      "response_payload_sha256": "b884b900bdd81b5036340cac426474d24e1916627056a608cfcd3075c2602c29",
+      "response_payload_bytes": 564,
+      "native_RoundQueue_count": 1,
+      "native_AwardTypeFlag_values": [
+        1
+      ],
+      "request_unknown_field_numbers": [],
+      "response_unknown_field_numbers": [
+        3
+      ]
+    },
+    {
+      "round_id": "2528516548000070644",
+      "request_sha256": "1b482e356073ef4c539742f01c6758571d81c5b5ebd4e43fb7fabbbfbad7c7c9",
+      "response_payload_sha256": "0e583876dc73c2b73464322b437cf35cbd4b5b47763e0777b71ab953f081665c",
+      "response_payload_bytes": 509,
+      "native_RoundQueue_count": 1,
+      "native_AwardTypeFlag_values": [
+        16
+      ],
+      "request_unknown_field_numbers": [],
+      "response_unknown_field_numbers": []
+    },
+    {
+      "round_id": "2528516724000160644",
+      "request_sha256": "1b482e356073ef4c539742f01c6758571d81c5b5ebd4e43fb7fabbbfbad7c7c9",
+      "response_payload_sha256": "f81b9cee63ddfcaf9dde67ae7013ba53f05625528dc5d5c17d61b628ccd53d8e",
+      "response_payload_bytes": 492,
+      "native_RoundQueue_count": 1,
+      "native_AwardTypeFlag_values": [
+        0
+      ],
+      "request_unknown_field_numbers": [],
+      "response_unknown_field_numbers": []
+    },
+    {
+      "round_id": "2528517028000140644",
+      "request_sha256": "1b482e356073ef4c539742f01c6758571d81c5b5ebd4e43fb7fabbbfbad7c7c9",
+      "response_payload_sha256": "cc736bc621aadfc0e441af5aec05b25bf0d97fa24a0928f2576301e51f5da3b8",
+      "response_payload_bytes": 564,
+      "native_RoundQueue_count": 1,
+      "native_AwardTypeFlag_values": [
+        1
+      ],
+      "request_unknown_field_numbers": [],
+      "response_unknown_field_numbers": [
+        3
+      ]
+    },
+    {
+      "round_id": "2528517140000110644",
+      "request_sha256": "1b482e356073ef4c539742f01c6758571d81c5b5ebd4e43fb7fabbbfbad7c7c9",
+      "response_payload_sha256": "5568194528c2d884e0578d891ccff7ca094d26b6c13aaa7875bafd15bcd1c3d1",
+      "response_payload_bytes": 557,
+      "native_RoundQueue_count": 1,
+      "native_AwardTypeFlag_values": [
+        16
+      ],
+      "request_unknown_field_numbers": [],
+      "response_unknown_field_numbers": [
+        3
+      ]
+    }
+  ],
+  "incomplete_final_line": false,
+  "original_SpinAck_codec_verified": true,
+  "full_request_and_application_roundtrip": true,
+  "sdk_metadata_semantics": "neutral; unknown field wire representations retained read-only",
+  "complete_asset_audit": false,
+  "replay_browser_validation": false,
+  "windows_validation": false
+}

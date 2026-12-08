@@ -1,0 +1,30 @@
+{
+  "fg5jp/assets/game/index.c5f89.js": {
+    "sha256": "f8ccf15ddd10de4c63a3090c30e7dd87e0339a9973b6b527dbceafa0267b7d61",
+    "root_end": 845,
+    "reader": "m$Z.call(d6c)",
+    "replacement": "_j(m$Z,d6c)",
+    "date_lock": null
+  },
+  "fg5jp/assets/main/index.60c60.js": {
+    "sha256": "a6968d7c60842a158892327100fe5e5e20c53adb35a818d3bb488496cda3d625",
+    "root_end": 873,
+    "reader": "U$K.call(y64)",
+    "replacement": "_j(U$K,y64)",
+    "date_lock": null
+  },
+  "astarte2/3.8/web-mobile/assets/other/index.0d949.js": {
+    "sha256": "58641c99b5e5e2aaca0ac200cdebebcf6492d5c77034ea8bfc61cc00dbfbe7c2",
+    "root_end": 866,
+    "reader": "R5q.call(T5J)",
+    "replacement": "_j(R5q,T5J)",
+    "date_lock": null
+  },
+  "astarte2/3.8/web-mobile/src/chunks/bundle.5e901.js": {
+    "sha256": "d5a21543bffb68aa6470b34f129b74aa3192f1bdcf28baa2a481c92066c4198f",
+    "root_end": 866,
+    "reader": "M8P.call(N1u)",
+    "replacement": "_j(M8P,N1u)",
+    "date_lock": null
+  }
+}

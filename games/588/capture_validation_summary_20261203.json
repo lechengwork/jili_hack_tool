@@ -1,0 +1,47 @@
+{
+  "provider_game_id": 588,
+  "currency": "THB",
+  "sessions": [
+    {
+      "session": "20261203-142448-f7e9262d",
+      "responses_reverified": 24,
+      "rounds": 6,
+      "errors": 0,
+      "conflicts": 0,
+      "independent_key_rederivation": true
+    },
+    {
+      "session": "20261203-143146-2d04f2ef",
+      "responses_reverified": 38,
+      "rounds": 11,
+      "errors": 0,
+      "conflicts": 0,
+      "independent_key_rederivation": true
+    },
+    {
+      "session": "20261203-140505-67f84e18",
+      "responses_reverified": 93,
+      "rounds": 13,
+      "errors": 0,
+      "conflicts": 0,
+      "independent_key_rederivation": true
+    }
+  ],
+  "successful_unique_rounds": 30,
+  "math_files": 30,
+  "request_math_files": 30,
+  "operator_confirmation": "operator_confirmation_20261203.json",
+  "complete_asset_audit": false,
+  "replay_browser_validation": false,
+  "windows_validation": false,
+  "later_validation_reports": {
+    "protocol_wire": "replay_validation_wire.json",
+    "protocol_math": "replay_validation_math.json",
+    "known_asset_inventory_and_actual_replay_http": "asset_validation.json",
+    "webp": "texture_validation.json",
+    "binary_metadata": "ccon_metadata_validation.json",
+    "browser_limitations": "replay_browser_validation.json",
+    "resource_cleanup": "analysis/final_resource_validation_20261203.json",
+    "credential_exclusion": "analysis/credential_exclusion_validation.json"
+  }
+}

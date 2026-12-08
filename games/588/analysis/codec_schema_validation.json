@@ -1,0 +1,12 @@
+{
+  "provider_game_id": 588,
+  "ok": true,
+  "source": "THB JILI fullhouse9/assets/game/index.074e9.js",
+  "carrier_sha256": "3830c4aeb9ef0be1f135019d1dd24f62ac16c82d209d8affb62342324e37025a",
+  "factory_sha256": "6b7d69c1b9e6cc171baf0b94834611bedff662906224674024c8d814239a9f9e",
+  "schema_sha256": "c8484d52e47649bf6b67dccdb51a4de589ca78f5f03007c391527a4faa6c02d4",
+  "messages": 7,
+  "synthetic_codec_cases": 21,
+  "real_payloads_verified": 0,
+  "scope": "original codec versus independently loaded protobuf schema; not live SPIN, envelope, signature, math or replay validation"
+}

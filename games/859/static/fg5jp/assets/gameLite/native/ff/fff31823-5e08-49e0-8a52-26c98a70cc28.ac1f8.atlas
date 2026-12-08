@@ -1,0 +1,671 @@
+
+JP_Declare.png
+size: 2048,2020
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+Action1_light
+  rotate: false
+  xy: 4, 1522
+  size: 772, 491
+  orig: 780, 505
+  offset: 0, 0
+  index: -1
+Character/Action1_Arm_L
+  rotate: false
+  xy: 596, 70
+  size: 134, 214
+  orig: 135, 214
+  offset: 0, 0
+  index: -1
+Character/Action1_Arm_L2
+  rotate: false
+  xy: 1956, 676
+  size: 88, 181
+  orig: 90, 191
+  offset: 1, 0
+  index: -1
+Character/Action1_Arm_R
+  rotate: true
+  xy: 827, 438
+  size: 104, 219
+  orig: 105, 224
+  offset: 1, 5
+  index: -1
+Character/Action1_Arm_R2
+  rotate: false
+  xy: 1945, 1249
+  size: 98, 177
+  orig: 98, 179
+  offset: 0, 0
+  index: -1
+Character/Action1_Belt
+  rotate: false
+  xy: 170, 106
+  size: 216, 107
+  orig: 216, 107
+  offset: 0, 0
+  index: -1
+Character/Action1_Body
+  rotate: false
+  xy: 590, 797
+  size: 265, 270
+  orig: 265, 271
+  offset: 0, 1
+  index: -1
+Character/Action1_Equipment
+  rotate: false
+  xy: 1565, 500
+  size: 298, 213
+  orig: 298, 213
+  offset: 0, 0
+  index: -1
+Character/Action1_Equipment_Bg
+  rotate: 270
+  xy: 1750, 640
+  size: 253, 206
+  orig: 253, 209
+  offset: 0, 3
+  index: -1
+Character/Action1_Equipment_L
+  rotate: true
+  xy: 1058, 612
+  size: 228, 302
+  orig: 228, 302
+  offset: 0, 0
+  index: -1
+Character/Action1_Equipment_L2
+  rotate: true
+  xy: 4, 605
+  size: 228, 302
+  orig: 228, 302
+  offset: 0, 0
+  index: -1
+Character/Action1_Equipment_M2
+  rotate: true
+  xy: 873, 535
+  size: 123, 326
+  orig: 123, 326
+  offset: 0, 0
+  index: -1
+Character/Action1_Equipment_R
+  rotate: 270
+  xy: 183, 217
+  size: 149, 248
+  orig: 154, 250
+  offset: 0, 2
+  index: -1
+Character/Action1_Equipment_R2
+  rotate: 270
+  xy: 1331, 133
+  size: 149, 248
+  orig: 154, 250
+  offset: 0, 2
+  index: -1
+Character/Action1_Hand
+  rotate: false
+  xy: 767, 675
+  size: 89, 118
+  orig: 411, 279
+  offset: 292, 161
+  index: -1
+Character/Action1_Hand_R
+  rotate: false
+  xy: 241, 667
+  size: 74, 168
+  orig: 74, 168
+  offset: 0, 0
+  index: -1
+Character/Action1_Head_B
+  rotate: true
+  xy: 654, 222
+  size: 164, 222
+  orig: 164, 240
+  offset: 0, 18
+  index: -1
+Character/Action1_Necklace
+  rotate: false
+  xy: 221, 21
+  size: 174, 98
+  orig: 174, 101
+  offset: 0, 3
+  index: -1
+Character/Action1_Sword
+  rotate: 180
+  xy: 1329, 211
+  size: 411, 269
+  orig: 411, 279
+  offset: 0, 0
+  index: -1
+Character/Action1_Wing
+  rotate: false
+  xy: 1417, 1427
+  size: 567, 587
+  orig: 567, 587
+  offset: 0, 0
+  index: -1
+Character/Action2/Action2_Arm_R
+  rotate: true
+  xy: 1738, 91
+  size: 138, 197
+  orig: 138, 197
+  offset: 0, 0
+  index: -1
+Character/Action2/Action2_Arm_R2
+  rotate: true
+  xy: 1481, 34
+  size: 117, 168
+  orig: 117, 168
+  offset: 0, 0
+  index: -1
+Character/Action2/Action2_Finger1
+  rotate: false
+  xy: 1808, 1067
+  size: 62, 88
+  orig: 62, 88
+  offset: 0, 0
+  index: -1
+Character/Action2/Action2_Finger2
+  rotate: false
+  xy: 4, 609
+  size: 86, 64
+  orig: 86, 64
+  offset: 0, 0
+  index: -1
+Character/Action2/Action2_Finger3
+  rotate: false
+  xy: 414, 1469
+  size: 66, 49
+  orig: 66, 49
+  offset: 0, 0
+  index: -1
+Character/Action2/Action2_Palm
+  rotate: false
+  xy: 1070, 25
+  size: 82, 137
+  orig: 82, 137
+  offset: 0, 0
+  index: -1
+Character/Action3/Action3_Mouth
+  rotate: false
+  xy: 1895, 836
+  size: 102, 76
+  orig: 103, 76
+  offset: 1, 0
+  index: -1
+Character/Action3/Action3_Mouth_1
+  rotate: false
+  xy: 1236, 749
+  size: 92, 57
+  orig: 94, 57
+  offset: 1, 0
+  index: -1
+Character/Action3/Action3_Mouth_2
+  rotate: false
+  xy: 4, 399
+  size: 94, 80
+  orig: 94, 80
+  offset: 0, 0
+  index: -1
+Character/Action3/Action3_Mouth_Add2
+  rotate: false
+  xy: 1335, 749
+  size: 92, 57
+  orig: 94, 57
+  offset: 1, 0
+  index: -1
+Character/Action4/Action4_A-rm_L
+  rotate: false
+  xy: 118, 246
+  size: 176, 218
+  orig: 176, 218
+  offset: 0, 0
+  index: -1
+Character/Action4/Action4_A-rm_L2
+  rotate: false
+  xy: 1163, 44
+  size: 166, 142
+  orig: 166, 142
+  offset: 0, 0
+  index: -1
+Character/Action4/Action4_A-rm_L3
+  rotate: false
+  xy: 1357, 31
+  size: 129, 107
+  orig: 308, 330
+  offset: 0, 15
+  index: -1
+Character/Action4/Action4_Arm_R
+  rotate: false
+  xy: 1914, 1643
+  size: 125, 201
+  orig: 125, 201
+  offset: 0, 0
+  index: -1
+Character/Action4/Action4_Arm_R2
+  rotate: false
+  xy: 758, 1298
+  size: 170, 127
+  orig: 170, 127
+  offset: 0, 0
+  index: -1
+Character/Action4/Action4_Arm_R3
+  rotate: 180
+  xy: 1880, 30
+  size: 164, 156
+  orig: 207, 160
+  offset: 0, 0
+  index: -1
+Character/Action4/Action4_Arm_R3_01
+  rotate: false
+  xy: 2004, 1418
+  size: 35, 58
+  orig: 35, 58
+  offset: 0, 0
+  index: -1
+Character/Action4/Action4_Arm_R3_02
+  rotate: false
+  xy: 149, 1462
+  size: 33, 57
+  orig: 33, 57
+  offset: 0, 0
+  index: -1
+Character/Action4/Action4_Head
+  rotate: false
+  xy: 963, 238
+  size: 197, 170
+  orig: 197, 170
+  offset: 0, 0
+  index: -1
+Character/Action4/Action4_Sword
+  rotate: true
+  xy: 714, 58
+  size: 246, 270
+  orig: 308, 330
+  offset: 62, 60
+  index: -1
+Character/SuperWin/Action1_Belt
+  rotate: false
+  xy: 858, 74
+  size: 216, 107
+  orig: 216, 107
+  offset: 0, 0
+  index: -1
+Character/SuperWin/Action1_Body_1.5
+  rotate: false
+  xy: 1417, 1663
+  size: 131, 133
+  orig: 131, 133
+  offset: 0, 0
+  index: -1
+Character/SuperWin/Action1_Equipment
+  rotate: false
+  xy: 4, 423
+  size: 298, 213
+  orig: 298, 213
+  offset: 0, 0
+  index: -1
+Character/SuperWin/Action1_Equipment_L2
+  rotate: true
+  xy: 546, 575
+  size: 228, 302
+  orig: 228, 302
+  offset: 0, 0
+  index: -1
+Character/SuperWin/Action1_Equipment_M2
+  rotate: true
+  xy: 310, 520
+  size: 123, 326
+  orig: 123, 326
+  offset: 0, 0
+  index: -1
+Character/SuperWin/Action1_Equipment_R2
+  rotate: false
+  xy: 4, 131
+  size: 149, 248
+  orig: 154, 250
+  offset: 0, 2
+  index: -1
+Character/SuperWin/Action1_Necklace
+  rotate: false
+  xy: 396, 8
+  size: 174, 98
+  orig: 174, 101
+  offset: 0, 3
+  index: -1
+Character/SuperWin/Action1_Wing
+  rotate: false
+  xy: 1417, 1063
+  size: 567, 587
+  orig: 567, 587
+  offset: 0, 0
+  index: -1
+CoinFlip/Coin_01
+  rotate: false
+  xy: 1833, 1935
+  size: 12, 78
+  orig: 104, 104
+  offset: 46, 13
+  index: -1
+CoinFlip/Coin_02
+  rotate: false
+  xy: 896, 1251
+  size: 35, 78
+  orig: 104, 104
+  offset: 34, 13
+  index: -1
+CoinFlip/Coin_03
+  rotate: false
+  xy: 1988, 1560
+  size: 54, 78
+  orig: 104, 104
+  offset: 25, 13
+  index: -1
+CoinFlip/Coin_04
+  rotate: false
+  xy: 699, 1440
+  size: 68, 78
+  orig: 104, 104
+  offset: 18, 13
+  index: -1
+CoinFlip/Coin_05
+  rotate: false
+  xy: 1295, 1180
+  size: 69, 76
+  orig: 104, 104
+  offset: 18, 14
+  index: -1
+CoinFlip/Coin_06
+  rotate: false
+  xy: 497, 439
+  size: 68, 77
+  orig: 104, 104
+  offset: 18, 13
+  index: -1
+CoinFlip/Coin_07
+  rotate: false
+  xy: 1988, 1479
+  size: 54, 77
+  orig: 104, 104
+  offset: 24, 14
+  index: -1
+CoinFlip/Coin_08
+  rotate: false
+  xy: 2007, 1205
+  size: 34, 78
+  orig: 104, 104
+  offset: 35, 13
+  index: -1
+FX/01_shine_M
+  rotate: false
+  xy: 1707, 1977
+  size: 36, 36
+  orig: 36, 36
+  offset: 0, 0
+  index: -1
+FX/Add_Noise_BG
+  rotate: false
+  xy: 608, 1078
+  size: 63, 64
+  orig: 65, 65
+  offset: 0, 1
+  index: -1
+FX/Add_Noise_Light
+  rotate: false
+  xy: 497, 252
+  size: 153, 151
+  orig: 195, 195
+  offset: 22, 22
+  index: -1
+FX/Add_Particles0
+  rotate: false
+  xy: 325, 369
+  size: 168, 157
+  orig: 195, 195
+  offset: 12, 23
+  index: -1
+FX/FX_Light_2
+  rotate: false
+  xy: 1885, 471
+  size: 159, 171
+  orig: 195, 195
+  offset: 26, 13
+  index: -1
+FX/Fx
+  rotate: false
+  xy: 319, 701
+  size: 227, 226
+  orig: 252, 250
+  offset: 14, 10
+  index: -1
+FX/Fx_Swirl2
+  rotate: false
+  xy: 1835, 311
+  size: 154, 156
+  orig: 166, 166
+  offset: 5, 7
+  index: -1
+FX/Glow_1
+  rotate: false
+  xy: 391, 109
+  size: 140, 139
+  orig: 156, 156
+  offset: 8, 8
+  index: -1
+FX/Hit
+  rotate: false
+  xy: 625, 407
+  size: 160, 166
+  orig: 160, 166
+  offset: 0, 0
+  index: -1
+FX/Particle/Particle_4-1
+  rotate: true
+  xy: 342, 931
+  size: 255, 262
+  orig: 312, 312
+  offset: 27, 22
+  index: -1
+FX/Particle/Particle_4-2
+  rotate: false
+  xy: 935, 858
+  size: 265, 242
+  orig: 312, 312
+  offset: 24, 38
+  index: -1
+FX/Particle/Particle_4-3
+  rotate: false
+  xy: 1204, 811
+  size: 262, 219
+  orig: 312, 312
+  offset: 24, 35
+  index: -1
+FX/Radiant_Burst_Light_3
+  rotate: false
+  xy: 780, 1428
+  size: 633, 585
+  orig: 666, 666
+  offset: 18, 31
+  index: -1
+FX/Scene6_Luminous_Efficacy6_3
+  rotate: false
+  xy: 935, 1104
+  size: 356, 320
+  orig: 377, 329
+  offset: 15, 8
+  index: -1
+FX/Shine_4-2
+  rotate: false
+  xy: 859, 659
+  size: 195, 195
+  orig: 195, 195
+  offset: 0, 0
+  index: -1
+FX/SmallStar_G
+  rotate: false
+  xy: 1754, 1941
+  size: 75, 72
+  orig: 75, 72
+  offset: 0, 0
+  index: -1
+FX/Spawn_Loop
+  rotate: false
+  xy: 1857, 1847
+  size: 166, 166
+  orig: 166, 166
+  offset: 0, 0
+  index: -1
+FX/Spawn_Loop_G
+  rotate: false
+  xy: 1164, 322
+  size: 161, 154
+  orig: 166, 166
+  offset: 3, 10
+  index: -1
+FX/sfx_wind_02
+  rotate: false
+  xy: 277, 1080
+  size: 61, 60
+  orig: 83, 83
+  offset: 11, 11
+  index: -1
+FX/swirl (406)
+  rotate: false
+  xy: 1897, 917
+  size: 140, 141
+  orig: 166, 166
+  offset: 21, 7
+  index: -1
+MEGA/action2_arm1.png
+  rotate: true
+  xy: 4, 1379
+  size: 140, 142
+  orig: 142, 142
+  offset: 0, 0
+  index: -1
+MEGA/action2_arm2.png
+  rotate: false
+  xy: 1554, 87
+  size: 180, 163
+  orig: 180, 163
+  offset: 0, 0
+  index: -1
+MEGA/action2_arm3.png
+  rotate: false
+  xy: 1624, 281
+  size: 138, 128
+  orig: 138, 128
+  offset: 0, 0
+  index: -1
+MEGA/action2_arm4.png
+  rotate: false
+  xy: 833, 916
+  size: 92, 107
+  orig: 92, 109
+  offset: 0, 2
+  index: -1
+MEGA/action2_belt.png
+  rotate: 180
+  xy: 1246, 1027
+  size: 604, 248
+  orig: 916, 248
+  offset: 195, 0
+  index: -1
+MEGA/action2_body.png
+  rotate: 270
+  xy: 33, 806
+  size: 265, 283
+  orig: 265, 283
+  offset: 0, 0
+  index: -1
+MEGA/action2_equipment.png
+  rotate: 180
+  xy: 1470, 648
+  size: 294, 245
+  orig: 294, 245
+  offset: 0, 0
+  index: -1
+MEGA/action2_equipment2.png
+  rotate: false
+  xy: 33, 6
+  size: 167, 131
+  orig: 167, 131
+  offset: 0, 0
+  index: -1
+MEGA/action2_hand1.png
+  rotate: 270
+  xy: 1311, 457
+  size: 293, 268
+  orig: 293, 268
+  offset: 0, 0
+  index: -1
+MEGA/action2_hand2.png
+  rotate: false
+  xy: 839, 383
+  size: 502, 226
+  orig: 502, 226
+  offset: 0, 0
+  index: -1
+MEGA/action2_head.png
+  rotate: true
+  xy: 1295, 1260
+  size: 164, 232
+  orig: 164, 232
+  offset: 0, 0
+  index: -1
+MEGA/action2_head2.png
+  rotate: false
+  xy: 1531, 1253
+  size: 83, 78
+  orig: 83, 78
+  offset: 0, 0
+  index: -1
+MEGA/action2_wing.png
+  rotate: false
+  xy: 4, 1020
+  size: 928, 499
+  orig: 928, 499
+  offset: 0, 0
+  index: -1
+Mum_light
+  rotate: false
+  xy: 1470, 897
+  size: 423, 125
+  orig: 430, 125
+  offset: 0, 0
+  index: -1
+TXT_GARUDA
+  rotate: false
+  xy: 1532, 413
+  size: 299, 83
+  orig: 299, 83
+  offset: 0, 0
+  index: -1
+TXT_GRAND
+  rotate: false
+  xy: 1164, 241
+  size: 271, 77
+  orig: 271, 77
+  offset: 0, 0
+  index: -1
+TXT_MAJOR
+  rotate: false
+  xy: 1744, 233
+  size: 274, 74
+  orig: 274, 74
+  offset: 0, 0
+  index: -1
+TXT_MINI
+  rotate: false
+  xy: 377, 1225
+  size: 181, 64
+  orig: 181, 64
+  offset: 0, 0
+  index: -1
+TXT_MINOR
+  rotate: false
+  xy: 987, 165
+  size: 255, 68
+  orig: 255, 68
+  offset: 0, 0
+  index: -1

@@ -1,0 +1,12 @@
+{
+  "provider_game_id": 588,
+  "session": "20261203-143146-2d04f2ef",
+  "recorded_at": "2026-12-03T14:40:54.288739+08:00",
+  "source": "direct user confirmation",
+  "operator_text": "好囉，都轉了，三種特色遊戲，extra bet",
+  "confirmed_operations": [
+    "三種特色遊戲",
+    "extra bet"
+  ],
+  "scope": "operator-reported live UI operations; not Windows or complete asset/replay acceptance"
+}

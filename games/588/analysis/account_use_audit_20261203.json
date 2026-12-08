@@ -1,0 +1,36 @@
+{
+  "date": "2026-12-03",
+  "player_id": "tryplayer004brl",
+  "actor": "this AI session",
+  "actions": [
+    {
+      "game_id": 859,
+      "started_at": "2026-12-03T13:21:21+08:00",
+      "finished_at": "2026-12-03T13:21:25+08:00",
+      "operation": "LoginGame URL preparation; no game browser or wager"
+    },
+    {
+      "game_id": 644,
+      "started_at": "2026-12-03T13:21:25+08:00",
+      "finished_at": "2026-12-03T13:21:27+08:00",
+      "operation": "LoginGame URL preparation; no game browser or wager"
+    },
+    {
+      "game_id": 588,
+      "started_at": "2026-12-03T13:21:49+08:00",
+      "finished_at": "2026-12-03T13:21:50+08:00",
+      "operation": "LoginGame probe; guide route returned"
+    },
+    {
+      "game_id": 588,
+      "evidence_saved_at": "2026-12-03T13:23:17.780894+08:00",
+      "operation": "Repeated LoginGame probe; guide route returned",
+      "time_scope": "receipt file save time, not a separately recorded request timestamp"
+    }
+  ],
+  "browser_started": false,
+  "wagers_submitted": false,
+  "other_users_activity": "unknown; not audited",
+  "restriction": "User reserved this account for probability team; future automated LoginGame blocked in account registry and jili_login.py",
+  "current_batch_account": "THB try2/player001"
+}

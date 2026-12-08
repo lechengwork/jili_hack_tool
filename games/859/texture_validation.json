@@ -1,0 +1,3974 @@
+{
+  "passed": true,
+  "required_webp": 219,
+  "valid_webp": 219,
+  "active_passed": true,
+  "active_required_webp": 219,
+  "active_valid_webp": 219,
+  "historical_asset_errors": [],
+  "local_http_origin": "http://127.0.0.1:61831",
+  "http_verified": 219,
+  "scope": "ASTC/WebP variants in available Cocos packs and captured ASTC; not a complete Windows visual test",
+  "unavailable_import_packs": [],
+  "binary_import_packs": [],
+  "decoded_binary_packs": [
+    {
+      "path": "astarte2/3.8/web-mobile/assets/jili/import/0d/0d7942fe4.15848.bin",
+      "sha256": "4142049b9237f8dcf6d4a7c15111f9cc9bf5c126ecc54eb2db714332f2ea3fc3",
+      "version": 2,
+      "members": 289,
+      "image_records": 0
+    },
+    {
+      "path": "astarte2/3.8/web-mobile/assets/jiliMain/import/0b/0bff10a16.489c2.bin",
+      "sha256": "0002fd5511be6e1e6e590098145d075e4eea8f807784738ccd7cfa44c5bf7ab5",
+      "version": 2,
+      "members": 168,
+      "image_records": 0
+    }
+  ],
+  "assets": [
+    {
+      "path": "astarte2/3.8/web-mobile/assets/cn/native/12/12aa805ff.c70a3.webp",
+      "width": 106,
+      "height": 1004,
+      "metadata": "astarte2/3.8/web-mobile/assets/cn/import/0b/0b3cb09a3.75e0c.json",
+      "config": "astarte2/3.8/web-mobile/assets/cn/config.24003.json",
+      "manifest_selected": true,
+      "active_bundle_version": "24003",
+      "status": "ok",
+      "size": 50434,
+      "sha256": "6c68ab9f2e6b8bcf624db0f99beceafc6e2f36162985cce8850e6929d8187112",
+      "dimensions": [
+        106,
+        1004
+      ],
+      "original_url": "https://uat-wbgame.jlfafafa3.com/astarte2/3.8/web-mobile/assets/cn/native/12/12aa805ff.c70a3.webp",
+      "http_verified": true
+    },
+    {
+      "path": "astarte2/3.8/web-mobile/assets/cn/native/13/13076e4cb.d3a9c.webp",
+      "width": 237,
+      "height": 1019,
+      "metadata": "astarte2/3.8/web-mobile/assets/cn/import/0b/0b3cb09a3.75e0c.json",
+      "config": "astarte2/3.8/web-mobile/assets/cn/config.24003.json",
+      "manifest_selected": true,
+      "active_bundle_version": "24003",
+      "status": "ok",
+      "size": 102242,
+      "sha256": "e6e0e6d8afcabab3d14cc9400fbd70618f7b31f5fafdf2e7cd65356147cf3161",
+      "dimensions": [
+        237,
+        1019
+      ],
+      "original_url": "https://uat-wbgame.jlfafafa3.com/astarte2/3.8/web-mobile/assets/cn/native/13/13076e4cb.d3a9c.webp",
+      "http_verified": true
+    },
+    {
+      "path": "astarte2/3.8/web-mobile/assets/cn/native/13/1352bfd7b.bafd1.webp",
+      "width": 241,
+      "height": 1023,
+      "metadata": "astarte2/3.8/web-mobile/assets/cn/import/0b/0b3cb09a3.75e0c.json",
+      "config": "astarte2/3.8/web-mobile/assets/cn/config.24003.json",
+      "manifest_selected": true,
+      "active_bundle_version": "24003",
+      "status": "ok",
+      "size": 112306,
+      "sha256": "f55c2714b40cd3f6edea760b17466546c6d72102721de277f5cbb7a44c5da49f",
+      "dimensions": [
+        241,
+        1023
+      ],
+      "original_url": "https://uat-wbgame.jlfafafa3.com/astarte2/3.8/web-mobile/assets/cn/native/13/1352bfd7b.bafd1.webp",
+      "http_verified": true
+    },
+    {
+      "path": "astarte2/3.8/web-mobile/assets/cn/native/13/135c3331e.3bee8.webp",
+      "width": 380,
+      "height": 904,
+      "metadata": "astarte2/3.8/web-mobile/assets/cn/import/0b/0b3cb09a3.75e0c.json",
+      "config": "astarte2/3.8/web-mobile/assets/cn/config.24003.json",
+      "manifest_selected": true,
+      "active_bundle_version": "24003",
+      "status": "ok",
+      "size": 36736,
+      "sha256": "1130e164ebbdb65289d68cc1f3845efd078c43cffef715e1abfa9f06a17d0568",
+      "dimensions": [
+        380,
+        904
+      ],
+      "original_url": "https://uat-wbgame.jlfafafa3.com/astarte2/3.8/web-mobile/assets/cn/native/13/135c3331e.3bee8.webp",
+      "http_verified": true
+    },
+    {
+      "path": "astarte2/3.8/web-mobile/assets/cn/native/13/13dd85c2a.103f3.webp",
+      "width": 380,
+      "height": 904,
+      "metadata": "astarte2/3.8/web-mobile/assets/cn/import/0b/0b3cb09a3.75e0c.json",
+      "config": "astarte2/3.8/web-mobile/assets/cn/config.24003.json",
+      "manifest_selected": true,
+      "active_bundle_version": "24003",
+      "status": "ok",
+      "size": 42606,
+      "sha256": "7d736c5559047817af61fdd535859774a8b5e9dd0b445dbb02693fd61f286ef5",
+      "dimensions": [
+        380,
+        904
+      ],
+      "original_url": "https://uat-wbgame.jlfafafa3.com/astarte2/3.8/web-mobile/assets/cn/native/13/13dd85c2a.103f3.webp",
+      "http_verified": true
+    },
+    {
+      "path": "astarte2/3.8/web-mobile/assets/cn/native/16/16a1fe58b.4e0a5.webp",
+      "width": 512,
+      "height": 579,
+      "metadata": "astarte2/3.8/web-mobile/assets/cn/import/0b/0b3cb09a3.75e0c.json",
+      "config": "astarte2/3.8/web-mobile/assets/cn/config.24003.json",
+      "manifest_selected": true,
+      "active_bundle_version": "24003",
+      "status": "ok",
+      "size": 116308,
+      "sha256": "fd68990d7ce62c56c2fc6d480499f8cdff61dcf2b5c93c15ed88668144dfb812",
+      "dimensions": [
+        512,
+        579
+      ],
+      "original_url": "https://uat-wbgame.jlfafafa3.com/astarte2/3.8/web-mobile/assets/cn/native/16/16a1fe58b.4e0a5.webp",
+      "http_verified": true
+    },
+    {
+      "path": "astarte2/3.8/web-mobile/assets/cn/native/17/1763358b8.f61da.webp",
+      "width": 211,
+      "height": 505,
+      "metadata": "astarte2/3.8/web-mobile/assets/cn/import/0b/0b3cb09a3.75e0c.json",
+      "config": "astarte2/3.8/web-mobile/assets/cn/config.24003.json",
+      "manifest_selected": true,
+      "active_bundle_version": "24003",
+      "status": "ok",
+      "size": 32040,
+      "sha256": "76391c2ba5a8d0dfdca2f9c7c733c9a3772fe7fe1039e664ccda716cac0bbd15",
+      "dimensions": [
+        211,
+        505
+      ],
+      "original_url": "https://uat-wbgame.jlfafafa3.com/astarte2/3.8/web-mobile/assets/cn/native/17/1763358b8.f61da.webp",
+      "http_verified": true
+    },
+    {
+      "path": "astarte2/3.8/web-mobile/assets/cn/native/17/176f6ef70.f61da.webp",
+      "width": 211,
+      "height": 505,
+      "metadata": "astarte2/3.8/web-mobile/assets/cn/import/0b/0b3cb09a3.75e0c.json",
+      "config": "astarte2/3.8/web-mobile/assets/cn/config.24003.json",
+      "manifest_selected": true,
+      "active_bundle_version": "24003",
+      "status": "ok",
+      "size": 32040,
+      "sha256": "76391c2ba5a8d0dfdca2f9c7c733c9a3772fe7fe1039e664ccda716cac0bbd15",
+      "dimensions": [
+        211,
+        505
+      ],
+      "original_url": "https://uat-wbgame.jlfafafa3.com/astarte2/3.8/web-mobile/assets/cn/native/17/176f6ef70.f61da.webp",
+      "http_verified": true
+    },
+    {
+      "path": "astarte2/3.8/web-mobile/assets/cn/native/17/17d4d02df.ce4e2.webp",
+      "width": 128,
+      "height": 894,
+      "metadata": "astarte2/3.8/web-mobile/assets/cn/import/0b/0b3cb09a3.75e0c.json",
+      "config": "astarte2/3.8/web-mobile/assets/cn/config.24003.json",
+      "manifest_selected": true,
+      "active_bundle_version": "24003",
+      "status": "ok",
+      "size": 47394,
+      "sha256": "cbe6107feaa683f709c6b1e3c4babc533605c414fd27160da01693514769ee89",
+      "dimensions": [
+        128,
+        894
+      ],
+      "original_url": "https://uat-wbgame.jlfafafa3.com/astarte2/3.8/web-mobile/assets/cn/native/17/17d4d02df.ce4e2.webp",
+      "http_verified": true
+    },
+    {
+      "path": "astarte2/3.8/web-mobile/assets/cn/native/19/1981b39ec.21ae0.webp",
+      "width": 235,
+      "height": 1021,
+      "metadata": "astarte2/3.8/web-mobile/assets/cn/import/0b/0b3cb09a3.75e0c.json",
+      "config": "astarte2/3.8/web-mobile/assets/cn/config.24003.json",
+      "manifest_selected": true,
+      "active_bundle_version": "24003",
+      "status": "ok",
+      "size": 103134,
+      "sha256": "133bf1300bba39c0efa38592f337cbfd708e30b261334949a9284f593c8b2966",
+      "dimensions": [
+        235,
+        1021
+      ],
+      "original_url": "https://uat-wbgame.jlfafafa3.com/astarte2/3.8/web-mobile/assets/cn/native/19/1981b39ec.21ae0.webp",
+      "http_verified": true
+    },
+    {
+      "path": "astarte2/3.8/web-mobile/assets/cn/native/1d/1d813a660.e7003.webp",
+      "width": 97,
+      "height": 1016,
+      "metadata": "astarte2/3.8/web-mobile/assets/cn/import/0b/0b3cb09a3.75e0c.json",
+      "config": "astarte2/3.8/web-mobile/assets/cn/config.24003.json",
+      "manifest_selected": true,
+      "active_bundle_version": "24003",
+      "status": "ok",
+      "size": 44414,
+      "sha256": "5afd99711da3f328bdc4c2c167bf4bc38fac199acfa0ecb550e90d0d307de214",
+      "dimensions": [
+        97,
+        1016
+      ],
+      "original_url": "https://uat-wbgame.jlfafafa3.com/astarte2/3.8/web-mobile/assets/cn/native/1d/1d813a660.e7003.webp",
+      "http_verified": true
+    },
+    {
+      "path": "astarte2/3.8/web-mobile/assets/jili/native/03/03f5000f-1601-4e41-9cd9-d268178f582d.439b0.webp",
+      "width": 0,
+      "height": 0,
+      "metadata": "astarte2/3.8/web-mobile/assets/jili/import/09/093785a93.1472c.json",
+      "config": "astarte2/3.8/web-mobile/assets/jili/config.4dce6.json",
+      "manifest_selected": true,
+      "active_bundle_version": "4dce6",
+      "status": "ok",
+      "size": 1874,
+      "sha256": "d6d4dadecb35c398b91f48dc7be323d9d90ee4183c75b4fcc982f81c55b8180b",
+      "dimensions": [
+        60,
+        60
+      ],
+      "original_url": "https://uat-wbgame.jlfafafa3.com/astarte2/3.8/web-mobile/assets/jili/native/03/03f5000f-1601-4e41-9cd9-d268178f582d.439b0.webp",
+      "http_verified": true
+    },
+    {
+      "path": "astarte2/3.8/web-mobile/assets/jili/native/11/1164ad120.53893.webp",
+      "width": 482,
+      "height": 1024,
+      "metadata": "astarte2/3.8/web-mobile/assets/jili/import/09/093785a93.1472c.json",
+      "config": "astarte2/3.8/web-mobile/assets/jili/config.4dce6.json",
+      "manifest_selected": true,
+      "active_bundle_version": "4dce6",
+      "status": "ok",
+      "size": 35324,
+      "sha256": "fcb9d71b651f8f74b668d6241eb26241d0707cfda4ab957466bf26580d6be712",
+      "dimensions": [
+        482,
+        1024
+      ],
+      "original_url": "https://uat-wbgame.jlfafafa3.com/astarte2/3.8/web-mobile/assets/jili/native/11/1164ad120.53893.webp",
+      "http_verified": true
+    },
+    {
+      "path": "astarte2/3.8/web-mobile/assets/jili/native/12/1299bad2d.9b4e9.webp",
+      "width": 1023,
+      "height": 463,
+      "metadata": "astarte2/3.8/web-mobile/assets/jili/import/09/093785a93.1472c.json",
+      "config": "astarte2/3.8/web-mobile/assets/jili/config.4dce6.json",
+      "manifest_selected": true,
+      "active_bundle_version": "4dce6",
+      "status": "ok",
+      "size": 83046,
+      "sha256": "2d6e43d2921acb384425ffb2ca76d9e52b6c5b00a56502e09658c1082ad4183f",
+      "dimensions": [
+        1023,
+        463
+      ],
+      "original_url": "https://uat-wbgame.jlfafafa3.com/astarte2/3.8/web-mobile/assets/jili/native/12/1299bad2d.9b4e9.webp",
+      "http_verified": true
+    },
+    {
+      "path": "astarte2/3.8/web-mobile/assets/jili/native/13/132d2650d.13ffb.webp",
+      "width": 509,
+      "height": 1022,
+      "metadata": "astarte2/3.8/web-mobile/assets/jili/import/09/093785a93.1472c.json",
+      "config": "astarte2/3.8/web-mobile/assets/jili/config.4dce6.json",
+      "manifest_selected": true,
+      "active_bundle_version": "4dce6",
+      "status": "ok",
+      "size": 121624,
+      "sha256": "e583211437b54008668812b57bc1b7c84b24ed52d4ed1014558a20a4a24a9587",
+      "dimensions": [
+        509,
+        1022
+      ],
+      "original_url": "https://uat-wbgame.jlfafafa3.com/astarte2/3.8/web-mobile/assets/jili/native/13/132d2650d.13ffb.webp",
+      "http_verified": true
+    },
+    {
+      "path": "astarte2/3.8/web-mobile/assets/jili/native/13/13a4800b4.b59f1.webp",
+      "width": 503,
+      "height": 139,
+      "metadata": "astarte2/3.8/web-mobile/assets/jili/import/09/093785a93.1472c.json",
+      "config": "astarte2/3.8/web-mobile/assets/jili/config.4dce6.json",
+      "manifest_selected": true,
+      "active_bundle_version": "4dce6",
+      "status": "ok",
+      "size": 27342,
+      "sha256": "f98a21ca4482e3ae4a9668308f3fbe860884a91c0dfbb552ec64f43f2f87e6c1",
+      "dimensions": [
+        503,
+        139
+      ],
+      "original_url": "https://uat-wbgame.jlfafafa3.com/astarte2/3.8/web-mobile/assets/jili/native/13/13a4800b4.b59f1.webp",
+      "http_verified": true
+    },
+    {
+      "path": "astarte2/3.8/web-mobile/assets/jili/native/13/13dad6fb6.0b380.webp",
+      "width": 689,
+      "height": 1024,
+      "metadata": "astarte2/3.8/web-mobile/assets/jili/import/09/093785a93.1472c.json",
+      "config": "astarte2/3.8/web-mobile/assets/jili/config.4dce6.json",
+      "manifest_selected": true,
+      "active_bundle_version": "4dce6",
+      "status": "ok",
+      "size": 93526,
+      "sha256": "a235157c47db831e36b3276486ee96bec12c9ad3e9bbef722e3941d08f911a3e",
+      "dimensions": [
+        689,
+        1024
+      ],
+      "original_url": "https://uat-wbgame.jlfafafa3.com/astarte2/3.8/web-mobile/assets/jili/native/13/13dad6fb6.0b380.webp",
+      "http_verified": true
+    },
+    {
+      "path": "astarte2/3.8/web-mobile/assets/jili/native/14/14aa289b7.951cc.webp",
+      "width": 902,
+      "height": 1023,
+      "metadata": "astarte2/3.8/web-mobile/assets/jili/import/09/093785a93.1472c.json",
+      "config": "astarte2/3.8/web-mobile/assets/jili/config.4dce6.json",
+      "manifest_selected": true,
+      "active_bundle_version": "4dce6",
+      "status": "ok",
+      "size": 81730,
+      "sha256": "91d5e410af3d474ecc2ba41ddaa7e415586a23dbd76ed000290505fcfa482157",
+      "dimensions": [
+        902,
+        1023
+      ],
+      "original_url": "https://uat-wbgame.jlfafafa3.com/astarte2/3.8/web-mobile/assets/jili/native/14/14aa289b7.951cc.webp",
+      "http_verified": true
+    },
+    {
+      "path": "astarte2/3.8/web-mobile/assets/jili/native/14/14c32e134.89b60.webp",
+      "width": 470,
+      "height": 1020,
+      "metadata": "astarte2/3.8/web-mobile/assets/jili/import/09/093785a93.1472c.json",
+      "config": "astarte2/3.8/web-mobile/assets/jili/config.4dce6.json",
+      "manifest_selected": true,
+      "active_bundle_version": "4dce6",
+      "status": "ok",
+      "size": 96714,
+      "sha256": "471dcf7a4dd8a16f40713419351439b84ab24f5f5b09ca1699d67ca661fc9f04",
+      "dimensions": [
+        470,
+        1020
+      ],
+      "original_url": "https://uat-wbgame.jlfafafa3.com/astarte2/3.8/web-mobile/assets/jili/native/14/14c32e134.89b60.webp",
+      "http_verified": true
+    },
+    {
+      "path": "astarte2/3.8/web-mobile/assets/jili/native/14/14d8a05d9.aded7.webp",
+      "width": 128,
+      "height": 808,
+      "metadata": "astarte2/3.8/web-mobile/assets/jili/import/09/093785a93.1472c.json",
+      "config": "astarte2/3.8/web-mobile/assets/jili/config.4dce6.json",
+      "manifest_selected": true,
+      "active_bundle_version": "4dce6",
+      "status": "ok",
+      "size": 18186,
+      "sha256": "13ae908af7540f348e30605f892ac42805529b4e6ed0bd481eaa4786fb18127a",
+      "dimensions": [
+        128,
+        808
+      ],
+      "original_url": "https://uat-wbgame.jlfafafa3.com/astarte2/3.8/web-mobile/assets/jili/native/14/14d8a05d9.aded7.webp",
+      "http_verified": true
+    },
+    {
+      "path": "astarte2/3.8/web-mobile/assets/jili/native/15/154f30a7-66d2-417c-aa11-83ac91ce0aaf.4027c.webp",
+      "width": 0,
+      "height": 0,
+      "metadata": "astarte2/3.8/web-mobile/assets/jili/import/09/093785a93.1472c.json",
+      "config": "astarte2/3.8/web-mobile/assets/jili/config.4dce6.json",
+      "manifest_selected": true,
+      "active_bundle_version": "4dce6",
+      "status": "ok",
+      "size": 113350,
+      "sha256": "2a60b3487c6b234dcee7b0cfadace5aae30bdba112cd4f319131fe8f3677f842",
+      "dimensions": [
+        988,
+        652
+      ],
+      "original_url": "https://uat-wbgame.jlfafafa3.com/astarte2/3.8/web-mobile/assets/jili/native/15/154f30a7-66d2-417c-aa11-83ac91ce0aaf.4027c.webp",
+      "http_verified": true
+    },
+    {
+      "path": "astarte2/3.8/web-mobile/assets/jili/native/15/15820c817.03550.webp",
+      "width": 290,
+      "height": 1021,
+      "metadata": "astarte2/3.8/web-mobile/assets/jili/import/09/093785a93.1472c.json",
+      "config": "astarte2/3.8/web-mobile/assets/jili/config.4dce6.json",
+      "manifest_selected": true,
+      "active_bundle_version": "4dce6",
+      "status": "ok",
+      "size": 70064,
+      "sha256": "ae04cb4f876e373edf5bef51636b3080407fb6a5c5b504e3bb0ac17a2b76f0ab",
+      "dimensions": [
+        290,
+        1021
+      ],
+      "original_url": "https://uat-wbgame.jlfafafa3.com/astarte2/3.8/web-mobile/assets/jili/native/15/15820c817.03550.webp",
+      "http_verified": true
+    },
+    {
+      "path": "astarte2/3.8/web-mobile/assets/jili/native/15/15860bf53.547cd.webp",
+      "width": 863,
+      "height": 865,
+      "metadata": "astarte2/3.8/web-mobile/assets/jili/import/09/093785a93.1472c.json",
+      "config": "astarte2/3.8/web-mobile/assets/jili/config.4dce6.json",
+      "manifest_selected": true,
+      "active_bundle_version": "4dce6",
+      "status": "ok",
+      "size": 132804,
+      "sha256": "57e95823f9aafb25bc287bfacfd1a04864ec5ef36f95600ab6da74c6b6c01f88",
+      "dimensions": [
+        863,
+        865
+      ],
+      "original_url": "https://uat-wbgame.jlfafafa3.com/astarte2/3.8/web-mobile/assets/jili/native/15/15860bf53.547cd.webp",
+      "http_verified": true
+    },
+    {
+      "path": "astarte2/3.8/web-mobile/assets/jili/native/16/166a618a4.48103.webp",
+      "width": 377,
+      "height": 1023,
+      "metadata": "astarte2/3.8/web-mobile/assets/jili/import/09/093785a93.1472c.json",
+      "config": "astarte2/3.8/web-mobile/assets/jili/config.4dce6.json",
+      "manifest_selected": true,
+      "active_bundle_version": "4dce6",
+      "status": "ok",
+      "size": 93120,
+      "sha256": "70f0d40482e5ccefea9cd2ae9cf346d6d0fb0a125b349c8a1eb17349e71ecd2a",
+      "dimensions": [
+        377,
+        1023
+      ],
+      "original_url": "https://uat-wbgame.jlfafafa3.com/astarte2/3.8/web-mobile/assets/jili/native/16/166a618a4.48103.webp",
+      "http_verified": true
+    },
+    {
+      "path": "astarte2/3.8/web-mobile/assets/jili/native/16/167f92592.7a11a.webp",
+      "width": 128,
+      "height": 309,
+      "metadata": "astarte2/3.8/web-mobile/assets/jili/import/09/093785a93.1472c.json",
+      "config": "astarte2/3.8/web-mobile/assets/jili/config.4dce6.json",
+      "manifest_selected": true,
+      "active_bundle_version": "4dce6",
+      "status": "ok",
+      "size": 7960,
+      "sha256": "024fe4bc187e57728bd2a8b6222c15048120368c9ed658e10623abc546a3bdd1",
+      "dimensions": [
+        128,
+        309
+      ],
+      "original_url": "https://uat-wbgame.jlfafafa3.com/astarte2/3.8/web-mobile/assets/jili/native/16/167f92592.7a11a.webp",
+      "http_verified": true
+    },
+    {
+      "path": "astarte2/3.8/web-mobile/assets/jili/native/17/17abd9622.7b2ab.webp",
+      "width": 484,
+      "height": 1023,
+      "metadata": "astarte2/3.8/web-mobile/assets/jili/import/09/093785a93.1472c.json",
+      "config": "astarte2/3.8/web-mobile/assets/jili/config.4dce6.json",
+      "manifest_selected": true,
+      "active_bundle_version": "4dce6",
+      "status": "ok",
+      "size": 82918,
+      "sha256": "04cd4be8e2c293db286d76667d7be98574e15d43b6da6b18804cd6dbd4235109",
+      "dimensions": [
+        484,
+        1023
+      ],
+      "original_url": "https://uat-wbgame.jlfafafa3.com/astarte2/3.8/web-mobile/assets/jili/native/17/17abd9622.7b2ab.webp",
+      "http_verified": true
+    },
+    {
+      "path": "astarte2/3.8/web-mobile/assets/jili/native/18/18c30d4c0.4b2eb.webp",
+      "width": 128,
+      "height": 350,
+      "metadata": "astarte2/3.8/web-mobile/assets/jili/import/09/093785a93.1472c.json",
+      "config": "astarte2/3.8/web-mobile/assets/jili/config.4dce6.json",
+      "manifest_selected": true,
+      "active_bundle_version": "4dce6",
+      "status": "ok",
+      "size": 8556,
+      "sha256": "878538de8db620776f0f0e84348182798e89093dbe70100a8b827dce61ac813d",
+      "dimensions": [
+        128,
+        350
+      ],
+      "original_url": "https://uat-wbgame.jlfafafa3.com/astarte2/3.8/web-mobile/assets/jili/native/18/18c30d4c0.4b2eb.webp",
+      "http_verified": true
+    },
+    {
+      "path": "astarte2/3.8/web-mobile/assets/jili/native/19/1962af651.c6d92.webp",
+      "width": 251,
+      "height": 716,
+      "metadata": "astarte2/3.8/web-mobile/assets/jili/import/09/093785a93.1472c.json",
+      "config": "astarte2/3.8/web-mobile/assets/jili/config.4dce6.json",
+      "manifest_selected": true,
+      "active_bundle_version": "4dce6",
+      "status": "ok",
+      "size": 6940,
+      "sha256": "294b52fa7e5e594d82ee95c09b8db21540e291fb6b832896eb4d8b19a2dd63fa",
+      "dimensions": [
+        251,
+        716
+      ],
+      "original_url": "https://uat-wbgame.jlfafafa3.com/astarte2/3.8/web-mobile/assets/jili/native/19/1962af651.c6d92.webp",
+      "http_verified": true
+    },
+    {
+      "path": "astarte2/3.8/web-mobile/assets/jili/native/1a/1a23e78f3.f633c.webp",
+      "width": 1024,
+      "height": 1023,
+      "metadata": "astarte2/3.8/web-mobile/assets/jili/import/09/093785a93.1472c.json",
+      "config": "astarte2/3.8/web-mobile/assets/jili/config.4dce6.json",
+      "manifest_selected": true,
+      "active_bundle_version": "4dce6",
+      "status": "ok",
+      "size": 204590,
+      "sha256": "75428e05b0bd752b342134e1a78a6c8f036c2083d1d1369b7fc7efc19ab5812b",
+      "dimensions": [
+        1024,
+        1023
+      ],
+      "original_url": "https://uat-wbgame.jlfafafa3.com/astarte2/3.8/web-mobile/assets/jili/native/1a/1a23e78f3.f633c.webp",
+      "http_verified": true
+    },
+    {
+      "path": "astarte2/3.8/web-mobile/assets/jili/native/1a/1a36a30ee.132b0.webp",
+      "width": 1024,
+      "height": 1023,
+      "metadata": "astarte2/3.8/web-mobile/assets/jili/import/09/093785a93.1472c.json",
+      "config": "astarte2/3.8/web-mobile/assets/jili/config.4dce6.json",
+      "manifest_selected": true,
+      "active_bundle_version": "4dce6",
+      "status": "ok",
+      "size": 147770,
+      "sha256": "2dee0cd8de8f4fb6c2ce7eb5167579e896c8521f590a07dd798badac7bfc56b0",
+      "dimensions": [
+        1024,
+        1023
+      ],
+      "original_url": "https://uat-wbgame.jlfafafa3.com/astarte2/3.8/web-mobile/assets/jili/native/1a/1a36a30ee.132b0.webp",
+      "http_verified": true
+    },
+    {
+      "path": "astarte2/3.8/web-mobile/assets/jili/native/1b/1b99130d0.95c71.webp",
+      "width": 853,
+      "height": 853,
+      "metadata": "astarte2/3.8/web-mobile/assets/jili/import/09/093785a93.1472c.json",
+      "config": "astarte2/3.8/web-mobile/assets/jili/config.4dce6.json",
+      "manifest_selected": true,
+      "active_bundle_version": "4dce6",
+      "status": "ok",
+      "size": 122892,
+      "sha256": "4868c00623e6b66432fa0be37f460fd3157e18643511df2807cc06dfdcda94e4",
+      "dimensions": [
+        853,
+        853
+      ],
+      "original_url": "https://uat-wbgame.jlfafafa3.com/astarte2/3.8/web-mobile/assets/jili/native/1b/1b99130d0.95c71.webp",
+      "http_verified": true
+    },
+    {
+      "path": "astarte2/3.8/web-mobile/assets/jili/native/1b/1bfc2db47.38ff0.webp",
+      "width": 403,
+      "height": 508,
+      "metadata": "astarte2/3.8/web-mobile/assets/jili/import/09/093785a93.1472c.json",
+      "config": "astarte2/3.8/web-mobile/assets/jili/config.4dce6.json",
+      "manifest_selected": true,
+      "active_bundle_version": "4dce6",
+      "status": "ok",
+      "size": 47086,
+      "sha256": "431dfbfda7e84ba7a6a247aaeb3f2aa0036ea6f87cd1f22fb814848f767ca897",
+      "dimensions": [
+        403,
+        508
+      ],
+      "original_url": "https://uat-wbgame.jlfafafa3.com/astarte2/3.8/web-mobile/assets/jili/native/1b/1bfc2db47.38ff0.webp",
+      "http_verified": true
+    },
+    {
+      "path": "astarte2/3.8/web-mobile/assets/jili/native/1c/1c8b28224.d3ad7.webp",
+      "width": 506,
+      "height": 920,
+      "metadata": "astarte2/3.8/web-mobile/assets/jili/import/09/093785a93.1472c.json",
+      "config": "astarte2/3.8/web-mobile/assets/jili/config.4dce6.json",
+      "manifest_selected": true,
+      "active_bundle_version": "4dce6",
+      "status": "ok",
+      "size": 134394,
+      "sha256": "b992ca883bec8ba1968b2320b92793c125872712532b0a8dcd25a2e627b9c596",
+      "dimensions": [
+        506,
+        920
+      ],
+      "original_url": "https://uat-wbgame.jlfafafa3.com/astarte2/3.8/web-mobile/assets/jili/native/1c/1c8b28224.d3ad7.webp",
+      "http_verified": true
+    },
+    {
+      "path": "astarte2/3.8/web-mobile/assets/jili/native/57/57ea9064-01ed-4bf3-95dd-6c21932fb739.5059f.webp",
+      "width": 0,
+      "height": 0,
+      "metadata": "astarte2/3.8/web-mobile/assets/jili/import/09/093785a93.1472c.json",
+      "config": "astarte2/3.8/web-mobile/assets/jili/config.4dce6.json",
+      "manifest_selected": true,
+      "active_bundle_version": "4dce6",
+      "status": "ok",
+      "size": 1606,
+      "sha256": "9a621271ea9edb407d872bb7ee3e77b593975dd19dd3ec1855e1746add742ee7",
+      "dimensions": [
+        65,
+        65
+      ],
+      "original_url": "https://uat-wbgame.jlfafafa3.com/astarte2/3.8/web-mobile/assets/jili/native/57/57ea9064-01ed-4bf3-95dd-6c21932fb739.5059f.webp",
+      "http_verified": true
+    },
+    {
+      "path": "astarte2/3.8/web-mobile/assets/jili/native/a8/a8888029-763a-4a64-a7e2-b1a7fbaf2bf3.b4457.webp",
+      "width": 0,
+      "height": 0,
+      "metadata": "astarte2/3.8/web-mobile/assets/jili/import/09/093785a93.1472c.json",
+      "config": "astarte2/3.8/web-mobile/assets/jili/config.4dce6.json",
+      "manifest_selected": true,
+      "active_bundle_version": "4dce6",
+      "status": "ok",
+      "size": 3048,
+      "sha256": "dae12983cba6681a52990c66451f97a17566b9550354d2856233d83a0f6b0ce9",
+      "dimensions": [
+        90,
+        90
+      ],
+      "original_url": "https://uat-wbgame.jlfafafa3.com/astarte2/3.8/web-mobile/assets/jili/native/a8/a8888029-763a-4a64-a7e2-b1a7fbaf2bf3.b4457.webp",
+      "http_verified": true
+    },
+    {
+      "path": "astarte2/3.8/web-mobile/assets/jili/native/bd/bd5b1333-dafb-49f1-b275-9390b9054bc0.5a2d4.webp",
+      "width": 0,
+      "height": 0,
+      "metadata": "astarte2/3.8/web-mobile/assets/jili/import/09/093785a93.1472c.json",
+      "config": "astarte2/3.8/web-mobile/assets/jili/config.4dce6.json",
+      "manifest_selected": true,
+      "active_bundle_version": "4dce6",
+      "status": "ok",
+      "size": 140,
+      "sha256": "fd90028d48376d946ee148ac8a6aa74a468ce899a727fc2f186b865dcc8c8157",
+      "dimensions": [
+        54,
+        54
+      ],
+      "original_url": "https://uat-wbgame.jlfafafa3.com/astarte2/3.8/web-mobile/assets/jili/native/bd/bd5b1333-dafb-49f1-b275-9390b9054bc0.5a2d4.webp",
+      "http_verified": true
+    },
+    {
+      "path": "astarte2/3.8/web-mobile/assets/jili/native/c9/c9373368-bb29-423c-9c60-907a759ee348.551de.webp",
+      "width": 0,
+      "height": 0,
+      "metadata": "astarte2/3.8/web-mobile/assets/jili/import/09/093785a93.1472c.json",
+      "config": "astarte2/3.8/web-mobile/assets/jili/config.4dce6.json",
+      "manifest_selected": true,
+      "active_bundle_version": "4dce6",
+      "status": "ok",
+      "size": 670,
+      "sha256": "45bbaf6c787c5bf7cc5263fd90b823663482c80cafb4125163ef8868f060f123",
+      "dimensions": [
+        154,
+        154
+      ],
+      "original_url": "https://uat-wbgame.jlfafafa3.com/astarte2/3.8/web-mobile/assets/jili/native/c9/c9373368-bb29-423c-9c60-907a759ee348.551de.webp",
+      "http_verified": true
+    },
+    {
+      "path": "astarte2/3.8/web-mobile/assets/jili/native/d3/d3a59595-fdc2-48a7-a1e9-315d4bdac20b.ab09a.webp",
+      "width": 0,
+      "height": 0,
+      "metadata": "astarte2/3.8/web-mobile/assets/jili/import/09/093785a93.1472c.json",
+      "config": "astarte2/3.8/web-mobile/assets/jili/config.4dce6.json",
+      "manifest_selected": true,
+      "active_bundle_version": "4dce6",
+      "status": "ok",
+      "size": 3600,
+      "sha256": "e18d25133ad81eb74f74a8b88711159a66ca4d0c1ea6b6212a6bc6b2cf13fee6",
+      "dimensions": [
+        100,
+        100
+      ],
+      "original_url": "https://uat-wbgame.jlfafafa3.com/astarte2/3.8/web-mobile/assets/jili/native/d3/d3a59595-fdc2-48a7-a1e9-315d4bdac20b.ab09a.webp",
+      "http_verified": true
+    },
+    {
+      "path": "astarte2/3.8/web-mobile/assets/jili/native/e0/e03520a1-87b0-40d1-8dbd-6fd4c4ae9e9c.df760.webp",
+      "width": 0,
+      "height": 0,
+      "metadata": "astarte2/3.8/web-mobile/assets/jili/import/09/093785a93.1472c.json",
+      "config": "astarte2/3.8/web-mobile/assets/jili/config.4dce6.json",
+      "manifest_selected": true,
+      "active_bundle_version": "4dce6",
+      "status": "ok",
+      "size": 57570,
+      "sha256": "95b5db60c04a33154f3589b1df02dee4a7d6e0a79fa4b7960f5b8e88cc69d0b8",
+      "dimensions": [
+        952,
+        400
+      ],
+      "original_url": "https://uat-wbgame.jlfafafa3.com/astarte2/3.8/web-mobile/assets/jili/native/e0/e03520a1-87b0-40d1-8dbd-6fd4c4ae9e9c.df760.webp",
+      "http_verified": true
+    },
+    {
+      "path": "astarte2/3.8/web-mobile/assets/jili/native/f2/f282725e-8f8b-4b12-9899-d59575966623.44fc4.webp",
+      "width": 0,
+      "height": 0,
+      "metadata": "astarte2/3.8/web-mobile/assets/jili/import/09/093785a93.1472c.json",
+      "config": "astarte2/3.8/web-mobile/assets/jili/config.4dce6.json",
+      "manifest_selected": true,
+      "active_bundle_version": "4dce6",
+      "status": "ok",
+      "size": 3900,
+      "sha256": "741fd5d903a5c6e76f12119baa012917c3f800fdf524d0e05b6d851097ba0a21",
+      "dimensions": [
+        192,
+        64
+      ],
+      "original_url": "https://uat-wbgame.jlfafafa3.com/astarte2/3.8/web-mobile/assets/jili/native/f2/f282725e-8f8b-4b12-9899-d59575966623.44fc4.webp",
+      "http_verified": true
+    },
+    {
+      "path": "astarte2/3.8/web-mobile/assets/jili/native/fd/fd30e95d-c116-4d92-bb75-fc4fdd3051b8.cb45b.webp",
+      "width": 0,
+      "height": 0,
+      "metadata": "astarte2/3.8/web-mobile/assets/jili/import/09/093785a93.1472c.json",
+      "config": "astarte2/3.8/web-mobile/assets/jili/config.4dce6.json",
+      "manifest_selected": true,
+      "active_bundle_version": "4dce6",
+      "status": "ok",
+      "size": 569590,
+      "sha256": "7c7b2c444836e85dc4b7490aef434cf16e7b746dadd2cf31f41b6956b8d67bc4",
+      "dimensions": [
+        1508,
+        1508
+      ],
+      "original_url": "https://uat-wbgame.jlfafafa3.com/astarte2/3.8/web-mobile/assets/jili/native/fd/fd30e95d-c116-4d92-bb75-fc4fdd3051b8.cb45b.webp",
+      "http_verified": true
+    },
+    {
+      "path": "astarte2/3.8/web-mobile/assets/jiliMain/native/11/11821491f.4b401.webp",
+      "width": 255,
+      "height": 262,
+      "metadata": "astarte2/3.8/web-mobile/assets/jiliMain/import/0d/0dad976f4.089ca.json",
+      "config": "astarte2/3.8/web-mobile/assets/jiliMain/config.6710e.json",
+      "manifest_selected": true,
+      "active_bundle_version": "6710e",
+      "status": "ok",
+      "size": 13080,
+      "sha256": "66877ce6bd94eae9075e613e044f15b7450ceca5d3fe147859fe001149b5d4d5",
+      "dimensions": [
+        255,
+        262
+      ],
+      "original_url": "https://uat-wbgame.jlfafafa3.com/astarte2/3.8/web-mobile/assets/jiliMain/native/11/11821491f.4b401.webp",
+      "http_verified": true
+    },
+    {
+      "path": "astarte2/3.8/web-mobile/assets/jiliMain/native/11/119c9384c.8a1b3.webp",
+      "width": 125,
+      "height": 208,
+      "metadata": "astarte2/3.8/web-mobile/assets/jiliMain/import/0d/0dad976f4.089ca.json",
+      "config": "astarte2/3.8/web-mobile/assets/jiliMain/config.6710e.json",
+      "manifest_selected": true,
+      "active_bundle_version": "6710e",
+      "status": "ok",
+      "size": 5676,
+      "sha256": "7f1f763a18076fd23d36f30c3d2013e9f78db006731f0d388da65392eb92e247",
+      "dimensions": [
+        125,
+        208
+      ],
+      "original_url": "https://uat-wbgame.jlfafafa3.com/astarte2/3.8/web-mobile/assets/jiliMain/native/11/119c9384c.8a1b3.webp",
+      "http_verified": true
+    },
+    {
+      "path": "astarte2/3.8/web-mobile/assets/jiliMain/native/13/13797e20c.47d3b.webp",
+      "width": 289,
+      "height": 1024,
+      "metadata": "astarte2/3.8/web-mobile/assets/jiliMain/import/0d/0dad976f4.089ca.json",
+      "config": "astarte2/3.8/web-mobile/assets/jiliMain/config.6710e.json",
+      "manifest_selected": true,
+      "active_bundle_version": "6710e",
+      "status": "ok",
+      "size": 40098,
+      "sha256": "8bf0fcadf867ab190d5a34f9bf3a4265af40b86b7ca31d12274a1cac161ab22d",
+      "dimensions": [
+        289,
+        1024
+      ],
+      "original_url": "https://uat-wbgame.jlfafafa3.com/astarte2/3.8/web-mobile/assets/jiliMain/native/13/13797e20c.47d3b.webp",
+      "http_verified": true
+    },
+    {
+      "path": "astarte2/3.8/web-mobile/assets/jiliMain/native/15/1508a92e0.dbcd3.webp",
+      "width": 382,
+      "height": 385,
+      "metadata": "astarte2/3.8/web-mobile/assets/jiliMain/import/0d/0dad976f4.089ca.json",
+      "config": "astarte2/3.8/web-mobile/assets/jiliMain/config.6710e.json",
+      "manifest_selected": true,
+      "active_bundle_version": "6710e",
+      "status": "ok",
+      "size": 31416,
+      "sha256": "ef147ed9f09cc49fa6d91243780292627f5cf53d554470dcae42a34963e1fc0f",
+      "dimensions": [
+        382,
+        385
+      ],
+      "original_url": "https://uat-wbgame.jlfafafa3.com/astarte2/3.8/web-mobile/assets/jiliMain/native/15/1508a92e0.dbcd3.webp",
+      "http_verified": true
+    },
+    {
+      "path": "astarte2/3.8/web-mobile/assets/jiliMain/native/16/168b05255.9551a.webp",
+      "width": 59,
+      "height": 256,
+      "metadata": "astarte2/3.8/web-mobile/assets/jiliMain/import/0d/0dad976f4.089ca.json",
+      "config": "astarte2/3.8/web-mobile/assets/jiliMain/config.6710e.json",
+      "manifest_selected": true,
+      "active_bundle_version": "6710e",
+      "status": "ok",
+      "size": 6508,
+      "sha256": "88ce9a43881335d02ec6f1fd2199ff6585634b1487c279d9d68e2c12a240196a",
+      "dimensions": [
+        59,
+        256
+      ],
+      "original_url": "https://uat-wbgame.jlfafafa3.com/astarte2/3.8/web-mobile/assets/jiliMain/native/16/168b05255.9551a.webp",
+      "http_verified": true
+    },
+    {
+      "path": "astarte2/3.8/web-mobile/assets/jiliMain/native/16/16edea480.9d16a.webp",
+      "width": 58,
+      "height": 49,
+      "metadata": "astarte2/3.8/web-mobile/assets/jiliMain/import/0d/0dad976f4.089ca.json",
+      "config": "astarte2/3.8/web-mobile/assets/jiliMain/config.6710e.json",
+      "manifest_selected": true,
+      "active_bundle_version": "6710e",
+      "status": "ok",
+      "size": 1112,
+      "sha256": "5c0f53cd07c5aa4fd182ffc316b905666db600acc7600ce9b557bae1283e6b6f",
+      "dimensions": [
+        58,
+        49
+      ],
+      "original_url": "https://uat-wbgame.jlfafafa3.com/astarte2/3.8/web-mobile/assets/jiliMain/native/16/16edea480.9d16a.webp",
+      "http_verified": true
+    },
+    {
+      "path": "astarte2/3.8/web-mobile/assets/jiliMain/native/18/186559350.74db0.webp",
+      "width": 512,
+      "height": 835,
+      "metadata": "astarte2/3.8/web-mobile/assets/jiliMain/import/0d/0dad976f4.089ca.json",
+      "config": "astarte2/3.8/web-mobile/assets/jiliMain/config.6710e.json",
+      "manifest_selected": true,
+      "active_bundle_version": "6710e",
+      "status": "ok",
+      "size": 125642,
+      "sha256": "62330ff21bf8549bdef92a0df508cbe8fcef8a7e3032d9c2a0d6b261dd614bdc",
+      "dimensions": [
+        512,
+        835
+      ],
+      "original_url": "https://uat-wbgame.jlfafafa3.com/astarte2/3.8/web-mobile/assets/jiliMain/native/18/186559350.74db0.webp",
+      "http_verified": true
+    },
+    {
+      "path": "astarte2/3.8/web-mobile/assets/jiliMain/native/19/195f5ebaf.3d5fe.webp",
+      "width": 174,
+      "height": 508,
+      "metadata": "astarte2/3.8/web-mobile/assets/jiliMain/import/0d/0dad976f4.089ca.json",
+      "config": "astarte2/3.8/web-mobile/assets/jiliMain/config.6710e.json",
+      "manifest_selected": true,
+      "active_bundle_version": "6710e",
+      "status": "ok",
+      "size": 22434,
+      "sha256": "47e7fa07962dd95ae6b6948af605169b5f236e9bfd380c1d240caef2d352b415",
+      "dimensions": [
+        174,
+        508
+      ],
+      "original_url": "https://uat-wbgame.jlfafafa3.com/astarte2/3.8/web-mobile/assets/jiliMain/native/19/195f5ebaf.3d5fe.webp",
+      "http_verified": true
+    },
+    {
+      "path": "astarte2/3.8/web-mobile/assets/jiliMain/native/1a/1abf4b031.6137b.webp",
+      "width": 161,
+      "height": 890,
+      "metadata": "astarte2/3.8/web-mobile/assets/jiliMain/import/0d/0dad976f4.089ca.json",
+      "config": "astarte2/3.8/web-mobile/assets/jiliMain/config.6710e.json",
+      "manifest_selected": true,
+      "active_bundle_version": "6710e",
+      "status": "ok",
+      "size": 10518,
+      "sha256": "4eb13e2ae1af4056d3314e6097f55a921046d7337840f5ffb7e6afed5d5f8f98",
+      "dimensions": [
+        161,
+        890
+      ],
+      "original_url": "https://uat-wbgame.jlfafafa3.com/astarte2/3.8/web-mobile/assets/jiliMain/native/1a/1abf4b031.6137b.webp",
+      "http_verified": true
+    },
+    {
+      "path": "astarte2/3.8/web-mobile/assets/jiliMain/native/1a/1ac3b17ed.23b37.webp",
+      "width": 512,
+      "height": 939,
+      "metadata": "astarte2/3.8/web-mobile/assets/jiliMain/import/0d/0dad976f4.089ca.json",
+      "config": "astarte2/3.8/web-mobile/assets/jiliMain/config.6710e.json",
+      "manifest_selected": true,
+      "active_bundle_version": "6710e",
+      "status": "ok",
+      "size": 48528,
+      "sha256": "3eaea31046d128bec76b77622126c722a0217c5fc503d058a0f5b2aa397b3f62",
+      "dimensions": [
+        512,
+        939
+      ],
+      "original_url": "https://uat-wbgame.jlfafafa3.com/astarte2/3.8/web-mobile/assets/jiliMain/native/1a/1ac3b17ed.23b37.webp",
+      "http_verified": true
+    },
+    {
+      "path": "astarte2/3.8/web-mobile/assets/jiliMain/native/1b/1b621784c.43841.webp",
+      "width": 512,
+      "height": 512,
+      "metadata": "astarte2/3.8/web-mobile/assets/jiliMain/import/0d/0dad976f4.089ca.json",
+      "config": "astarte2/3.8/web-mobile/assets/jiliMain/config.6710e.json",
+      "manifest_selected": true,
+      "active_bundle_version": "6710e",
+      "status": "ok",
+      "size": 40840,
+      "sha256": "80a217ae589d97521e50e872ddb976960b6cbb32b3de46b4deb935a3944ec5f9",
+      "dimensions": [
+        512,
+        512
+      ],
+      "original_url": "https://uat-wbgame.jlfafafa3.com/astarte2/3.8/web-mobile/assets/jiliMain/native/1b/1b621784c.43841.webp",
+      "http_verified": true
+    },
+    {
+      "path": "astarte2/3.8/web-mobile/assets/jiliMain/native/1c/1c2526437.8cc5f.webp",
+      "width": 580,
+      "height": 1024,
+      "metadata": "astarte2/3.8/web-mobile/assets/jiliMain/import/0d/0dad976f4.089ca.json",
+      "config": "astarte2/3.8/web-mobile/assets/jiliMain/config.6710e.json",
+      "manifest_selected": true,
+      "active_bundle_version": "6710e",
+      "status": "ok",
+      "size": 88288,
+      "sha256": "e22fe6864259b3f069c04280932313feb2bcc9066dcf71c60564ac78fedbc5da",
+      "dimensions": [
+        580,
+        1024
+      ],
+      "original_url": "https://uat-wbgame.jlfafafa3.com/astarte2/3.8/web-mobile/assets/jiliMain/native/1c/1c2526437.8cc5f.webp",
+      "http_verified": true
+    },
+    {
+      "path": "astarte2/3.8/web-mobile/assets/jiliMain/native/1c/1cf8af83e.db4de.webp",
+      "width": 39,
+      "height": 242,
+      "metadata": "astarte2/3.8/web-mobile/assets/jiliMain/import/0d/0dad976f4.089ca.json",
+      "config": "astarte2/3.8/web-mobile/assets/jiliMain/config.6710e.json",
+      "manifest_selected": true,
+      "active_bundle_version": "6710e",
+      "status": "ok",
+      "size": 4974,
+      "sha256": "bb87dcecf7e828bce3a858e88335983bd9279b8f8168aa87042a2ae70a7d0f8f",
+      "dimensions": [
+        39,
+        242
+      ],
+      "original_url": "https://uat-wbgame.jlfafafa3.com/astarte2/3.8/web-mobile/assets/jiliMain/native/1c/1cf8af83e.db4de.webp",
+      "http_verified": true
+    },
+    {
+      "path": "astarte2/3.8/web-mobile/assets/jiliMain/native/1d/1d073e540.5c578.webp",
+      "width": 388,
+      "height": 997,
+      "metadata": "astarte2/3.8/web-mobile/assets/jiliMain/import/0d/0dad976f4.089ca.json",
+      "config": "astarte2/3.8/web-mobile/assets/jiliMain/config.6710e.json",
+      "manifest_selected": true,
+      "active_bundle_version": "6710e",
+      "status": "ok",
+      "size": 54502,
+      "sha256": "ed61d63bb3a0cad423c397ef87794332c2d6b9a64b8ba24ed1a5622f84b0e370",
+      "dimensions": [
+        388,
+        997
+      ],
+      "original_url": "https://uat-wbgame.jlfafafa3.com/astarte2/3.8/web-mobile/assets/jiliMain/native/1d/1d073e540.5c578.webp",
+      "http_verified": true
+    },
+    {
+      "path": "astarte2/3.8/web-mobile/assets/jiliMain/native/1d/1d15181f1.0002a.webp",
+      "width": 255,
+      "height": 340,
+      "metadata": "astarte2/3.8/web-mobile/assets/jiliMain/import/0d/0dad976f4.089ca.json",
+      "config": "astarte2/3.8/web-mobile/assets/jiliMain/config.6710e.json",
+      "manifest_selected": true,
+      "active_bundle_version": "6710e",
+      "status": "ok",
+      "size": 27708,
+      "sha256": "b5eaedc79632a10f5c097d9426417f4fc164fe62f577858afe342a88b1b22ac8",
+      "dimensions": [
+        255,
+        340
+      ],
+      "original_url": "https://uat-wbgame.jlfafafa3.com/astarte2/3.8/web-mobile/assets/jiliMain/native/1d/1d15181f1.0002a.webp",
+      "http_verified": true
+    },
+    {
+      "path": "astarte2/3.8/web-mobile/assets/jiliMain/native/1d/1ddfca24a.7752b.webp",
+      "width": 124,
+      "height": 813,
+      "metadata": "astarte2/3.8/web-mobile/assets/jiliMain/import/0d/0dad976f4.089ca.json",
+      "config": "astarte2/3.8/web-mobile/assets/jiliMain/config.6710e.json",
+      "manifest_selected": true,
+      "active_bundle_version": "6710e",
+      "status": "ok",
+      "size": 4660,
+      "sha256": "d924a7e27da5c0c95ba9d7a547f3064be4b849c6212fb22a9ed5d33eee3280ba",
+      "dimensions": [
+        124,
+        813
+      ],
+      "original_url": "https://uat-wbgame.jlfafafa3.com/astarte2/3.8/web-mobile/assets/jiliMain/native/1d/1ddfca24a.7752b.webp",
+      "http_verified": true
+    },
+    {
+      "path": "fg5jp/assets/game/native/07/0768ddc8-7900-4e9f-b766-81214111a879.0143e.webp",
+      "width": 0,
+      "height": 0,
+      "metadata": "fg5jp/assets/game/import/08/08d1f9872.0f04d.json",
+      "config": "fg5jp/assets/game/config.c5f89.json",
+      "manifest_selected": null,
+      "active_bundle_version": null,
+      "status": "ok",
+      "size": 50002,
+      "sha256": "099915ec93da5a2439b18c4df7bc317634f2fd685fcbbb1e4662392de3c87786",
+      "dimensions": [
+        640,
+        1000
+      ],
+      "original_url": "https://uat-wbgame.jlfafafa3.com/fg5jp/assets/game/native/07/0768ddc8-7900-4e9f-b766-81214111a879.0143e.webp",
+      "http_verified": true
+    },
+    {
+      "path": "fg5jp/assets/game/native/11/11ab22dcb.45f41.webp",
+      "width": 1024,
+      "height": 1024,
+      "metadata": "fg5jp/assets/game/import/08/08d1f9872.0f04d.json",
+      "config": "fg5jp/assets/game/config.c5f89.json",
+      "manifest_selected": null,
+      "active_bundle_version": null,
+      "status": "ok",
+      "size": 229312,
+      "sha256": "0a94e75a9e150bb78cc906379cf996031a887baa1a70883bc8111ce0dff28da5",
+      "dimensions": [
+        1024,
+        1024
+      ],
+      "original_url": "https://uat-wbgame.jlfafafa3.com/fg5jp/assets/game/native/11/11ab22dcb.45f41.webp",
+      "http_verified": true
+    },
+    {
+      "path": "fg5jp/assets/game/native/11/11cdb3c34.32700.webp",
+      "width": 1024,
+      "height": 1024,
+      "metadata": "fg5jp/assets/game/import/08/08d1f9872.0f04d.json",
+      "config": "fg5jp/assets/game/config.c5f89.json",
+      "manifest_selected": null,
+      "active_bundle_version": null,
+      "status": "ok",
+      "size": 255398,
+      "sha256": "eddc226ef71c3ef06212210caa35aae1c72b9bded876a5d801bf8ee93d4588aa",
+      "dimensions": [
+        1024,
+        1024
+      ],
+      "original_url": "https://uat-wbgame.jlfafafa3.com/fg5jp/assets/game/native/11/11cdb3c34.32700.webp",
+      "http_verified": true
+    },
+    {
+      "path": "fg5jp/assets/game/native/11/11fd5030f.2b044.webp",
+      "width": 588,
+      "height": 1022,
+      "metadata": "fg5jp/assets/game/import/08/08d1f9872.0f04d.json",
+      "config": "fg5jp/assets/game/config.c5f89.json",
+      "manifest_selected": null,
+      "active_bundle_version": null,
+      "status": "ok",
+      "size": 176760,
+      "sha256": "116ec66d03cd49d75bb678a8aab9c4622aea89a802f02fa0c287a9c882154684",
+      "dimensions": [
+        588,
+        1022
+      ],
+      "original_url": "https://uat-wbgame.jlfafafa3.com/fg5jp/assets/game/native/11/11fd5030f.2b044.webp",
+      "http_verified": true
+    },
+    {
+      "path": "fg5jp/assets/game/native/12/123447b3d.b81c6.webp",
+      "width": 1024,
+      "height": 512,
+      "metadata": "fg5jp/assets/game/import/08/08d1f9872.0f04d.json",
+      "config": "fg5jp/assets/game/config.c5f89.json",
+      "manifest_selected": null,
+      "active_bundle_version": null,
+      "status": "ok",
+      "size": 113588,
+      "sha256": "bc0faf2808bd868347fef5a49e5705519111bb9b83006cd09b7007bfde9d3c77",
+      "dimensions": [
+        1024,
+        512
+      ],
+      "original_url": "https://uat-wbgame.jlfafafa3.com/fg5jp/assets/game/native/12/123447b3d.b81c6.webp",
+      "http_verified": true
+    },
+    {
+      "path": "fg5jp/assets/game/native/12/128b16316.317e2.webp",
+      "width": 1024,
+      "height": 1024,
+      "metadata": "fg5jp/assets/game/import/08/08d1f9872.0f04d.json",
+      "config": "fg5jp/assets/game/config.c5f89.json",
+      "manifest_selected": null,
+      "active_bundle_version": null,
+      "status": "ok",
+      "size": 246536,
+      "sha256": "4a9bafb9b7156a19f54d2b6916b082a59d646962ed4881d65d73d025e8cf6e0e",
+      "dimensions": [
+        1024,
+        1024
+      ],
+      "original_url": "https://uat-wbgame.jlfafafa3.com/fg5jp/assets/game/native/12/128b16316.317e2.webp",
+      "http_verified": true
+    },
+    {
+      "path": "fg5jp/assets/game/native/12/12cb05fc4.f3e4d.webp",
+      "width": 1606,
+      "height": 297,
+      "metadata": "fg5jp/assets/game/import/08/08d1f9872.0f04d.json",
+      "config": "fg5jp/assets/game/config.c5f89.json",
+      "manifest_selected": null,
+      "active_bundle_version": null,
+      "status": "ok",
+      "size": 17500,
+      "sha256": "49408fc137adbbd9a5bea163578c681b56611bfffa238f6b69df21977bed3f7f",
+      "dimensions": [
+        1606,
+        297
+      ],
+      "original_url": "https://uat-wbgame.jlfafafa3.com/fg5jp/assets/game/native/12/12cb05fc4.f3e4d.webp",
+      "http_verified": true
+    },
+    {
+      "path": "fg5jp/assets/game/native/13/138314c10.691cf.webp",
+      "width": 1024,
+      "height": 1024,
+      "metadata": "fg5jp/assets/game/import/08/08d1f9872.0f04d.json",
+      "config": "fg5jp/assets/game/config.c5f89.json",
+      "manifest_selected": null,
+      "active_bundle_version": null,
+      "status": "ok",
+      "size": 226798,
+      "sha256": "f0ce700ec1aeda2c129ab33c2fe7b0dbee9391ca8ebecec9d00652a20420d36f",
+      "dimensions": [
+        1024,
+        1024
+      ],
+      "original_url": "https://uat-wbgame.jlfafafa3.com/fg5jp/assets/game/native/13/138314c10.691cf.webp",
+      "http_verified": true
+    },
+    {
+      "path": "fg5jp/assets/game/native/13/13f668427.9affc.webp",
+      "width": 1024,
+      "height": 1024,
+      "metadata": "fg5jp/assets/game/import/08/08d1f9872.0f04d.json",
+      "config": "fg5jp/assets/game/config.c5f89.json",
+      "manifest_selected": null,
+      "active_bundle_version": null,
+      "status": "ok",
+      "size": 212712,
+      "sha256": "65794d81a2bdcc627c8250ccc0a6711e4b2b6cbaf706023c6a25d71cd08afd10",
+      "dimensions": [
+        1024,
+        1024
+      ],
+      "original_url": "https://uat-wbgame.jlfafafa3.com/fg5jp/assets/game/native/13/13f668427.9affc.webp",
+      "http_verified": true
+    },
+    {
+      "path": "fg5jp/assets/game/native/14/14317eef9.29524.webp",
+      "width": 1024,
+      "height": 512,
+      "metadata": "fg5jp/assets/game/import/08/08d1f9872.0f04d.json",
+      "config": "fg5jp/assets/game/config.c5f89.json",
+      "manifest_selected": null,
+      "active_bundle_version": null,
+      "status": "ok",
+      "size": 125316,
+      "sha256": "4de63240d578586a3915095fd299bec5afa6497de12bfc9b7e9c67c231448ee0",
+      "dimensions": [
+        1024,
+        512
+      ],
+      "original_url": "https://uat-wbgame.jlfafafa3.com/fg5jp/assets/game/native/14/14317eef9.29524.webp",
+      "http_verified": true
+    },
+    {
+      "path": "fg5jp/assets/game/native/15/154c19dea.6239b.webp",
+      "width": 1024,
+      "height": 512,
+      "metadata": "fg5jp/assets/game/import/08/08d1f9872.0f04d.json",
+      "config": "fg5jp/assets/game/config.c5f89.json",
+      "manifest_selected": null,
+      "active_bundle_version": null,
+      "status": "ok",
+      "size": 102998,
+      "sha256": "c4755c2a2c2efdb306276b95e06d0ffe07a36ededeaeb623f4d3a0b9823f1f8f",
+      "dimensions": [
+        1024,
+        512
+      ],
+      "original_url": "https://uat-wbgame.jlfafafa3.com/fg5jp/assets/game/native/15/154c19dea.6239b.webp",
+      "http_verified": true
+    },
+    {
+      "path": "fg5jp/assets/game/native/15/15b5fe99-2fdc-4d12-80d1-bb8c97690ed3.77fd0.webp",
+      "width": 0,
+      "height": 0,
+      "metadata": "fg5jp/assets/game/import/08/08d1f9872.0f04d.json",
+      "config": "fg5jp/assets/game/config.c5f89.json",
+      "manifest_selected": null,
+      "active_bundle_version": null,
+      "status": "ok",
+      "size": 203344,
+      "sha256": "6d197c108c8ba89aa3e34160385909a0a62b10fa46566acaec77c235fc66f750",
+      "dimensions": [
+        1600,
+        640
+      ],
+      "original_url": "https://uat-wbgame.jlfafafa3.com/fg5jp/assets/game/native/15/15b5fe99-2fdc-4d12-80d1-bb8c97690ed3.77fd0.webp",
+      "http_verified": true
+    },
+    {
+      "path": "fg5jp/assets/game/native/15/15c3a772b.b594f.webp",
+      "width": 931,
+      "height": 2040,
+      "metadata": "fg5jp/assets/game/import/08/08d1f9872.0f04d.json",
+      "config": "fg5jp/assets/game/config.c5f89.json",
+      "manifest_selected": null,
+      "active_bundle_version": null,
+      "status": "ok",
+      "size": 136340,
+      "sha256": "f8b75ce2299b293b95238e035ce2967d0b9e039bf8cedf7f3af3eac36bcb936c",
+      "dimensions": [
+        931,
+        2040
+      ],
+      "original_url": "https://uat-wbgame.jlfafafa3.com/fg5jp/assets/game/native/15/15c3a772b.b594f.webp",
+      "http_verified": true
+    },
+    {
+      "path": "fg5jp/assets/game/native/15/15d8b3297.da929.webp",
+      "width": 1024,
+      "height": 1024,
+      "metadata": "fg5jp/assets/game/import/08/08d1f9872.0f04d.json",
+      "config": "fg5jp/assets/game/config.c5f89.json",
+      "manifest_selected": null,
+      "active_bundle_version": null,
+      "status": "ok",
+      "size": 233908,
+      "sha256": "8ea91605b0a21810456a39fa1f03087a775bb1e519f2c44d5f701d99b88bc654",
+      "dimensions": [
+        1024,
+        1024
+      ],
+      "original_url": "https://uat-wbgame.jlfafafa3.com/fg5jp/assets/game/native/15/15d8b3297.da929.webp",
+      "http_verified": true
+    },
+    {
+      "path": "fg5jp/assets/game/native/15/15dee17c9.8fc75.webp",
+      "width": 1024,
+      "height": 1024,
+      "metadata": "fg5jp/assets/game/import/08/08d1f9872.0f04d.json",
+      "config": "fg5jp/assets/game/config.c5f89.json",
+      "manifest_selected": null,
+      "active_bundle_version": null,
+      "status": "ok",
+      "size": 161222,
+      "sha256": "e6ea765b88eb1ef6ec40748554e66c6fd9c83c497f030a990f495b24c9f8ccd8",
+      "dimensions": [
+        1024,
+        1024
+      ],
+      "original_url": "https://uat-wbgame.jlfafafa3.com/fg5jp/assets/game/native/15/15dee17c9.8fc75.webp",
+      "http_verified": true
+    },
+    {
+      "path": "fg5jp/assets/game/native/16/161dda73c.5723d.webp",
+      "width": 49,
+      "height": 778,
+      "metadata": "fg5jp/assets/game/import/08/08d1f9872.0f04d.json",
+      "config": "fg5jp/assets/game/config.c5f89.json",
+      "manifest_selected": null,
+      "active_bundle_version": null,
+      "status": "ok",
+      "size": 19272,
+      "sha256": "912ac6c60a73819c7bab66df1368e6b5cc430491657250395ca88da1b683b190",
+      "dimensions": [
+        49,
+        778
+      ],
+      "original_url": "https://uat-wbgame.jlfafafa3.com/fg5jp/assets/game/native/16/161dda73c.5723d.webp",
+      "http_verified": true
+    },
+    {
+      "path": "fg5jp/assets/game/native/16/162625d26.3eab8.webp",
+      "width": 1024,
+      "height": 1024,
+      "metadata": "fg5jp/assets/game/import/08/08d1f9872.0f04d.json",
+      "config": "fg5jp/assets/game/config.c5f89.json",
+      "manifest_selected": null,
+      "active_bundle_version": null,
+      "status": "ok",
+      "size": 221640,
+      "sha256": "f359351e7a17e6096249cd9ac40728d0c6b0c94ebbad71f417f5492ab81a9f65",
+      "dimensions": [
+        1024,
+        1024
+      ],
+      "original_url": "https://uat-wbgame.jlfafafa3.com/fg5jp/assets/game/native/16/162625d26.3eab8.webp",
+      "http_verified": true
+    },
+    {
+      "path": "fg5jp/assets/game/native/17/1715d1b8-79a7-4c45-ad58-f2be29fafde4.9bb45.webp",
+      "width": 0,
+      "height": 0,
+      "metadata": "fg5jp/assets/game/import/08/08d1f9872.0f04d.json",
+      "config": "fg5jp/assets/game/config.c5f89.json",
+      "manifest_selected": null,
+      "active_bundle_version": null,
+      "status": "ok",
+      "size": 13296,
+      "sha256": "a52d23433b44dc627405fcea0bb097d97ffc576fbc2b167011db1b593ced2d16",
+      "dimensions": [
+        256,
+        100
+      ],
+      "original_url": "https://uat-wbgame.jlfafafa3.com/fg5jp/assets/game/native/17/1715d1b8-79a7-4c45-ad58-f2be29fafde4.9bb45.webp",
+      "http_verified": true
+    },
+    {
+      "path": "fg5jp/assets/game/native/17/1749a5751.8f74f.webp",
+      "width": 635,
+      "height": 1009,
+      "metadata": "fg5jp/assets/game/import/08/08d1f9872.0f04d.json",
+      "config": "fg5jp/assets/game/config.c5f89.json",
+      "manifest_selected": null,
+      "active_bundle_version": null,
+      "status": "ok",
+      "size": 146146,
+      "sha256": "f4c32693ea5e0662c7480d1bda22ab7370cc1ab3c2a2320b20b2036cffce4781",
+      "dimensions": [
+        635,
+        1009
+      ],
+      "original_url": "https://uat-wbgame.jlfafafa3.com/fg5jp/assets/game/native/17/1749a5751.8f74f.webp",
+      "http_verified": true
+    },
+    {
+      "path": "fg5jp/assets/game/native/18/1803e4c5e.4eec9.webp",
+      "width": 652,
+      "height": 1024,
+      "metadata": "fg5jp/assets/game/import/08/08d1f9872.0f04d.json",
+      "config": "fg5jp/assets/game/config.c5f89.json",
+      "manifest_selected": null,
+      "active_bundle_version": null,
+      "status": "ok",
+      "size": 191074,
+      "sha256": "4a1e309c090a47397cb3e3493d838747b0b04f3fb66f5d32e6547590f5a1b9d2",
+      "dimensions": [
+        652,
+        1024
+      ],
+      "original_url": "https://uat-wbgame.jlfafafa3.com/fg5jp/assets/game/native/18/1803e4c5e.4eec9.webp",
+      "http_verified": true
+    },
+    {
+      "path": "fg5jp/assets/game/native/19/1980640eb.da5e3.webp",
+      "width": 1024,
+      "height": 512,
+      "metadata": "fg5jp/assets/game/import/08/08d1f9872.0f04d.json",
+      "config": "fg5jp/assets/game/config.c5f89.json",
+      "manifest_selected": null,
+      "active_bundle_version": null,
+      "status": "ok",
+      "size": 109660,
+      "sha256": "b65664e68ef2689fac0de2ad303fadfdaa9a0a3ab317b613852512640c354ef9",
+      "dimensions": [
+        1024,
+        512
+      ],
+      "original_url": "https://uat-wbgame.jlfafafa3.com/fg5jp/assets/game/native/19/1980640eb.da5e3.webp",
+      "http_verified": true
+    },
+    {
+      "path": "fg5jp/assets/game/native/19/19b00199b.57f45.webp",
+      "width": 1024,
+      "height": 512,
+      "metadata": "fg5jp/assets/game/import/08/08d1f9872.0f04d.json",
+      "config": "fg5jp/assets/game/config.c5f89.json",
+      "manifest_selected": null,
+      "active_bundle_version": null,
+      "status": "ok",
+      "size": 119276,
+      "sha256": "196d152416e724e64e5200a817091f13bd3551cbca83d379582c25928eed4c2e",
+      "dimensions": [
+        1024,
+        512
+      ],
+      "original_url": "https://uat-wbgame.jlfafafa3.com/fg5jp/assets/game/native/19/19b00199b.57f45.webp",
+      "http_verified": true
+    },
+    {
+      "path": "fg5jp/assets/game/native/19/19de7b63c.f8dd2.webp",
+      "width": 1024,
+      "height": 512,
+      "metadata": "fg5jp/assets/game/import/08/08d1f9872.0f04d.json",
+      "config": "fg5jp/assets/game/config.c5f89.json",
+      "manifest_selected": null,
+      "active_bundle_version": null,
+      "status": "ok",
+      "size": 99336,
+      "sha256": "4d34de0a12ba7398aea0aad905f436160e286f766213dd2c473c6fae41df2d7a",
+      "dimensions": [
+        1024,
+        512
+      ],
+      "original_url": "https://uat-wbgame.jlfafafa3.com/fg5jp/assets/game/native/19/19de7b63c.f8dd2.webp",
+      "http_verified": true
+    },
+    {
+      "path": "fg5jp/assets/game/native/1a/1a1324de0.862cc.webp",
+      "width": 1285,
+      "height": 1285,
+      "metadata": "fg5jp/assets/game/import/08/08d1f9872.0f04d.json",
+      "config": "fg5jp/assets/game/config.c5f89.json",
+      "manifest_selected": null,
+      "active_bundle_version": null,
+      "status": "ok",
+      "size": 47082,
+      "sha256": "b2f91ef76bee929c37e914fc834486be22d79d5f932a70626863e475bdcf1926",
+      "dimensions": [
+        1285,
+        1285
+      ],
+      "original_url": "https://uat-wbgame.jlfafafa3.com/fg5jp/assets/game/native/1a/1a1324de0.862cc.webp",
+      "http_verified": true
+    },
+    {
+      "path": "fg5jp/assets/game/native/1a/1a25795ac.2e723.webp",
+      "width": 1024,
+      "height": 1024,
+      "metadata": "fg5jp/assets/game/import/08/08d1f9872.0f04d.json",
+      "config": "fg5jp/assets/game/config.c5f89.json",
+      "manifest_selected": null,
+      "active_bundle_version": null,
+      "status": "ok",
+      "size": 204258,
+      "sha256": "97a8138dd795ff1e5dc7aa2c21fdb7dd424a4cae8ab92ce301bf73138ec3f5a0",
+      "dimensions": [
+        1024,
+        1024
+      ],
+      "original_url": "https://uat-wbgame.jlfafafa3.com/fg5jp/assets/game/native/1a/1a25795ac.2e723.webp",
+      "http_verified": true
+    },
+    {
+      "path": "fg5jp/assets/game/native/1a/1a810ccb4.c8c18.webp",
+      "width": 32,
+      "height": 128,
+      "metadata": "fg5jp/assets/game/import/08/08d1f9872.0f04d.json",
+      "config": "fg5jp/assets/game/config.c5f89.json",
+      "manifest_selected": null,
+      "active_bundle_version": null,
+      "status": "ok",
+      "size": 1364,
+      "sha256": "10d702d0481658c44b1502c40907aa2eb159e4bf5402e87838a8f69e3c7f405e",
+      "dimensions": [
+        32,
+        128
+      ],
+      "original_url": "https://uat-wbgame.jlfafafa3.com/fg5jp/assets/game/native/1a/1a810ccb4.c8c18.webp",
+      "http_verified": true
+    },
+    {
+      "path": "fg5jp/assets/game/native/1a/1ade7eccf.0f3ec.webp",
+      "width": 2048,
+      "height": 2048,
+      "metadata": "fg5jp/assets/game/import/08/08d1f9872.0f04d.json",
+      "config": "fg5jp/assets/game/config.c5f89.json",
+      "manifest_selected": null,
+      "active_bundle_version": null,
+      "status": "ok",
+      "size": 679132,
+      "sha256": "0d32630343af7b714a5266e25578624533bfc186f2bee2c69cbf06273b2b0a7a",
+      "dimensions": [
+        2048,
+        2048
+      ],
+      "original_url": "https://uat-wbgame.jlfafafa3.com/fg5jp/assets/game/native/1a/1ade7eccf.0f3ec.webp",
+      "http_verified": true
+    },
+    {
+      "path": "fg5jp/assets/game/native/1b/1b09cb52f.3845e.webp",
+      "width": 2048,
+      "height": 512,
+      "metadata": "fg5jp/assets/game/import/08/08d1f9872.0f04d.json",
+      "config": "fg5jp/assets/game/config.c5f89.json",
+      "manifest_selected": null,
+      "active_bundle_version": null,
+      "status": "ok",
+      "size": 185810,
+      "sha256": "464a9e41a91cc048bf9ac66e53ca04f9ef326717918b20f72587cf6bef995f0a",
+      "dimensions": [
+        2048,
+        512
+      ],
+      "original_url": "https://uat-wbgame.jlfafafa3.com/fg5jp/assets/game/native/1b/1b09cb52f.3845e.webp",
+      "http_verified": true
+    },
+    {
+      "path": "fg5jp/assets/game/native/1b/1b6bb54d3.7dc9c.webp",
+      "width": 1024,
+      "height": 1024,
+      "metadata": "fg5jp/assets/game/import/08/08d1f9872.0f04d.json",
+      "config": "fg5jp/assets/game/config.c5f89.json",
+      "manifest_selected": null,
+      "active_bundle_version": null,
+      "status": "ok",
+      "size": 229694,
+      "sha256": "076a98ebad029466816c1b0a7707717039096b0a4d5ea65dc917abab24db8648",
+      "dimensions": [
+        1024,
+        1024
+      ],
+      "original_url": "https://uat-wbgame.jlfafafa3.com/fg5jp/assets/game/native/1b/1b6bb54d3.7dc9c.webp",
+      "http_verified": true
+    },
+    {
+      "path": "fg5jp/assets/game/native/1c/1c4806ebf.01b5f.webp",
+      "width": 509,
+      "height": 749,
+      "metadata": "fg5jp/assets/game/import/08/08d1f9872.0f04d.json",
+      "config": "fg5jp/assets/game/config.c5f89.json",
+      "manifest_selected": null,
+      "active_bundle_version": null,
+      "status": "ok",
+      "size": 91384,
+      "sha256": "c654e44073db025cf10eadd806192e66bc76943a9aabd5972d8f4b0b22ef4617",
+      "dimensions": [
+        509,
+        749
+      ],
+      "original_url": "https://uat-wbgame.jlfafafa3.com/fg5jp/assets/game/native/1c/1c4806ebf.01b5f.webp",
+      "http_verified": true
+    },
+    {
+      "path": "fg5jp/assets/game/native/1c/1ccc6e3ff.09b98.webp",
+      "width": 1024,
+      "height": 1024,
+      "metadata": "fg5jp/assets/game/import/08/08d1f9872.0f04d.json",
+      "config": "fg5jp/assets/game/config.c5f89.json",
+      "manifest_selected": null,
+      "active_bundle_version": null,
+      "status": "ok",
+      "size": 204594,
+      "sha256": "623db794ff92b2fca9533b4fb957bed8928f179e0226fac90f62953dbd679690",
+      "dimensions": [
+        1024,
+        1024
+      ],
+      "original_url": "https://uat-wbgame.jlfafafa3.com/fg5jp/assets/game/native/1c/1ccc6e3ff.09b98.webp",
+      "http_verified": true
+    },
+    {
+      "path": "fg5jp/assets/game/native/1c/1cd4b4d79.3dd6f.webp",
+      "width": 640,
+      "height": 1024,
+      "metadata": "fg5jp/assets/game/import/08/08d1f9872.0f04d.json",
+      "config": "fg5jp/assets/game/config.c5f89.json",
+      "manifest_selected": null,
+      "active_bundle_version": null,
+      "status": "ok",
+      "size": 170902,
+      "sha256": "07c8a7d6c556431f2c20fb7b28dca1c74e221a0b98d3f4af93d4a9b96acee840",
+      "dimensions": [
+        640,
+        1024
+      ],
+      "original_url": "https://uat-wbgame.jlfafafa3.com/fg5jp/assets/game/native/1c/1cd4b4d79.3dd6f.webp",
+      "http_verified": true
+    },
+    {
+      "path": "fg5jp/assets/game/native/1c/1ce0fea4c.89b82.webp",
+      "width": 639,
+      "height": 433,
+      "metadata": "fg5jp/assets/game/import/08/08d1f9872.0f04d.json",
+      "config": "fg5jp/assets/game/config.c5f89.json",
+      "manifest_selected": null,
+      "active_bundle_version": null,
+      "status": "ok",
+      "size": 103486,
+      "sha256": "c581a4206e8b8f97be6c320930f25fd5337afc030ff4bd2570009686e364ee3b",
+      "dimensions": [
+        639,
+        433
+      ],
+      "original_url": "https://uat-wbgame.jlfafafa3.com/fg5jp/assets/game/native/1c/1ce0fea4c.89b82.webp",
+      "http_verified": true
+    },
+    {
+      "path": "fg5jp/assets/game/native/1d/1d162f0b4.9d537.webp",
+      "width": 904,
+      "height": 910,
+      "metadata": "fg5jp/assets/game/import/08/08d1f9872.0f04d.json",
+      "config": "fg5jp/assets/game/config.c5f89.json",
+      "manifest_selected": null,
+      "active_bundle_version": null,
+      "status": "ok",
+      "size": 102654,
+      "sha256": "f09d578c00f10620f87943b6fd11e7688769a353bab58e25af62338bc8fc9cd9",
+      "dimensions": [
+        904,
+        910
+      ],
+      "original_url": "https://uat-wbgame.jlfafafa3.com/fg5jp/assets/game/native/1d/1d162f0b4.9d537.webp",
+      "http_verified": true
+    },
+    {
+      "path": "fg5jp/assets/game/native/1d/1df44ffd-8926-4824-beab-1038ffc062cb.2ff75.webp",
+      "width": 0,
+      "height": 0,
+      "metadata": "fg5jp/assets/game/import/08/08d1f9872.0f04d.json",
+      "config": "fg5jp/assets/game/config.c5f89.json",
+      "manifest_selected": null,
+      "active_bundle_version": null,
+      "status": "ok",
+      "size": 523350,
+      "sha256": "ad89b77e137bfa45f3f11b27dd668b6111b0adbfafef65043e242a8641d84056",
+      "dimensions": [
+        1747,
+        1747
+      ],
+      "original_url": "https://uat-wbgame.jlfafafa3.com/fg5jp/assets/game/native/1d/1df44ffd-8926-4824-beab-1038ffc062cb.2ff75.webp",
+      "http_verified": true
+    },
+    {
+      "path": "fg5jp/assets/game/native/1e/1eccaa247.4b985.webp",
+      "width": 1024,
+      "height": 1024,
+      "metadata": "fg5jp/assets/game/import/08/08d1f9872.0f04d.json",
+      "config": "fg5jp/assets/game/config.c5f89.json",
+      "manifest_selected": null,
+      "active_bundle_version": null,
+      "status": "ok",
+      "size": 231602,
+      "sha256": "ea6491f6c1e9ff456a7ee84799262f41987a6782ee4d27dd2be4f73dcb0d694e",
+      "dimensions": [
+        1024,
+        1024
+      ],
+      "original_url": "https://uat-wbgame.jlfafafa3.com/fg5jp/assets/game/native/1e/1eccaa247.4b985.webp",
+      "http_verified": true
+    },
+    {
+      "path": "fg5jp/assets/game/native/1e/1eccb0e1-4203-43b6-898d-24da2d957700.dc1b5.webp",
+      "width": 0,
+      "height": 0,
+      "metadata": "fg5jp/assets/game/import/08/08d1f9872.0f04d.json",
+      "config": "fg5jp/assets/game/config.c5f89.json",
+      "manifest_selected": null,
+      "active_bundle_version": null,
+      "status": "ok",
+      "size": 145688,
+      "sha256": "1f177c6f7d5e0096c88047e1e8648077781a2dc6db57381dfebfa9ca8ef2408d",
+      "dimensions": [
+        754,
+        754
+      ],
+      "original_url": "https://uat-wbgame.jlfafafa3.com/fg5jp/assets/game/native/1e/1eccb0e1-4203-43b6-898d-24da2d957700.dc1b5.webp",
+      "http_verified": true
+    },
+    {
+      "path": "fg5jp/assets/game/native/1f/1f3474eeb.1fc98.webp",
+      "width": 1024,
+      "height": 1024,
+      "metadata": "fg5jp/assets/game/import/08/08d1f9872.0f04d.json",
+      "config": "fg5jp/assets/game/config.c5f89.json",
+      "manifest_selected": null,
+      "active_bundle_version": null,
+      "status": "ok",
+      "size": 219248,
+      "sha256": "4ab93df3f787b9734310991c7f3ae16d0434e8de813cc67b3dc31cf64d2a785d",
+      "dimensions": [
+        1024,
+        1024
+      ],
+      "original_url": "https://uat-wbgame.jlfafafa3.com/fg5jp/assets/game/native/1f/1f3474eeb.1fc98.webp",
+      "http_verified": true
+    },
+    {
+      "path": "fg5jp/assets/game/native/1f/1faadb7fa.a5ce4.webp",
+      "width": 1024,
+      "height": 1024,
+      "metadata": "fg5jp/assets/game/import/08/08d1f9872.0f04d.json",
+      "config": "fg5jp/assets/game/config.c5f89.json",
+      "manifest_selected": null,
+      "active_bundle_version": null,
+      "status": "ok",
+      "size": 255680,
+      "sha256": "707b4847124dab090716c55a66e7aa3c86fa4d589915bff8ffc986c8727d3042",
+      "dimensions": [
+        1024,
+        1024
+      ],
+      "original_url": "https://uat-wbgame.jlfafafa3.com/fg5jp/assets/game/native/1f/1faadb7fa.a5ce4.webp",
+      "http_verified": true
+    },
+    {
+      "path": "fg5jp/assets/game/native/1f/1faff6dfd.0b02b.webp",
+      "width": 873,
+      "height": 873,
+      "metadata": "fg5jp/assets/game/import/08/08d1f9872.0f04d.json",
+      "config": "fg5jp/assets/game/config.c5f89.json",
+      "manifest_selected": null,
+      "active_bundle_version": null,
+      "status": "ok",
+      "size": 243258,
+      "sha256": "753269575027fe81a90a9b542bba5a315f0104562ed6dfb8c96ae0a7c3daa836",
+      "dimensions": [
+        873,
+        873
+      ],
+      "original_url": "https://uat-wbgame.jlfafafa3.com/fg5jp/assets/game/native/1f/1faff6dfd.0b02b.webp",
+      "http_verified": true
+    },
+    {
+      "path": "fg5jp/assets/game/native/1f/1fcbfa671.83765.webp",
+      "width": 1024,
+      "height": 512,
+      "metadata": "fg5jp/assets/game/import/08/08d1f9872.0f04d.json",
+      "config": "fg5jp/assets/game/config.c5f89.json",
+      "manifest_selected": null,
+      "active_bundle_version": null,
+      "status": "ok",
+      "size": 99126,
+      "sha256": "071f9abe2b420dfc83346e523b89fddc268a705a3090fc0070417157514b06d2",
+      "dimensions": [
+        1024,
+        512
+      ],
+      "original_url": "https://uat-wbgame.jlfafafa3.com/fg5jp/assets/game/native/1f/1fcbfa671.83765.webp",
+      "http_verified": true
+    },
+    {
+      "path": "fg5jp/assets/game/native/1f/1fdea7d30.d0978.webp",
+      "width": 1024,
+      "height": 1024,
+      "metadata": "fg5jp/assets/game/import/08/08d1f9872.0f04d.json",
+      "config": "fg5jp/assets/game/config.c5f89.json",
+      "manifest_selected": null,
+      "active_bundle_version": null,
+      "status": "ok",
+      "size": 226182,
+      "sha256": "c13384f095ebc75c8c4b831f0ac38f68b0541aaece6c41db5db656afd57b0db9",
+      "dimensions": [
+        1024,
+        1024
+      ],
+      "original_url": "https://uat-wbgame.jlfafafa3.com/fg5jp/assets/game/native/1f/1fdea7d30.d0978.webp",
+      "http_verified": true
+    },
+    {
+      "path": "fg5jp/assets/game/native/3f/3fd52e49-0563-4025-95e6-28e2b9edfd76.b3dd2.webp",
+      "width": 0,
+      "height": 0,
+      "metadata": "fg5jp/assets/game/import/08/08d1f9872.0f04d.json",
+      "config": "fg5jp/assets/game/config.c5f89.json",
+      "manifest_selected": null,
+      "active_bundle_version": null,
+      "status": "ok",
+      "size": 7246,
+      "sha256": "636fb3a257e4e19ed6809cce4eeff76cec36f8972f2d59a306a415d7343fbcf6",
+      "dimensions": [
+        250,
+        110
+      ],
+      "original_url": "https://uat-wbgame.jlfafafa3.com/fg5jp/assets/game/native/3f/3fd52e49-0563-4025-95e6-28e2b9edfd76.b3dd2.webp",
+      "http_verified": true
+    },
+    {
+      "path": "fg5jp/assets/game/native/40/40f9f3e0-f8fe-4582-b08c-eb884f941923.d34a0.webp",
+      "width": 0,
+      "height": 0,
+      "metadata": "fg5jp/assets/game/import/08/08d1f9872.0f04d.json",
+      "config": "fg5jp/assets/game/config.c5f89.json",
+      "manifest_selected": null,
+      "active_bundle_version": null,
+      "status": "ok",
+      "size": 8196,
+      "sha256": "1670469825478baf4c912fa6c049b2a865a975851702b7f11a9ff42e3d685f4c",
+      "dimensions": [
+        140,
+        150
+      ],
+      "original_url": "https://uat-wbgame.jlfafafa3.com/fg5jp/assets/game/native/40/40f9f3e0-f8fe-4582-b08c-eb884f941923.d34a0.webp",
+      "http_verified": true
+    },
+    {
+      "path": "fg5jp/assets/game/native/41/41ceb46c-6214-4f7d-8a32-b36b2a71454d.e4a3b.webp",
+      "width": 0,
+      "height": 0,
+      "metadata": "fg5jp/assets/game/import/08/08d1f9872.0f04d.json",
+      "config": "fg5jp/assets/game/config.c5f89.json",
+      "manifest_selected": null,
+      "active_bundle_version": null,
+      "status": "ok",
+      "size": 936296,
+      "sha256": "90b7a5c3dcb792f6d3ca75f159c236592c008d8821b12e97881444415ce87062",
+      "dimensions": [
+        2048,
+        2020
+      ],
+      "original_url": "https://uat-wbgame.jlfafafa3.com/fg5jp/assets/game/native/41/41ceb46c-6214-4f7d-8a32-b36b2a71454d.e4a3b.webp",
+      "http_verified": true
+    },
+    {
+      "path": "fg5jp/assets/game/native/4a/4a2a7960-96ab-49ae-8d3c-d98ee37e2c9f.f0497.webp",
+      "width": 0,
+      "height": 0,
+      "metadata": "fg5jp/assets/game/import/08/08d1f9872.0f04d.json",
+      "config": "fg5jp/assets/game/config.c5f89.json",
+      "manifest_selected": null,
+      "active_bundle_version": null,
+      "status": "ok",
+      "size": 656160,
+      "sha256": "4534ccd8f91615126f94f48bd470ee48e3b82cde842217fd837cf01ed468720f",
+      "dimensions": [
+        2036,
+        2044
+      ],
+      "original_url": "https://uat-wbgame.jlfafafa3.com/fg5jp/assets/game/native/4a/4a2a7960-96ab-49ae-8d3c-d98ee37e2c9f.f0497.webp",
+      "http_verified": true
+    },
+    {
+      "path": "fg5jp/assets/game/native/55/55f24be5-819f-41bb-bd03-a81b572b8fca.9ea90.webp",
+      "width": 0,
+      "height": 0,
+      "metadata": "fg5jp/assets/game/import/08/08d1f9872.0f04d.json",
+      "config": "fg5jp/assets/game/config.c5f89.json",
+      "manifest_selected": null,
+      "active_bundle_version": null,
+      "status": "ok",
+      "size": 176738,
+      "sha256": "50153c8e884c83c4f6156ea14236928c660f862952f72ef58cf1dfd5af1d241a",
+      "dimensions": [
+        769,
+        769
+      ],
+      "original_url": "https://uat-wbgame.jlfafafa3.com/fg5jp/assets/game/native/55/55f24be5-819f-41bb-bd03-a81b572b8fca.9ea90.webp",
+      "http_verified": true
+    },
+    {
+      "path": "fg5jp/assets/game/native/56/5675bc46-637c-4c1a-bf25-0832522b797b.22023.webp",
+      "width": 0,
+      "height": 0,
+      "metadata": "fg5jp/assets/game/import/08/08d1f9872.0f04d.json",
+      "config": "fg5jp/assets/game/config.c5f89.json",
+      "manifest_selected": null,
+      "active_bundle_version": null,
+      "status": "ok",
+      "size": 1279380,
+      "sha256": "5347a5b33b92ad2a973abac90b1dcb83a7051a1f74f5124ac38a9281c280d99a",
+      "dimensions": [
+        2048,
+        2044
+      ],
+      "original_url": "https://uat-wbgame.jlfafafa3.com/fg5jp/assets/game/native/56/5675bc46-637c-4c1a-bf25-0832522b797b.22023.webp",
+      "http_verified": true
+    },
+    {
+      "path": "fg5jp/assets/game/native/64/64538462-3e46-4fb9-a8c4-4a0d655b0105.92755.webp",
+      "width": 0,
+      "height": 0,
+      "metadata": "fg5jp/assets/game/import/08/08d1f9872.0f04d.json",
+      "config": "fg5jp/assets/game/config.c5f89.json",
+      "manifest_selected": null,
+      "active_bundle_version": null,
+      "status": "ok",
+      "size": 8786,
+      "sha256": "0443916da0ae1a4962226061b9da4f38b62333ca1a70ca0bbf5dc105f40cd247",
+      "dimensions": [
+        256,
+        160
+      ],
+      "original_url": "https://uat-wbgame.jlfafafa3.com/fg5jp/assets/game/native/64/64538462-3e46-4fb9-a8c4-4a0d655b0105.92755.webp",
+      "http_verified": true
+    },
+    {
+      "path": "fg5jp/assets/game/native/69/699625eb-14c5-43d1-bcc6-83142ba306e4.023d2.webp",
+      "width": 0,
+      "height": 0,
+      "metadata": "fg5jp/assets/game/import/08/08d1f9872.0f04d.json",
+      "config": "fg5jp/assets/game/config.c5f89.json",
+      "manifest_selected": null,
+      "active_bundle_version": null,
+      "status": "ok",
+      "size": 13436,
+      "sha256": "7753ab97b5dc470b228ec06ad4a9c256a1beaece647e65c215bb2be5a7d499f9",
+      "dimensions": [
+        256,
+        100
+      ],
+      "original_url": "https://uat-wbgame.jlfafafa3.com/fg5jp/assets/game/native/69/699625eb-14c5-43d1-bcc6-83142ba306e4.023d2.webp",
+      "http_verified": true
+    },
+    {
+      "path": "fg5jp/assets/game/native/6a/6ae3ec00-08f1-4114-b75b-5198058bd3ff.9e20e.webp",
+      "width": 0,
+      "height": 0,
+      "metadata": "fg5jp/assets/game/import/08/08d1f9872.0f04d.json",
+      "config": "fg5jp/assets/game/config.c5f89.json",
+      "manifest_selected": null,
+      "active_bundle_version": null,
+      "status": "ok",
+      "size": 190598,
+      "sha256": "92deafb59438a4ba4114f2d71d7702a61cf892cf45809b9b97e2b34caf0f4434",
+      "dimensions": [
+        776,
+        776
+      ],
+      "original_url": "https://uat-wbgame.jlfafafa3.com/fg5jp/assets/game/native/6a/6ae3ec00-08f1-4114-b75b-5198058bd3ff.9e20e.webp",
+      "http_verified": true
+    },
+    {
+      "path": "fg5jp/assets/game/native/6d/6dd195d6-94d2-47fd-938e-caceace00197.4955d.webp",
+      "width": 0,
+      "height": 0,
+      "metadata": "fg5jp/assets/game/import/08/08d1f9872.0f04d.json",
+      "config": "fg5jp/assets/game/config.c5f89.json",
+      "manifest_selected": null,
+      "active_bundle_version": null,
+      "status": "ok",
+      "size": 74206,
+      "sha256": "728455f92a3ea8e0588d75c7c38d074de2c11f48397ecb349897a8b90f20090d",
+      "dimensions": [
+        496,
+        496
+      ],
+      "original_url": "https://uat-wbgame.jlfafafa3.com/fg5jp/assets/game/native/6d/6dd195d6-94d2-47fd-938e-caceace00197.4955d.webp",
+      "http_verified": true
+    },
+    {
+      "path": "fg5jp/assets/game/native/72/724bb271-6bcd-49f8-b3c1-3196b290199d.20d36.webp",
+      "width": 0,
+      "height": 0,
+      "metadata": "fg5jp/assets/game/import/08/08d1f9872.0f04d.json",
+      "config": "fg5jp/assets/game/config.c5f89.json",
+      "manifest_selected": null,
+      "active_bundle_version": null,
+      "status": "ok",
+      "size": 2850,
+      "sha256": "70d35a2f52792b17eb7d5b74b48c49acc0cd76d9c1d4a768190f1a69ea5a4e90",
+      "dimensions": [
+        320,
+        471
+      ],
+      "original_url": "https://uat-wbgame.jlfafafa3.com/fg5jp/assets/game/native/72/724bb271-6bcd-49f8-b3c1-3196b290199d.20d36.webp",
+      "http_verified": true
+    },
+    {
+      "path": "fg5jp/assets/game/native/75/75eeed27-20b1-40a8-afb6-41ae5a16fccb.5acb7.webp",
+      "width": 0,
+      "height": 0,
+      "metadata": "fg5jp/assets/game/import/08/08d1f9872.0f04d.json",
+      "config": "fg5jp/assets/game/config.c5f89.json",
+      "manifest_selected": null,
+      "active_bundle_version": null,
+      "status": "ok",
+      "size": 203964,
+      "sha256": "8f0b10e5970369d9a87cef425b0ef5deda8aaa6be582d9043a199f19ec459f3f",
+      "dimensions": [
+        977,
+        805
+      ],
+      "original_url": "https://uat-wbgame.jlfafafa3.com/fg5jp/assets/game/native/75/75eeed27-20b1-40a8-afb6-41ae5a16fccb.5acb7.webp",
+      "http_verified": true
+    },
+    {
+      "path": "fg5jp/assets/game/native/7e/7e216375-fca9-4792-a3f6-9d7a3e6fbc36.a56c8.webp",
+      "width": 0,
+      "height": 0,
+      "metadata": "fg5jp/assets/game/import/08/08d1f9872.0f04d.json",
+      "config": "fg5jp/assets/game/config.c5f89.json",
+      "manifest_selected": null,
+      "active_bundle_version": null,
+      "status": "ok",
+      "size": 13784,
+      "sha256": "84ac8e378f0650d0fb5851e670013a285af1d575b2798110ac113929cf7b6b83",
+      "dimensions": [
+        256,
+        100
+      ],
+      "original_url": "https://uat-wbgame.jlfafafa3.com/fg5jp/assets/game/native/7e/7e216375-fca9-4792-a3f6-9d7a3e6fbc36.a56c8.webp",
+      "http_verified": true
+    },
+    {
+      "path": "fg5jp/assets/game/native/84/843b5a4a-0278-4362-9d11-df5e803e3275.a522a.webp",
+      "width": 0,
+      "height": 0,
+      "metadata": "fg5jp/assets/game/import/08/08d1f9872.0f04d.json",
+      "config": "fg5jp/assets/game/config.c5f89.json",
+      "manifest_selected": null,
+      "active_bundle_version": null,
+      "status": "ok",
+      "size": 62636,
+      "sha256": "41ee1b827ac1c06a8a023de5cacaaac922455c75bde8e99e5b205fb9ead98a20",
+      "dimensions": [
+        456,
+        456
+      ],
+      "original_url": "https://uat-wbgame.jlfafafa3.com/fg5jp/assets/game/native/84/843b5a4a-0278-4362-9d11-df5e803e3275.a522a.webp",
+      "http_verified": true
+    },
+    {
+      "path": "fg5jp/assets/game/native/85/85bef6a8-0011-470b-9106-836c08f9a382.a1c75.webp",
+      "width": 0,
+      "height": 0,
+      "metadata": "fg5jp/assets/game/import/08/08d1f9872.0f04d.json",
+      "config": "fg5jp/assets/game/config.c5f89.json",
+      "manifest_selected": null,
+      "active_bundle_version": null,
+      "status": "ok",
+      "size": 104936,
+      "sha256": "7bfd6097bb902bf5606cc9be473bb8e0cba59ae3519bc25c783a8d8d8229ef87",
+      "dimensions": [
+        606,
+        606
+      ],
+      "original_url": "https://uat-wbgame.jlfafafa3.com/fg5jp/assets/game/native/85/85bef6a8-0011-470b-9106-836c08f9a382.a1c75.webp",
+      "http_verified": true
+    },
+    {
+      "path": "fg5jp/assets/game/native/86/86d26a53-5c3e-457e-b59d-14542c75554d.2ad40.webp",
+      "width": 0,
+      "height": 0,
+      "metadata": "fg5jp/assets/game/import/08/08d1f9872.0f04d.json",
+      "config": "fg5jp/assets/game/config.c5f89.json",
+      "manifest_selected": null,
+      "active_bundle_version": null,
+      "status": "ok",
+      "size": 352598,
+      "sha256": "ba226f1467945681477179f3a334d9fc23fd6e32f47de62ac0238b515c1a92ed",
+      "dimensions": [
+        1057,
+        1057
+      ],
+      "original_url": "https://uat-wbgame.jlfafafa3.com/fg5jp/assets/game/native/86/86d26a53-5c3e-457e-b59d-14542c75554d.2ad40.webp",
+      "http_verified": true
+    },
+    {
+      "path": "fg5jp/assets/game/native/8d/8de8d18b-ee66-4559-a594-1a4e04e76b83.1689c.webp",
+      "width": 0,
+      "height": 0,
+      "metadata": "fg5jp/assets/game/import/08/08d1f9872.0f04d.json",
+      "config": "fg5jp/assets/game/config.c5f89.json",
+      "manifest_selected": null,
+      "active_bundle_version": null,
+      "status": "ok",
+      "size": 10444,
+      "sha256": "27f680e4653d401cb8509191144247c27656b1ed86051c7769a562972a16ddb4",
+      "dimensions": [
+        256,
+        120
+      ],
+      "original_url": "https://uat-wbgame.jlfafafa3.com/fg5jp/assets/game/native/8d/8de8d18b-ee66-4559-a594-1a4e04e76b83.1689c.webp",
+      "http_verified": true
+    },
+    {
+      "path": "fg5jp/assets/game/native/8e/8e29f0ff-b44b-4761-accf-6edd73ab0b23.892e3.webp",
+      "width": 0,
+      "height": 0,
+      "metadata": "fg5jp/assets/game/import/08/08d1f9872.0f04d.json",
+      "config": "fg5jp/assets/game/config.c5f89.json",
+      "manifest_selected": null,
+      "active_bundle_version": null,
+      "status": "ok",
+      "size": 15158,
+      "sha256": "2df9653d94382f1bc1039bff14fbf67491fb75d50402ec7ff298c2876cfc64d3",
+      "dimensions": [
+        256,
+        256
+      ],
+      "original_url": "https://uat-wbgame.jlfafafa3.com/fg5jp/assets/game/native/8e/8e29f0ff-b44b-4761-accf-6edd73ab0b23.892e3.webp",
+      "http_verified": true
+    },
+    {
+      "path": "fg5jp/assets/game/native/a0/a007d7f6-adcd-4511-8b2c-ae41c9151084.d051b.webp",
+      "width": 0,
+      "height": 0,
+      "metadata": "fg5jp/assets/game/import/08/08d1f9872.0f04d.json",
+      "config": "fg5jp/assets/game/config.c5f89.json",
+      "manifest_selected": null,
+      "active_bundle_version": null,
+      "status": "ok",
+      "size": 441446,
+      "sha256": "8945e564af6a5798a1fba81ab16622895ed2da7fa2c47c2a253d77960631f8f6",
+      "dimensions": [
+        1984,
+        1584
+      ],
+      "original_url": "https://uat-wbgame.jlfafafa3.com/fg5jp/assets/game/native/a0/a007d7f6-adcd-4511-8b2c-ae41c9151084.d051b.webp",
+      "http_verified": true
+    },
+    {
+      "path": "fg5jp/assets/game/native/a4/a4d54441-24bd-40d1-bd48-dd9b58fc9836.629bf.webp",
+      "width": 0,
+      "height": 0,
+      "metadata": "fg5jp/assets/game/import/08/08d1f9872.0f04d.json",
+      "config": "fg5jp/assets/game/config.c5f89.json",
+      "manifest_selected": null,
+      "active_bundle_version": null,
+      "status": "ok",
+      "size": 27916,
+      "sha256": "e38a33bde0c4825f931086e66e12e9bb46a35c02c7477dd8c31d4716f144a0c1",
+      "dimensions": [
+        477,
+        477
+      ],
+      "original_url": "https://uat-wbgame.jlfafafa3.com/fg5jp/assets/game/native/a4/a4d54441-24bd-40d1-bd48-dd9b58fc9836.629bf.webp",
+      "http_verified": true
+    },
+    {
+      "path": "fg5jp/assets/game/native/a8/a8dfa865-e4c6-499e-afc7-4c8b182e9a1f.81e35.webp",
+      "width": 0,
+      "height": 0,
+      "metadata": "fg5jp/assets/game/import/08/08d1f9872.0f04d.json",
+      "config": "fg5jp/assets/game/config.c5f89.json",
+      "manifest_selected": null,
+      "active_bundle_version": null,
+      "status": "ok",
+      "size": 25142,
+      "sha256": "1142f7956adce6594fe5f891c69cd48d52dfbfa426958c87e2ef054f3c1e7066",
+      "dimensions": [
+        374,
+        220
+      ],
+      "original_url": "https://uat-wbgame.jlfafafa3.com/fg5jp/assets/game/native/a8/a8dfa865-e4c6-499e-afc7-4c8b182e9a1f.81e35.webp",
+      "http_verified": true
+    },
+    {
+      "path": "fg5jp/assets/game/native/b3/b3c4a858-6fe8-4b07-8e3c-75cf4f837e43.1a87b.webp",
+      "width": 0,
+      "height": 0,
+      "metadata": "fg5jp/assets/game/import/08/08d1f9872.0f04d.json",
+      "config": "fg5jp/assets/game/config.c5f89.json",
+      "manifest_selected": null,
+      "active_bundle_version": null,
+      "status": "ok",
+      "size": 944798,
+      "sha256": "e995b61674e01c1e29bb02061187fd413e074e1030079a812bb3ed6c65486c6c",
+      "dimensions": [
+        2044,
+        2044
+      ],
+      "original_url": "https://uat-wbgame.jlfafafa3.com/fg5jp/assets/game/native/b3/b3c4a858-6fe8-4b07-8e3c-75cf4f837e43.1a87b.webp",
+      "http_verified": true
+    },
+    {
+      "path": "fg5jp/assets/game/native/b8/b8969d78-2232-4623-9ae5-d3fc56032546.e3326.webp",
+      "width": 0,
+      "height": 0,
+      "metadata": "fg5jp/assets/game/import/08/08d1f9872.0f04d.json",
+      "config": "fg5jp/assets/game/config.c5f89.json",
+      "manifest_selected": null,
+      "active_bundle_version": null,
+      "status": "ok",
+      "size": 33434,
+      "sha256": "eb311e2a6ab79ea7dc6edcd0c3adbae91892f44a05822b932f7d8607951e90cc",
+      "dimensions": [
+        374,
+        220
+      ],
+      "original_url": "https://uat-wbgame.jlfafafa3.com/fg5jp/assets/game/native/b8/b8969d78-2232-4623-9ae5-d3fc56032546.e3326.webp",
+      "http_verified": true
+    },
+    {
+      "path": "fg5jp/assets/game/native/bc/bc1f68db-2cde-4961-8d90-2c0e4fddf3a1.7d4b0.webp",
+      "width": 0,
+      "height": 0,
+      "metadata": "fg5jp/assets/game/import/08/08d1f9872.0f04d.json",
+      "config": "fg5jp/assets/game/config.c5f89.json",
+      "manifest_selected": null,
+      "active_bundle_version": null,
+      "status": "ok",
+      "size": 16050,
+      "sha256": "ab55f7b7f94ecbcfd7f720ada2d2cf6a344a8e0103eede3f8e2fab7bc89e29b4",
+      "dimensions": [
+        425,
+        200
+      ],
+      "original_url": "https://uat-wbgame.jlfafafa3.com/fg5jp/assets/game/native/bc/bc1f68db-2cde-4961-8d90-2c0e4fddf3a1.7d4b0.webp",
+      "http_verified": true
+    },
+    {
+      "path": "fg5jp/assets/game/native/c7/c7b49498-30db-4967-be35-6da77585ebb0.b05a1.webp",
+      "width": 0,
+      "height": 0,
+      "metadata": "fg5jp/assets/game/import/08/08d1f9872.0f04d.json",
+      "config": "fg5jp/assets/game/config.c5f89.json",
+      "manifest_selected": null,
+      "active_bundle_version": null,
+      "status": "ok",
+      "size": 5644,
+      "sha256": "74af273fa41a6de7befc29b99d641b1f97c95748fe3ead21037dcd34d3535250",
+      "dimensions": [
+        126,
+        80
+      ],
+      "original_url": "https://uat-wbgame.jlfafafa3.com/fg5jp/assets/game/native/c7/c7b49498-30db-4967-be35-6da77585ebb0.b05a1.webp",
+      "http_verified": true
+    },
+    {
+      "path": "fg5jp/assets/game/native/c8/c8a7d3c9-b448-412d-a8c4-78aff563a8fc.22711.webp",
+      "width": 0,
+      "height": 0,
+      "metadata": "fg5jp/assets/game/import/08/08d1f9872.0f04d.json",
+      "config": "fg5jp/assets/game/config.c5f89.json",
+      "manifest_selected": null,
+      "active_bundle_version": null,
+      "status": "ok",
+      "size": 57554,
+      "sha256": "5f975f0f2931260bc051b2849cd75016a86f3fee0c185f863c2569aa97035eb7",
+      "dimensions": [
+        496,
+        496
+      ],
+      "original_url": "https://uat-wbgame.jlfafafa3.com/fg5jp/assets/game/native/c8/c8a7d3c9-b448-412d-a8c4-78aff563a8fc.22711.webp",
+      "http_verified": true
+    },
+    {
+      "path": "fg5jp/assets/game/native/dc/dc2c6682-5d5c-4878-88af-7ab72d05aebc.1798f.webp",
+      "width": 0,
+      "height": 0,
+      "metadata": "fg5jp/assets/game/import/08/08d1f9872.0f04d.json",
+      "config": "fg5jp/assets/game/config.c5f89.json",
+      "manifest_selected": null,
+      "active_bundle_version": null,
+      "status": "ok",
+      "size": 3878,
+      "sha256": "e662e2202dd89819e3322bbd9a70b2c09cdc4e7522b2b0b01e18a7e7f4dee778",
+      "dimensions": [
+        128,
+        100
+      ],
+      "original_url": "https://uat-wbgame.jlfafafa3.com/fg5jp/assets/game/native/dc/dc2c6682-5d5c-4878-88af-7ab72d05aebc.1798f.webp",
+      "http_verified": true
+    },
+    {
+      "path": "fg5jp/assets/game/native/e3/e3bfac18-ebe2-4cc9-b0ad-37f70c08c49d.3145e.webp",
+      "width": 0,
+      "height": 0,
+      "metadata": "fg5jp/assets/game/import/08/08d1f9872.0f04d.json",
+      "config": "fg5jp/assets/game/config.c5f89.json",
+      "manifest_selected": null,
+      "active_bundle_version": null,
+      "status": "ok",
+      "size": 13530,
+      "sha256": "05e7cc6f3e48537eedf26d4ee60997c9f2f9fe2fec676d8a3f4cee5219c2f34f",
+      "dimensions": [
+        256,
+        256
+      ],
+      "original_url": "https://uat-wbgame.jlfafafa3.com/fg5jp/assets/game/native/e3/e3bfac18-ebe2-4cc9-b0ad-37f70c08c49d.3145e.webp",
+      "http_verified": true
+    },
+    {
+      "path": "fg5jp/assets/game/native/e5/e579a38e-f1ec-47ea-9690-5d14df57e8b2.db4cf.webp",
+      "width": 0,
+      "height": 0,
+      "metadata": "fg5jp/assets/game/import/08/08d1f9872.0f04d.json",
+      "config": "fg5jp/assets/game/config.c5f89.json",
+      "manifest_selected": null,
+      "active_bundle_version": null,
+      "status": "ok",
+      "size": 62742,
+      "sha256": "fadb70a061a0f938941cc453f9e591cf217bce1376eacdbc946e3d4be73ec71e",
+      "dimensions": [
+        1600,
+        1000
+      ],
+      "original_url": "https://uat-wbgame.jlfafafa3.com/fg5jp/assets/game/native/e5/e579a38e-f1ec-47ea-9690-5d14df57e8b2.db4cf.webp",
+      "http_verified": true
+    },
+    {
+      "path": "fg5jp/assets/game/native/e9/e978ac2b-d0ad-4f5b-91d3-7188c0b0ea2d.57f07.webp",
+      "width": 0,
+      "height": 0,
+      "metadata": "fg5jp/assets/game/import/08/08d1f9872.0f04d.json",
+      "config": "fg5jp/assets/game/config.c5f89.json",
+      "manifest_selected": null,
+      "active_bundle_version": null,
+      "status": "ok",
+      "size": 61304,
+      "sha256": "123202b7f9ae45dfe6cbb27a98913ead1609cd0f0d39d699cfec6180d95e340f",
+      "dimensions": [
+        1000,
+        1600
+      ],
+      "original_url": "https://uat-wbgame.jlfafafa3.com/fg5jp/assets/game/native/e9/e978ac2b-d0ad-4f5b-91d3-7188c0b0ea2d.57f07.webp",
+      "http_verified": true
+    },
+    {
+      "path": "fg5jp/assets/game/native/ee/ee50ac53-36ee-4943-9cf6-9c0f21253dc7.fe0da.webp",
+      "width": 0,
+      "height": 0,
+      "metadata": "fg5jp/assets/game/import/08/08d1f9872.0f04d.json",
+      "config": "fg5jp/assets/game/config.c5f89.json",
+      "manifest_selected": null,
+      "active_bundle_version": null,
+      "status": "ok",
+      "size": 152996,
+      "sha256": "028953eac1f8edb13fe6fef5c415a342e734abd0d9695a6de5d969ffb60b45ea",
+      "dimensions": [
+        1006,
+        1006
+      ],
+      "original_url": "https://uat-wbgame.jlfafafa3.com/fg5jp/assets/game/native/ee/ee50ac53-36ee-4943-9cf6-9c0f21253dc7.fe0da.webp",
+      "http_verified": true
+    },
+    {
+      "path": "fg5jp/assets/game/native/f0/f0c11027-dee0-42ba-aca2-2a4bc7bd8469.fe407.webp",
+      "width": 0,
+      "height": 0,
+      "metadata": "fg5jp/assets/game/import/08/08d1f9872.0f04d.json",
+      "config": "fg5jp/assets/game/config.c5f89.json",
+      "manifest_selected": null,
+      "active_bundle_version": null,
+      "status": "ok",
+      "size": 6974,
+      "sha256": "8e1cb90fa9c92a06988a333440ebda4d748bde2ee69fca099fc14f6d6c3d12a4",
+      "dimensions": [
+        300,
+        130
+      ],
+      "original_url": "https://uat-wbgame.jlfafafa3.com/fg5jp/assets/game/native/f0/f0c11027-dee0-42ba-aca2-2a4bc7bd8469.fe407.webp",
+      "http_verified": true
+    },
+    {
+      "path": "fg5jp/assets/game/native/f5/f5d9df80-13da-46f0-937e-058a796d6146.45609.webp",
+      "width": 0,
+      "height": 0,
+      "metadata": "fg5jp/assets/game/import/08/08d1f9872.0f04d.json",
+      "config": "fg5jp/assets/game/config.c5f89.json",
+      "manifest_selected": null,
+      "active_bundle_version": null,
+      "status": "ok",
+      "size": 676278,
+      "sha256": "9bd8f532064e8f6f0827b4889b9fd3900d4be10d46acf8ff0107fa8cb4180b9a",
+      "dimensions": [
+        2048,
+        2048
+      ],
+      "original_url": "https://uat-wbgame.jlfafafa3.com/fg5jp/assets/game/native/f5/f5d9df80-13da-46f0-937e-058a796d6146.45609.webp",
+      "http_verified": true
+    },
+    {
+      "path": "fg5jp/assets/game/native/fc/fc579e02-a400-416c-a431-df6d4c89b5d4.f2f95.webp",
+      "width": 0,
+      "height": 0,
+      "metadata": "fg5jp/assets/game/import/08/08d1f9872.0f04d.json",
+      "config": "fg5jp/assets/game/config.c5f89.json",
+      "manifest_selected": null,
+      "active_bundle_version": null,
+      "status": "ok",
+      "size": 67662,
+      "sha256": "985a06a970b863bcd2c8230560320fccde4b251a5f32a28c46e108ccaba4f314",
+      "dimensions": [
+        530,
+        530
+      ],
+      "original_url": "https://uat-wbgame.jlfafafa3.com/fg5jp/assets/game/native/fc/fc579e02-a400-416c-a431-df6d4c89b5d4.f2f95.webp",
+      "http_verified": true
+    },
+    {
+      "path": "fg5jp/assets/gameLite/native/01/01343450-bb3f-4e25-b9f9-54b17fb30d3d.8b032.webp",
+      "width": 0,
+      "height": 0,
+      "metadata": "fg5jp/assets/gameLite/import/0f/0f113a496.7a19e.json",
+      "config": "fg5jp/assets/gameLite/config.c150c.json",
+      "manifest_selected": null,
+      "active_bundle_version": null,
+      "status": "ok",
+      "size": 689498,
+      "sha256": "dc2b95509afefa3ec3fc621ab9be2286c4cf6d81faab246f11390f8fef23730d",
+      "dimensions": [
+        2044,
+        2044
+      ],
+      "original_url": "https://uat-wbgame.jlfafafa3.com/fg5jp/assets/gameLite/native/01/01343450-bb3f-4e25-b9f9-54b17fb30d3d.8b032.webp",
+      "http_verified": true
+    },
+    {
+      "path": "fg5jp/assets/gameLite/native/11/115cd619a.c70d9.webp",
+      "width": 1022,
+      "height": 1023,
+      "metadata": "fg5jp/assets/gameLite/import/0f/0f113a496.7a19e.json",
+      "config": "fg5jp/assets/gameLite/config.c150c.json",
+      "manifest_selected": null,
+      "active_bundle_version": null,
+      "status": "ok",
+      "size": 94446,
+      "sha256": "f3d75f527666b69dde253ae89a88d3f8867196207275b4f80ef734990a58b56e",
+      "dimensions": [
+        1022,
+        1023
+      ],
+      "original_url": "https://uat-wbgame.jlfafafa3.com/fg5jp/assets/gameLite/native/11/115cd619a.c70d9.webp",
+      "http_verified": true
+    },
+    {
+      "path": "fg5jp/assets/gameLite/native/11/116a55323.c4271.webp",
+      "width": 1024,
+      "height": 1024,
+      "metadata": "fg5jp/assets/gameLite/import/0f/0f113a496.7a19e.json",
+      "config": "fg5jp/assets/gameLite/config.c150c.json",
+      "manifest_selected": null,
+      "active_bundle_version": null,
+      "status": "ok",
+      "size": 150068,
+      "sha256": "827928da6098b72ed1b22f5490bce2f14254016601b3705c63fd0f655866cb34",
+      "dimensions": [
+        1024,
+        1024
+      ],
+      "original_url": "https://uat-wbgame.jlfafafa3.com/fg5jp/assets/gameLite/native/11/116a55323.c4271.webp",
+      "http_verified": true
+    },
+    {
+      "path": "fg5jp/assets/gameLite/native/11/11ea71e10.f63b5.webp",
+      "width": 256,
+      "height": 512,
+      "metadata": "fg5jp/assets/gameLite/import/0f/0f113a496.7a19e.json",
+      "config": "fg5jp/assets/gameLite/config.c150c.json",
+      "manifest_selected": null,
+      "active_bundle_version": null,
+      "status": "ok",
+      "size": 11794,
+      "sha256": "2c30fee7f0205adb162430a204724e0002c3e0c8643749f367792249a09d3381",
+      "dimensions": [
+        256,
+        512
+      ],
+      "original_url": "https://uat-wbgame.jlfafafa3.com/fg5jp/assets/gameLite/native/11/11ea71e10.f63b5.webp",
+      "http_verified": true
+    },
+    {
+      "path": "fg5jp/assets/gameLite/native/12/128ad6add.74e16.webp",
+      "width": 1024,
+      "height": 1024,
+      "metadata": "fg5jp/assets/gameLite/import/0f/0f113a496.7a19e.json",
+      "config": "fg5jp/assets/gameLite/config.c150c.json",
+      "manifest_selected": null,
+      "active_bundle_version": null,
+      "status": "ok",
+      "size": 173010,
+      "sha256": "1ba4ea24496493d4ec42aebb2dd7796c0140c11aaf8841c4797110b9fd901012",
+      "dimensions": [
+        1024,
+        1024
+      ],
+      "original_url": "https://uat-wbgame.jlfafafa3.com/fg5jp/assets/gameLite/native/12/128ad6add.74e16.webp",
+      "http_verified": true
+    },
+    {
+      "path": "fg5jp/assets/gameLite/native/13/130310a22.6f74b.webp",
+      "width": 904,
+      "height": 910,
+      "metadata": "fg5jp/assets/gameLite/import/0f/0f113a496.7a19e.json",
+      "config": "fg5jp/assets/gameLite/config.c150c.json",
+      "manifest_selected": null,
+      "active_bundle_version": null,
+      "status": "ok",
+      "size": 58520,
+      "sha256": "8918de5fadd8751486d5216d040bdeeba6781043504a3436d057f5e205414633",
+      "dimensions": [
+        904,
+        910
+      ],
+      "original_url": "https://uat-wbgame.jlfafafa3.com/fg5jp/assets/gameLite/native/13/130310a22.6f74b.webp",
+      "http_verified": true
+    },
+    {
+      "path": "fg5jp/assets/gameLite/native/13/1337badf6.fc4e8.webp",
+      "width": 588,
+      "height": 1022,
+      "metadata": "fg5jp/assets/gameLite/import/0f/0f113a496.7a19e.json",
+      "config": "fg5jp/assets/gameLite/config.c150c.json",
+      "manifest_selected": null,
+      "active_bundle_version": null,
+      "status": "ok",
+      "size": 104258,
+      "sha256": "224fde607ff47ceb81a553e6eaf91758089df518466304bb37cef1721fab45d7",
+      "dimensions": [
+        588,
+        1022
+      ],
+      "original_url": "https://uat-wbgame.jlfafafa3.com/fg5jp/assets/gameLite/native/13/1337badf6.fc4e8.webp",
+      "http_verified": true
+    },
+    {
+      "path": "fg5jp/assets/gameLite/native/13/13892373b.02783.webp",
+      "width": 928,
+      "height": 1022,
+      "metadata": "fg5jp/assets/gameLite/import/0f/0f113a496.7a19e.json",
+      "config": "fg5jp/assets/gameLite/config.c150c.json",
+      "manifest_selected": null,
+      "active_bundle_version": null,
+      "status": "ok",
+      "size": 172132,
+      "sha256": "84e8357129f2f9feb791a01d886ff4e6520a1f13502f4a730a795402b378147a",
+      "dimensions": [
+        928,
+        1022
+      ],
+      "original_url": "https://uat-wbgame.jlfafafa3.com/fg5jp/assets/gameLite/native/13/13892373b.02783.webp",
+      "http_verified": true
+    },
+    {
+      "path": "fg5jp/assets/gameLite/native/14/147591e45.47ddd.webp",
+      "width": 1024,
+      "height": 1024,
+      "metadata": "fg5jp/assets/gameLite/import/0f/0f113a496.7a19e.json",
+      "config": "fg5jp/assets/gameLite/config.c150c.json",
+      "manifest_selected": null,
+      "active_bundle_version": null,
+      "status": "ok",
+      "size": 152488,
+      "sha256": "161b1991971f18a27106d26cd62325197895966e3f24e6d402aca7d44c4d8e91",
+      "dimensions": [
+        1024,
+        1024
+      ],
+      "original_url": "https://uat-wbgame.jlfafafa3.com/fg5jp/assets/gameLite/native/14/147591e45.47ddd.webp",
+      "http_verified": true
+    },
+    {
+      "path": "fg5jp/assets/gameLite/native/15/1580e28ad.74ea0.webp",
+      "width": 873,
+      "height": 873,
+      "metadata": "fg5jp/assets/gameLite/import/0f/0f113a496.7a19e.json",
+      "config": "fg5jp/assets/gameLite/config.c150c.json",
+      "manifest_selected": null,
+      "active_bundle_version": null,
+      "status": "ok",
+      "size": 164868,
+      "sha256": "d898522627d5c2e396923b0991d0c74877705a2425054541c0f5e19ead3f672b",
+      "dimensions": [
+        873,
+        873
+      ],
+      "original_url": "https://uat-wbgame.jlfafafa3.com/fg5jp/assets/gameLite/native/15/1580e28ad.74ea0.webp",
+      "http_verified": true
+    },
+    {
+      "path": "fg5jp/assets/gameLite/native/15/15c825df5.179c6.webp",
+      "width": 1024,
+      "height": 1024,
+      "metadata": "fg5jp/assets/gameLite/import/0f/0f113a496.7a19e.json",
+      "config": "fg5jp/assets/gameLite/config.c150c.json",
+      "manifest_selected": null,
+      "active_bundle_version": null,
+      "status": "ok",
+      "size": 147500,
+      "sha256": "fbd905cd7a249595e8c9b8de772c1212f2ada7b4fb733ba4783f8660028580be",
+      "dimensions": [
+        1024,
+        1024
+      ],
+      "original_url": "https://uat-wbgame.jlfafafa3.com/fg5jp/assets/gameLite/native/15/15c825df5.179c6.webp",
+      "http_verified": true
+    },
+    {
+      "path": "fg5jp/assets/gameLite/native/15/15d01a0db.2dfd9.webp",
+      "width": 1024,
+      "height": 512,
+      "metadata": "fg5jp/assets/gameLite/import/0f/0f113a496.7a19e.json",
+      "config": "fg5jp/assets/gameLite/config.c150c.json",
+      "manifest_selected": null,
+      "active_bundle_version": null,
+      "status": "ok",
+      "size": 69314,
+      "sha256": "5a1c758c59f03f913df5cb3820aa74012dfb50d9f9c29f65374f45d25312c2f0",
+      "dimensions": [
+        1024,
+        512
+      ],
+      "original_url": "https://uat-wbgame.jlfafafa3.com/fg5jp/assets/gameLite/native/15/15d01a0db.2dfd9.webp",
+      "http_verified": true
+    },
+    {
+      "path": "fg5jp/assets/gameLite/native/16/1671e1f98.ed2b0.webp",
+      "width": 639,
+      "height": 433,
+      "metadata": "fg5jp/assets/gameLite/import/0f/0f113a496.7a19e.json",
+      "config": "fg5jp/assets/gameLite/config.c150c.json",
+      "manifest_selected": null,
+      "active_bundle_version": null,
+      "status": "ok",
+      "size": 72398,
+      "sha256": "e2c3b209dfe8e31013ea60ec184b9129b4c4e34d52b1602421c47c84f70f854d",
+      "dimensions": [
+        639,
+        433
+      ],
+      "original_url": "https://uat-wbgame.jlfafafa3.com/fg5jp/assets/gameLite/native/16/1671e1f98.ed2b0.webp",
+      "http_verified": true
+    },
+    {
+      "path": "fg5jp/assets/gameLite/native/16/16936b4c1.7a1f8.webp",
+      "width": 1024,
+      "height": 1024,
+      "metadata": "fg5jp/assets/gameLite/import/0f/0f113a496.7a19e.json",
+      "config": "fg5jp/assets/gameLite/config.c150c.json",
+      "manifest_selected": null,
+      "active_bundle_version": null,
+      "status": "ok",
+      "size": 154924,
+      "sha256": "ddf772165614b7a90b60e42337476339494a30aca14111217bafcb905740ff1c",
+      "dimensions": [
+        1024,
+        1024
+      ],
+      "original_url": "https://uat-wbgame.jlfafafa3.com/fg5jp/assets/gameLite/native/16/16936b4c1.7a1f8.webp",
+      "http_verified": true
+    },
+    {
+      "path": "fg5jp/assets/gameLite/native/16/16d3029c-0c4d-4ddf-89e5-0c819abbfef9.a633d.webp",
+      "width": 0,
+      "height": 0,
+      "metadata": "fg5jp/assets/gameLite/import/0f/0f113a496.7a19e.json",
+      "config": "fg5jp/assets/gameLite/config.c150c.json",
+      "manifest_selected": null,
+      "active_bundle_version": null,
+      "status": "ok",
+      "size": 468902,
+      "sha256": "ec2d81dee5dd2d7cb42c030e77b3510408c4e205583562f6c8ca1a280861948d",
+      "dimensions": [
+        2036,
+        2044
+      ],
+      "original_url": "https://uat-wbgame.jlfafafa3.com/fg5jp/assets/gameLite/native/16/16d3029c-0c4d-4ddf-89e5-0c819abbfef9.a633d.webp",
+      "http_verified": true
+    },
+    {
+      "path": "fg5jp/assets/gameLite/native/16/16f3e083-b77d-4970-b839-995017776067.bfb16.webp",
+      "width": 0,
+      "height": 0,
+      "metadata": "fg5jp/assets/gameLite/import/0f/0f113a496.7a19e.json",
+      "config": "fg5jp/assets/gameLite/config.c150c.json",
+      "manifest_selected": null,
+      "active_bundle_version": null,
+      "status": "ok",
+      "size": 149472,
+      "sha256": "1ad6cffd8ad59dd774a7d51c5ef8c5d3177023d327bb945b744addf136bf56c6",
+      "dimensions": [
+        776,
+        776
+      ],
+      "original_url": "https://uat-wbgame.jlfafafa3.com/fg5jp/assets/gameLite/native/16/16f3e083-b77d-4970-b839-995017776067.bfb16.webp",
+      "http_verified": true
+    },
+    {
+      "path": "fg5jp/assets/gameLite/native/17/174a80067.7cef4.webp",
+      "width": 1024,
+      "height": 1024,
+      "metadata": "fg5jp/assets/gameLite/import/0f/0f113a496.7a19e.json",
+      "config": "fg5jp/assets/gameLite/config.c150c.json",
+      "manifest_selected": null,
+      "active_bundle_version": null,
+      "status": "ok",
+      "size": 109754,
+      "sha256": "6abff4636a9de8616288f35d8c252dc078d460b7fc537d8cc22aec2fcea4b235",
+      "dimensions": [
+        1024,
+        1024
+      ],
+      "original_url": "https://uat-wbgame.jlfafafa3.com/fg5jp/assets/gameLite/native/17/174a80067.7cef4.webp",
+      "http_verified": true
+    },
+    {
+      "path": "fg5jp/assets/gameLite/native/18/1805fb3a6.61e0c.webp",
+      "width": 1024,
+      "height": 1024,
+      "metadata": "fg5jp/assets/gameLite/import/0f/0f113a496.7a19e.json",
+      "config": "fg5jp/assets/gameLite/config.c150c.json",
+      "manifest_selected": null,
+      "active_bundle_version": null,
+      "status": "ok",
+      "size": 154130,
+      "sha256": "8cd92d5ae62d8bda68ef2e82d036d7416e443581f8d07569c0237d48c5dd37c4",
+      "dimensions": [
+        1024,
+        1024
+      ],
+      "original_url": "https://uat-wbgame.jlfafafa3.com/fg5jp/assets/gameLite/native/18/1805fb3a6.61e0c.webp",
+      "http_verified": true
+    },
+    {
+      "path": "fg5jp/assets/gameLite/native/18/180ba8f7d.ef273.webp",
+      "width": 1024,
+      "height": 512,
+      "metadata": "fg5jp/assets/gameLite/import/0f/0f113a496.7a19e.json",
+      "config": "fg5jp/assets/gameLite/config.c150c.json",
+      "manifest_selected": null,
+      "active_bundle_version": null,
+      "status": "ok",
+      "size": 72886,
+      "sha256": "25a6ead5721e29afcd2e6154d1bf0d0492cb86d2c89ee6ae1c1f16ac172c5142",
+      "dimensions": [
+        1024,
+        512
+      ],
+      "original_url": "https://uat-wbgame.jlfafafa3.com/fg5jp/assets/gameLite/native/18/180ba8f7d.ef273.webp",
+      "http_verified": true
+    },
+    {
+      "path": "fg5jp/assets/gameLite/native/18/182b0da16.c70ad.webp",
+      "width": 635,
+      "height": 1009,
+      "metadata": "fg5jp/assets/gameLite/import/0f/0f113a496.7a19e.json",
+      "config": "fg5jp/assets/gameLite/config.c150c.json",
+      "manifest_selected": null,
+      "active_bundle_version": null,
+      "status": "ok",
+      "size": 100812,
+      "sha256": "04b616ae3b6df1621564b58e35d9fb976c5a7bf3fc2e9fcedc46673255f9ad48",
+      "dimensions": [
+        635,
+        1009
+      ],
+      "original_url": "https://uat-wbgame.jlfafafa3.com/fg5jp/assets/gameLite/native/18/182b0da16.c70ad.webp",
+      "http_verified": true
+    },
+    {
+      "path": "fg5jp/assets/gameLite/native/19/193849f20.67018.webp",
+      "width": 1024,
+      "height": 1024,
+      "metadata": "fg5jp/assets/gameLite/import/0f/0f113a496.7a19e.json",
+      "config": "fg5jp/assets/gameLite/config.c150c.json",
+      "manifest_selected": null,
+      "active_bundle_version": null,
+      "status": "ok",
+      "size": 142898,
+      "sha256": "e375a77615a7053056f0b4ec701c77dae3d64f8991ddde3386a218eabf12872d",
+      "dimensions": [
+        1024,
+        1024
+      ],
+      "original_url": "https://uat-wbgame.jlfafafa3.com/fg5jp/assets/gameLite/native/19/193849f20.67018.webp",
+      "http_verified": true
+    },
+    {
+      "path": "fg5jp/assets/gameLite/native/19/19d898789.f9fae.webp",
+      "width": 49,
+      "height": 778,
+      "metadata": "fg5jp/assets/gameLite/import/0f/0f113a496.7a19e.json",
+      "config": "fg5jp/assets/gameLite/config.c150c.json",
+      "manifest_selected": null,
+      "active_bundle_version": null,
+      "status": "ok",
+      "size": 12140,
+      "sha256": "92fc8c124f8a4afc3f8469caf010bfad4ba36ab73b80676624bb6f1f728adc02",
+      "dimensions": [
+        49,
+        778
+      ],
+      "original_url": "https://uat-wbgame.jlfafafa3.com/fg5jp/assets/gameLite/native/19/19d898789.f9fae.webp",
+      "http_verified": true
+    },
+    {
+      "path": "fg5jp/assets/gameLite/native/19/19e8fa046.b6262.webp",
+      "width": 2048,
+      "height": 2048,
+      "metadata": "fg5jp/assets/gameLite/import/0f/0f113a496.7a19e.json",
+      "config": "fg5jp/assets/gameLite/config.c150c.json",
+      "manifest_selected": null,
+      "active_bundle_version": null,
+      "status": "ok",
+      "size": 488776,
+      "sha256": "0f6b6dcbf51fcbb691537508ed60c89edd0222028eb2e5358583cbaf925c449e",
+      "dimensions": [
+        2048,
+        2048
+      ],
+      "original_url": "https://uat-wbgame.jlfafafa3.com/fg5jp/assets/gameLite/native/19/19e8fa046.b6262.webp",
+      "http_verified": true
+    },
+    {
+      "path": "fg5jp/assets/gameLite/native/1a/1a2cd44c-1f65-4ba6-b2c9-1c4b14bf417c.17449.webp",
+      "width": 0,
+      "height": 0,
+      "metadata": "fg5jp/assets/gameLite/import/0f/0f113a496.7a19e.json",
+      "config": "fg5jp/assets/gameLite/config.c150c.json",
+      "manifest_selected": null,
+      "active_bundle_version": null,
+      "status": "ok",
+      "size": 173724,
+      "sha256": "5ab7f269257a2c264f4198aa7e619ac300ebadfb849d65b7a9df7a7f81597976",
+      "dimensions": [
+        977,
+        805
+      ],
+      "original_url": "https://uat-wbgame.jlfafafa3.com/fg5jp/assets/gameLite/native/1a/1a2cd44c-1f65-4ba6-b2c9-1c4b14bf417c.17449.webp",
+      "http_verified": true
+    },
+    {
+      "path": "fg5jp/assets/gameLite/native/1a/1a8eae4da.4725d.webp",
+      "width": 32,
+      "height": 128,
+      "metadata": "fg5jp/assets/gameLite/import/0f/0f113a496.7a19e.json",
+      "config": "fg5jp/assets/gameLite/config.c150c.json",
+      "manifest_selected": null,
+      "active_bundle_version": null,
+      "status": "ok",
+      "size": 1004,
+      "sha256": "15bb2ea0fb5dea10d82086136ef0586c627cc53f9be8594998f40828e4f99080",
+      "dimensions": [
+        32,
+        128
+      ],
+      "original_url": "https://uat-wbgame.jlfafafa3.com/fg5jp/assets/gameLite/native/1a/1a8eae4da.4725d.webp",
+      "http_verified": true
+    },
+    {
+      "path": "fg5jp/assets/gameLite/native/1a/1a9cff251.e3d1c.webp",
+      "width": 1606,
+      "height": 297,
+      "metadata": "fg5jp/assets/gameLite/import/0f/0f113a496.7a19e.json",
+      "config": "fg5jp/assets/gameLite/config.c150c.json",
+      "manifest_selected": null,
+      "active_bundle_version": null,
+      "status": "ok",
+      "size": 13276,
+      "sha256": "684d2e9e665e29f18fd674f6cd977553de02eb393a435327f3a7d3ce1e847444",
+      "dimensions": [
+        1606,
+        297
+      ],
+      "original_url": "https://uat-wbgame.jlfafafa3.com/fg5jp/assets/gameLite/native/1a/1a9cff251.e3d1c.webp",
+      "http_verified": true
+    },
+    {
+      "path": "fg5jp/assets/gameLite/native/1a/1aa3b06b0.9b6a2.webp",
+      "width": 1024,
+      "height": 512,
+      "metadata": "fg5jp/assets/gameLite/import/0f/0f113a496.7a19e.json",
+      "config": "fg5jp/assets/gameLite/config.c150c.json",
+      "manifest_selected": null,
+      "active_bundle_version": null,
+      "status": "ok",
+      "size": 77388,
+      "sha256": "935f4719ca98aab93d5b080ccb57bd4ff7c13eb0f41cad9e34040e7f74076dbe",
+      "dimensions": [
+        1024,
+        512
+      ],
+      "original_url": "https://uat-wbgame.jlfafafa3.com/fg5jp/assets/gameLite/native/1a/1aa3b06b0.9b6a2.webp",
+      "http_verified": true
+    },
+    {
+      "path": "fg5jp/assets/gameLite/native/1b/1b1f5ae9d.d4fe0.webp",
+      "width": 1024,
+      "height": 1024,
+      "metadata": "fg5jp/assets/gameLite/import/0f/0f113a496.7a19e.json",
+      "config": "fg5jp/assets/gameLite/config.c150c.json",
+      "manifest_selected": null,
+      "active_bundle_version": null,
+      "status": "ok",
+      "size": 158264,
+      "sha256": "8e316dce7a4745e30b16a7f3d1b23f4845f3aab90d05ad52bf37a89f409e6f1b",
+      "dimensions": [
+        1024,
+        1024
+      ],
+      "original_url": "https://uat-wbgame.jlfafafa3.com/fg5jp/assets/gameLite/native/1b/1b1f5ae9d.d4fe0.webp",
+      "http_verified": true
+    },
+    {
+      "path": "fg5jp/assets/gameLite/native/1b/1b3196630.8e2b6.webp",
+      "width": 1235,
+      "height": 1235,
+      "metadata": "fg5jp/assets/gameLite/import/0f/0f113a496.7a19e.json",
+      "config": "fg5jp/assets/gameLite/config.c150c.json",
+      "manifest_selected": null,
+      "active_bundle_version": null,
+      "status": "ok",
+      "size": 40092,
+      "sha256": "5ee9dd2f80dfe3b130871050259f319bea1a2cc2ba8c1e7997f5d9f2ba545938",
+      "dimensions": [
+        1235,
+        1235
+      ],
+      "original_url": "https://uat-wbgame.jlfafafa3.com/fg5jp/assets/gameLite/native/1b/1b3196630.8e2b6.webp",
+      "http_verified": true
+    },
+    {
+      "path": "fg5jp/assets/gameLite/native/1b/1b5d0167b.63a1b.webp",
+      "width": 931,
+      "height": 2040,
+      "metadata": "fg5jp/assets/gameLite/import/0f/0f113a496.7a19e.json",
+      "config": "fg5jp/assets/gameLite/config.c150c.json",
+      "manifest_selected": null,
+      "active_bundle_version": null,
+      "status": "ok",
+      "size": 89430,
+      "sha256": "b12069d86872abaaf5d0d03afdfbaf70c9e531b52529b998a3dce91758321388",
+      "dimensions": [
+        931,
+        2040
+      ],
+      "original_url": "https://uat-wbgame.jlfafafa3.com/fg5jp/assets/gameLite/native/1b/1b5d0167b.63a1b.webp",
+      "http_verified": true
+    },
+    {
+      "path": "fg5jp/assets/gameLite/native/1b/1b71ee76b.d51d4.webp",
+      "width": 652,
+      "height": 1024,
+      "metadata": "fg5jp/assets/gameLite/import/0f/0f113a496.7a19e.json",
+      "config": "fg5jp/assets/gameLite/config.c150c.json",
+      "manifest_selected": null,
+      "active_bundle_version": null,
+      "status": "ok",
+      "size": 127044,
+      "sha256": "da4d14a9280d2c398be6951531c3c08ad5374593eab7f0559ae7154659b0e5ca",
+      "dimensions": [
+        652,
+        1024
+      ],
+      "original_url": "https://uat-wbgame.jlfafafa3.com/fg5jp/assets/gameLite/native/1b/1b71ee76b.d51d4.webp",
+      "http_verified": true
+    },
+    {
+      "path": "fg5jp/assets/gameLite/native/1b/1be3c9af0.cc86e.webp",
+      "width": 1024,
+      "height": 512,
+      "metadata": "fg5jp/assets/gameLite/import/0f/0f113a496.7a19e.json",
+      "config": "fg5jp/assets/gameLite/config.c150c.json",
+      "manifest_selected": null,
+      "active_bundle_version": null,
+      "status": "ok",
+      "size": 79070,
+      "sha256": "ab54d4a16a7bb485dc173995c1c70e66b46f21a3f72fb87e7931a335a7b46ac7",
+      "dimensions": [
+        1024,
+        512
+      ],
+      "original_url": "https://uat-wbgame.jlfafafa3.com/fg5jp/assets/gameLite/native/1b/1be3c9af0.cc86e.webp",
+      "http_verified": true
+    },
+    {
+      "path": "fg5jp/assets/gameLite/native/1b/1bf4d2211.724f7.webp",
+      "width": 1024,
+      "height": 512,
+      "metadata": "fg5jp/assets/gameLite/import/0f/0f113a496.7a19e.json",
+      "config": "fg5jp/assets/gameLite/config.c150c.json",
+      "manifest_selected": null,
+      "active_bundle_version": null,
+      "status": "ok",
+      "size": 84562,
+      "sha256": "3dd2e0207e3510b390b437f0bbcfa76674df3c287352ed930c7a43702309f826",
+      "dimensions": [
+        1024,
+        512
+      ],
+      "original_url": "https://uat-wbgame.jlfafafa3.com/fg5jp/assets/gameLite/native/1b/1bf4d2211.724f7.webp",
+      "http_verified": true
+    },
+    {
+      "path": "fg5jp/assets/gameLite/native/1c/1c0b1fe2d.2a340.webp",
+      "width": 1024,
+      "height": 1024,
+      "metadata": "fg5jp/assets/gameLite/import/0f/0f113a496.7a19e.json",
+      "config": "fg5jp/assets/gameLite/config.c150c.json",
+      "manifest_selected": null,
+      "active_bundle_version": null,
+      "status": "ok",
+      "size": 158164,
+      "sha256": "90e42af89c5da95226d4c6c5ea4ad85ea40b9b1727c9373bd12190bd998c0d4e",
+      "dimensions": [
+        1024,
+        1024
+      ],
+      "original_url": "https://uat-wbgame.jlfafafa3.com/fg5jp/assets/gameLite/native/1c/1c0b1fe2d.2a340.webp",
+      "http_verified": true
+    },
+    {
+      "path": "fg5jp/assets/gameLite/native/1c/1c84c0b77.b55a9.webp",
+      "width": 1024,
+      "height": 512,
+      "metadata": "fg5jp/assets/gameLite/import/0f/0f113a496.7a19e.json",
+      "config": "fg5jp/assets/gameLite/config.c150c.json",
+      "manifest_selected": null,
+      "active_bundle_version": null,
+      "status": "ok",
+      "size": 68918,
+      "sha256": "0c4a3b87a398cbd01876293ea98c37f08ea96e8a0b9cb58577c9c1dbafe986c2",
+      "dimensions": [
+        1024,
+        512
+      ],
+      "original_url": "https://uat-wbgame.jlfafafa3.com/fg5jp/assets/gameLite/native/1c/1c84c0b77.b55a9.webp",
+      "http_verified": true
+    },
+    {
+      "path": "fg5jp/assets/gameLite/native/1d/1d5da0d11.61d1c.webp",
+      "width": 1024,
+      "height": 512,
+      "metadata": "fg5jp/assets/gameLite/import/0f/0f113a496.7a19e.json",
+      "config": "fg5jp/assets/gameLite/config.c150c.json",
+      "manifest_selected": null,
+      "active_bundle_version": null,
+      "status": "ok",
+      "size": 88596,
+      "sha256": "8738020ddc109428fdcdaa3e43910962cb0a541ae1feebf98fbd353b06659743",
+      "dimensions": [
+        1024,
+        512
+      ],
+      "original_url": "https://uat-wbgame.jlfafafa3.com/fg5jp/assets/gameLite/native/1d/1d5da0d11.61d1c.webp",
+      "http_verified": true
+    },
+    {
+      "path": "fg5jp/assets/gameLite/native/1e/1e1c01f11.804dc.webp",
+      "width": 1024,
+      "height": 1024,
+      "metadata": "fg5jp/assets/gameLite/import/0f/0f113a496.7a19e.json",
+      "config": "fg5jp/assets/gameLite/config.c150c.json",
+      "manifest_selected": null,
+      "active_bundle_version": null,
+      "status": "ok",
+      "size": 155610,
+      "sha256": "d33d3b608e69956308473408dccfdd37414090b722d1c66557ed59d24124020e",
+      "dimensions": [
+        1024,
+        1024
+      ],
+      "original_url": "https://uat-wbgame.jlfafafa3.com/fg5jp/assets/gameLite/native/1e/1e1c01f11.804dc.webp",
+      "http_verified": true
+    },
+    {
+      "path": "fg5jp/assets/gameLite/native/1e/1e3351b3-ea7f-4fda-95dc-b1eb79e328fb.a3710.webp",
+      "width": 0,
+      "height": 0,
+      "metadata": "fg5jp/assets/gameLite/import/0f/0f113a496.7a19e.json",
+      "config": "fg5jp/assets/gameLite/config.c150c.json",
+      "manifest_selected": null,
+      "active_bundle_version": null,
+      "status": "ok",
+      "size": 276852,
+      "sha256": "6a68da68d72ed0e7e2a7dacfda04764f38f85d530464744b116b658a548100eb",
+      "dimensions": [
+        1057,
+        1057
+      ],
+      "original_url": "https://uat-wbgame.jlfafafa3.com/fg5jp/assets/gameLite/native/1e/1e3351b3-ea7f-4fda-95dc-b1eb79e328fb.a3710.webp",
+      "http_verified": true
+    },
+    {
+      "path": "fg5jp/assets/gameLite/native/1e/1eb2269fa.4461f.webp",
+      "width": 1024,
+      "height": 1024,
+      "metadata": "fg5jp/assets/gameLite/import/0f/0f113a496.7a19e.json",
+      "config": "fg5jp/assets/gameLite/config.c150c.json",
+      "manifest_selected": null,
+      "active_bundle_version": null,
+      "status": "ok",
+      "size": 183670,
+      "sha256": "75718ee486854552ebf20270c9ef72e40bcf1a06a6df049082785e0d818481eb",
+      "dimensions": [
+        1024,
+        1024
+      ],
+      "original_url": "https://uat-wbgame.jlfafafa3.com/fg5jp/assets/gameLite/native/1e/1eb2269fa.4461f.webp",
+      "http_verified": true
+    },
+    {
+      "path": "fg5jp/assets/gameLite/native/1e/1ed47adc2.bcb4d.webp",
+      "width": 1024,
+      "height": 1024,
+      "metadata": "fg5jp/assets/gameLite/import/0f/0f113a496.7a19e.json",
+      "config": "fg5jp/assets/gameLite/config.c150c.json",
+      "manifest_selected": null,
+      "active_bundle_version": null,
+      "status": "ok",
+      "size": 138984,
+      "sha256": "852d7550f74c708dc8ec42e4a10310ad41c3adf3b33addfb854b47f86bc859f5",
+      "dimensions": [
+        1024,
+        1024
+      ],
+      "original_url": "https://uat-wbgame.jlfafafa3.com/fg5jp/assets/gameLite/native/1e/1ed47adc2.bcb4d.webp",
+      "http_verified": true
+    },
+    {
+      "path": "fg5jp/assets/gameLite/native/1e/1edd0fdc4.a9e32.webp",
+      "width": 2048,
+      "height": 512,
+      "metadata": "fg5jp/assets/gameLite/import/0f/0f113a496.7a19e.json",
+      "config": "fg5jp/assets/gameLite/config.c150c.json",
+      "manifest_selected": null,
+      "active_bundle_version": null,
+      "status": "ok",
+      "size": 127694,
+      "sha256": "c27ae5621ea714ad410266439febb0e7dcaa15c988f7d8339587d7120b0fcd0e",
+      "dimensions": [
+        2048,
+        512
+      ],
+      "original_url": "https://uat-wbgame.jlfafafa3.com/fg5jp/assets/gameLite/native/1e/1edd0fdc4.a9e32.webp",
+      "http_verified": true
+    },
+    {
+      "path": "fg5jp/assets/gameLite/native/1e/1eecb0b66.a5be2.webp",
+      "width": 1024,
+      "height": 1024,
+      "metadata": "fg5jp/assets/gameLite/import/0f/0f113a496.7a19e.json",
+      "config": "fg5jp/assets/gameLite/config.c150c.json",
+      "manifest_selected": null,
+      "active_bundle_version": null,
+      "status": "ok",
+      "size": 183688,
+      "sha256": "95a137220d4c189e1f3d4ca06b959d4674770a768fa7d57e9afa608912b48e6b",
+      "dimensions": [
+        1024,
+        1024
+      ],
+      "original_url": "https://uat-wbgame.jlfafafa3.com/fg5jp/assets/gameLite/native/1e/1eecb0b66.a5be2.webp",
+      "http_verified": true
+    },
+    {
+      "path": "fg5jp/assets/gameLite/native/1f/1fd1d7e1d.91a4d.webp",
+      "width": 1024,
+      "height": 1024,
+      "metadata": "fg5jp/assets/gameLite/import/0f/0f113a496.7a19e.json",
+      "config": "fg5jp/assets/gameLite/config.c150c.json",
+      "manifest_selected": null,
+      "active_bundle_version": null,
+      "status": "ok",
+      "size": 157546,
+      "sha256": "18f2c500b1ded96bc945554fd27e0441e57f199de1ac49ea27550eb7d446a410",
+      "dimensions": [
+        1024,
+        1024
+      ],
+      "original_url": "https://uat-wbgame.jlfafafa3.com/fg5jp/assets/gameLite/native/1f/1fd1d7e1d.91a4d.webp",
+      "http_verified": true
+    },
+    {
+      "path": "fg5jp/assets/gameLite/native/1f/1fd445335.42699.webp",
+      "width": 640,
+      "height": 1024,
+      "metadata": "fg5jp/assets/gameLite/import/0f/0f113a496.7a19e.json",
+      "config": "fg5jp/assets/gameLite/config.c150c.json",
+      "manifest_selected": null,
+      "active_bundle_version": null,
+      "status": "ok",
+      "size": 116546,
+      "sha256": "20c71bad8e78837a52ebd1eb602a3029aa8175956ac4f94e16e6183eeb7f0ef4",
+      "dimensions": [
+        640,
+        1024
+      ],
+      "original_url": "https://uat-wbgame.jlfafafa3.com/fg5jp/assets/gameLite/native/1f/1fd445335.42699.webp",
+      "http_verified": true
+    },
+    {
+      "path": "fg5jp/assets/gameLite/native/1f/1ff9884e6.3dfe1.webp",
+      "width": 509,
+      "height": 749,
+      "metadata": "fg5jp/assets/gameLite/import/0f/0f113a496.7a19e.json",
+      "config": "fg5jp/assets/gameLite/config.c150c.json",
+      "manifest_selected": null,
+      "active_bundle_version": null,
+      "status": "ok",
+      "size": 81428,
+      "sha256": "c1d167ca12f3a7845308fea4a8e8ea0f7d3d9910dbbf65d8d4d2f11efecd2c6b",
+      "dimensions": [
+        509,
+        749
+      ],
+      "original_url": "https://uat-wbgame.jlfafafa3.com/fg5jp/assets/gameLite/native/1f/1ff9884e6.3dfe1.webp",
+      "http_verified": true
+    },
+    {
+      "path": "fg5jp/assets/gameLite/native/27/27e6af9b-2f8f-449b-9a1b-505366480377.12ce0.webp",
+      "width": 0,
+      "height": 0,
+      "metadata": "fg5jp/assets/gameLite/import/0f/0f113a496.7a19e.json",
+      "config": "fg5jp/assets/gameLite/config.c150c.json",
+      "manifest_selected": null,
+      "active_bundle_version": null,
+      "status": "ok",
+      "size": 10986,
+      "sha256": "19251af131c0ed190eb4222a01289e51108c832f1da50cf5bc1445b8f3be066a",
+      "dimensions": [
+        256,
+        256
+      ],
+      "original_url": "https://uat-wbgame.jlfafafa3.com/fg5jp/assets/gameLite/native/27/27e6af9b-2f8f-449b-9a1b-505366480377.12ce0.webp",
+      "http_verified": true
+    },
+    {
+      "path": "fg5jp/assets/gameLite/native/2e/2e58aa91-972b-4db3-80e6-7633ada5df5e.57f07.webp",
+      "width": 0,
+      "height": 0,
+      "metadata": "fg5jp/assets/gameLite/import/0f/0f113a496.7a19e.json",
+      "config": "fg5jp/assets/gameLite/config.c150c.json",
+      "manifest_selected": null,
+      "active_bundle_version": null,
+      "status": "ok",
+      "size": 61304,
+      "sha256": "123202b7f9ae45dfe6cbb27a98913ead1609cd0f0d39d699cfec6180d95e340f",
+      "dimensions": [
+        1000,
+        1600
+      ],
+      "original_url": "https://uat-wbgame.jlfafafa3.com/fg5jp/assets/gameLite/native/2e/2e58aa91-972b-4db3-80e6-7633ada5df5e.57f07.webp",
+      "http_verified": true
+    },
+    {
+      "path": "fg5jp/assets/gameLite/native/2e/2ee33bc2-0080-42a1-ae84-5088591e46db.0143e.webp",
+      "width": 0,
+      "height": 0,
+      "metadata": "fg5jp/assets/gameLite/import/0f/0f113a496.7a19e.json",
+      "config": "fg5jp/assets/gameLite/config.c150c.json",
+      "manifest_selected": null,
+      "active_bundle_version": null,
+      "status": "ok",
+      "size": 50002,
+      "sha256": "099915ec93da5a2439b18c4df7bc317634f2fd685fcbbb1e4662392de3c87786",
+      "dimensions": [
+        640,
+        1000
+      ],
+      "original_url": "https://uat-wbgame.jlfafafa3.com/fg5jp/assets/gameLite/native/2e/2ee33bc2-0080-42a1-ae84-5088591e46db.0143e.webp",
+      "http_verified": true
+    },
+    {
+      "path": "fg5jp/assets/gameLite/native/2f/2f10413e-d48b-4cd8-91a8-eef33b4aa19f.5156c.webp",
+      "width": 0,
+      "height": 0,
+      "metadata": "fg5jp/assets/gameLite/import/0f/0f113a496.7a19e.json",
+      "config": "fg5jp/assets/gameLite/config.c150c.json",
+      "manifest_selected": null,
+      "active_bundle_version": null,
+      "status": "ok",
+      "size": 658782,
+      "sha256": "e8eb6965f0acd6e6fdeeaca916bbcfe55caf4dcf2edc4b1341b9d16f1ccc769c",
+      "dimensions": [
+        2048,
+        2020
+      ],
+      "original_url": "https://uat-wbgame.jlfafafa3.com/fg5jp/assets/gameLite/native/2f/2f10413e-d48b-4cd8-91a8-eef33b4aa19f.5156c.webp",
+      "http_verified": true
+    },
+    {
+      "path": "fg5jp/assets/gameLite/native/3d/3d2ff94a-fda1-464a-9430-43eff0842061.807d0.webp",
+      "width": 0,
+      "height": 0,
+      "metadata": "fg5jp/assets/gameLite/import/0f/0f113a496.7a19e.json",
+      "config": "fg5jp/assets/gameLite/config.c150c.json",
+      "manifest_selected": null,
+      "active_bundle_version": null,
+      "status": "ok",
+      "size": 10522,
+      "sha256": "f0f23b168a8d2d7f908925dbf9b5393ddeaafe67f12323731213a6203d09643b",
+      "dimensions": [
+        256,
+        100
+      ],
+      "original_url": "https://uat-wbgame.jlfafafa3.com/fg5jp/assets/gameLite/native/3d/3d2ff94a-fda1-464a-9430-43eff0842061.807d0.webp",
+      "http_verified": true
+    },
+    {
+      "path": "fg5jp/assets/gameLite/native/3f/3f2cdc7c-b5cd-4782-bb72-bc45f38a8cc3.94c59.webp",
+      "width": 0,
+      "height": 0,
+      "metadata": "fg5jp/assets/gameLite/import/0f/0f113a496.7a19e.json",
+      "config": "fg5jp/assets/gameLite/config.c150c.json",
+      "manifest_selected": null,
+      "active_bundle_version": null,
+      "status": "ok",
+      "size": 493020,
+      "sha256": "db8328ae743e31e5fd288fdc61e87165d30384ab1faeae1320c84191d70a2bdf",
+      "dimensions": [
+        2048,
+        2048
+      ],
+      "original_url": "https://uat-wbgame.jlfafafa3.com/fg5jp/assets/gameLite/native/3f/3f2cdc7c-b5cd-4782-bb72-bc45f38a8cc3.94c59.webp",
+      "http_verified": true
+    },
+    {
+      "path": "fg5jp/assets/gameLite/native/41/41252817-0060-4ca9-955d-228a7291266a.2bcb1.webp",
+      "width": 0,
+      "height": 0,
+      "metadata": "fg5jp/assets/gameLite/import/0f/0f113a496.7a19e.json",
+      "config": "fg5jp/assets/gameLite/config.c150c.json",
+      "manifest_selected": null,
+      "active_bundle_version": null,
+      "status": "ok",
+      "size": 19796,
+      "sha256": "4f29c41064fb6dbccbad9bc3f2182f5e0dd665e4a7fa3627c822c6b732b16f11",
+      "dimensions": [
+        374,
+        220
+      ],
+      "original_url": "https://uat-wbgame.jlfafafa3.com/fg5jp/assets/gameLite/native/41/41252817-0060-4ca9-955d-228a7291266a.2bcb1.webp",
+      "http_verified": true
+    },
+    {
+      "path": "fg5jp/assets/gameLite/native/56/56663319-eb39-45c2-8a13-22031a6a4e61.a6cb7.webp",
+      "width": 0,
+      "height": 0,
+      "metadata": "fg5jp/assets/gameLite/import/0f/0f113a496.7a19e.json",
+      "config": "fg5jp/assets/gameLite/config.c150c.json",
+      "manifest_selected": null,
+      "active_bundle_version": null,
+      "status": "ok",
+      "size": 54828,
+      "sha256": "84a26d39eeac2c9cc5f6187197a2a0b9cf55d8e177a06f79549287e2b10c0c05",
+      "dimensions": [
+        530,
+        530
+      ],
+      "original_url": "https://uat-wbgame.jlfafafa3.com/fg5jp/assets/gameLite/native/56/56663319-eb39-45c2-8a13-22031a6a4e61.a6cb7.webp",
+      "http_verified": true
+    },
+    {
+      "path": "fg5jp/assets/gameLite/native/56/56f31a21-a349-40ff-8f9c-e5cd7a292bbe.a1035.webp",
+      "width": 0,
+      "height": 0,
+      "metadata": "fg5jp/assets/gameLite/import/0f/0f113a496.7a19e.json",
+      "config": "fg5jp/assets/gameLite/config.c150c.json",
+      "manifest_selected": null,
+      "active_bundle_version": null,
+      "status": "ok",
+      "size": 5764,
+      "sha256": "032a19542cdc660234f245fd6155fb5508dc487fe784076a3e4531a4fe6b508d",
+      "dimensions": [
+        256,
+        160
+      ],
+      "original_url": "https://uat-wbgame.jlfafafa3.com/fg5jp/assets/gameLite/native/56/56f31a21-a349-40ff-8f9c-e5cd7a292bbe.a1035.webp",
+      "http_verified": true
+    },
+    {
+      "path": "fg5jp/assets/gameLite/native/65/6561cf69-230d-4352-b34e-a150eb09cd76.20d36.webp",
+      "width": 0,
+      "height": 0,
+      "metadata": "fg5jp/assets/gameLite/import/0f/0f113a496.7a19e.json",
+      "config": "fg5jp/assets/gameLite/config.c150c.json",
+      "manifest_selected": null,
+      "active_bundle_version": null,
+      "status": "ok",
+      "size": 2850,
+      "sha256": "70d35a2f52792b17eb7d5b74b48c49acc0cd76d9c1d4a768190f1a69ea5a4e90",
+      "dimensions": [
+        320,
+        471
+      ],
+      "original_url": "https://uat-wbgame.jlfafafa3.com/fg5jp/assets/gameLite/native/65/6561cf69-230d-4352-b34e-a150eb09cd76.20d36.webp",
+      "http_verified": true
+    },
+    {
+      "path": "fg5jp/assets/gameLite/native/6e/6e7a67e9-15eb-470c-8d63-61e31dcc021f.b05d8.webp",
+      "width": 0,
+      "height": 0,
+      "metadata": "fg5jp/assets/gameLite/import/0f/0f113a496.7a19e.json",
+      "config": "fg5jp/assets/gameLite/config.c150c.json",
+      "manifest_selected": null,
+      "active_bundle_version": null,
+      "status": "ok",
+      "size": 422308,
+      "sha256": "84e910493e2d0fe494b722a99f543a3fcbbcc365b0f71562fa6b3095737299d7",
+      "dimensions": [
+        1747,
+        1747
+      ],
+      "original_url": "https://uat-wbgame.jlfafafa3.com/fg5jp/assets/gameLite/native/6e/6e7a67e9-15eb-470c-8d63-61e31dcc021f.b05d8.webp",
+      "http_verified": true
+    },
+    {
+      "path": "fg5jp/assets/gameLite/native/6f/6ff877dc-8946-4e82-8729-f601071bf1dc.9a937.webp",
+      "width": 0,
+      "height": 0,
+      "metadata": "fg5jp/assets/gameLite/import/0f/0f113a496.7a19e.json",
+      "config": "fg5jp/assets/gameLite/config.c150c.json",
+      "manifest_selected": null,
+      "active_bundle_version": null,
+      "status": "ok",
+      "size": 8570,
+      "sha256": "65a8ba2079643129b6e48236e2dee6a1e21f8539ad76b5119fe237556f6a8bb6",
+      "dimensions": [
+        256,
+        256
+      ],
+      "original_url": "https://uat-wbgame.jlfafafa3.com/fg5jp/assets/gameLite/native/6f/6ff877dc-8946-4e82-8729-f601071bf1dc.9a937.webp",
+      "http_verified": true
+    },
+    {
+      "path": "fg5jp/assets/gameLite/native/75/75543527-9ccf-4ecd-9e3f-6d89dc3398a9.2a73a.webp",
+      "width": 0,
+      "height": 0,
+      "metadata": "fg5jp/assets/gameLite/import/0f/0f113a496.7a19e.json",
+      "config": "fg5jp/assets/gameLite/config.c150c.json",
+      "manifest_selected": null,
+      "active_bundle_version": null,
+      "status": "ok",
+      "size": 4104,
+      "sha256": "4fdeaed87d9071c9d3f97e044adca960e22e2cb4bbbb520dcb02df4bc1f70ad7",
+      "dimensions": [
+        126,
+        80
+      ],
+      "original_url": "https://uat-wbgame.jlfafafa3.com/fg5jp/assets/gameLite/native/75/75543527-9ccf-4ecd-9e3f-6d89dc3398a9.2a73a.webp",
+      "http_verified": true
+    },
+    {
+      "path": "fg5jp/assets/gameLite/native/7a/7a6d6ded-7e34-4792-a2f3-0bc83d890709.77fd0.webp",
+      "width": 0,
+      "height": 0,
+      "metadata": "fg5jp/assets/gameLite/import/0f/0f113a496.7a19e.json",
+      "config": "fg5jp/assets/gameLite/config.c150c.json",
+      "manifest_selected": null,
+      "active_bundle_version": null,
+      "status": "ok",
+      "size": 203344,
+      "sha256": "6d197c108c8ba89aa3e34160385909a0a62b10fa46566acaec77c235fc66f750",
+      "dimensions": [
+        1600,
+        640
+      ],
+      "original_url": "https://uat-wbgame.jlfafafa3.com/fg5jp/assets/gameLite/native/7a/7a6d6ded-7e34-4792-a2f3-0bc83d890709.77fd0.webp",
+      "http_verified": true
+    },
+    {
+      "path": "fg5jp/assets/gameLite/native/7f/7f4fa929-280d-4899-9328-3abe108a8cb1.59acb.webp",
+      "width": 0,
+      "height": 0,
+      "metadata": "fg5jp/assets/gameLite/import/0f/0f113a496.7a19e.json",
+      "config": "fg5jp/assets/gameLite/config.c150c.json",
+      "manifest_selected": null,
+      "active_bundle_version": null,
+      "status": "ok",
+      "size": 25544,
+      "sha256": "576a80f71beb3bb13df0570555e8d92edfaa2aabd839034add9cfdccdcc87859",
+      "dimensions": [
+        477,
+        477
+      ],
+      "original_url": "https://uat-wbgame.jlfafafa3.com/fg5jp/assets/gameLite/native/7f/7f4fa929-280d-4899-9328-3abe108a8cb1.59acb.webp",
+      "http_verified": true
+    },
+    {
+      "path": "fg5jp/assets/gameLite/native/94/94d3840b-aa8f-45e5-a832-a66587fc4476.ea677.webp",
+      "width": 0,
+      "height": 0,
+      "metadata": "fg5jp/assets/gameLite/import/0f/0f113a496.7a19e.json",
+      "config": "fg5jp/assets/gameLite/config.c150c.json",
+      "manifest_selected": null,
+      "active_bundle_version": null,
+      "status": "ok",
+      "size": 4648,
+      "sha256": "d37242ace346a0253ca5e8d0d23ccbc29d422472eaba1aad1f94480187c32c5c",
+      "dimensions": [
+        300,
+        130
+      ],
+      "original_url": "https://uat-wbgame.jlfafafa3.com/fg5jp/assets/gameLite/native/94/94d3840b-aa8f-45e5-a832-a66587fc4476.ea677.webp",
+      "http_verified": true
+    },
+    {
+      "path": "fg5jp/assets/gameLite/native/95/95dcb975-8365-4299-b033-e5257212e84b.d8a54.webp",
+      "width": 0,
+      "height": 0,
+      "metadata": "fg5jp/assets/gameLite/import/0f/0f113a496.7a19e.json",
+      "config": "fg5jp/assets/gameLite/config.c150c.json",
+      "manifest_selected": null,
+      "active_bundle_version": null,
+      "status": "ok",
+      "size": 2564,
+      "sha256": "74207326ff5ccc24ccb032d07e615b82966ed09b524f2545a2b6b2ecca1471e9",
+      "dimensions": [
+        128,
+        100
+      ],
+      "original_url": "https://uat-wbgame.jlfafafa3.com/fg5jp/assets/gameLite/native/95/95dcb975-8365-4299-b033-e5257212e84b.d8a54.webp",
+      "http_verified": true
+    },
+    {
+      "path": "fg5jp/assets/gameLite/native/a0/a08ab7be-855c-46d9-921c-85a44ac561f5.6ce8e.webp",
+      "width": 0,
+      "height": 0,
+      "metadata": "fg5jp/assets/gameLite/import/0f/0f113a496.7a19e.json",
+      "config": "fg5jp/assets/gameLite/config.c150c.json",
+      "manifest_selected": null,
+      "active_bundle_version": null,
+      "status": "ok",
+      "size": 6638,
+      "sha256": "1e0f7f6349c0d4c902f7f38718c630f068d45c6bdde4446a60a8d9a800cd79ec",
+      "dimensions": [
+        256,
+        120
+      ],
+      "original_url": "https://uat-wbgame.jlfafafa3.com/fg5jp/assets/gameLite/native/a0/a08ab7be-855c-46d9-921c-85a44ac561f5.6ce8e.webp",
+      "http_verified": true
+    },
+    {
+      "path": "fg5jp/assets/gameLite/native/a7/a771cd1d-cd0b-48a7-a1bb-926719d99e76.7b38a.webp",
+      "width": 0,
+      "height": 0,
+      "metadata": "fg5jp/assets/gameLite/import/0f/0f113a496.7a19e.json",
+      "config": "fg5jp/assets/gameLite/config.c150c.json",
+      "manifest_selected": null,
+      "active_bundle_version": null,
+      "status": "ok",
+      "size": 106472,
+      "sha256": "92aba319d17006f6a925d53cfdb1865cd7ebcb881602bd627db05bcf1f0b6af9",
+      "dimensions": [
+        754,
+        754
+      ],
+      "original_url": "https://uat-wbgame.jlfafafa3.com/fg5jp/assets/gameLite/native/a7/a771cd1d-cd0b-48a7-a1bb-926719d99e76.7b38a.webp",
+      "http_verified": true
+    },
+    {
+      "path": "fg5jp/assets/gameLite/native/ac/ac5887d6-e6ad-443d-93bb-28d844f8b89a.60331.webp",
+      "width": 0,
+      "height": 0,
+      "metadata": "fg5jp/assets/gameLite/import/0f/0f113a496.7a19e.json",
+      "config": "fg5jp/assets/gameLite/config.c150c.json",
+      "manifest_selected": null,
+      "active_bundle_version": null,
+      "status": "ok",
+      "size": 87974,
+      "sha256": "204ccbe43ded42fabb6dbcfaa81c10e5c89e435f4c366d7c8470227cd88271c9",
+      "dimensions": [
+        606,
+        606
+      ],
+      "original_url": "https://uat-wbgame.jlfafafa3.com/fg5jp/assets/gameLite/native/ac/ac5887d6-e6ad-443d-93bb-28d844f8b89a.60331.webp",
+      "http_verified": true
+    },
+    {
+      "path": "fg5jp/assets/gameLite/native/b4/b4250eb6-495f-4c35-9d02-6322db6fcb90.358e0.webp",
+      "width": 0,
+      "height": 0,
+      "metadata": "fg5jp/assets/gameLite/import/0f/0f113a496.7a19e.json",
+      "config": "fg5jp/assets/gameLite/config.c150c.json",
+      "manifest_selected": null,
+      "active_bundle_version": null,
+      "status": "ok",
+      "size": 64588,
+      "sha256": "35ca419de654b4b074b77de0a932e006a0d0aca307595f312649d01e4028fdc8",
+      "dimensions": [
+        496,
+        496
+      ],
+      "original_url": "https://uat-wbgame.jlfafafa3.com/fg5jp/assets/gameLite/native/b4/b4250eb6-495f-4c35-9d02-6322db6fcb90.358e0.webp",
+      "http_verified": true
+    },
+    {
+      "path": "fg5jp/assets/gameLite/native/b8/b8993e9e-9d78-4a5d-ba42-00472b55d603.db4cf.webp",
+      "width": 0,
+      "height": 0,
+      "metadata": "fg5jp/assets/gameLite/import/0f/0f113a496.7a19e.json",
+      "config": "fg5jp/assets/gameLite/config.c150c.json",
+      "manifest_selected": null,
+      "active_bundle_version": null,
+      "status": "ok",
+      "size": 62742,
+      "sha256": "fadb70a061a0f938941cc453f9e591cf217bce1376eacdbc946e3d4be73ec71e",
+      "dimensions": [
+        1600,
+        1000
+      ],
+      "original_url": "https://uat-wbgame.jlfafafa3.com/fg5jp/assets/gameLite/native/b8/b8993e9e-9d78-4a5d-ba42-00472b55d603.db4cf.webp",
+      "http_verified": true
+    },
+    {
+      "path": "fg5jp/assets/gameLite/native/ba/baee40cf-e087-43c2-a080-f41dbab6ae98.35b24.webp",
+      "width": 0,
+      "height": 0,
+      "metadata": "fg5jp/assets/gameLite/import/0f/0f113a496.7a19e.json",
+      "config": "fg5jp/assets/gameLite/config.c150c.json",
+      "manifest_selected": null,
+      "active_bundle_version": null,
+      "status": "ok",
+      "size": 57516,
+      "sha256": "625b20ecd5478842bef91d16aa8a12eb6f7bd56d0d0469debefd382cd4c50028",
+      "dimensions": [
+        456,
+        456
+      ],
+      "original_url": "https://uat-wbgame.jlfafafa3.com/fg5jp/assets/gameLite/native/ba/baee40cf-e087-43c2-a080-f41dbab6ae98.35b24.webp",
+      "http_verified": true
+    },
+    {
+      "path": "fg5jp/assets/gameLite/native/c1/c170faee-7a82-49d9-aa73-98d7c4f07c22.7e99e.webp",
+      "width": 0,
+      "height": 0,
+      "metadata": "fg5jp/assets/gameLite/import/0f/0f113a496.7a19e.json",
+      "config": "fg5jp/assets/gameLite/config.c150c.json",
+      "manifest_selected": null,
+      "active_bundle_version": null,
+      "status": "ok",
+      "size": 10476,
+      "sha256": "fe48df0878afd52f659c0b32cbbb822d1e39599d7825154bdd554e594fe02338",
+      "dimensions": [
+        256,
+        100
+      ],
+      "original_url": "https://uat-wbgame.jlfafafa3.com/fg5jp/assets/gameLite/native/c1/c170faee-7a82-49d9-aa73-98d7c4f07c22.7e99e.webp",
+      "http_verified": true
+    },
+    {
+      "path": "fg5jp/assets/gameLite/native/c2/c263d808-6d0a-4d72-bb29-b0eb81d01673.cfee9.webp",
+      "width": 0,
+      "height": 0,
+      "metadata": "fg5jp/assets/gameLite/import/0f/0f113a496.7a19e.json",
+      "config": "fg5jp/assets/gameLite/config.c150c.json",
+      "manifest_selected": null,
+      "active_bundle_version": null,
+      "status": "ok",
+      "size": 9552,
+      "sha256": "46963192b9d84ab13c8a68a70352f57d126369608dffd1d2d5a859af4b9021ea",
+      "dimensions": [
+        425,
+        200
+      ],
+      "original_url": "https://uat-wbgame.jlfafafa3.com/fg5jp/assets/gameLite/native/c2/c263d808-6d0a-4d72-bb29-b0eb81d01673.cfee9.webp",
+      "http_verified": true
+    },
+    {
+      "path": "fg5jp/assets/gameLite/native/c4/c4d64561-a5ac-408c-943d-44ed7dd57be4.fb5ab.webp",
+      "width": 0,
+      "height": 0,
+      "metadata": "fg5jp/assets/gameLite/import/0f/0f113a496.7a19e.json",
+      "config": "fg5jp/assets/gameLite/config.c150c.json",
+      "manifest_selected": null,
+      "active_bundle_version": null,
+      "status": "ok",
+      "size": 4410,
+      "sha256": "4fccb99a6dbb87ed539fc0f4e2fe219249694f41e71745dcd84a7f0f46ad9335",
+      "dimensions": [
+        250,
+        110
+      ],
+      "original_url": "https://uat-wbgame.jlfafafa3.com/fg5jp/assets/gameLite/native/c4/c4d64561-a5ac-408c-943d-44ed7dd57be4.fb5ab.webp",
+      "http_verified": true
+    },
+    {
+      "path": "fg5jp/assets/gameLite/native/c5/c564418d-2602-48d0-8ecb-6e301e5f5ecc.465a8.webp",
+      "width": 0,
+      "height": 0,
+      "metadata": "fg5jp/assets/gameLite/import/0f/0f113a496.7a19e.json",
+      "config": "fg5jp/assets/gameLite/config.c150c.json",
+      "manifest_selected": null,
+      "active_bundle_version": null,
+      "status": "ok",
+      "size": 918076,
+      "sha256": "3944f771d0a6f700e29199bde7193aded3d260ae2ce4778b27694289ba85fddd",
+      "dimensions": [
+        2048,
+        2044
+      ],
+      "original_url": "https://uat-wbgame.jlfafafa3.com/fg5jp/assets/gameLite/native/c5/c564418d-2602-48d0-8ecb-6e301e5f5ecc.465a8.webp",
+      "http_verified": true
+    },
+    {
+      "path": "fg5jp/assets/gameLite/native/cb/cb70250f-5fbc-4e4d-a55b-86da67af21b0.f2806.webp",
+      "width": 0,
+      "height": 0,
+      "metadata": "fg5jp/assets/gameLite/import/0f/0f113a496.7a19e.json",
+      "config": "fg5jp/assets/gameLite/config.c150c.json",
+      "manifest_selected": null,
+      "active_bundle_version": null,
+      "status": "ok",
+      "size": 163442,
+      "sha256": "fa2cb4970f7f3fb8895368f88ad0195a1447b0bf24d662e1229780ea2da84bfb",
+      "dimensions": [
+        769,
+        769
+      ],
+      "original_url": "https://uat-wbgame.jlfafafa3.com/fg5jp/assets/gameLite/native/cb/cb70250f-5fbc-4e4d-a55b-86da67af21b0.f2806.webp",
+      "http_verified": true
+    },
+    {
+      "path": "fg5jp/assets/gameLite/native/cd/cdb73daa-51b0-4644-abd2-bc2fc2352c93.49c01.webp",
+      "width": 0,
+      "height": 0,
+      "metadata": "fg5jp/assets/gameLite/import/0f/0f113a496.7a19e.json",
+      "config": "fg5jp/assets/gameLite/config.c150c.json",
+      "manifest_selected": null,
+      "active_bundle_version": null,
+      "status": "ok",
+      "size": 114322,
+      "sha256": "1222cd0760e192a07881345a904195c7706cce2d69cf97ecb3ae2077e754028e",
+      "dimensions": [
+        1006,
+        1006
+      ],
+      "original_url": "https://uat-wbgame.jlfafafa3.com/fg5jp/assets/gameLite/native/cd/cdb73daa-51b0-4644-abd2-bc2fc2352c93.49c01.webp",
+      "http_verified": true
+    },
+    {
+      "path": "fg5jp/assets/gameLite/native/dd/dd87cf7c-08eb-4672-b90e-d5035423ad50.c6155.webp",
+      "width": 0,
+      "height": 0,
+      "metadata": "fg5jp/assets/gameLite/import/0f/0f113a496.7a19e.json",
+      "config": "fg5jp/assets/gameLite/config.c150c.json",
+      "manifest_selected": null,
+      "active_bundle_version": null,
+      "status": "ok",
+      "size": 12210,
+      "sha256": "cbb8d1a3988b73e840504927f35cac58cd57b738f263a9a523dbcbef7c377a70",
+      "dimensions": [
+        374,
+        220
+      ],
+      "original_url": "https://uat-wbgame.jlfafafa3.com/fg5jp/assets/gameLite/native/dd/dd87cf7c-08eb-4672-b90e-d5035423ad50.c6155.webp",
+      "http_verified": true
+    },
+    {
+      "path": "fg5jp/assets/gameLite/native/dd/dd9d1b52-2353-4564-8153-dd0e9e2dcdf5.478a5.webp",
+      "width": 0,
+      "height": 0,
+      "metadata": "fg5jp/assets/gameLite/import/0f/0f113a496.7a19e.json",
+      "config": "fg5jp/assets/gameLite/config.c150c.json",
+      "manifest_selected": null,
+      "active_bundle_version": null,
+      "status": "ok",
+      "size": 6280,
+      "sha256": "f57d2949ee29da37fa088195a3563e0214083d5a7582975e99ba31dfcfc8f653",
+      "dimensions": [
+        140,
+        150
+      ],
+      "original_url": "https://uat-wbgame.jlfafafa3.com/fg5jp/assets/gameLite/native/dd/dd9d1b52-2353-4564-8153-dd0e9e2dcdf5.478a5.webp",
+      "http_verified": true
+    },
+    {
+      "path": "fg5jp/assets/gameLite/native/e0/e0d35276-4f2b-412d-9f24-61a5f131b4b7.80587.webp",
+      "width": 0,
+      "height": 0,
+      "metadata": "fg5jp/assets/gameLite/import/0f/0f113a496.7a19e.json",
+      "config": "fg5jp/assets/gameLite/config.c150c.json",
+      "manifest_selected": null,
+      "active_bundle_version": null,
+      "status": "ok",
+      "size": 19000,
+      "sha256": "679e96081d95b1814c52d637e519a7bf19d0aff06e152b37226aeda9936f660d",
+      "dimensions": [
+        800,
+        320
+      ],
+      "original_url": "https://uat-wbgame.jlfafafa3.com/fg5jp/assets/gameLite/native/e0/e0d35276-4f2b-412d-9f24-61a5f131b4b7.80587.webp",
+      "http_verified": true
+    },
+    {
+      "path": "fg5jp/assets/gameLite/native/eb/eb9cea30-9d05-49dd-8924-83c9599587c6.0dd38.webp",
+      "width": 0,
+      "height": 0,
+      "metadata": "fg5jp/assets/gameLite/import/0f/0f113a496.7a19e.json",
+      "config": "fg5jp/assets/gameLite/config.c150c.json",
+      "manifest_selected": null,
+      "active_bundle_version": null,
+      "status": "ok",
+      "size": 43076,
+      "sha256": "8a81ef197f1ead65b6d64fe2dc093c3b1802c1b6286378e3f1b7d94beb142bbd",
+      "dimensions": [
+        496,
+        496
+      ],
+      "original_url": "https://uat-wbgame.jlfafafa3.com/fg5jp/assets/gameLite/native/eb/eb9cea30-9d05-49dd-8924-83c9599587c6.0dd38.webp",
+      "http_verified": true
+    },
+    {
+      "path": "fg5jp/assets/gameLite/native/ed/ed50d575-c434-415c-af1d-a7a7c98f7af3.ce9e4.webp",
+      "width": 0,
+      "height": 0,
+      "metadata": "fg5jp/assets/gameLite/import/0f/0f113a496.7a19e.json",
+      "config": "fg5jp/assets/gameLite/config.c150c.json",
+      "manifest_selected": null,
+      "active_bundle_version": null,
+      "status": "ok",
+      "size": 339698,
+      "sha256": "2556163447d594dd7b88daeb5bfdd61e8dd7acdfc8d9c049ea791a06d75c6a43",
+      "dimensions": [
+        1984,
+        1584
+      ],
+      "original_url": "https://uat-wbgame.jlfafafa3.com/fg5jp/assets/gameLite/native/ed/ed50d575-c434-415c-af1d-a7a7c98f7af3.ce9e4.webp",
+      "http_verified": true
+    },
+    {
+      "path": "fg5jp/assets/gameLite/native/f0/f072390a-e831-41a2-8147-47e5948b9cd2.05eee.webp",
+      "width": 0,
+      "height": 0,
+      "metadata": "fg5jp/assets/gameLite/import/0f/0f113a496.7a19e.json",
+      "config": "fg5jp/assets/gameLite/config.c150c.json",
+      "manifest_selected": null,
+      "active_bundle_version": null,
+      "status": "ok",
+      "size": 12216,
+      "sha256": "cfd6f09328aa9ced076f27f09ff47569f65916a428899220bffae3dc1e4fc30b",
+      "dimensions": [
+        320,
+        800
+      ],
+      "original_url": "https://uat-wbgame.jlfafafa3.com/fg5jp/assets/gameLite/native/f0/f072390a-e831-41a2-8147-47e5948b9cd2.05eee.webp",
+      "http_verified": true
+    },
+    {
+      "path": "fg5jp/assets/gameLite/native/fd/fd712a12-6e1d-44c6-901b-bc86eba2cbe1.3add9.webp",
+      "width": 0,
+      "height": 0,
+      "metadata": "fg5jp/assets/gameLite/import/0f/0f113a496.7a19e.json",
+      "config": "fg5jp/assets/gameLite/config.c150c.json",
+      "manifest_selected": null,
+      "active_bundle_version": null,
+      "status": "ok",
+      "size": 10714,
+      "sha256": "85a0e80ba23322a6b5791f9802afc08fc274591e6e2e7ab371f2547eee1f2f00",
+      "dimensions": [
+        256,
+        100
+      ],
+      "original_url": "https://uat-wbgame.jlfafafa3.com/fg5jp/assets/gameLite/native/fd/fd712a12-6e1d-44c6-901b-bc86eba2cbe1.3add9.webp",
+      "http_verified": true
+    },
+    {
+      "path": "fg5jp/assets/main/native/14/143b459dd.f5f11.webp",
+      "width": 1022,
+      "height": 1023,
+      "metadata": "fg5jp/assets/main/import/06/06b4fe761.9e39c.json",
+      "config": "fg5jp/assets/main/config.60c60.json",
+      "manifest_selected": null,
+      "active_bundle_version": null,
+      "status": "ok",
+      "size": 168448,
+      "sha256": "56ad9c5abf6974beb286a1dd59917c01a8037c4de98605ee2546d110c17c885c",
+      "dimensions": [
+        1022,
+        1023
+      ],
+      "original_url": "https://uat-wbgame.jlfafafa3.com/fg5jp/assets/main/native/14/143b459dd.f5f11.webp",
+      "http_verified": true
+    },
+    {
+      "path": "fg5jp/assets/main/native/17/1740a0c48.f0868.webp",
+      "width": 928,
+      "height": 1022,
+      "metadata": "fg5jp/assets/main/import/06/06b4fe761.9e39c.json",
+      "config": "fg5jp/assets/main/config.60c60.json",
+      "manifest_selected": null,
+      "active_bundle_version": null,
+      "status": "ok",
+      "size": 272866,
+      "sha256": "df038e6c36283634cbca2d109689e699c56473fd82032eff597756d54d6e0d34",
+      "dimensions": [
+        928,
+        1022
+      ],
+      "original_url": "https://uat-wbgame.jlfafafa3.com/fg5jp/assets/main/native/17/1740a0c48.f0868.webp",
+      "http_verified": true
+    },
+    {
+      "path": "fg5jp/assets/main/native/1e/1e7f332f0.85497.webp",
+      "width": 256,
+      "height": 512,
+      "metadata": "fg5jp/assets/main/import/06/06b4fe761.9e39c.json",
+      "config": "fg5jp/assets/main/config.60c60.json",
+      "manifest_selected": null,
+      "active_bundle_version": null,
+      "status": "ok",
+      "size": 19266,
+      "sha256": "e21318d62d97c88a29b92472795f4a0b535b07d596b8a9b2b9488279207ef4c4",
+      "dimensions": [
+        256,
+        512
+      ],
+      "original_url": "https://uat-wbgame.jlfafafa3.com/fg5jp/assets/main/native/1e/1e7f332f0.85497.webp",
+      "http_verified": true
+    },
+    {
+      "path": "fg5jp/assets/main/native/40/40dbd155-4603-477a-9b66-b96ede1578dd.05eee.webp",
+      "width": 0,
+      "height": 0,
+      "metadata": "fg5jp/assets/main/import/06/06b4fe761.9e39c.json",
+      "config": "fg5jp/assets/main/config.60c60.json",
+      "manifest_selected": null,
+      "active_bundle_version": null,
+      "status": "ok",
+      "size": 12216,
+      "sha256": "cfd6f09328aa9ced076f27f09ff47569f65916a428899220bffae3dc1e4fc30b",
+      "dimensions": [
+        320,
+        800
+      ],
+      "original_url": "https://uat-wbgame.jlfafafa3.com/fg5jp/assets/main/native/40/40dbd155-4603-477a-9b66-b96ede1578dd.05eee.webp",
+      "http_verified": true
+    },
+    {
+      "path": "fg5jp/assets/main/native/dd/dd6306f2-ae81-40cb-8b2e-4017b585691f.80587.webp",
+      "width": 0,
+      "height": 0,
+      "metadata": "fg5jp/assets/main/import/06/06b4fe761.9e39c.json",
+      "config": "fg5jp/assets/main/config.60c60.json",
+      "manifest_selected": null,
+      "active_bundle_version": null,
+      "status": "ok",
+      "size": 19000,
+      "sha256": "679e96081d95b1814c52d637e519a7bf19d0aff06e152b37226aeda9936f660d",
+      "dimensions": [
+        800,
+        320
+      ],
+      "original_url": "https://uat-wbgame.jlfafafa3.com/fg5jp/assets/main/native/dd/dd6306f2-ae81-40cb-8b2e-4017b585691f.80587.webp",
+      "http_verified": true
+    }
+  ]
+}

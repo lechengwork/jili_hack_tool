@@ -1,0 +1,13 @@
+{
+  "task": "one-click independent guardian verification",
+  "ok": true,
+  "test_scope": "owner process exited without finally; independent guardian stops exact worker process group including child and removes rebuildable cache",
+  "worker_pid": 18240,
+  "worker_pgid": 18240,
+  "remaining_group_pids": [],
+  "cache_removed": true,
+  "guardian_exit_code": 0,
+  "receipt": "/Users/dyson/Downloads/jili_hack_tool/games/588/webcap/lifecycle-test-aa6b2ba8/guardian_cleanup.json",
+  "real_browser_started": false,
+  "upstream_access": false
+}

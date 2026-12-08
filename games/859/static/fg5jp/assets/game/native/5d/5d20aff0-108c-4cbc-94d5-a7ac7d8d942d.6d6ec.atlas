@@ -1,0 +1,195 @@
+
+FX_Reels.png
+size: 1057,1057
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+FX/Add_Particles0
+  rotate: false
+  xy: 2, 27
+  size: 92, 39
+  orig: 95, 55
+  offset: 3, 13
+  index: -1
+FX/FrameFX/FrameFX1_00
+  rotate: false
+  xy: 276, 834
+  size: 379, 109
+  orig: 970, 776
+  offset: 114, 71
+  index: -1
+FX/FrameFX/FrameFX1_01
+  rotate: true
+  xy: 2, 355
+  size: 381, 110
+  orig: 970, 776
+  offset: 113, 70
+  index: -1
+FX/FrameFX/FrameFX1_02
+  rotate: false
+  xy: 276, 945
+  size: 380, 110
+  orig: 970, 776
+  offset: 113, 70
+  index: -1
+FX/FrameFX/FrameFX1_03
+  rotate: true
+  xy: 114, 356
+  size: 380, 110
+  orig: 970, 776
+  offset: 114, 70
+  index: -1
+FX/FrameFX/FrameFX1_04
+  rotate: false
+  xy: 658, 946
+  size: 378, 109
+  orig: 970, 776
+  offset: 116, 71
+  index: -1
+FX/FrameFX/FrameFX1_05
+  rotate: false
+  xy: 226, 615
+  size: 376, 108
+  orig: 970, 776
+  offset: 118, 72
+  index: -1
+FX/FrameFX/FrameFX1_06
+  rotate: false
+  xy: 226, 398
+  size: 374, 107
+  orig: 970, 776
+  offset: 119, 73
+  index: -1
+FX/FrameFX/FrameFX1_07
+  rotate: false
+  xy: 226, 292
+  size: 374, 104
+  orig: 970, 776
+  offset: 118, 76
+  index: -1
+FX/FrameFX/FrameFX1_08
+  rotate: false
+  xy: 226, 507
+  size: 377, 106
+  orig: 970, 776
+  offset: 115, 74
+  index: -1
+FX/FrameFX/FrameFX1_09
+  rotate: false
+  xy: 276, 725
+  size: 378, 107
+  orig: 970, 776
+  offset: 115, 73
+  index: -1
+FX/FrameFX/FrameFX2_00
+  rotate: true
+  xy: 605, 377
+  size: 138, 280
+  orig: 970, 776
+  offset: 44, 116
+  index: -1
+FX/FrameFX/FrameFX2_01
+  rotate: false
+  xy: 858, 96
+  size: 140, 279
+  orig: 970, 776
+  offset: 42, 117
+  index: -1
+FX/FrameFX/FrameFX2_02
+  rotate: true
+  xy: 433, 148
+  size: 142, 277
+  orig: 970, 776
+  offset: 40, 119
+  index: -1
+FX/FrameFX/FrameFX2_03
+  rotate: false
+  xy: 712, 98
+  size: 144, 277
+  orig: 970, 776
+  offset: 38, 119
+  index: -1
+FX/FrameFX/FrameFX2_04
+  rotate: true
+  xy: 605, 517
+  size: 144, 278
+  orig: 970, 776
+  offset: 38, 118
+  index: -1
+FX/FrameFX/FrameFX2_05
+  rotate: true
+  xy: 429, 2
+  size: 144, 280
+  orig: 970, 776
+  offset: 38, 116
+  index: -1
+FX/FrameFX/FrameFX2_06
+  rotate: true
+  xy: 146, 2
+  size: 144, 281
+  orig: 970, 776
+  offset: 38, 115
+  index: -1
+FX/FrameFX/FrameFX2_07
+  rotate: true
+  xy: 658, 803
+  size: 141, 281
+  orig: 970, 776
+  offset: 41, 115
+  index: -1
+FX/FrameFX/FrameFX2_08
+  rotate: true
+  xy: 656, 663
+  size: 138, 281
+  orig: 970, 776
+  offset: 44, 115
+  index: -1
+FX/FrameFX/FrameFX2_09
+  rotate: false
+  xy: 887, 380
+  size: 139, 281
+  orig: 970, 776
+  offset: 43, 115
+  index: -1
+FX/Frame_Glow_4
+  rotate: false
+  xy: 2, 68
+  size: 142, 285
+  orig: 142, 285
+  offset: 0, 0
+  index: -1
+FX/Frame_Glow_4_m
+  rotate: true
+  xy: 146, 148
+  size: 142, 285
+  orig: 142, 285
+  offset: 0, 0
+  index: -1
+FX/Frame_Glow_4_v
+  rotate: false
+  xy: 2, 738
+  size: 272, 317
+  orig: 272, 317
+  offset: 0, 0
+  index: -1
+FX/Frame_Glow_6
+  rotate: false
+  xy: 941, 866
+  size: 78, 78
+  orig: 78, 78
+  offset: 0, 0
+  index: -1
+FX/Frame_Glow_W
+  rotate: false
+  xy: 711, 18
+  size: 78, 78
+  orig: 78, 78
+  offset: 0, 0
+  index: -1
+FX/glow02_00
+  rotate: false
+  xy: 604, 674
+  size: 49, 49
+  orig: 49, 49
+  offset: 0, 0
+  index: -1

@@ -1,0 +1,14 @@
+{
+  "game_id": 859,
+  "validated_at": "2026-12-04",
+  "entry_visible": true,
+  "manual_mock_spin_visible": true,
+  "method": "operator confirmed visible reels and successful spins; mock HTTP initialization and SPIN observed",
+  "operator_confirmation": "\u5df2\u770b\u5230\u8f49\u8ef8\uff0c\u80fd\u6b63\u5e38\u8f49\u5c40",
+  "evidence_run": "replay/runs/native-host-20261204-a",
+  "hostname": "uat-wbgame.jlfafafa3.com mapped to 127.0.0.1 only inside dedicated Chrome",
+  "original_main_game_bytes": true,
+  "scope": "ordinary replay entry/spin; exhaustive special performance and Windows remain unverified",
+  "windows_actual_device": false,
+  "real_upstream_access": false
+}

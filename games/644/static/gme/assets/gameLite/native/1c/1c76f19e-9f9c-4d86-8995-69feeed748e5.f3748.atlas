@@ -1,0 +1,298 @@
+
+FG_Declare.png
+size: 2032,1836
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+BG_Light01
+  rotate: false
+  xy: 664, 840
+  size: 374, 368
+  orig: 374, 368
+  offset: 0, 0
+  index: -1
+BG_Light02
+  rotate: false
+  xy: 927, 2
+  size: 750, 687
+  orig: 750, 687
+  offset: 0, 0
+  index: -1
+BG_Light03
+  rotate: false
+  xy: 433, 1253
+  size: 300, 274
+  orig: 300, 274
+  offset: 0, 0
+  index: -1
+FG_Declare/FX_Glow_1_0
+  rotate: false
+  xy: 1176, 1726
+  size: 130, 108
+  orig: 141, 122
+  offset: 10, 6
+  index: -1
+FG_Declare/FX_Light_Spot_2_3
+  rotate: false
+  xy: 2, 1613
+  size: 184, 169
+  orig: 184, 169
+  offset: 0, 0
+  index: -1
+FG_Declare/FX_Particles_1
+  rotate: false
+  xy: 888, 1737
+  size: 104, 97
+  orig: 109, 103
+  offset: 3, 3
+  index: -1
+FG_Declare/Magic_4-3
+  rotate: true
+  xy: 1246, 1158
+  size: 299, 300
+  orig: 300, 300
+  offset: 0, 0
+  index: -1
+FG_Declare/Point2
+  rotate: false
+  xy: 2, 1803
+  size: 31, 31
+  orig: 31, 31
+  offset: 0, 0
+  index: -1
+FG_Declare/Rock1
+  rotate: true
+  xy: 35, 1802
+  size: 32, 41
+  orig: 33, 41
+  offset: 1, 0
+  index: -1
+FG_Declare/fx_fog_7
+  rotate: true
+  xy: 1350, 1459
+  size: 256, 275
+  orig: 300, 275
+  offset: 5, 0
+  index: -1
+FX/fx_fog_7
+  rotate: true
+  xy: 1350, 1459
+  size: 256, 275
+  orig: 300, 275
+  offset: 5, 0
+  index: -1
+FG_Declare/stone1
+  rotate: false
+  xy: 1786, 1694
+  size: 141, 140
+  orig: 142, 140
+  offset: 0, 0
+  index: -1
+FG_Declare/stone2
+  rotate: false
+  xy: 188, 1577
+  size: 194, 183
+  orig: 200, 200
+  offset: 2, 11
+  index: -1
+FG_Declare_Train_02
+  rotate: true
+  xy: 1627, 1445
+  size: 247, 403
+  orig: 260, 424
+  offset: 13, 0
+  index: -1
+FG_Declare_Trainyy
+  rotate: false
+  xy: 436, 1754
+  size: 271, 80
+  orig: 284, 82
+  offset: 11, 2
+  index: -1
+FX/Add_Noise_BG1
+  rotate: true
+  xy: 709, 1754
+  size: 80, 92
+  orig: 100, 100
+  offset: 0, 6
+  index: -1
+FX/FG_Glow02
+  rotate: true
+  xy: 2, 1312
+  size: 250, 429
+  orig: 250, 429
+  offset: 0, 0
+  index: -1
+FX/FX_Fire_Particle2
+  rotate: false
+  xy: 288, 1774
+  size: 62, 60
+  orig: 66, 64
+  offset: 2, 1
+  index: -1
+FX/FX_Fire_Particle3
+  rotate: false
+  xy: 78, 1789
+  size: 49, 45
+  orig: 54, 55
+  offset: 3, 4
+  index: -1
+FX/FX_Fire_Particle4
+  rotate: false
+  xy: 129, 1788
+  size: 53, 46
+  orig: 57, 60
+  offset: 3, 6
+  index: -1
+FX/Fog_3
+  rotate: false
+  xy: 1525, 1717
+  size: 128, 117
+  orig: 128, 128
+  offset: 0, 8
+  index: -1
+FX/LensFlare02
+  rotate: false
+  xy: 803, 1751
+  size: 83, 83
+  orig: 100, 100
+  offset: 9, 7
+  index: -1
+FX/Light_14
+  rotate: false
+  xy: 994, 1727
+  size: 180, 107
+  orig: 208, 139
+  offset: 14, 19
+  index: -1
+FX/RainbowFlare_00
+  rotate: false
+  xy: 1548, 1143
+  size: 300, 300
+  orig: 300, 300
+  offset: 0, 0
+  index: -1
+FX/ShowSmoke_A
+  rotate: false
+  xy: 1100, 1483
+  size: 248, 241
+  orig: 256, 256
+  offset: 3, 5
+  index: -1
+FX/anying
+  rotate: false
+  xy: 332, 936
+  size: 330, 315
+  orig: 330, 315
+  offset: 0, 0
+  index: -1
+FX/black
+  rotate: false
+  xy: 184, 1784
+  size: 50, 50
+  orig: 50, 50
+  offset: 0, 0
+  index: -1
+FX/chentu
+  rotate: false
+  xy: 1040, 691
+  size: 800, 450
+  orig: 800, 450
+  offset: 0, 0
+  index: -1
+FX/hxxx
+  rotate: false
+  xy: 352, 1762
+  size: 82, 72
+  orig: 85, 72
+  offset: 3, 0
+  index: -1
+FX/ohhojy051
+  rotate: true
+  xy: 1308, 1726
+  size: 108, 215
+  orig: 108, 215
+  offset: 0, 0
+  index: -1
+FX/shi2
+  rotate: false
+  xy: 636, 1529
+  size: 220, 220
+  orig: 220, 220
+  offset: 0, 0
+  index: -1
+FX/smoke07
+  rotate: true
+  xy: 1655, 1706
+  size: 128, 129
+  orig: 139, 140
+  offset: 4, 7
+  index: -1
+FX/white
+  rotate: false
+  xy: 236, 1784
+  size: 50, 50
+  orig: 50, 50
+  offset: 0, 0
+  index: -1
+Light_Shadow
+  rotate: false
+  xy: 384, 1564
+  size: 250, 188
+  orig: 250, 194
+  offset: 0, 0
+  index: -1
+Super_Smoke
+  rotate: false
+  xy: 858, 1495
+  size: 240, 230
+  orig: 292, 246
+  offset: 20, 15
+  index: -1
+backlt3
+  rotate: false
+  xy: 2, 1001
+  size: 328, 309
+  orig: 362, 347
+  offset: 17, 8
+  index: -1
+deng
+  rotate: false
+  xy: 2, 195
+  size: 923, 643
+  orig: 937, 660
+  offset: 1, 1
+  index: -1
+wu
+  rotate: false
+  xy: 735, 1210
+  size: 509, 271
+  orig: 541, 300
+  offset: 17, 15
+  index: -1
+
+FG_Declare2.png
+size: 796,712
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+bomb1
+  rotate: false
+  xy: 2, 2
+  size: 790, 706
+  orig: 790, 732
+  offset: 0, 0
+  index: -1
+
+FG_Declare3.png
+size: 1504,1380
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+BG
+  rotate: false
+  xy: 2, 2
+  size: 1500, 1374
+  orig: 1500, 1374
+  offset: 0, 0
+  index: -1

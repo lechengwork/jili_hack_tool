@@ -1,0 +1,186 @@
+{
+  "provider_game_id": 588,
+  "currency": "THB",
+  "session": "20261203-143146-2d04f2ef",
+  "responses_reverified": 38,
+  "response_types": {
+    "1": 1,
+    "51": 1,
+    "69": 1,
+    "60": 1,
+    "58": 2,
+    "25": 4,
+    "21": 1,
+    "33": 1,
+    "27": 1,
+    "19": 1,
+    "10": 2,
+    "71": 10,
+    "0": 11,
+    "49": 1
+  },
+  "independent_key_rederivation": true,
+  "successful_unique_rounds": 11,
+  "published_unique_rounds": 11,
+  "errors": [],
+  "conflicts": [],
+  "rounds": [
+    {
+      "round_id": "2527406997000000588",
+      "request_sha256": "1b482e356073ef4c539742f01c6758571d81c5b5ebd4e43fb7fabbbfbad7c7c9",
+      "response_payload_sha256": "09404a9f1623dcd9a9407fd6e0e2935177451b2bad00f2fbb0374fe11c5f2049",
+      "response_payload_bytes": 148,
+      "plate_count": 1,
+      "bonus_type": [],
+      "bonus_freeCount": 10,
+      "request_unknown_field_numbers": [],
+      "response_unknown_field_numbers": []
+    },
+    {
+      "round_id": "2527407061000020588",
+      "request_sha256": "4b6cf6a9b21223d22ce1a0d744aaaaea8483ecf2f1598a3264e82bbbda4fc4f8",
+      "response_payload_sha256": "5066bff35e7d1df99280dfad927dd264b1b81ee8b4f1bf6fcf3dc1a7962e59e0",
+      "response_payload_bytes": 2939,
+      "plate_count": 16,
+      "bonus_type": [
+        1,
+        2,
+        3
+      ],
+      "bonus_freeCount": 15,
+      "request_unknown_field_numbers": [
+        23
+      ],
+      "response_unknown_field_numbers": [
+        3
+      ]
+    },
+    {
+      "round_id": "2527408597000030588",
+      "request_sha256": "1b482e356073ef4c539742f01c6758571d81c5b5ebd4e43fb7fabbbfbad7c7c9",
+      "response_payload_sha256": "f2bb5824a4aad561decb59dc1ca48775c27e1f84f1453192bbbb99d02f46f519",
+      "response_payload_bytes": 338,
+      "plate_count": 1,
+      "bonus_type": [],
+      "bonus_freeCount": 10,
+      "request_unknown_field_numbers": [],
+      "response_unknown_field_numbers": [
+        3
+      ]
+    },
+    {
+      "round_id": "2527408725000020588",
+      "request_sha256": "1b482e356073ef4c539742f01c6758571d81c5b5ebd4e43fb7fabbbfbad7c7c9",
+      "response_payload_sha256": "c6d36dd00efb724f200a5b3afc58c558731dbe889eadf2c30e407e0966fc13ea",
+      "response_payload_bytes": 150,
+      "plate_count": 1,
+      "bonus_type": [],
+      "bonus_freeCount": 10,
+      "request_unknown_field_numbers": [],
+      "response_unknown_field_numbers": []
+    },
+    {
+      "round_id": "2527408805000010588",
+      "request_sha256": "0a9a3195376c7b9292bc1bbfbc684f8c3bf40dd78f582818c454c058a2f0dd83",
+      "response_payload_sha256": "95b3e513d1aaec3110e6566ef01bccb41baeed0819cfb9997464d015b9b86df3",
+      "response_payload_bytes": 1714,
+      "plate_count": 11,
+      "bonus_type": [
+        2,
+        3
+      ],
+      "bonus_freeCount": 10,
+      "request_unknown_field_numbers": [
+        23
+      ],
+      "response_unknown_field_numbers": [
+        3
+      ]
+    },
+    {
+      "round_id": "2527409605000030588",
+      "request_sha256": "1b482e356073ef4c539742f01c6758571d81c5b5ebd4e43fb7fabbbfbad7c7c9",
+      "response_payload_sha256": "63a8736f6988b24cef08be01bf306b02502b35634e3c97859867d40828081931",
+      "response_payload_bytes": 146,
+      "plate_count": 1,
+      "bonus_type": [],
+      "bonus_freeCount": 10,
+      "request_unknown_field_numbers": [],
+      "response_unknown_field_numbers": []
+    },
+    {
+      "round_id": "2527409685000030588",
+      "request_sha256": "7cc3abca95216d6e9ac468ee60b947845e090482877b4c4468a44281cfbc825c",
+      "response_payload_sha256": "5bbf239f650b7af52e9e56a64f5b284b0881326cf0d71e263704207185fe5e0d",
+      "response_payload_bytes": 1820,
+      "plate_count": 11,
+      "bonus_type": [
+        3
+      ],
+      "bonus_freeCount": 10,
+      "request_unknown_field_numbers": [
+        23
+      ],
+      "response_unknown_field_numbers": [
+        3
+      ]
+    },
+    {
+      "round_id": "2527410709000010588",
+      "request_sha256": "1b482e356073ef4c539742f01c6758571d81c5b5ebd4e43fb7fabbbfbad7c7c9",
+      "response_payload_sha256": "f4d371f2564c59579c8949ac21efbd5519d5374a82a8355fca008fa4a680dd0c",
+      "response_payload_bytes": 150,
+      "plate_count": 1,
+      "bonus_type": [],
+      "bonus_freeCount": 10,
+      "request_unknown_field_numbers": [],
+      "response_unknown_field_numbers": []
+    },
+    {
+      "round_id": "2527410821000020588",
+      "request_sha256": "8705a240fbd99ba427fbd648ef5dafe5c2dd9c0a5ac32f05cbf126973472aab4",
+      "response_payload_sha256": "76464294462c17ec6ee360eda835c6a247b2e55bf685ba2b7b8159b69cf487c2",
+      "response_payload_bytes": 151,
+      "plate_count": 1,
+      "bonus_type": [],
+      "bonus_freeCount": 10,
+      "request_unknown_field_numbers": [
+        26
+      ],
+      "response_unknown_field_numbers": []
+    },
+    {
+      "round_id": "2527410869000000588",
+      "request_sha256": "8705a240fbd99ba427fbd648ef5dafe5c2dd9c0a5ac32f05cbf126973472aab4",
+      "response_payload_sha256": "0aad2084befd595ff563561c9639e115f04a5ff912d587cd13c5c112685a7590",
+      "response_payload_bytes": 153,
+      "plate_count": 1,
+      "bonus_type": [],
+      "bonus_freeCount": 10,
+      "request_unknown_field_numbers": [
+        26
+      ],
+      "response_unknown_field_numbers": []
+    },
+    {
+      "round_id": "2527410917000020588",
+      "request_sha256": "8705a240fbd99ba427fbd648ef5dafe5c2dd9c0a5ac32f05cbf126973472aab4",
+      "response_payload_sha256": "324ffd88c18f8a39c54a53b3d721403f83cf6ddeb01dfc4bf932a514cb5f8681",
+      "response_payload_bytes": 153,
+      "plate_count": 1,
+      "bonus_type": [],
+      "bonus_freeCount": 10,
+      "request_unknown_field_numbers": [
+        26
+      ],
+      "response_unknown_field_numbers": []
+    }
+  ],
+  "incomplete_final_line": false,
+  "original_AllPlate_codec_verified": true,
+  "full_request_and_application_roundtrip": true,
+  "sdk_metadata_semantics": "neutral; unknown field wire representations retained read-only",
+  "complete_asset_audit": false,
+  "replay_browser_validation": false,
+  "windows_validation": false
+}

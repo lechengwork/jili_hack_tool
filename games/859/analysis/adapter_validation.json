@@ -1,0 +1,11 @@
+{
+  "game_id": 859,
+  "real_payload_roundtrip": true,
+  "modified_native_PlateSymbol_roundtrip": true,
+  "modified_payload_matches_original_SpinAck_codec": true,
+  "unknown_outer_field_retained_byte_exact": true,
+  "unknown_edit_rejected": true,
+  "native_int64_boundary_cases": 4,
+  "money_interpretation_inferred": false,
+  "real_working_math_modified": false
+}

@@ -1,0 +1,14 @@
+{
+  "provider_game_id": 859,
+  "ok": true,
+  "carrier_sha256": "a6968d7c60842a158892327100fe5e5e20c53adb35a818d3bb488496cda3d625",
+  "factory_sha256": "fefc130f2d61fc3b5e65aa0c4c9f89e21077e17c7308930cb96b8cc5275c69c8",
+  "schema_sha256": "f09c8da16aa142d7d4a9e1616e85ec26dbc3397bf8e7273ca996c23fd5c2184d",
+  "messages": 6,
+  "synthetic_codec_cases": 18,
+  "observed_original_guard_values": true,
+  "standard_helper_contracts_normalized_in_harness": true,
+  "browser_helper_alias_identities_measured": false,
+  "source_wire_encoder_decoder_bodies_changed": false,
+  "scope": "original isolated codec versus independent protobuf schema; outer application and real signatures validated separately"
+}

@@ -1,0 +1,134 @@
+{
+  "task": "new-game source preparation",
+  "started_at": "2026-12-03T13:21:21+0800",
+  "pid": 2468,
+  "cwd": "/Users/dyson/Downloads/jili_hack_tool",
+  "timeout_seconds": 150,
+  "memory_limit_bytes": 536870912,
+  "concurrency": 1,
+  "platform_id": 1841,
+  "provider_game_id": 859,
+  "name": "Fortune Garuda 500 JACKPOT",
+  "capture_started": false,
+  "math_ready": false,
+  "complete_asset_audit": false,
+  "files": {
+    "fg5jp/index.html": {
+      "url": "https://uat-wbgame.tadagaming.com/fg5jp/",
+      "bytes": 19406,
+      "sha256": "a2b6c694663e0fe0ebff9604090d19200e7406cccf7bd17a4115eb01acd1b2cd",
+      "mime": "text/html; charset=utf-8"
+    },
+    "fg5jp/src/polyfills.bundle.5adbf.js": {
+      "url": "https://uat-wbgame.tadagaming.com/fg5jp/src/polyfills.bundle.5adbf.js",
+      "bytes": 14750,
+      "sha256": "f1e4ced3322168d6b9915e782e4c1cf1055d75f66f2b38e7fcd60f48cf89082b",
+      "mime": "text/javascript"
+    },
+    "fg5jp/src/system.bundle.543e6.js": {
+      "url": "https://uat-wbgame.tadagaming.com/fg5jp/src/system.bundle.543e6.js",
+      "bytes": 12259,
+      "sha256": "90f192f3b04f7fcb5bba9c15745cdd1a798d9b855f752c5ee7e48bb526dd543d",
+      "mime": "text/javascript"
+    },
+    "fg5jp/src/import-map.4ccf3.json": {
+      "url": "https://uat-wbgame.tadagaming.com/fg5jp/src/import-map.4ccf3.json",
+      "bytes": 46,
+      "sha256": "8cc9f7f0d92bf2a5f9effb505f7508f0bd87c1e1e20c1ad5c8b044e90bbc956e",
+      "mime": "application/json; charset=utf-8"
+    },
+    "fg5jp/index.96ff4.js": {
+      "url": "https://uat-wbgame.tadagaming.com/fg5jp/index.96ff4.js",
+      "bytes": 824,
+      "sha256": "453cef271305b405e7d9ce79e1ba61dc6323d897078d9213181ac7b263b510cc",
+      "mime": "text/javascript; charset=utf-8"
+    },
+    "fg5jp/application.8c332.js": {
+      "url": "https://uat-wbgame.tadagaming.com/fg5jp/application.8c332.js",
+      "bytes": 14272,
+      "sha256": "d51084ff80eaeb040d0766b37899e8a1069110f89e2b76adfad35ef276fdb432",
+      "mime": "text/javascript; charset=utf-8"
+    },
+    "fg5jp/src/settings.fb95e.json": {
+      "url": "https://uat-wbgame.tadagaming.com/fg5jp/src/settings.fb95e.json",
+      "bytes": 21642,
+      "sha256": "339bd4ce268f79a420d5292f7a7e10120461445bdb655821c06c3584f157f600",
+      "mime": "application/json; charset=utf-8"
+    },
+    "fg5jp/assets/game/config.0b92a.json": {
+      "url": "https://uat-wbgame.tadagaming.com/fg5jp/assets/game/config.0b92a.json",
+      "bytes": 129932,
+      "sha256": "94bd4ffb26b2f8df19fa767c41d3563bcc718db801fd2622cc9db0917b652283",
+      "mime": "application/json; charset=utf-8"
+    },
+    "fg5jp/assets/game/index.0b92a.js": {
+      "url": "https://uat-wbgame.tadagaming.com/fg5jp/assets/game/index.0b92a.js",
+      "bytes": 151756,
+      "sha256": "503ca0de1d3736e7e677b7dc86e9d5270de1f54785868e55a9d4972c0357f080",
+      "mime": "text/javascript; charset=utf-8"
+    },
+    "fg5jp/assets/gameLite/config.93fe0.json": {
+      "url": "https://uat-wbgame.tadagaming.com/fg5jp/assets/gameLite/config.93fe0.json",
+      "bytes": 128287,
+      "sha256": "b578f3e541f6c72090785d37694c4044dae1c4237363599bf4bc606ff28461a5",
+      "mime": "application/json; charset=utf-8"
+    },
+    "fg5jp/assets/gameLite/index.93fe0.js": {
+      "url": "https://uat-wbgame.tadagaming.com/fg5jp/assets/gameLite/index.93fe0.js",
+      "bytes": 590,
+      "sha256": "453e86c48e77873dafef71b0fe6a882c48f012ad29fd34cbb121520919ee84ff",
+      "mime": "text/javascript; charset=utf-8"
+    },
+    "fg5jp/assets/internal/config.bd44c.json": {
+      "url": "https://uat-wbgame.tadagaming.com/fg5jp/assets/internal/config.bd44c.json",
+      "bytes": 2617,
+      "sha256": "5b319092a9978469c96e3f599c03cec2666dad35aeff96aaf5f6a4c1318426f9",
+      "mime": "application/json; charset=utf-8"
+    },
+    "fg5jp/assets/internal/index.bd44c.js": {
+      "url": "https://uat-wbgame.tadagaming.com/fg5jp/assets/internal/index.bd44c.js",
+      "bytes": 8006,
+      "sha256": "5f7656c8579f0e75a1ccdf3ade0b22cd99d4bc1903ee798008076e0b25b453b9",
+      "mime": "text/javascript; charset=utf-8"
+    },
+    "fg5jp/assets/main/config.99ad4.json": {
+      "url": "https://uat-wbgame.tadagaming.com/fg5jp/assets/main/config.99ad4.json",
+      "bytes": 4115,
+      "sha256": "71a26a96a3e1de9978984d98ecfa526991a734f52dc63f8dccaeabe6ef32feec",
+      "mime": "application/json; charset=utf-8"
+    },
+    "fg5jp/assets/main/index.99ad4.js": {
+      "url": "https://uat-wbgame.tadagaming.com/fg5jp/assets/main/index.99ad4.js",
+      "bytes": 1796565,
+      "sha256": "ed53db1deafa471464264e8bfc636923be7217cc8bcb7394f6fd615d2e23cd16",
+      "mime": "text/javascript; charset=utf-8"
+    }
+  },
+  "login_http_status": 200,
+  "login_code": 0,
+  "origin": "https://uat-wbgame.tadagaming.com",
+  "entry_path": "/fg5jp/",
+  "launch_game_id": "859",
+  "currency_configured": "BRL",
+  "actual_currency": null,
+  "entry_scripts": [
+    "https://www.googletagmanager.com/gtag/js?id=G-MTXM3DWCZJ",
+    "src/polyfills.bundle.5adbf.js",
+    "src/system.bundle.543e6.js",
+    "src/import-map.4ccf3.json"
+  ],
+  "entry_imports": [
+    "./index.96ff4.js"
+  ],
+  "status": "entry_sources_saved",
+  "finished_at": "2026-12-03T13:21:25+0800",
+  "bundle_versions": {
+    "game": "0b92a",
+    "gameLite": "93fe0",
+    "internal": "bd44c",
+    "main": "99ad4"
+  },
+  "codec_source_status": "game bundles saved; schema and extraction pending",
+  "source_preparation_pid": 2589,
+  "source_preparation_finished_at": "2026-12-03T13:22:33+0800"
+}

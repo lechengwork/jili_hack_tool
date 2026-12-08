@@ -1,0 +1,202 @@
+
+ExtraBet.png
+size: 754,754
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+FX/Add_Particles
+  rotate: true
+  xy: 4, 115
+  size: 133, 117
+  orig: 150, 150
+  offset: 2, 19
+  index: -1
+FX/Add_Particles0
+  rotate: false
+  xy: 4, 508
+  size: 260, 242
+  orig: 300, 300
+  offset: 18, 35
+  index: -1
+FX/Add_Particles4
+  rotate: false
+  xy: 373, 5
+  size: 125, 116
+  orig: 140, 140
+  offset: 0, 6
+  index: -1
+FX/BNTSweep_Start01EXP_1111
+  rotate: false
+  xy: 499, 504
+  size: 31, 22
+  orig: 34, 24
+  offset: 2, 1
+  index: -1
+FX/FG_Reel_Bg_Red
+  rotate: false
+  xy: 499, 257
+  size: 205, 111
+  orig: 300, 268
+  offset: 47, 70
+  index: -1
+FX/FX_AirParticle
+  rotate: true
+  xy: 232, 5
+  size: 109, 137
+  orig: 150, 150
+  offset: 20, 11
+  index: -1
+FX/FX_sparkle_3
+  rotate: false
+  xy: 4, 252
+  size: 128, 128
+  orig: 128, 128
+  offset: 0, 0
+  index: -1
+FX/Frame_FX_01
+  rotate: false
+  xy: 4, 384
+  size: 170, 120
+  orig: 170, 120
+  offset: 0, 0
+  index: -1
+FX/Frame_Glow_03
+  rotate: false
+  xy: 415, 234
+  size: 80, 80
+  orig: 80, 80
+  offset: 0, 0
+  index: -1
+FX/Frame_Glow_03_B
+  rotate: false
+  xy: 502, 54
+  size: 80, 80
+  orig: 80, 80
+  offset: 0, 0
+  index: -1
+FX/Frame_Glow_03_C
+  rotate: false
+  xy: 586, 54
+  size: 80, 80
+  orig: 80, 80
+  offset: 0, 0
+  index: -1
+FX/Frame_Glow_10
+  rotate: false
+  xy: 616, 173
+  size: 80, 80
+  orig: 80, 80
+  offset: 0, 0
+  index: -1
+FX/Frame_Glow_11
+  rotate: false
+  xy: 670, 89
+  size: 80, 80
+  orig: 80, 80
+  offset: 0, 0
+  index: -1
+FX/Game_1
+  rotate: true
+  xy: 136, 203
+  size: 128, 92
+  orig: 128, 128
+  offset: 0, 0
+  index: -1
+FX/Light_04
+  rotate: true
+  xy: 499, 138
+  size: 115, 113
+  orig: 128, 128
+  offset: 4, 7
+  index: -1
+IMG/BG_Black_Color
+  rotate: false
+  xy: 4, 11
+  size: 100, 100
+  orig: 100, 100
+  offset: 0, 0
+  index: -1
+Multiply_Glow
+  rotate: true
+  xy: 178, 335
+  size: 169, 53
+  orig: 172, 54
+  offset: 1, 1
+  index: -1
+Symbol/MG_topbox_multiply_01
+  rotate: true
+  xy: 367, 228
+  size: 142, 44
+  orig: 169, 74
+  offset: 13, 16
+  index: -1
+Symbol/Symbol_08
+  rotate: false
+  xy: 534, 563
+  size: 208, 187
+  orig: 208, 198
+  offset: 0, 11
+  index: -1
+Symbol/Symbol_08_1
+  rotate: true
+  xy: 426, 318
+  size: 208, 69
+  orig: 208, 198
+  offset: 0, 0
+  index: -1
+Symbol/Symbol_08_2
+  rotate: false
+  xy: 268, 530
+  size: 262, 220
+  orig: 262, 242
+  offset: 0, 16
+  index: -1
+Symbol/Symbol_08g
+  rotate: false
+  xy: 534, 372
+  size: 208, 187
+  orig: 208, 198
+  offset: 0, 11
+  index: -1
+Symbol/Symbol_17
+  rotate: false
+  xy: 108, 5
+  size: 89, 91
+  orig: 104, 104
+  offset: 8, 6
+  index: -1
+Symbol/Symbol_18
+  rotate: true
+  xy: 364, 125
+  size: 99, 94
+  orig: 104, 104
+  offset: 2, 4
+  index: -1
+Symbol/Symbol_19
+  rotate: false
+  xy: 125, 100
+  size: 103, 99
+  orig: 104, 104
+  offset: 0, 1
+  index: -1
+Symbol/Symbol_19_1
+  rotate: false
+  xy: 235, 246
+  size: 128, 124
+  orig: 130, 124
+  offset: 1, 0
+  index: -1
+Symbol/Symbol_19_1_11
+  rotate: false
+  xy: 232, 118
+  size: 128, 124
+  orig: 130, 124
+  offset: 1, 0
+  index: -1
+Symbol/Symbol_19_BG
+  rotate: false
+  xy: 268, 374
+  size: 154, 152
+  orig: 158, 152
+  offset: 2, 0
+  index: -1

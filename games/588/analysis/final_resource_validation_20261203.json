@@ -1,0 +1,17 @@
+{
+  "known_capture_and_replay_game_ids": [
+    588,
+    644,
+    859
+  ],
+  "active_matching_processes": [],
+  "last_viewer_guardian_closed": true,
+  "last_viewer_process_group_gone": true,
+  "temporary_iab_error_tab": "unmarked; browser provider automatic turn-end cleanup",
+  "unrelated_browser_or_test_processes_terminated": false,
+  "resources_after": {
+    "vm_stat": "Mach Virtual Memory Statistics: (page size of 16384 bytes)\nPages free:                                     1183.\nPages active:                                 283202.\nPages inactive:                               282945.\nPages speculative:                               154.\nPages throttled:                                   0.\nPages wired down:                             176923.\nPages purgeable:                                   0.\n\"Translation faults\":                      346208192.\nPages copy-on-write:                        11534257.\nPages zero filled:                         649244027.\nPages reactivated:                          10938769.\nPages purged:                                 676747.\nFile-backed pages:                            200636.\nAnonymous pages:                              365665.\nPages stored in compressor:                  1581819.\nPages occupied by compressor:                 794995.\nDecompressions:                            103629239.\nCompressions:                              106007626.\nPageins:                                     6066929.\nPageouts:                                       1686.\nSwapins:                                      108653.\nSwapouts:                                     194952.\n",
+    "swap": "vm.swapusage: total = 2048.00M  used = 1357.31M  free = 690.69M  (encrypted)\n",
+    "estimated_available_bytes": 4657676288
+  }
+}

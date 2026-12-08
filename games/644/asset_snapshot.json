@@ -1,0 +1,4502 @@
+{
+  "task": "644 closed-session public asset snapshot",
+  "started_at": "2026-12-04T10:22:16.790624+08:00",
+  "finished_at": "2026-12-04T10:22:17.255816+08:00",
+  "pid": 22004,
+  "pgid": 22002,
+  "timeout_seconds": 180,
+  "concurrency": 1,
+  "memory_policy": "streaming 1MiB copy/hash buffers; each capture response was capped at32MiB",
+  "origin": "https://uat-wbgame.jlfafafa3.com",
+  "sessions": [
+    "20261204-093558-55212f9c",
+    "20261204-094222-f98d239a"
+  ],
+  "copied": 280,
+  "verified_files": 280,
+  "conflicts": [],
+  "files": [
+    {
+      "path": "gme/index.html",
+      "sha256": "e781755770cfefb00a21c8ba9c2b3b84ccdac856a2db6c58d0954cd62afdc149",
+      "bytes": 46678,
+      "original_url": "https://uat-wbgame.jlfafafa3.com/gme/index.html",
+      "sources": [
+        {
+          "session": "20261204-093558-55212f9c",
+          "cached_from": null
+        },
+        {
+          "session": "20261204-094222-f98d239a",
+          "cached_from": null
+        }
+      ]
+    },
+    {
+      "path": "gme/src/polyfills.bundle.5adbf.js",
+      "sha256": "f1e4ced3322168d6b9915e782e4c1cf1055d75f66f2b38e7fcd60f48cf89082b",
+      "bytes": 14750,
+      "original_url": "https://uat-wbgame.jlfafafa3.com/gme/src/polyfills.bundle.5adbf.js",
+      "sources": [
+        {
+          "session": "20261204-093558-55212f9c",
+          "cached_from": null
+        },
+        {
+          "session": "20261204-094222-f98d239a",
+          "cached_from": null
+        }
+      ]
+    },
+    {
+      "path": "gme/src/system.bundle.692e9.js",
+      "sha256": "f2c184ae5bfab28d52006d71c514f194360c18f51f32de916818973f7e680b07",
+      "bytes": 12028,
+      "original_url": "https://uat-wbgame.jlfafafa3.com/gme/src/system.bundle.692e9.js",
+      "sources": [
+        {
+          "session": "20261204-093558-55212f9c",
+          "cached_from": null
+        },
+        {
+          "session": "20261204-094222-f98d239a",
+          "cached_from": null
+        }
+      ]
+    },
+    {
+      "path": "gme/src/import-map.f66ce.json",
+      "sha256": "9b9e06d799450e96c0ab197eefbb28d8f116074a7676332f7bfad7fde51ef22e",
+      "bytes": 46,
+      "original_url": "https://uat-wbgame.jlfafafa3.com/gme/src/import-map.f66ce.json",
+      "sources": [
+        {
+          "session": "20261204-093558-55212f9c",
+          "cached_from": null
+        },
+        {
+          "session": "20261204-094222-f98d239a",
+          "cached_from": null
+        }
+      ]
+    },
+    {
+      "path": "gme/index.f1882.js",
+      "sha256": "9629604ca195a65850fea94eb8b47fab436aad06708977a60708deebe255c707",
+      "bytes": 836,
+      "original_url": "https://uat-wbgame.jlfafafa3.com/gme/index.f1882.js",
+      "sources": [
+        {
+          "session": "20261204-093558-55212f9c",
+          "cached_from": null
+        },
+        {
+          "session": "20261204-094222-f98d239a",
+          "cached_from": null
+        }
+      ]
+    },
+    {
+      "path": "gme/application.c3ef0.js",
+      "sha256": "0160102f6384f8d5e274e8a9d6b3f0bc162e8abe970db57b6e657cdd1eb0ed7b",
+      "bytes": 5267,
+      "original_url": "https://uat-wbgame.jlfafafa3.com/gme/application.c3ef0.js",
+      "sources": [
+        {
+          "session": "20261204-093558-55212f9c",
+          "cached_from": null
+        },
+        {
+          "session": "20261204-094222-f98d239a",
+          "cached_from": null
+        }
+      ]
+    },
+    {
+      "path": "gme/src/settings.4a905.json",
+      "sha256": "691a9f095ee968ce7a0287aead05defc1c89a982ac43bb480d6924ef567e9bd7",
+      "bytes": 33033,
+      "original_url": "https://uat-wbgame.jlfafafa3.com/gme/src/settings.4a905.json",
+      "sources": [
+        {
+          "session": "20261204-093558-55212f9c",
+          "cached_from": null
+        },
+        {
+          "session": "20261204-094222-f98d239a",
+          "cached_from": null
+        }
+      ]
+    },
+    {
+      "path": "gme/assets/game/config.b26cd.json",
+      "sha256": "bc169bd6da5363e62f0fd3f9fefce662c7457370ce5a9a661eaa3b8b61c3332b",
+      "bytes": 217065,
+      "original_url": "https://uat-wbgame.jlfafafa3.com/gme/assets/game/config.b26cd.json",
+      "sources": [
+        {
+          "session": "20261204-093558-55212f9c",
+          "cached_from": null
+        },
+        {
+          "session": "20261204-094222-f98d239a",
+          "cached_from": null
+        }
+      ]
+    },
+    {
+      "path": "gme/assets/game/index.b26cd.js",
+      "sha256": "d1576b1ada1236200f6eebf9b201b26c192638f998a404a5747295d2d298dc80",
+      "bytes": 591,
+      "original_url": "https://uat-wbgame.jlfafafa3.com/gme/assets/game/index.b26cd.js",
+      "sources": [
+        {
+          "session": "20261204-093558-55212f9c",
+          "cached_from": null
+        },
+        {
+          "session": "20261204-094222-f98d239a",
+          "cached_from": null
+        }
+      ]
+    },
+    {
+      "path": "gme/assets/gameLite/config.79fd8.json",
+      "sha256": "1505ece8a5f79c1e77ed78737d381e81c27e971afda970230c92c38a2ebadc39",
+      "bytes": 188679,
+      "original_url": "https://uat-wbgame.jlfafafa3.com/gme/assets/gameLite/config.79fd8.json",
+      "sources": [
+        {
+          "session": "20261204-093558-55212f9c",
+          "cached_from": null
+        },
+        {
+          "session": "20261204-094222-f98d239a",
+          "cached_from": null
+        }
+      ]
+    },
+    {
+      "path": "gme/assets/gameLite/index.79fd8.js",
+      "sha256": "0a15e5d9dc66b3c12964b54140127d4709e229f7ee101a36660e205b99f44f78",
+      "bytes": 603,
+      "original_url": "https://uat-wbgame.jlfafafa3.com/gme/assets/gameLite/index.79fd8.js",
+      "sources": [
+        {
+          "session": "20261204-093558-55212f9c",
+          "cached_from": null
+        },
+        {
+          "session": "20261204-094222-f98d239a",
+          "cached_from": null
+        }
+      ]
+    },
+    {
+      "path": "gme/assets/internal/config.41b5e.json",
+      "sha256": "d8b9a4d55d37040d39e69bf5ed84ab9080e0ff4c137a1b3907741dbe9eb4fb7a",
+      "bytes": 2740,
+      "original_url": "https://uat-wbgame.jlfafafa3.com/gme/assets/internal/config.41b5e.json",
+      "sources": [
+        {
+          "session": "20261204-093558-55212f9c",
+          "cached_from": null
+        },
+        {
+          "session": "20261204-094222-f98d239a",
+          "cached_from": null
+        }
+      ]
+    },
+    {
+      "path": "gme/assets/internal/index.41b5e.js",
+      "sha256": "3d55f338580aae8f67ca7d0f71dfa8d1460696b7f7a3a93266fc539cda98ea26",
+      "bytes": 603,
+      "original_url": "https://uat-wbgame.jlfafafa3.com/gme/assets/internal/index.41b5e.js",
+      "sources": [
+        {
+          "session": "20261204-093558-55212f9c",
+          "cached_from": null
+        },
+        {
+          "session": "20261204-094222-f98d239a",
+          "cached_from": null
+        }
+      ]
+    },
+    {
+      "path": "gme/assets/main/config.13619.json",
+      "sha256": "de8c5ff8910d3a201cae2f355152cc0480100892a04319e6673b6ad1c7b20de4",
+      "bytes": 823,
+      "original_url": "https://uat-wbgame.jlfafafa3.com/gme/assets/main/config.13619.json",
+      "sources": [
+        {
+          "session": "20261204-093558-55212f9c",
+          "cached_from": null
+        },
+        {
+          "session": "20261204-094222-f98d239a",
+          "cached_from": null
+        }
+      ]
+    },
+    {
+      "path": "gme/assets/main/index.13619.js",
+      "sha256": "c1f5b9727db4a61d6d68362fae47986cbcb0e7ce56b2571eced86fdfd62f7404",
+      "bytes": 1417907,
+      "original_url": "https://uat-wbgame.jlfafafa3.com/gme/assets/main/index.13619.js",
+      "sources": [
+        {
+          "session": "20261204-093558-55212f9c",
+          "cached_from": null
+        },
+        {
+          "session": "20261204-094222-f98d239a",
+          "cached_from": null
+        }
+      ]
+    },
+    {
+      "path": "gme/assets/main/import/04/04df080e1.77550.json",
+      "sha256": "d1f7f299b8ffb8ae65752311f710504cd1db0702e732a650a714733e2a2da913",
+      "bytes": 5636,
+      "original_url": "https://uat-wbgame.jlfafafa3.com/gme/assets/main/import/04/04df080e1.77550.json",
+      "sources": [
+        {
+          "session": "20261204-093558-55212f9c",
+          "cached_from": null
+        },
+        {
+          "session": "20261204-094222-f98d239a",
+          "cached_from": null
+        }
+      ]
+    },
+    {
+      "path": "gme/Intro_ProgressBar_Bottom_JILI.png",
+      "sha256": "266b2adb81fbe71784ffcc61167736670b507771f4d8e450575da2b77f99ec43",
+      "bytes": 1013,
+      "original_url": "https://uat-wbgame.jlfafafa3.com/gme/Intro_ProgressBar_Bottom_JILI.png",
+      "sources": [
+        {
+          "session": "20261204-093558-55212f9c",
+          "cached_from": null
+        },
+        {
+          "session": "20261204-094222-f98d239a",
+          "cached_from": "20261204-093558-55212f9c"
+        }
+      ]
+    },
+    {
+      "path": "gme/Intro_ProgressBar_JILI.png",
+      "sha256": "b506947e41172304c5d411475f5dc67079fa7fccdbcf774ca10c0aed04179114",
+      "bytes": 1003,
+      "original_url": "https://uat-wbgame.jlfafafa3.com/gme/Intro_ProgressBar_JILI.png",
+      "sources": [
+        {
+          "session": "20261204-093558-55212f9c",
+          "cached_from": null
+        },
+        {
+          "session": "20261204-094222-f98d239a",
+          "cached_from": "20261204-093558-55212f9c"
+        }
+      ]
+    },
+    {
+      "path": "gme/TaDa_Logo_APNG_s.png",
+      "sha256": "8fc93044e3c002244c71fd36d3b1fcc5ac189e671e9e12b295db8fefeadcc8e1",
+      "bytes": 41805,
+      "original_url": "https://uat-wbgame.jlfafafa3.com/gme/TaDa_Logo_APNG_s.png",
+      "sources": [
+        {
+          "session": "20261204-093558-55212f9c",
+          "cached_from": null
+        },
+        {
+          "session": "20261204-094222-f98d239a",
+          "cached_from": "20261204-093558-55212f9c"
+        }
+      ]
+    },
+    {
+      "path": "gme/JILI_NEW.png",
+      "sha256": "34a9831751ff2e865bab71b2a0587a30f452b2fd0bf89aa1367e607d93d592a6",
+      "bytes": 242584,
+      "original_url": "https://uat-wbgame.jlfafafa3.com/gme/JILI_NEW.png",
+      "sources": [
+        {
+          "session": "20261204-093558-55212f9c",
+          "cached_from": null
+        },
+        {
+          "session": "20261204-094222-f98d239a",
+          "cached_from": "20261204-093558-55212f9c"
+        }
+      ]
+    },
+    {
+      "path": "gme/cocos-js/cc.84932.js",
+      "sha256": "89b112b969e0a90fc40a79c70287866c28ae190a1553f97f14344eff5447c3ac",
+      "bytes": 2197708,
+      "original_url": "https://uat-wbgame.jlfafafa3.com/gme/cocos-js/cc.84932.js",
+      "sources": [
+        {
+          "session": "20261204-093558-55212f9c",
+          "cached_from": null
+        },
+        {
+          "session": "20261204-094222-f98d239a",
+          "cached_from": "20261204-093558-55212f9c"
+        }
+      ]
+    },
+    {
+      "path": "gme/favicon0.ico",
+      "sha256": "418ceee9d7c20b2589507ce77a84fcacc0badc677b17620dec5a855712d74efb",
+      "bytes": 749,
+      "original_url": "https://uat-wbgame.jlfafafa3.com/gme/favicon0.ico",
+      "sources": [
+        {
+          "session": "20261204-093558-55212f9c",
+          "cached_from": null
+        },
+        {
+          "session": "20261204-094222-f98d239a",
+          "cached_from": "20261204-093558-55212f9c"
+        }
+      ]
+    },
+    {
+      "path": "gme/assets/internal/import/0b/0bd122b70.d6dcd.json",
+      "sha256": "af8e96b7af4d31eca1ab1118378cffe3fe0b250b99b1334e428acf32da7e2ad4",
+      "bytes": 651364,
+      "original_url": "https://uat-wbgame.jlfafafa3.com/gme/assets/internal/import/0b/0bd122b70.d6dcd.json",
+      "sources": [
+        {
+          "session": "20261204-093558-55212f9c",
+          "cached_from": null
+        },
+        {
+          "session": "20261204-094222-f98d239a",
+          "cached_from": "20261204-093558-55212f9c"
+        }
+      ]
+    },
+    {
+      "path": "gme/src/zip-bundler/fflate.min.fdb1f.js",
+      "sha256": "c1579c273b25f2e745d5ec0dd8dd90dba8c5e6767965f720200758b881871745",
+      "bytes": 58754,
+      "original_url": "https://uat-wbgame.jlfafafa3.com/gme/src/zip-bundler/fflate.min.fdb1f.js",
+      "sources": [
+        {
+          "session": "20261204-093558-55212f9c",
+          "cached_from": null
+        },
+        {
+          "session": "20261204-094222-f98d239a",
+          "cached_from": "20261204-093558-55212f9c"
+        }
+      ]
+    },
+    {
+      "path": "gme/assets/main/native/11/11128fc92.4968b.astc",
+      "sha256": "a4153e34c7d303f9d266caf22b69b1b148d72eb5faeaee6bcb79c0fa7d8b96a0",
+      "bytes": 40752,
+      "original_url": "https://uat-wbgame.jlfafafa3.com/gme/assets/main/native/11/11128fc92.4968b.astc",
+      "sources": [
+        {
+          "session": "20261204-093558-55212f9c",
+          "cached_from": null
+        },
+        {
+          "session": "20261204-094222-f98d239a",
+          "cached_from": "20261204-093558-55212f9c"
+        }
+      ]
+    },
+    {
+      "path": "gme/assets/main/native/84/841f0631-b2ed-4b29-b6f5-97f2a12d44a9.2ccfb.astc",
+      "sha256": "641fc96f41590b2fdb54fff1853dfe85e7b4a3253b9c05164b3101bb23fc5a92",
+      "bytes": 180112,
+      "original_url": "https://uat-wbgame.jlfafafa3.com/gme/assets/main/native/84/841f0631-b2ed-4b29-b6f5-97f2a12d44a9.2ccfb.astc",
+      "sources": [
+        {
+          "session": "20261204-093558-55212f9c",
+          "cached_from": null
+        },
+        {
+          "session": "20261204-094222-f98d239a",
+          "cached_from": "20261204-093558-55212f9c"
+        }
+      ]
+    },
+    {
+      "path": "gme/assets/main/native/d0/d05f311c-dbf4-4bc7-8c26-2705b04c10f7.2c2f6.astc",
+      "sha256": "377c5822443c374033766e0efe8b1b78b51af046f95b8b404ff0b2e8f55c3f21",
+      "bytes": 180112,
+      "original_url": "https://uat-wbgame.jlfafafa3.com/gme/assets/main/native/d0/d05f311c-dbf4-4bc7-8c26-2705b04c10f7.2c2f6.astc",
+      "sources": [
+        {
+          "session": "20261204-093558-55212f9c",
+          "cached_from": null
+        },
+        {
+          "session": "20261204-094222-f98d239a",
+          "cached_from": "20261204-093558-55212f9c"
+        }
+      ]
+    },
+    {
+      "path": "astarte2/3.6/web-mobile/assets/versions.json",
+      "sha256": "c8fa4517f98e322e56afcbe40023a2d740c3f3590cbdee128bdcc8bd42311d7e",
+      "bytes": 520,
+      "original_url": "https://uat-wbgame.jlfafafa3.com/astarte2/3.6/web-mobile/assets/versions.json",
+      "sources": [
+        {
+          "session": "20261204-093558-55212f9c",
+          "cached_from": null
+        },
+        {
+          "session": "20261204-094222-f98d239a",
+          "cached_from": "20261204-093558-55212f9c"
+        }
+      ]
+    },
+    {
+      "path": "astarte2/3.6/web-mobile/src/chunks/bundle.83310.js",
+      "sha256": "30228883611422182d5c9c0f3690b8ade1dc36847c4285c45117f3d816dfbbd1",
+      "bytes": 905037,
+      "original_url": "https://uat-wbgame.jlfafafa3.com/astarte2/3.6/web-mobile/src/chunks/bundle.83310.js",
+      "sources": [
+        {
+          "session": "20261204-093558-55212f9c",
+          "cached_from": null
+        },
+        {
+          "session": "20261204-094222-f98d239a",
+          "cached_from": "20261204-093558-55212f9c"
+        }
+      ]
+    },
+    {
+      "path": "astarte2/3.6/web-mobile/assets/jiliMain/index.632b0.js",
+      "sha256": "321ad88cd4287a98e5977c68dbdc0228f09dd06281c292faddff00e9cfaacdd1",
+      "bytes": 603,
+      "original_url": "https://uat-wbgame.jlfafafa3.com/astarte2/3.6/web-mobile/assets/jiliMain/index.632b0.js",
+      "sources": [
+        {
+          "session": "20261204-093558-55212f9c",
+          "cached_from": null
+        },
+        {
+          "session": "20261204-094222-f98d239a",
+          "cached_from": "20261204-093558-55212f9c"
+        }
+      ]
+    },
+    {
+      "path": "astarte2/3.6/web-mobile/assets/extra/config.4b8ec.json",
+      "sha256": "b99986cc598c43ee899524ce4febebf21c03774f577349cd2bd9a3e6b43b531e",
+      "bytes": 4670,
+      "original_url": "https://uat-wbgame.jlfafafa3.com/astarte2/3.6/web-mobile/assets/extra/config.4b8ec.json",
+      "sources": [
+        {
+          "session": "20261204-093558-55212f9c",
+          "cached_from": null
+        },
+        {
+          "session": "20261204-094222-f98d239a",
+          "cached_from": "20261204-093558-55212f9c"
+        }
+      ]
+    },
+    {
+      "path": "astarte2/3.6/web-mobile/assets/other/config.cc7c8.json",
+      "sha256": "4466902e730151a9d0700454d04e519c76dc66005105e166217f6d22e6af7f59",
+      "bytes": 17356,
+      "original_url": "https://uat-wbgame.jlfafafa3.com/astarte2/3.6/web-mobile/assets/other/config.cc7c8.json",
+      "sources": [
+        {
+          "session": "20261204-093558-55212f9c",
+          "cached_from": null
+        },
+        {
+          "session": "20261204-094222-f98d239a",
+          "cached_from": "20261204-093558-55212f9c"
+        }
+      ]
+    },
+    {
+      "path": "astarte2/3.6/web-mobile/assets/cn/config.e325d.json",
+      "sha256": "44d73bc37ec189698f028666b5e6faef0bc62af5d388ca6b737e892eef2bdbfc",
+      "bytes": 29307,
+      "original_url": "https://uat-wbgame.jlfafafa3.com/astarte2/3.6/web-mobile/assets/cn/config.e325d.json",
+      "sources": [
+        {
+          "session": "20261204-093558-55212f9c",
+          "cached_from": null
+        },
+        {
+          "session": "20261204-094222-f98d239a",
+          "cached_from": "20261204-093558-55212f9c"
+        }
+      ]
+    },
+    {
+      "path": "astarte2/3.6/web-mobile/assets/jiliMain/config.632b0.json",
+      "sha256": "4ab3fe3b49463cfdab2ae282ff160549d67645a6c52eddef8e3ac0b8484a4d75",
+      "bytes": 114553,
+      "original_url": "https://uat-wbgame.jlfafafa3.com/astarte2/3.6/web-mobile/assets/jiliMain/config.632b0.json",
+      "sources": [
+        {
+          "session": "20261204-093558-55212f9c",
+          "cached_from": null
+        },
+        {
+          "session": "20261204-094222-f98d239a",
+          "cached_from": "20261204-093558-55212f9c"
+        }
+      ]
+    },
+    {
+      "path": "astarte2/3.6/web-mobile/assets/extra/index.4b8ec.js",
+      "sha256": "b0955f7ef296a243a21a25bdce81d5e0ddc8d46429dca139b808ba5617c6b826",
+      "bytes": 137586,
+      "original_url": "https://uat-wbgame.jlfafafa3.com/astarte2/3.6/web-mobile/assets/extra/index.4b8ec.js",
+      "sources": [
+        {
+          "session": "20261204-093558-55212f9c",
+          "cached_from": null
+        },
+        {
+          "session": "20261204-094222-f98d239a",
+          "cached_from": "20261204-093558-55212f9c"
+        }
+      ]
+    },
+    {
+      "path": "astarte2/3.6/web-mobile/assets/cn/index.e325d.js",
+      "sha256": "ec3b78ae423b789f5e75648da30be09375687c89cf2876ad019a6baeedc5f9b8",
+      "bytes": 585,
+      "original_url": "https://uat-wbgame.jlfafafa3.com/astarte2/3.6/web-mobile/assets/cn/index.e325d.js",
+      "sources": [
+        {
+          "session": "20261204-093558-55212f9c",
+          "cached_from": null
+        },
+        {
+          "session": "20261204-094222-f98d239a",
+          "cached_from": "20261204-093558-55212f9c"
+        }
+      ]
+    },
+    {
+      "path": "astarte2/3.6/web-mobile/assets/jili/config.6be37.json",
+      "sha256": "ec127ce483b198c79f353aededbbcb2b1f4c0dc2aa796e659f3015a8cf2e6429",
+      "bytes": 183444,
+      "original_url": "https://uat-wbgame.jlfafafa3.com/astarte2/3.6/web-mobile/assets/jili/config.6be37.json",
+      "sources": [
+        {
+          "session": "20261204-093558-55212f9c",
+          "cached_from": null
+        },
+        {
+          "session": "20261204-094222-f98d239a",
+          "cached_from": "20261204-093558-55212f9c"
+        }
+      ]
+    },
+    {
+      "path": "astarte2/3.6/web-mobile/assets/jiliMain/jiliMain.632b0.zip",
+      "sha256": "407b6f8fd930f1c34e89c546788887d5029af2b0ae7c91819035ed5fcdf1289b",
+      "bytes": 295739,
+      "original_url": "https://uat-wbgame.jlfafafa3.com/astarte2/3.6/web-mobile/assets/jiliMain/jiliMain.632b0.zip",
+      "sources": [
+        {
+          "session": "20261204-093558-55212f9c",
+          "cached_from": null
+        },
+        {
+          "session": "20261204-094222-f98d239a",
+          "cached_from": "20261204-093558-55212f9c"
+        }
+      ]
+    },
+    {
+      "path": "astarte2/3.6/web-mobile/assets/jili/index.6be37.js",
+      "sha256": "02cafe51e6346b5c952d6a1549f5d6a5ba921df23929358c2677e574f9330971",
+      "bytes": 591,
+      "original_url": "https://uat-wbgame.jlfafafa3.com/astarte2/3.6/web-mobile/assets/jili/index.6be37.js",
+      "sources": [
+        {
+          "session": "20261204-093558-55212f9c",
+          "cached_from": null
+        },
+        {
+          "session": "20261204-094222-f98d239a",
+          "cached_from": "20261204-093558-55212f9c"
+        }
+      ]
+    },
+    {
+      "path": "astarte2/3.6/web-mobile/assets/other/index.cc7c8.js",
+      "sha256": "2e1708613ed59658a310d433e0c9e02026b4c9ef0a9e8cb7baead18f7ce42979",
+      "bytes": 4573151,
+      "original_url": "https://uat-wbgame.jlfafafa3.com/astarte2/3.6/web-mobile/assets/other/index.cc7c8.js",
+      "sources": [
+        {
+          "session": "20261204-093558-55212f9c",
+          "cached_from": null
+        },
+        {
+          "session": "20261204-094222-f98d239a",
+          "cached_from": "20261204-093558-55212f9c"
+        }
+      ]
+    },
+    {
+      "path": "astarte2/3.6/web-mobile/assets/jiliMain/import/0a/0a6d77910.060db.json",
+      "sha256": "a593f33bfd416ebac22980b8f33d46637fbb75c9a3facaa0b46d8e0e210bc192",
+      "bytes": 1064590,
+      "original_url": "https://uat-wbgame.jlfafafa3.com/astarte2/3.6/web-mobile/assets/jiliMain/import/0a/0a6d77910.060db.json",
+      "sources": [
+        {
+          "session": "20261204-093558-55212f9c",
+          "cached_from": null
+        },
+        {
+          "session": "20261204-094222-f98d239a",
+          "cached_from": "20261204-093558-55212f9c"
+        }
+      ]
+    },
+    {
+      "path": "gme/assets/game/import/0b/0bf0e4819.09551.json",
+      "sha256": "68d8567f0c02c2aa38d4e23e1b0a7b21f18910aa2f71f7e723207c88f8f47841",
+      "bytes": 2695072,
+      "original_url": "https://uat-wbgame.jlfafafa3.com/gme/assets/game/import/0b/0bf0e4819.09551.json",
+      "sources": [
+        {
+          "session": "20261204-093558-55212f9c",
+          "cached_from": null
+        },
+        {
+          "session": "20261204-094222-f98d239a",
+          "cached_from": "20261204-093558-55212f9c"
+        }
+      ]
+    },
+    {
+      "path": "astarte2/3.6/web-mobile/assets/extra/import/07/077aa0e2e.cf854.json",
+      "sha256": "d17f34d2b2fc6220a50b85f9c88ee0d951fd050dfc38192a70be75fe8024d870",
+      "bytes": 24353,
+      "original_url": "https://uat-wbgame.jlfafafa3.com/astarte2/3.6/web-mobile/assets/extra/import/07/077aa0e2e.cf854.json",
+      "sources": [
+        {
+          "session": "20261204-093558-55212f9c",
+          "cached_from": null
+        },
+        {
+          "session": "20261204-094222-f98d239a",
+          "cached_from": "20261204-093558-55212f9c"
+        }
+      ]
+    },
+    {
+      "path": "astarte2/3.6/web-mobile/assets/jiliMain/native/15/1508a92e0.3d169.astc",
+      "sha256": "1f878143297d3209204be90eafeac5e98e5c5f95d5151ff05bee6aa0a1640118",
+      "bytes": 66576,
+      "original_url": "https://uat-wbgame.jlfafafa3.com/astarte2/3.6/web-mobile/assets/jiliMain/native/15/1508a92e0.3d169.astc",
+      "sources": [
+        {
+          "session": "20261204-093558-55212f9c",
+          "cached_from": null
+        },
+        {
+          "session": "20261204-094222-f98d239a",
+          "cached_from": "20261204-093558-55212f9c"
+        }
+      ]
+    },
+    {
+      "path": "astarte2/3.6/web-mobile/assets/jiliMain/native/1c/1c2526437.2403e.astc",
+      "sha256": "e743ff6013711c993ba1bfefe409ce9fcc44756b68b0031dc04fa5c7e54a1bf0",
+      "bytes": 265408,
+      "original_url": "https://uat-wbgame.jlfafafa3.com/astarte2/3.6/web-mobile/assets/jiliMain/native/1c/1c2526437.2403e.astc",
+      "sources": [
+        {
+          "session": "20261204-093558-55212f9c",
+          "cached_from": null
+        },
+        {
+          "session": "20261204-094222-f98d239a",
+          "cached_from": "20261204-093558-55212f9c"
+        }
+      ]
+    },
+    {
+      "path": "astarte2/3.6/web-mobile/assets/extra/native/7d/7d8f9b89-4fd1-4c9f-a3ab-38ec7cded7ca.cea68.png",
+      "sha256": "83c9b8ce1937570a40bcedde29457a4ab7865ca1db23a46d2d68e6b1949f3c28",
+      "bytes": 82,
+      "original_url": "https://uat-wbgame.jlfafafa3.com/astarte2/3.6/web-mobile/assets/extra/native/7d/7d8f9b89-4fd1-4c9f-a3ab-38ec7cded7ca.cea68.png",
+      "sources": [
+        {
+          "session": "20261204-093558-55212f9c",
+          "cached_from": null
+        },
+        {
+          "session": "20261204-094222-f98d239a",
+          "cached_from": "20261204-093558-55212f9c"
+        }
+      ]
+    },
+    {
+      "path": "astarte2/3.6/web-mobile/assets/jiliMain/native/46/4662ccfe-365b-4bc8-ac00-233b4513f956.955ab.png",
+      "sha256": "7b6b499ba45147824e33403105038b4007093bdc77f2cf74cebc976f25012836",
+      "bytes": 2053,
+      "original_url": "https://uat-wbgame.jlfafafa3.com/astarte2/3.6/web-mobile/assets/jiliMain/native/46/4662ccfe-365b-4bc8-ac00-233b4513f956.955ab.png",
+      "sources": [
+        {
+          "session": "20261204-093558-55212f9c",
+          "cached_from": null
+        },
+        {
+          "session": "20261204-094222-f98d239a",
+          "cached_from": "20261204-093558-55212f9c"
+        }
+      ]
+    },
+    {
+      "path": "gme/assets/game/native/12/12eef59d0.cf8a4.astc",
+      "sha256": "65bc366f6179f03b5e0749bb7a230ee33a3c1cc80e6685e278bb81d0a9e88205",
+      "bytes": 462416,
+      "original_url": "https://uat-wbgame.jlfafafa3.com/gme/assets/game/native/12/12eef59d0.cf8a4.astc",
+      "sources": [
+        {
+          "session": "20261204-093558-55212f9c",
+          "cached_from": null
+        },
+        {
+          "session": "20261204-094222-f98d239a",
+          "cached_from": "20261204-093558-55212f9c"
+        }
+      ]
+    },
+    {
+      "path": "gme/assets/game/import/c2/c2f9f463-a98e-45df-b26c-a16c4b90d4b9.8c864.cconb",
+      "sha256": "b2f9a21a770ed2c678aa71c94e4f8b252e83f5e5a8d890f20f700759db3548e1",
+      "bytes": 116416,
+      "original_url": "https://uat-wbgame.jlfafafa3.com/gme/assets/game/import/c2/c2f9f463-a98e-45df-b26c-a16c4b90d4b9.8c864.cconb",
+      "sources": [
+        {
+          "session": "20261204-093558-55212f9c",
+          "cached_from": null
+        },
+        {
+          "session": "20261204-094222-f98d239a",
+          "cached_from": "20261204-093558-55212f9c"
+        }
+      ]
+    },
+    {
+      "path": "astarte2/3.6/web-mobile/assets/jiliMain/native/16/168b05255.d75c6.astc",
+      "sha256": "98777070ece603f034003a964985229b266e59730a25a8fa9315fd2326d87bf9",
+      "bytes": 6896,
+      "original_url": "https://uat-wbgame.jlfafafa3.com/astarte2/3.6/web-mobile/assets/jiliMain/native/16/168b05255.d75c6.astc",
+      "sources": [
+        {
+          "session": "20261204-093558-55212f9c",
+          "cached_from": null
+        },
+        {
+          "session": "20261204-094222-f98d239a",
+          "cached_from": "20261204-093558-55212f9c"
+        }
+      ]
+    },
+    {
+      "path": "gme/assets/game/native/0b/0b2c7d74-b09f-4423-a1f6-bc91e5b58db3.c9e82.astc",
+      "sha256": "86cef2a747ac49969f1532af10b71c1c77c55dcd38a122250293c0499edf2957",
+      "bytes": 37312,
+      "original_url": "https://uat-wbgame.jlfafafa3.com/gme/assets/game/native/0b/0b2c7d74-b09f-4423-a1f6-bc91e5b58db3.c9e82.astc",
+      "sources": [
+        {
+          "session": "20261204-093558-55212f9c",
+          "cached_from": null
+        },
+        {
+          "session": "20261204-094222-f98d239a",
+          "cached_from": "20261204-093558-55212f9c"
+        }
+      ]
+    },
+    {
+      "path": "gme/assets/game/import/06/0629b9e6-43f1-4a25-a9e8-1457b9ee4dc5.092c2.cconb",
+      "sha256": "3765fdfcebefb87ced24c06010ccc406a47169c487a553f08095048a7cf8c42e",
+      "bytes": 225938,
+      "original_url": "https://uat-wbgame.jlfafafa3.com/gme/assets/game/import/06/0629b9e6-43f1-4a25-a9e8-1457b9ee4dc5.092c2.cconb",
+      "sources": [
+        {
+          "session": "20261204-093558-55212f9c",
+          "cached_from": null
+        },
+        {
+          "session": "20261204-094222-f98d239a",
+          "cached_from": "20261204-093558-55212f9c"
+        }
+      ]
+    },
+    {
+      "path": "astarte2/3.6/web-mobile/assets/jiliMain/native/fd/fd3fa279-31ec-4644-b450-64a7e2f59dc0.0526a/TTF_BasicFont_Bold.ttf",
+      "sha256": "1dbc66b940e5d7478810d3b0fb3d9264107b9a790e14ef70ebfbacb7e5bce8c8",
+      "bytes": 31052,
+      "original_url": "https://uat-wbgame.jlfafafa3.com/astarte2/3.6/web-mobile/assets/jiliMain/native/fd/fd3fa279-31ec-4644-b450-64a7e2f59dc0.0526a/TTF_BasicFont_Bold.ttf",
+      "sources": [
+        {
+          "session": "20261204-093558-55212f9c",
+          "cached_from": null
+        },
+        {
+          "session": "20261204-094222-f98d239a",
+          "cached_from": "20261204-093558-55212f9c"
+        }
+      ]
+    },
+    {
+      "path": "astarte2/3.6/web-mobile/assets/jiliMain/native/6e/6e3b2203-4f59-470e-94c8-658c03af3e66.aa298/TTF_Malicious_Moonlight_Regular.ttf",
+      "sha256": "165cc4058788b44cc887bd73a993baf50cdb9e53653c267bd7fe15ca97f59740",
+      "bytes": 158548,
+      "original_url": "https://uat-wbgame.jlfafafa3.com/astarte2/3.6/web-mobile/assets/jiliMain/native/6e/6e3b2203-4f59-470e-94c8-658c03af3e66.aa298/TTF_Malicious_Moonlight_Regular.ttf",
+      "sources": [
+        {
+          "session": "20261204-093558-55212f9c",
+          "cached_from": null
+        },
+        {
+          "session": "20261204-094222-f98d239a",
+          "cached_from": "20261204-093558-55212f9c"
+        }
+      ]
+    },
+    {
+      "path": "astarte2/3.6/web-mobile/assets/jiliMain/native/1c/1cf8af83e.51784.astc",
+      "sha256": "06d3e1790906dcb87c21b8dd38709f18d7ecb074fcc6b0046575df9498dd58c6",
+      "bytes": 4608,
+      "original_url": "https://uat-wbgame.jlfafafa3.com/astarte2/3.6/web-mobile/assets/jiliMain/native/1c/1cf8af83e.51784.astc",
+      "sources": [
+        {
+          "session": "20261204-093558-55212f9c",
+          "cached_from": null
+        },
+        {
+          "session": "20261204-094222-f98d239a",
+          "cached_from": "20261204-093558-55212f9c"
+        }
+      ]
+    },
+    {
+      "path": "astarte2/3.6/web-mobile/assets/jiliMain/native/11/119c9384c.39d24.astc",
+      "sha256": "c3791b5c8b7226730e8de7423c7a2ecdf5ab96dc760243f049f624198273e567",
+      "bytes": 11776,
+      "original_url": "https://uat-wbgame.jlfafafa3.com/astarte2/3.6/web-mobile/assets/jiliMain/native/11/119c9384c.39d24.astc",
+      "sources": [
+        {
+          "session": "20261204-093558-55212f9c",
+          "cached_from": null
+        },
+        {
+          "session": "20261204-094222-f98d239a",
+          "cached_from": "20261204-093558-55212f9c"
+        }
+      ]
+    },
+    {
+      "path": "astarte2/3.6/web-mobile/assets/jiliMain/native/18/186559350.1db69.astc",
+      "sha256": "fec2fb2a2d09f5db6a7d2afd27db3685fbc29d8359e927489e9e984501f9cc4f",
+      "bytes": 192656,
+      "original_url": "https://uat-wbgame.jlfafafa3.com/astarte2/3.6/web-mobile/assets/jiliMain/native/18/186559350.1db69.astc",
+      "sources": [
+        {
+          "session": "20261204-093558-55212f9c",
+          "cached_from": null
+        },
+        {
+          "session": "20261204-094222-f98d239a",
+          "cached_from": "20261204-093558-55212f9c"
+        }
+      ]
+    },
+    {
+      "path": "smallicon/lang/zh-CN/strings.json",
+      "sha256": "6b63e479a827422f17f00720fdc82fbf6b84346fcfe0123d593e631134562bba",
+      "bytes": 145874,
+      "original_url": "https://uat-wbgame.jlfafafa3.com/smallicon/lang/zh-CN/strings.json",
+      "sources": [
+        {
+          "session": "20261204-093558-55212f9c",
+          "cached_from": null
+        },
+        {
+          "session": "20261204-094222-f98d239a",
+          "cached_from": "20261204-093558-55212f9c"
+        }
+      ]
+    },
+    {
+      "path": "astarte2/3.6/web-mobile/assets/extra/native/b7/b730527c-3233-41c2-aaf7-7cdab58f9749.cdbc9.png",
+      "sha256": "428698a9cd4c031962c9f5defd15057fd1f20273dc3cd6eddcbd2ce14c4057d8",
+      "bytes": 158,
+      "original_url": "https://uat-wbgame.jlfafafa3.com/astarte2/3.6/web-mobile/assets/extra/native/b7/b730527c-3233-41c2-aaf7-7cdab58f9749.cdbc9.png",
+      "sources": [
+        {
+          "session": "20261204-093558-55212f9c",
+          "cached_from": null
+        },
+        {
+          "session": "20261204-094222-f98d239a",
+          "cached_from": "20261204-093558-55212f9c"
+        }
+      ]
+    },
+    {
+      "path": "astarte2/3.6/web-mobile/assets/jiliMain/native/47/47231194-2b9f-4e69-bc81-dafd9c61d5a4.be4c7.png",
+      "sha256": "76ebb59620f0a591bfafe6f529299a1f15098ff713ea16778872f850eea49800",
+      "bytes": 4273,
+      "original_url": "https://uat-wbgame.jlfafafa3.com/astarte2/3.6/web-mobile/assets/jiliMain/native/47/47231194-2b9f-4e69-bc81-dafd9c61d5a4.be4c7.png",
+      "sources": [
+        {
+          "session": "20261204-093558-55212f9c",
+          "cached_from": null
+        },
+        {
+          "session": "20261204-094222-f98d239a",
+          "cached_from": "20261204-093558-55212f9c"
+        }
+      ]
+    },
+    {
+      "path": "gme/assets/game/game.b26cd.zip",
+      "sha256": "cb8f11f2246f5f17d5ffa398ceb1ecf717774a424fbb91c813c4f49842f4f756",
+      "bytes": 67111,
+      "original_url": "https://uat-wbgame.jlfafafa3.com/gme/assets/game/game.b26cd.zip",
+      "sources": [
+        {
+          "session": "20261204-093558-55212f9c",
+          "cached_from": null
+        },
+        {
+          "session": "20261204-094222-f98d239a",
+          "cached_from": "20261204-093558-55212f9c"
+        }
+      ]
+    },
+    {
+      "path": "astarte2/3.6/web-mobile/assets/jili/jili.6be37.zip",
+      "sha256": "63491d2cc469a9693e0187dea06db9b4d18e9aade1034362dbdf982eb60a7aac",
+      "bytes": 687486,
+      "original_url": "https://uat-wbgame.jlfafafa3.com/astarte2/3.6/web-mobile/assets/jili/jili.6be37.zip",
+      "sources": [
+        {
+          "session": "20261204-093558-55212f9c",
+          "cached_from": null
+        },
+        {
+          "session": "20261204-094222-f98d239a",
+          "cached_from": "20261204-093558-55212f9c"
+        }
+      ]
+    },
+    {
+      "path": "astarte2/3.6/web-mobile/assets/cn/import/09/0929319d3.f7681.json",
+      "sha256": "cbd57f0eb606c74dcdf6c8cfbc63e816a5c8669d9d1286e9878307b878564da6",
+      "bytes": 92209,
+      "original_url": "https://uat-wbgame.jlfafafa3.com/astarte2/3.6/web-mobile/assets/cn/import/09/0929319d3.f7681.json",
+      "sources": [
+        {
+          "session": "20261204-093558-55212f9c",
+          "cached_from": null
+        },
+        {
+          "session": "20261204-094222-f98d239a",
+          "cached_from": "20261204-093558-55212f9c"
+        }
+      ]
+    },
+    {
+      "path": "gme/assets/game/native/1c/1c08b0780.1e055.astc",
+      "sha256": "c94371fd9235c4e9b61282f33eaf8c540778d268606ea95fbc84f3bfbf253cda",
+      "bytes": 134656,
+      "original_url": "https://uat-wbgame.jlfafafa3.com/gme/assets/game/native/1c/1c08b0780.1e055.astc",
+      "sources": [
+        {
+          "session": "20261204-093558-55212f9c",
+          "cached_from": null
+        },
+        {
+          "session": "20261204-094222-f98d239a",
+          "cached_from": "20261204-093558-55212f9c"
+        }
+      ]
+    },
+    {
+      "path": "astarte2/3.6/web-mobile/assets/jiliMain/native/3c/3ca95754-cbb4-4074-ad9a-4fa5fa15746f.55a97.png",
+      "sha256": "ee89b9d8b25490be91f109bc9bbc9035322837355a5c8b77cbedc2fe8cbd1070",
+      "bytes": 2098,
+      "original_url": "https://uat-wbgame.jlfafafa3.com/astarte2/3.6/web-mobile/assets/jiliMain/native/3c/3ca95754-cbb4-4074-ad9a-4fa5fa15746f.55a97.png",
+      "sources": [
+        {
+          "session": "20261204-093558-55212f9c",
+          "cached_from": null
+        },
+        {
+          "session": "20261204-094222-f98d239a",
+          "cached_from": "20261204-093558-55212f9c"
+        }
+      ]
+    },
+    {
+      "path": "astarte2/3.6/web-mobile/assets/jiliMain/native/f7/f7923284-9323-49af-87b2-9fc7fe77221c.b251f.png",
+      "sha256": "25ba07f7da6753c8f1b6e3a385a11b7389d7a81521d3656bc881cabebb09c56d",
+      "bytes": 13820,
+      "original_url": "https://uat-wbgame.jlfafafa3.com/astarte2/3.6/web-mobile/assets/jiliMain/native/f7/f7923284-9323-49af-87b2-9fc7fe77221c.b251f.png",
+      "sources": [
+        {
+          "session": "20261204-093558-55212f9c",
+          "cached_from": null
+        },
+        {
+          "session": "20261204-094222-f98d239a",
+          "cached_from": "20261204-093558-55212f9c"
+        }
+      ]
+    },
+    {
+      "path": "astarte2/3.6/web-mobile/assets/extra/native/95/951249e0-9f16-456d-8b85-a6ca954da16b.c06a9.png",
+      "sha256": "44b670047e5d34fc09f3e8538e8945445bc1bb913d6f21d7ac4e06b18c2e172b",
+      "bytes": 1050,
+      "original_url": "https://uat-wbgame.jlfafafa3.com/astarte2/3.6/web-mobile/assets/extra/native/95/951249e0-9f16-456d-8b85-a6ca954da16b.c06a9.png",
+      "sources": [
+        {
+          "session": "20261204-093558-55212f9c",
+          "cached_from": null
+        },
+        {
+          "session": "20261204-094222-f98d239a",
+          "cached_from": "20261204-093558-55212f9c"
+        }
+      ]
+    },
+    {
+      "path": "astarte2/3.6/web-mobile/assets/extra/native/54/544e49d6-3f05-4fa8-9a9e-091f98fc2ce8.83fcc.png",
+      "sha256": "132fda6a4b38333dcb471f09be05aed43d01b83dcc7a09c168b5629cdee31865",
+      "bytes": 1114,
+      "original_url": "https://uat-wbgame.jlfafafa3.com/astarte2/3.6/web-mobile/assets/extra/native/54/544e49d6-3f05-4fa8-9a9e-091f98fc2ce8.83fcc.png",
+      "sources": [
+        {
+          "session": "20261204-093558-55212f9c",
+          "cached_from": null
+        },
+        {
+          "session": "20261204-094222-f98d239a",
+          "cached_from": "20261204-093558-55212f9c"
+        }
+      ]
+    },
+    {
+      "path": "astarte2/3.6/web-mobile/assets/extra/native/20/20835ba4-6145-4fbc-a58a-051ce700aa3e.90cf4.png",
+      "sha256": "5e3e931db260d0f43c2f5fd0ea791fbdc25923a8c14fcd6b0912581cd893f96d",
+      "bytes": 1082,
+      "original_url": "https://uat-wbgame.jlfafafa3.com/astarte2/3.6/web-mobile/assets/extra/native/20/20835ba4-6145-4fbc-a58a-051ce700aa3e.90cf4.png",
+      "sources": [
+        {
+          "session": "20261204-093558-55212f9c",
+          "cached_from": null
+        },
+        {
+          "session": "20261204-094222-f98d239a",
+          "cached_from": "20261204-093558-55212f9c"
+        }
+      ]
+    },
+    {
+      "path": "astarte2/3.6/web-mobile/assets/cn/native/13/1352bfd7b.82843.astc",
+      "sha256": "0aca86874c198920d94d17c92f480eb1d06acc9c1634dd6d9b662e2dc9ea00c2",
+      "bytes": 112192,
+      "original_url": "https://uat-wbgame.jlfafafa3.com/astarte2/3.6/web-mobile/assets/cn/native/13/1352bfd7b.82843.astc",
+      "sources": [
+        {
+          "session": "20261204-093558-55212f9c",
+          "cached_from": null
+        },
+        {
+          "session": "20261204-094222-f98d239a",
+          "cached_from": "20261204-093558-55212f9c"
+        }
+      ]
+    },
+    {
+      "path": "astarte2/3.6/web-mobile/assets/extra/native/57/57520716-48c8-4a19-8acf-41c9f8777fb0.6d3cf.png",
+      "sha256": "328da1766915cb2c5db06827a48effc993bcf876e67b8412719a8ecae36e5dff",
+      "bytes": 1633,
+      "original_url": "https://uat-wbgame.jlfafafa3.com/astarte2/3.6/web-mobile/assets/extra/native/57/57520716-48c8-4a19-8acf-41c9f8777fb0.6d3cf.png",
+      "sources": [
+        {
+          "session": "20261204-093558-55212f9c",
+          "cached_from": null
+        },
+        {
+          "session": "20261204-094222-f98d239a",
+          "cached_from": "20261204-093558-55212f9c"
+        }
+      ]
+    },
+    {
+      "path": "astarte2/3.6/web-mobile/assets/jiliMain/native/fe/fe093c4a-412f-4ce9-8bd1-41cf8308c119.08675/TTF_BasicFont_Normal.ttf",
+      "sha256": "4737b61d9d64c09edec9f3696b1f6aa8f9937a5f17497d8ae21e3458d74b78d1",
+      "bytes": 57212,
+      "original_url": "https://uat-wbgame.jlfafafa3.com/astarte2/3.6/web-mobile/assets/jiliMain/native/fe/fe093c4a-412f-4ce9-8bd1-41cf8308c119.08675/TTF_BasicFont_Normal.ttf",
+      "sources": [
+        {
+          "session": "20261204-093558-55212f9c",
+          "cached_from": null
+        },
+        {
+          "session": "20261204-094222-f98d239a",
+          "cached_from": "20261204-093558-55212f9c"
+        }
+      ]
+    },
+    {
+      "path": "astarte2/3.6/web-mobile/assets/extra/native/ff/ffb88a8f-af62-48f4-8f1d-3cb606443a43.6d707.png",
+      "sha256": "5d2e0481ed979890a79295427b5e219ab24f41cdb4129da753b7b8a475de3658",
+      "bytes": 1187,
+      "original_url": "https://uat-wbgame.jlfafafa3.com/astarte2/3.6/web-mobile/assets/extra/native/ff/ffb88a8f-af62-48f4-8f1d-3cb606443a43.6d707.png",
+      "sources": [
+        {
+          "session": "20261204-093558-55212f9c",
+          "cached_from": null
+        },
+        {
+          "session": "20261204-094222-f98d239a",
+          "cached_from": "20261204-093558-55212f9c"
+        }
+      ]
+    },
+    {
+      "path": "astarte2/3.6/web-mobile/assets/jiliMain/native/19/19feb5565.b8d4e.astc",
+      "sha256": "bc6972cbda2c6553823ef2093e268a92f0f3ee576c935d7627afe3e7e1fa7057",
+      "bytes": 39232,
+      "original_url": "https://uat-wbgame.jlfafafa3.com/astarte2/3.6/web-mobile/assets/jiliMain/native/19/19feb5565.b8d4e.astc",
+      "sources": [
+        {
+          "session": "20261204-093558-55212f9c",
+          "cached_from": null
+        },
+        {
+          "session": "20261204-094222-f98d239a",
+          "cached_from": "20261204-093558-55212f9c"
+        }
+      ]
+    },
+    {
+      "path": "gme/assets/game/native/1a/1a1a11670.ec298.astc",
+      "sha256": "6b1c5500e6ee346ef55ef54b77d3ce9818c21f35d949f7754a9df969d374bd95",
+      "bytes": 24944,
+      "original_url": "https://uat-wbgame.jlfafafa3.com/gme/assets/game/native/1a/1a1a11670.ec298.astc",
+      "sources": [
+        {
+          "session": "20261204-093558-55212f9c",
+          "cached_from": null
+        },
+        {
+          "session": "20261204-094222-f98d239a",
+          "cached_from": "20261204-093558-55212f9c"
+        }
+      ]
+    },
+    {
+      "path": "astarte2/3.6/web-mobile/assets/cn/native/13/135c3331e.56208.astc",
+      "sha256": "b987a90e74c9ff324fe896ff13f61890a528e344e87c6bc1d1bb80c461d7edbd",
+      "bytes": 154640,
+      "original_url": "https://uat-wbgame.jlfafafa3.com/astarte2/3.6/web-mobile/assets/cn/native/13/135c3331e.56208.astc",
+      "sources": [
+        {
+          "session": "20261204-093558-55212f9c",
+          "cached_from": null
+        },
+        {
+          "session": "20261204-094222-f98d239a",
+          "cached_from": "20261204-093558-55212f9c"
+        }
+      ]
+    },
+    {
+      "path": "astarte2/3.6/web-mobile/assets/jili/import/07/07401c15e.522c0.json",
+      "sha256": "b86bcdf2af84c5d7715a13867421acad0b042fafb8874810bec28b8809d9758d",
+      "bytes": 2046620,
+      "original_url": "https://uat-wbgame.jlfafafa3.com/astarte2/3.6/web-mobile/assets/jili/import/07/07401c15e.522c0.json",
+      "sources": [
+        {
+          "session": "20261204-093558-55212f9c",
+          "cached_from": null
+        },
+        {
+          "session": "20261204-094222-f98d239a",
+          "cached_from": "20261204-093558-55212f9c"
+        }
+      ]
+    },
+    {
+      "path": "gme/assets/game/native/3e/3e98e83b-b287-4d75-bf39-3a150cdb3840.bf2eb.astc",
+      "sha256": "5e874bc7a7a2a950aefb8bc09312b28d517e8e65aee4d9efe98f5af9b4453642",
+      "bytes": 556816,
+      "original_url": "https://uat-wbgame.jlfafafa3.com/gme/assets/game/native/3e/3e98e83b-b287-4d75-bf39-3a150cdb3840.bf2eb.astc",
+      "sources": [
+        {
+          "session": "20261204-093558-55212f9c",
+          "cached_from": null
+        },
+        {
+          "session": "20261204-094222-f98d239a",
+          "cached_from": "20261204-093558-55212f9c"
+        }
+      ]
+    },
+    {
+      "path": "gme/assets/game/native/5d/5d5625ce-5e08-4273-b284-83d6cd17ddfc.1d4d2.astc",
+      "sha256": "b096863c8aa6d654fd8597f4ba9320a30ee2e31e1c5d7967644f3a47b081bb9f",
+      "bytes": 460304,
+      "original_url": "https://uat-wbgame.jlfafafa3.com/gme/assets/game/native/5d/5d5625ce-5e08-4273-b284-83d6cd17ddfc.1d4d2.astc",
+      "sources": [
+        {
+          "session": "20261204-093558-55212f9c",
+          "cached_from": null
+        },
+        {
+          "session": "20261204-094222-f98d239a",
+          "cached_from": "20261204-093558-55212f9c"
+        }
+      ]
+    },
+    {
+      "path": "gme/assets/game/native/dc/dc871ece-5eda-49fc-8923-fb5aad1df659.582cc.bin",
+      "sha256": "b244b711aa258180901dea43a9a4ce2d8cfe8e70f540e678d97b5ec84d103866",
+      "bytes": 239805,
+      "original_url": "https://uat-wbgame.jlfafafa3.com/gme/assets/game/native/dc/dc871ece-5eda-49fc-8923-fb5aad1df659.582cc.bin",
+      "sources": [
+        {
+          "session": "20261204-093558-55212f9c",
+          "cached_from": null
+        },
+        {
+          "session": "20261204-094222-f98d239a",
+          "cached_from": "20261204-093558-55212f9c"
+        }
+      ]
+    },
+    {
+      "path": "gme/assets/game/native/fa/faa83d85-7edd-4bb8-b79e-2286f9a76b58.f83cd.astc",
+      "sha256": "d92084c43099971b1f04751336adb29e608141bfc46670e3ace19f9e61ed205d",
+      "bytes": 1293616,
+      "original_url": "https://uat-wbgame.jlfafafa3.com/gme/assets/game/native/fa/faa83d85-7edd-4bb8-b79e-2286f9a76b58.f83cd.astc",
+      "sources": [
+        {
+          "session": "20261204-093558-55212f9c",
+          "cached_from": null
+        },
+        {
+          "session": "20261204-094222-f98d239a",
+          "cached_from": "20261204-093558-55212f9c"
+        }
+      ]
+    },
+    {
+      "path": "gme/assets/game/native/f5/f583a1b1-0de6-43ea-824f-f12de86fe417.258d1.astc",
+      "sha256": "2f868ebc241fa1531542a7cb47cb1eb103e41d29d0b5b97c0870952c53c38ad0",
+      "bytes": 1778896,
+      "original_url": "https://uat-wbgame.jlfafafa3.com/gme/assets/game/native/f5/f583a1b1-0de6-43ea-824f-f12de86fe417.258d1.astc",
+      "sources": [
+        {
+          "session": "20261204-093558-55212f9c",
+          "cached_from": null
+        },
+        {
+          "session": "20261204-094222-f98d239a",
+          "cached_from": "20261204-093558-55212f9c"
+        }
+      ]
+    },
+    {
+      "path": "gme/assets/game/native/6f/6f1b5e02-0e6c-4712-8902-7b75685c516c.80964.bin",
+      "sha256": "48adbd03e25af3723abbedee255aa00d4ea13fb5ee7ee968b5ad2b96d36a8cf4",
+      "bytes": 74640,
+      "original_url": "https://uat-wbgame.jlfafafa3.com/gme/assets/game/native/6f/6f1b5e02-0e6c-4712-8902-7b75685c516c.80964.bin",
+      "sources": [
+        {
+          "session": "20261204-093558-55212f9c",
+          "cached_from": null
+        },
+        {
+          "session": "20261204-094222-f98d239a",
+          "cached_from": "20261204-093558-55212f9c"
+        }
+      ]
+    },
+    {
+      "path": "gme/assets/game/native/46/4688bf58-62bf-46cd-aa9b-5f23062d5b53.41014.bin",
+      "sha256": "b78cc0ab1f718a983639acefac95a27328c0fbb4cd065c881d29f4bd205a5391",
+      "bytes": 970747,
+      "original_url": "https://uat-wbgame.jlfafafa3.com/gme/assets/game/native/46/4688bf58-62bf-46cd-aa9b-5f23062d5b53.41014.bin",
+      "sources": [
+        {
+          "session": "20261204-093558-55212f9c",
+          "cached_from": null
+        },
+        {
+          "session": "20261204-094222-f98d239a",
+          "cached_from": "20261204-093558-55212f9c"
+        }
+      ]
+    },
+    {
+      "path": "gme/assets/game/native/63/63000a02-def7-4247-9398-ea2b2005bdac.8c13c.astc",
+      "sha256": "19bb79478d7e646714282796b81b752f20faa1c194c98abb13b98faa515d19dc",
+      "bytes": 1358800,
+      "original_url": "https://uat-wbgame.jlfafafa3.com/gme/assets/game/native/63/63000a02-def7-4247-9398-ea2b2005bdac.8c13c.astc",
+      "sources": [
+        {
+          "session": "20261204-093558-55212f9c",
+          "cached_from": null
+        },
+        {
+          "session": "20261204-094222-f98d239a",
+          "cached_from": "20261204-093558-55212f9c"
+        }
+      ]
+    },
+    {
+      "path": "gme/assets/game/native/67/67089b7c-a578-4b97-8ee4-c793e2160ff6.6398b.bin",
+      "sha256": "9541c37dfd891e11be3e2cafd2f8846d2efa9415eb763b90684837a9d870d39c",
+      "bytes": 76957,
+      "original_url": "https://uat-wbgame.jlfafafa3.com/gme/assets/game/native/67/67089b7c-a578-4b97-8ee4-c793e2160ff6.6398b.bin",
+      "sources": [
+        {
+          "session": "20261204-093558-55212f9c",
+          "cached_from": null
+        },
+        {
+          "session": "20261204-094222-f98d239a",
+          "cached_from": "20261204-093558-55212f9c"
+        }
+      ]
+    },
+    {
+      "path": "gme/assets/game/native/70/70bba244-b428-4e57-8c56-cd2b4c7afd09.6627c.astc",
+      "sha256": "b12ca759de65fe8188b3fea7b8f82b07d4be0768d5d5fd8e17048b3a4ebe430d",
+      "bytes": 781472,
+      "original_url": "https://uat-wbgame.jlfafafa3.com/gme/assets/game/native/70/70bba244-b428-4e57-8c56-cd2b4c7afd09.6627c.astc",
+      "sources": [
+        {
+          "session": "20261204-093558-55212f9c",
+          "cached_from": null
+        },
+        {
+          "session": "20261204-094222-f98d239a",
+          "cached_from": "20261204-093558-55212f9c"
+        }
+      ]
+    },
+    {
+      "path": "gme/assets/game/native/b4/b437abbc-4c74-4fef-8963-64266603e38c.f594a.astc",
+      "sha256": "ec8e1e9081dd7754db7cdff8ffd9998c1c84dbeb247226dad8c9661784d41432",
+      "bytes": 923696,
+      "original_url": "https://uat-wbgame.jlfafafa3.com/gme/assets/game/native/b4/b437abbc-4c74-4fef-8963-64266603e38c.f594a.astc",
+      "sources": [
+        {
+          "session": "20261204-093558-55212f9c",
+          "cached_from": null
+        },
+        {
+          "session": "20261204-094222-f98d239a",
+          "cached_from": "20261204-093558-55212f9c"
+        }
+      ]
+    },
+    {
+      "path": "gme/assets/game/native/ca/ca649469-698f-48d6-b540-4bb23ff8fa65.a1b04.astc",
+      "sha256": "463fa5bd9a89b20301c741e5c7a45144dae37879c91c077b604af7bddd9149fe",
+      "bytes": 253248,
+      "original_url": "https://uat-wbgame.jlfafafa3.com/gme/assets/game/native/ca/ca649469-698f-48d6-b540-4bb23ff8fa65.a1b04.astc",
+      "sources": [
+        {
+          "session": "20261204-093558-55212f9c",
+          "cached_from": null
+        },
+        {
+          "session": "20261204-094222-f98d239a",
+          "cached_from": "20261204-093558-55212f9c"
+        }
+      ]
+    },
+    {
+      "path": "gme/assets/game/native/ad/ad70afc6-dc6b-4984-9833-4b74bab72918.35471.astc",
+      "sha256": "a8d183e8595c73e71646678d0cc88677ff82315c3f63c9c5018be38bcaeaa7e4",
+      "bytes": 1659760,
+      "original_url": "https://uat-wbgame.jlfafafa3.com/gme/assets/game/native/ad/ad70afc6-dc6b-4984-9833-4b74bab72918.35471.astc",
+      "sources": [
+        {
+          "session": "20261204-093558-55212f9c",
+          "cached_from": null
+        },
+        {
+          "session": "20261204-094222-f98d239a",
+          "cached_from": "20261204-093558-55212f9c"
+        }
+      ]
+    },
+    {
+      "path": "gme/assets/game/native/1c/1c43b8f3-6c87-4ea0-aab3-f4347446e184.cf721.bin",
+      "sha256": "460f81be896d5160010935ab9dbd16f90ed54d12a30e326d71cdcb507ed78c53",
+      "bytes": 510612,
+      "original_url": "https://uat-wbgame.jlfafafa3.com/gme/assets/game/native/1c/1c43b8f3-6c87-4ea0-aab3-f4347446e184.cf721.bin",
+      "sources": [
+        {
+          "session": "20261204-093558-55212f9c",
+          "cached_from": null
+        },
+        {
+          "session": "20261204-094222-f98d239a",
+          "cached_from": "20261204-093558-55212f9c"
+        }
+      ]
+    },
+    {
+      "path": "gme/assets/game/native/13/1358f06ba.0bd9f.astc",
+      "sha256": "70eb4074a0c13d09eee5d1d5f6e52648dcee00a14dbaaf4114b23835bda2ecbe",
+      "bytes": 226528,
+      "original_url": "https://uat-wbgame.jlfafafa3.com/gme/assets/game/native/13/1358f06ba.0bd9f.astc",
+      "sources": [
+        {
+          "session": "20261204-093558-55212f9c",
+          "cached_from": null
+        },
+        {
+          "session": "20261204-094222-f98d239a",
+          "cached_from": "20261204-093558-55212f9c"
+        }
+      ]
+    },
+    {
+      "path": "gme/assets/game/native/78/782f907f-e7eb-4a27-a53b-88d4781ab59d.2e887.bin",
+      "sha256": "b0e06929bcb78f85bc94ae0e285d7fd267b1b54d69c0ad2f1676f3cd8adaeca8",
+      "bytes": 7047,
+      "original_url": "https://uat-wbgame.jlfafafa3.com/gme/assets/game/native/78/782f907f-e7eb-4a27-a53b-88d4781ab59d.2e887.bin",
+      "sources": [
+        {
+          "session": "20261204-093558-55212f9c",
+          "cached_from": null
+        },
+        {
+          "session": "20261204-094222-f98d239a",
+          "cached_from": "20261204-093558-55212f9c"
+        }
+      ]
+    },
+    {
+      "path": "gme/assets/game/native/d4/d4d39c88-ae73-4f31-abfb-2438e8f96a52.22782.astc",
+      "sha256": "351b71047853af994e8d3cf7649a1b29f310b785a6a4ab38bf50cfb9fa98ddb0",
+      "bytes": 1317920,
+      "original_url": "https://uat-wbgame.jlfafafa3.com/gme/assets/game/native/d4/d4d39c88-ae73-4f31-abfb-2438e8f96a52.22782.astc",
+      "sources": [
+        {
+          "session": "20261204-093558-55212f9c",
+          "cached_from": null
+        },
+        {
+          "session": "20261204-094222-f98d239a",
+          "cached_from": "20261204-093558-55212f9c"
+        }
+      ]
+    },
+    {
+      "path": "gme/assets/game/native/1a/1a25ce787.f9231.astc",
+      "sha256": "5f4a0b73df5d57f13988d0194f082ec70117313231ccfe99156195f51863535a",
+      "bytes": 43696,
+      "original_url": "https://uat-wbgame.jlfafafa3.com/gme/assets/game/native/1a/1a25ce787.f9231.astc",
+      "sources": [
+        {
+          "session": "20261204-093558-55212f9c",
+          "cached_from": null
+        },
+        {
+          "session": "20261204-094222-f98d239a",
+          "cached_from": "20261204-093558-55212f9c"
+        }
+      ]
+    },
+    {
+      "path": "gme/assets/game/native/04/04954241-cbaf-4496-a57b-e0f27e7401f2.26fbd.bin",
+      "sha256": "a69e7beed21e8c79963de517575e9d847e659aa648163f38aab425769f85a516",
+      "bytes": 82972,
+      "original_url": "https://uat-wbgame.jlfafafa3.com/gme/assets/game/native/04/04954241-cbaf-4496-a57b-e0f27e7401f2.26fbd.bin",
+      "sources": [
+        {
+          "session": "20261204-093558-55212f9c",
+          "cached_from": null
+        },
+        {
+          "session": "20261204-094222-f98d239a",
+          "cached_from": "20261204-093558-55212f9c"
+        }
+      ]
+    },
+    {
+      "path": "gme/assets/game/native/d1/d16bd849-661c-4d2b-8ea5-26e1cb7759bb.24d7e.bin",
+      "sha256": "e13343049ea86eb5583a95c83ed15ff7e23c479247add677f1f7a25e5ad8d261",
+      "bytes": 138975,
+      "original_url": "https://uat-wbgame.jlfafafa3.com/gme/assets/game/native/d1/d16bd849-661c-4d2b-8ea5-26e1cb7759bb.24d7e.bin",
+      "sources": [
+        {
+          "session": "20261204-093558-55212f9c",
+          "cached_from": null
+        },
+        {
+          "session": "20261204-094222-f98d239a",
+          "cached_from": "20261204-093558-55212f9c"
+        }
+      ]
+    },
+    {
+      "path": "gme/assets/game/native/2d/2d2baf39-2de5-461c-a742-8e7d4a1725ec.20c2f.bin",
+      "sha256": "d23e0d71cf7ff94193389cecfb3904dca439eea115881b49707174be14ea6605",
+      "bytes": 18751,
+      "original_url": "https://uat-wbgame.jlfafafa3.com/gme/assets/game/native/2d/2d2baf39-2de5-461c-a742-8e7d4a1725ec.20c2f.bin",
+      "sources": [
+        {
+          "session": "20261204-093558-55212f9c",
+          "cached_from": null
+        },
+        {
+          "session": "20261204-094222-f98d239a",
+          "cached_from": "20261204-093558-55212f9c"
+        }
+      ]
+    },
+    {
+      "path": "gme/assets/game/native/94/94936d7a-1a74-4efa-b5eb-6f535d06a552.cc903.bin",
+      "sha256": "3191ed5d9092767f80edb3efa6563c8d6b5d0765749e99cc5ff65f7fc4d8a636",
+      "bytes": 94639,
+      "original_url": "https://uat-wbgame.jlfafafa3.com/gme/assets/game/native/94/94936d7a-1a74-4efa-b5eb-6f535d06a552.cc903.bin",
+      "sources": [
+        {
+          "session": "20261204-093558-55212f9c",
+          "cached_from": null
+        },
+        {
+          "session": "20261204-094222-f98d239a",
+          "cached_from": "20261204-093558-55212f9c"
+        }
+      ]
+    },
+    {
+      "path": "gme/assets/game/native/d2/d21c65d0-a2b5-4a41-a7d3-4ec0d5971a47.97b4a.bin",
+      "sha256": "74f37760769a9b5dd17c82e128645072510a0d72f9e6e8bd7eb46a9c797ef2ff",
+      "bytes": 306128,
+      "original_url": "https://uat-wbgame.jlfafafa3.com/gme/assets/game/native/d2/d21c65d0-a2b5-4a41-a7d3-4ec0d5971a47.97b4a.bin",
+      "sources": [
+        {
+          "session": "20261204-093558-55212f9c",
+          "cached_from": null
+        },
+        {
+          "session": "20261204-094222-f98d239a",
+          "cached_from": "20261204-093558-55212f9c"
+        }
+      ]
+    },
+    {
+      "path": "gme/assets/game/native/df/df345a80-26f5-4592-97df-5be3ad7b6f8c.64aab.astc",
+      "sha256": "c783ce11214365aa46081dd39d1e189ed12119c9363263d5160101c84986fe34",
+      "bytes": 5520,
+      "original_url": "https://uat-wbgame.jlfafafa3.com/gme/assets/game/native/df/df345a80-26f5-4592-97df-5be3ad7b6f8c.64aab.astc",
+      "sources": [
+        {
+          "session": "20261204-093558-55212f9c",
+          "cached_from": null
+        },
+        {
+          "session": "20261204-094222-f98d239a",
+          "cached_from": "20261204-093558-55212f9c"
+        }
+      ]
+    },
+    {
+      "path": "gme/assets/game/native/9d/9d5d5f99-60dd-4168-afa3-d7287e07d601.db371.astc",
+      "sha256": "76a1f31f62c82189dd19720c471e8027b3d32700b5429050b06e1a29a8374a51",
+      "bytes": 1308752,
+      "original_url": "https://uat-wbgame.jlfafafa3.com/gme/assets/game/native/9d/9d5d5f99-60dd-4168-afa3-d7287e07d601.db371.astc",
+      "sources": [
+        {
+          "session": "20261204-093558-55212f9c",
+          "cached_from": null
+        },
+        {
+          "session": "20261204-094222-f98d239a",
+          "cached_from": "20261204-093558-55212f9c"
+        }
+      ]
+    },
+    {
+      "path": "gme/assets/game/native/67/67752ead-7240-4772-866a-192d91b1a26a.1cc8e.bin",
+      "sha256": "cda225fa70c346345d465b4e938c52291b71537e0480a77b279574c83c108e2c",
+      "bytes": 11606,
+      "original_url": "https://uat-wbgame.jlfafafa3.com/gme/assets/game/native/67/67752ead-7240-4772-866a-192d91b1a26a.1cc8e.bin",
+      "sources": [
+        {
+          "session": "20261204-093558-55212f9c",
+          "cached_from": null
+        },
+        {
+          "session": "20261204-094222-f98d239a",
+          "cached_from": "20261204-093558-55212f9c"
+        }
+      ]
+    },
+    {
+      "path": "gme/assets/game/native/bd/bd07b2a9-e270-4cda-8caa-aae3d6866fe5.dc423.astc",
+      "sha256": "a5f94bbc0b64a3e57dacc84073fa92e73e70573172e80f5915b2375ce6599d13",
+      "bytes": 46672,
+      "original_url": "https://uat-wbgame.jlfafafa3.com/gme/assets/game/native/bd/bd07b2a9-e270-4cda-8caa-aae3d6866fe5.dc423.astc",
+      "sources": [
+        {
+          "session": "20261204-093558-55212f9c",
+          "cached_from": null
+        },
+        {
+          "session": "20261204-094222-f98d239a",
+          "cached_from": "20261204-093558-55212f9c"
+        }
+      ]
+    },
+    {
+      "path": "gme/assets/game/native/09/092aaad9-4626-488c-8751-ad8d328d54a8.537cc.bin",
+      "sha256": "410d1bb7fe026a2a1829bbe7103b9e62381974bd38ca7eebff7ece9ba3142cf8",
+      "bytes": 102284,
+      "original_url": "https://uat-wbgame.jlfafafa3.com/gme/assets/game/native/09/092aaad9-4626-488c-8751-ad8d328d54a8.537cc.bin",
+      "sources": [
+        {
+          "session": "20261204-093558-55212f9c",
+          "cached_from": null
+        },
+        {
+          "session": "20261204-094222-f98d239a",
+          "cached_from": "20261204-093558-55212f9c"
+        }
+      ]
+    },
+    {
+      "path": "gme/assets/game/native/94/94efd8e5-731b-4aa7-809e-6fb87930b995.c3928.bin",
+      "sha256": "2753e52a0076a617b3c1332beb86c08a7a252ec0d6fa062368b6abdc0b6d335f",
+      "bytes": 102412,
+      "original_url": "https://uat-wbgame.jlfafafa3.com/gme/assets/game/native/94/94efd8e5-731b-4aa7-809e-6fb87930b995.c3928.bin",
+      "sources": [
+        {
+          "session": "20261204-093558-55212f9c",
+          "cached_from": null
+        },
+        {
+          "session": "20261204-094222-f98d239a",
+          "cached_from": "20261204-093558-55212f9c"
+        }
+      ]
+    },
+    {
+      "path": "gme/assets/game/native/1e/1ecce3fb5.757ea.astc",
+      "sha256": "82f5105549859de506a7bc0e7eef51ab77c2dca7c0bf44a67accf846dfbe4b3c",
+      "bytes": 7088,
+      "original_url": "https://uat-wbgame.jlfafafa3.com/gme/assets/game/native/1e/1ecce3fb5.757ea.astc",
+      "sources": [
+        {
+          "session": "20261204-093558-55212f9c",
+          "cached_from": null
+        },
+        {
+          "session": "20261204-094222-f98d239a",
+          "cached_from": "20261204-093558-55212f9c"
+        }
+      ]
+    },
+    {
+      "path": "gme/assets/game/native/17/17832c099.6b046.astc",
+      "sha256": "eec159cd825cc784957bf7c92a567ecb0949f9573a28da2fb17c2293eaa537a0",
+      "bytes": 57808,
+      "original_url": "https://uat-wbgame.jlfafafa3.com/gme/assets/game/native/17/17832c099.6b046.astc",
+      "sources": [
+        {
+          "session": "20261204-093558-55212f9c",
+          "cached_from": null
+        },
+        {
+          "session": "20261204-094222-f98d239a",
+          "cached_from": "20261204-093558-55212f9c"
+        }
+      ]
+    },
+    {
+      "path": "gme/assets/game/native/25/25a0ae5f-6fdc-410b-b851-a8a8fb4d3f46.60660.astc",
+      "sha256": "7a390db58c93ccaf6317a88b6634411db142b6430c4e8f4f1ffe15b1dbc0dd79",
+      "bytes": 318112,
+      "original_url": "https://uat-wbgame.jlfafafa3.com/gme/assets/game/native/25/25a0ae5f-6fdc-410b-b851-a8a8fb4d3f46.60660.astc",
+      "sources": [
+        {
+          "session": "20261204-093558-55212f9c",
+          "cached_from": null
+        },
+        {
+          "session": "20261204-094222-f98d239a",
+          "cached_from": "20261204-093558-55212f9c"
+        }
+      ]
+    },
+    {
+      "path": "gme/assets/game/native/1c/1cd715fb3.cc79a.astc",
+      "sha256": "254929d2ca0ab9723324878f2de09961b9a819435807ae434918c14a18ec4458",
+      "bytes": 66064,
+      "original_url": "https://uat-wbgame.jlfafafa3.com/gme/assets/game/native/1c/1cd715fb3.cc79a.astc",
+      "sources": [
+        {
+          "session": "20261204-093558-55212f9c",
+          "cached_from": null
+        },
+        {
+          "session": "20261204-094222-f98d239a",
+          "cached_from": "20261204-093558-55212f9c"
+        }
+      ]
+    },
+    {
+      "path": "gme/assets/game/native/11/11998c990.b3ee9.astc",
+      "sha256": "23c0e9f4685d250c489dd35f09641f65b8747d47a5c7522b9ba224d4b4c7fc6a",
+      "bytes": 244176,
+      "original_url": "https://uat-wbgame.jlfafafa3.com/gme/assets/game/native/11/11998c990.b3ee9.astc",
+      "sources": [
+        {
+          "session": "20261204-093558-55212f9c",
+          "cached_from": null
+        },
+        {
+          "session": "20261204-094222-f98d239a",
+          "cached_from": "20261204-093558-55212f9c"
+        }
+      ]
+    },
+    {
+      "path": "gme/assets/game/native/19/19380f0f-e5c8-4d1d-b1ec-f106f67756a2.9e725.bin",
+      "sha256": "eee74b7f559e3c8e108f251892c832c2a6661a4a512c48b4cffbfdc5963a3a91",
+      "bytes": 9754,
+      "original_url": "https://uat-wbgame.jlfafafa3.com/gme/assets/game/native/19/19380f0f-e5c8-4d1d-b1ec-f106f67756a2.9e725.bin",
+      "sources": [
+        {
+          "session": "20261204-093558-55212f9c",
+          "cached_from": null
+        },
+        {
+          "session": "20261204-094222-f98d239a",
+          "cached_from": "20261204-093558-55212f9c"
+        }
+      ]
+    },
+    {
+      "path": "gme/assets/game/native/a5/a5e5667f-242b-4092-ae30-e2a92bb7a592.0676b.astc",
+      "sha256": "d3fc5cc6665cbdc117d76c1170ca29f74beea18c5f93afb8e000fa27b559cd7e",
+      "bytes": 366256,
+      "original_url": "https://uat-wbgame.jlfafafa3.com/gme/assets/game/native/a5/a5e5667f-242b-4092-ae30-e2a92bb7a592.0676b.astc",
+      "sources": [
+        {
+          "session": "20261204-093558-55212f9c",
+          "cached_from": null
+        },
+        {
+          "session": "20261204-094222-f98d239a",
+          "cached_from": "20261204-093558-55212f9c"
+        }
+      ]
+    },
+    {
+      "path": "gme/assets/game/native/4f/4f6ae921-e095-42a3-a845-f17a07e8b784.fbcf8.bin",
+      "sha256": "919adc9a6b50a6b0c0446bbfcdbd289bfacf59bc819aff83a007d30de67b3da9",
+      "bytes": 32621,
+      "original_url": "https://uat-wbgame.jlfafafa3.com/gme/assets/game/native/4f/4f6ae921-e095-42a3-a845-f17a07e8b784.fbcf8.bin",
+      "sources": [
+        {
+          "session": "20261204-093558-55212f9c",
+          "cached_from": null
+        },
+        {
+          "session": "20261204-094222-f98d239a",
+          "cached_from": "20261204-093558-55212f9c"
+        }
+      ]
+    },
+    {
+      "path": "gme/assets/game/native/20/20fb85a7-810f-4e89-8981-f14840818466.cb420.bin",
+      "sha256": "08d7401ca23baad49f3bd24dc4d3107110dd8fca89275519e05434eefe01dee5",
+      "bytes": 81659,
+      "original_url": "https://uat-wbgame.jlfafafa3.com/gme/assets/game/native/20/20fb85a7-810f-4e89-8981-f14840818466.cb420.bin",
+      "sources": [
+        {
+          "session": "20261204-093558-55212f9c",
+          "cached_from": null
+        },
+        {
+          "session": "20261204-094222-f98d239a",
+          "cached_from": "20261204-093558-55212f9c"
+        }
+      ]
+    },
+    {
+      "path": "gme/assets/game/native/11/1183321b4.25c1d.astc",
+      "sha256": "663a5dac4ecfdb99dcfb6af31672ad219fd5fd459fb12dcc9a5523a9882ac6d6",
+      "bytes": 355696,
+      "original_url": "https://uat-wbgame.jlfafafa3.com/gme/assets/game/native/11/1183321b4.25c1d.astc",
+      "sources": [
+        {
+          "session": "20261204-093558-55212f9c",
+          "cached_from": null
+        },
+        {
+          "session": "20261204-094222-f98d239a",
+          "cached_from": "20261204-093558-55212f9c"
+        }
+      ]
+    },
+    {
+      "path": "gme/assets/game/native/ba/ba251485-4738-4104-ab81-09b1be715dc3.fc615.bin",
+      "sha256": "037119dcd40018ca516c7dbfa12b9dbf2e26b0f83cf4698c33afae2233045515",
+      "bytes": 37657,
+      "original_url": "https://uat-wbgame.jlfafafa3.com/gme/assets/game/native/ba/ba251485-4738-4104-ab81-09b1be715dc3.fc615.bin",
+      "sources": [
+        {
+          "session": "20261204-093558-55212f9c",
+          "cached_from": null
+        },
+        {
+          "session": "20261204-094222-f98d239a",
+          "cached_from": "20261204-093558-55212f9c"
+        }
+      ]
+    },
+    {
+      "path": "gme/assets/game/native/78/7849d1cf-a177-429c-969d-11c81845a745.5191c.bin",
+      "sha256": "780590b7e19589ba546dc8e09be9ca606c6f1bb7d77a24d397106f231095a468",
+      "bytes": 48614,
+      "original_url": "https://uat-wbgame.jlfafafa3.com/gme/assets/game/native/78/7849d1cf-a177-429c-969d-11c81845a745.5191c.bin",
+      "sources": [
+        {
+          "session": "20261204-093558-55212f9c",
+          "cached_from": null
+        },
+        {
+          "session": "20261204-094222-f98d239a",
+          "cached_from": "20261204-093558-55212f9c"
+        }
+      ]
+    },
+    {
+      "path": "gme/assets/game/native/62/62ce1a39-6f1f-471a-aba5-07f794baae92.250a1.bin",
+      "sha256": "57f1932e23ab21cfcd3504600c8cccea24e3add067a6d33c2e94fb5b36392a08",
+      "bytes": 5748,
+      "original_url": "https://uat-wbgame.jlfafafa3.com/gme/assets/game/native/62/62ce1a39-6f1f-471a-aba5-07f794baae92.250a1.bin",
+      "sources": [
+        {
+          "session": "20261204-093558-55212f9c",
+          "cached_from": null
+        },
+        {
+          "session": "20261204-094222-f98d239a",
+          "cached_from": "20261204-093558-55212f9c"
+        }
+      ]
+    },
+    {
+      "path": "gme/assets/game/native/04/0469e53d-3613-4d5e-9f17-b7b281bcbe4c.d8ef9.bin",
+      "sha256": "34527b2c9ecdac36a4d0362d5fc6f0c59eac7678d6aaf2274ed9ba296f033eaf",
+      "bytes": 16460,
+      "original_url": "https://uat-wbgame.jlfafafa3.com/gme/assets/game/native/04/0469e53d-3613-4d5e-9f17-b7b281bcbe4c.d8ef9.bin",
+      "sources": [
+        {
+          "session": "20261204-093558-55212f9c",
+          "cached_from": null
+        },
+        {
+          "session": "20261204-094222-f98d239a",
+          "cached_from": "20261204-093558-55212f9c"
+        }
+      ]
+    },
+    {
+      "path": "gme/assets/game/native/ad/ad910f05-6514-4009-af2d-7e3b733594a5.ca4ea.bin",
+      "sha256": "7ca5f985fccaa5f8bb66a846dab5e4f034585f829ba8bdf7433de3db6f5e34b4",
+      "bytes": 14062,
+      "original_url": "https://uat-wbgame.jlfafafa3.com/gme/assets/game/native/ad/ad910f05-6514-4009-af2d-7e3b733594a5.ca4ea.bin",
+      "sources": [
+        {
+          "session": "20261204-093558-55212f9c",
+          "cached_from": null
+        },
+        {
+          "session": "20261204-094222-f98d239a",
+          "cached_from": "20261204-093558-55212f9c"
+        }
+      ]
+    },
+    {
+      "path": "gme/assets/game/native/1a/1a98f5773.5998f.astc",
+      "sha256": "d5f04bd8473dfb972792a3406f6fd8ddc0f06f3ab27ee1d109e0c33a2fdce06e",
+      "bytes": 467872,
+      "original_url": "https://uat-wbgame.jlfafafa3.com/gme/assets/game/native/1a/1a98f5773.5998f.astc",
+      "sources": [
+        {
+          "session": "20261204-093558-55212f9c",
+          "cached_from": null
+        },
+        {
+          "session": "20261204-094222-f98d239a",
+          "cached_from": "20261204-093558-55212f9c"
+        }
+      ]
+    },
+    {
+      "path": "gme/assets/game/native/34/34da72ab-46ab-492c-a746-018b0f718c45.6fda6.bin",
+      "sha256": "8227794415d6d825d3082e245d8113f275482bdeee30c855989cd0182d3966b6",
+      "bytes": 8662,
+      "original_url": "https://uat-wbgame.jlfafafa3.com/gme/assets/game/native/34/34da72ab-46ab-492c-a746-018b0f718c45.6fda6.bin",
+      "sources": [
+        {
+          "session": "20261204-093558-55212f9c",
+          "cached_from": null
+        },
+        {
+          "session": "20261204-094222-f98d239a",
+          "cached_from": "20261204-093558-55212f9c"
+        }
+      ]
+    },
+    {
+      "path": "gme/assets/game/native/ac/ac003128-711b-4386-8019-f727cc41e15b.e83e7.bin",
+      "sha256": "f49e8942ed4338262ba8a5bc8e80d372aae530b8b672f5d43494c3b1a311ad1e",
+      "bytes": 7715,
+      "original_url": "https://uat-wbgame.jlfafafa3.com/gme/assets/game/native/ac/ac003128-711b-4386-8019-f727cc41e15b.e83e7.bin",
+      "sources": [
+        {
+          "session": "20261204-093558-55212f9c",
+          "cached_from": null
+        },
+        {
+          "session": "20261204-094222-f98d239a",
+          "cached_from": "20261204-093558-55212f9c"
+        }
+      ]
+    },
+    {
+      "path": "gme/assets/game/native/86/86342d37-4441-468e-870f-2060a3a09275.5669c.bin",
+      "sha256": "2359de0139e2a9ecdd27a0253951a44fbbe78b451886dc29d8028d8467f6a8c4",
+      "bytes": 429,
+      "original_url": "https://uat-wbgame.jlfafafa3.com/gme/assets/game/native/86/86342d37-4441-468e-870f-2060a3a09275.5669c.bin",
+      "sources": [
+        {
+          "session": "20261204-093558-55212f9c",
+          "cached_from": null
+        },
+        {
+          "session": "20261204-094222-f98d239a",
+          "cached_from": "20261204-093558-55212f9c"
+        }
+      ]
+    },
+    {
+      "path": "gme/assets/game/native/bb/bb123427-f0eb-4403-9d5a-a3aae09e3656.db88b.bin",
+      "sha256": "f028c27447d8491e2e7fd417f6275f8bc398e1e5032dab5f19bb1adf9fec6b56",
+      "bytes": 429,
+      "original_url": "https://uat-wbgame.jlfafafa3.com/gme/assets/game/native/bb/bb123427-f0eb-4403-9d5a-a3aae09e3656.db88b.bin",
+      "sources": [
+        {
+          "session": "20261204-093558-55212f9c",
+          "cached_from": null
+        },
+        {
+          "session": "20261204-094222-f98d239a",
+          "cached_from": "20261204-093558-55212f9c"
+        }
+      ]
+    },
+    {
+      "path": "gme/assets/game/native/b9/b961a12f-811a-49d1-8576-fcabef743b69.2c800.bin",
+      "sha256": "5479201d45acb7fbe435661e53ab970fe9c82996222ad84dc56aa01f5c41a4f2",
+      "bytes": 4476,
+      "original_url": "https://uat-wbgame.jlfafafa3.com/gme/assets/game/native/b9/b961a12f-811a-49d1-8576-fcabef743b69.2c800.bin",
+      "sources": [
+        {
+          "session": "20261204-093558-55212f9c",
+          "cached_from": null
+        },
+        {
+          "session": "20261204-094222-f98d239a",
+          "cached_from": "20261204-093558-55212f9c"
+        }
+      ]
+    },
+    {
+      "path": "gme/assets/game/native/48/4820cb03-843d-4e9a-b048-00e0b74e2256.0cb80.bin",
+      "sha256": "1c24ee6f1b659c5d61b8edd6291c03fe331d2d2df28b0e1bf4952882b16b1e29",
+      "bytes": 429,
+      "original_url": "https://uat-wbgame.jlfafafa3.com/gme/assets/game/native/48/4820cb03-843d-4e9a-b048-00e0b74e2256.0cb80.bin",
+      "sources": [
+        {
+          "session": "20261204-093558-55212f9c",
+          "cached_from": null
+        },
+        {
+          "session": "20261204-094222-f98d239a",
+          "cached_from": "20261204-093558-55212f9c"
+        }
+      ]
+    },
+    {
+      "path": "gme/assets/game/native/f1/f1a1a823-8a29-41ab-89b3-796c5f6f85e6.ab858.bin",
+      "sha256": "37df2901a65cb2ef744456eb32f35f06998c5faf42fd941c358b8ac5b601eddd",
+      "bytes": 429,
+      "original_url": "https://uat-wbgame.jlfafafa3.com/gme/assets/game/native/f1/f1a1a823-8a29-41ab-89b3-796c5f6f85e6.ab858.bin",
+      "sources": [
+        {
+          "session": "20261204-093558-55212f9c",
+          "cached_from": null
+        },
+        {
+          "session": "20261204-094222-f98d239a",
+          "cached_from": "20261204-093558-55212f9c"
+        }
+      ]
+    },
+    {
+      "path": "gme/assets/game/native/e2/e20e472a-15d2-430c-971c-0917d887e024.229f3.bin",
+      "sha256": "5f0d25deee87402423070336bc4df79866336334ef089ef78cf805608b329acc",
+      "bytes": 416,
+      "original_url": "https://uat-wbgame.jlfafafa3.com/gme/assets/game/native/e2/e20e472a-15d2-430c-971c-0917d887e024.229f3.bin",
+      "sources": [
+        {
+          "session": "20261204-093558-55212f9c",
+          "cached_from": null
+        },
+        {
+          "session": "20261204-094222-f98d239a",
+          "cached_from": "20261204-093558-55212f9c"
+        }
+      ]
+    },
+    {
+      "path": "astarte2/3.6/web-mobile/assets/extra/native/af/afc47931-f066-46b0-90be-9fe61f213428.d55c2.png",
+      "sha256": "eccd4c8f70091a1a5f3459df5f8e64b9a5ff50feaef3ab0d6e678e3e6e1b017a",
+      "bytes": 1047,
+      "original_url": "https://uat-wbgame.jlfafafa3.com/astarte2/3.6/web-mobile/assets/extra/native/af/afc47931-f066-46b0-90be-9fe61f213428.d55c2.png",
+      "sources": [
+        {
+          "session": "20261204-093558-55212f9c",
+          "cached_from": null
+        },
+        {
+          "session": "20261204-094222-f98d239a",
+          "cached_from": "20261204-093558-55212f9c"
+        }
+      ]
+    },
+    {
+      "path": "gme/assets/game/native/17/1782b79ee.79b8c.astc",
+      "sha256": "09dd66f9dd9c2f6db74cf5335d2c30a9d7de7b32730be593bb0841d0ca6f7c0f",
+      "bytes": 91520,
+      "original_url": "https://uat-wbgame.jlfafafa3.com/gme/assets/game/native/17/1782b79ee.79b8c.astc",
+      "sources": [
+        {
+          "session": "20261204-093558-55212f9c",
+          "cached_from": null
+        },
+        {
+          "session": "20261204-094222-f98d239a",
+          "cached_from": "20261204-093558-55212f9c"
+        }
+      ]
+    },
+    {
+      "path": "gme/assets/game/native/74/74e596c6-e5e6-45f0-ad43-991a1fadf355.e4ed5.jpg",
+      "sha256": "331074a2c731922f85fa2dc13714e5e2667b5a1db977c151b1c4932dcde64b8c",
+      "bytes": 117481,
+      "original_url": "https://uat-wbgame.jlfafafa3.com/gme/assets/game/native/74/74e596c6-e5e6-45f0-ad43-991a1fadf355.e4ed5.jpg",
+      "sources": [
+        {
+          "session": "20261204-093558-55212f9c",
+          "cached_from": null
+        },
+        {
+          "session": "20261204-094222-f98d239a",
+          "cached_from": "20261204-093558-55212f9c"
+        }
+      ]
+    },
+    {
+      "path": "gme/assets/game/native/bf/bf788dd7-4cda-4bc2-af46-c3215ff7b7a9.72a05.jpg",
+      "sha256": "767c127d6d912aec05d7f01d980934aa0124021bbc2e978b6d63e91c37bb18f8",
+      "bytes": 112593,
+      "original_url": "https://uat-wbgame.jlfafafa3.com/gme/assets/game/native/bf/bf788dd7-4cda-4bc2-af46-c3215ff7b7a9.72a05.jpg",
+      "sources": [
+        {
+          "session": "20261204-093558-55212f9c",
+          "cached_from": null
+        },
+        {
+          "session": "20261204-094222-f98d239a",
+          "cached_from": "20261204-093558-55212f9c"
+        }
+      ]
+    },
+    {
+      "path": "gme/assets/game/native/12/127d5c62c.68463.astc",
+      "sha256": "25c320e451ad4f2a00e900a356d897aaf317dd450f8b5399bf78a10d97694ec3",
+      "bytes": 465136,
+      "original_url": "https://uat-wbgame.jlfafafa3.com/gme/assets/game/native/12/127d5c62c.68463.astc",
+      "sources": [
+        {
+          "session": "20261204-093558-55212f9c",
+          "cached_from": null
+        },
+        {
+          "session": "20261204-094222-f98d239a",
+          "cached_from": "20261204-093558-55212f9c"
+        }
+      ]
+    },
+    {
+      "path": "gme/assets/game/native/6b/6b863bd3-f354-4940-a87f-f2dc21d39886.bfe77.astc",
+      "sha256": "2598aba0eb23ffc28340ca33a21bd0e65605b0e86eb3f6e73c2a5208695ab7c0",
+      "bytes": 1537616,
+      "original_url": "https://uat-wbgame.jlfafafa3.com/gme/assets/game/native/6b/6b863bd3-f354-4940-a87f-f2dc21d39886.bfe77.astc",
+      "sources": [
+        {
+          "session": "20261204-093558-55212f9c",
+          "cached_from": null
+        },
+        {
+          "session": "20261204-094222-f98d239a",
+          "cached_from": "20261204-093558-55212f9c"
+        }
+      ]
+    },
+    {
+      "path": "gme/assets/game/native/e0/e0ff823e-1ce5-4cfb-817b-c7c1e5dbf9f4.fc9b0.jpg",
+      "sha256": "1752bd0b3323b85e4dccc2c6489ba61217a69ebdb1dc122057ce4e7b2e47e317",
+      "bytes": 98161,
+      "original_url": "https://uat-wbgame.jlfafafa3.com/gme/assets/game/native/e0/e0ff823e-1ce5-4cfb-817b-c7c1e5dbf9f4.fc9b0.jpg",
+      "sources": [
+        {
+          "session": "20261204-093558-55212f9c",
+          "cached_from": null
+        },
+        {
+          "session": "20261204-094222-f98d239a",
+          "cached_from": "20261204-093558-55212f9c"
+        }
+      ]
+    },
+    {
+      "path": "gme/assets/game/native/8a/8a61377a-7920-4b5e-837f-350b3175f1b3.266d4.jpg",
+      "sha256": "32b604f4717cc6f80d18dd447715821a1216c36b92ff4cea08d19dda1844e8b0",
+      "bytes": 87235,
+      "original_url": "https://uat-wbgame.jlfafafa3.com/gme/assets/game/native/8a/8a61377a-7920-4b5e-837f-350b3175f1b3.266d4.jpg",
+      "sources": [
+        {
+          "session": "20261204-093558-55212f9c",
+          "cached_from": null
+        },
+        {
+          "session": "20261204-094222-f98d239a",
+          "cached_from": "20261204-093558-55212f9c"
+        }
+      ]
+    },
+    {
+      "path": "astarte2/3.6/web-mobile/assets/other/import/09/09478d13f.d1de2.json",
+      "sha256": "42235b61b3cea9f9210836a7aaae0c1d466ffcab6e153a92fe4fae7cc083ec3e",
+      "bytes": 13403,
+      "original_url": "https://uat-wbgame.jlfafafa3.com/astarte2/3.6/web-mobile/assets/other/import/09/09478d13f.d1de2.json",
+      "sources": [
+        {
+          "session": "20261204-093558-55212f9c",
+          "cached_from": null
+        },
+        {
+          "session": "20261204-094222-f98d239a",
+          "cached_from": "20261204-093558-55212f9c"
+        }
+      ]
+    },
+    {
+      "path": "gme/assets/game/native/0b/0b896c29-261a-4cd6-a049-e44d4e3953fa.0759b.mp3",
+      "sha256": "9277e2bd80ce0a6ffcdf091e99dba3b71fbbfc5270486c24d27021cd89c3fa8f",
+      "bytes": 40032,
+      "original_url": "https://uat-wbgame.jlfafafa3.com/gme/assets/game/native/0b/0b896c29-261a-4cd6-a049-e44d4e3953fa.0759b.mp3",
+      "sources": [
+        {
+          "session": "20261204-093558-55212f9c",
+          "cached_from": null
+        },
+        {
+          "session": "20261204-094222-f98d239a",
+          "cached_from": "20261204-093558-55212f9c"
+        }
+      ]
+    },
+    {
+      "path": "gme/assets/game/native/b2/b284c104-fcdd-41af-a3c9-96a2ce8e3e34.b80da.mp3",
+      "sha256": "fca294785e15b07eaa3857fe63d4cd92da8781583fce8ff62d92a95b0e166562",
+      "bytes": 111756,
+      "original_url": "https://uat-wbgame.jlfafafa3.com/gme/assets/game/native/b2/b284c104-fcdd-41af-a3c9-96a2ce8e3e34.b80da.mp3",
+      "sources": [
+        {
+          "session": "20261204-093558-55212f9c",
+          "cached_from": null
+        },
+        {
+          "session": "20261204-094222-f98d239a",
+          "cached_from": "20261204-093558-55212f9c"
+        }
+      ]
+    },
+    {
+      "path": "gme/assets/game/native/32/321f789c-1dbe-43a2-a0a4-fe1f53be4a07.64ba5.mp3",
+      "sha256": "01c098f1c5de251354db5a5b009ea02b3d716f074772b3e6556d3b96411e7f50",
+      "bytes": 145866,
+      "original_url": "https://uat-wbgame.jlfafafa3.com/gme/assets/game/native/32/321f789c-1dbe-43a2-a0a4-fe1f53be4a07.64ba5.mp3",
+      "sources": [
+        {
+          "session": "20261204-093558-55212f9c",
+          "cached_from": null
+        },
+        {
+          "session": "20261204-094222-f98d239a",
+          "cached_from": "20261204-093558-55212f9c"
+        }
+      ]
+    },
+    {
+      "path": "astarte2/3.6/web-mobile/assets/jili/native/12/1299bad2d.49a9e.astc",
+      "sha256": "8753354b0199114c22394a6353ed4e4e72aecc48572c8f40771d32627287d3ab",
+      "bytes": 213424,
+      "original_url": "https://uat-wbgame.jlfafafa3.com/astarte2/3.6/web-mobile/assets/jili/native/12/1299bad2d.49a9e.astc",
+      "sources": [
+        {
+          "session": "20261204-093558-55212f9c",
+          "cached_from": null
+        },
+        {
+          "session": "20261204-094222-f98d239a",
+          "cached_from": "20261204-093558-55212f9c"
+        }
+      ]
+    },
+    {
+      "path": "gme/assets/game/native/cc/cce7b8c9-7e74-424b-828b-bde594efd017.d78e8.mp3",
+      "sha256": "08f98ef240a39a2db02902e0a72a78d00b84f0dc889aab67e8d84b6bd5678aea",
+      "bytes": 491643,
+      "original_url": "https://uat-wbgame.jlfafafa3.com/gme/assets/game/native/cc/cce7b8c9-7e74-424b-828b-bde594efd017.d78e8.mp3",
+      "sources": [
+        {
+          "session": "20261204-093558-55212f9c",
+          "cached_from": null
+        },
+        {
+          "session": "20261204-094222-f98d239a",
+          "cached_from": "20261204-093558-55212f9c"
+        }
+      ]
+    },
+    {
+      "path": "gme/assets/game/native/7b/7bfebede-b058-4e05-bf35-c2278efea613.1fed7.mp3",
+      "sha256": "c329b988057c3fdbb2752c5bbdb03e4bcc85c125b7e05b75295b1783ee59b689",
+      "bytes": 28773,
+      "original_url": "https://uat-wbgame.jlfafafa3.com/gme/assets/game/native/7b/7bfebede-b058-4e05-bf35-c2278efea613.1fed7.mp3",
+      "sources": [
+        {
+          "session": "20261204-093558-55212f9c",
+          "cached_from": null
+        },
+        {
+          "session": "20261204-094222-f98d239a",
+          "cached_from": "20261204-093558-55212f9c"
+        }
+      ]
+    },
+    {
+      "path": "gme/assets/game/native/39/390eba00-1fb3-44e8-9e01-cc2bcbc27a73.5acf2.mp3",
+      "sha256": "1893ef8da8a37884ff380243ab557821c4a202d915df90ad40d7937a1bd4642c",
+      "bytes": 40032,
+      "original_url": "https://uat-wbgame.jlfafafa3.com/gme/assets/game/native/39/390eba00-1fb3-44e8-9e01-cc2bcbc27a73.5acf2.mp3",
+      "sources": [
+        {
+          "session": "20261204-093558-55212f9c",
+          "cached_from": null
+        },
+        {
+          "session": "20261204-094222-f98d239a",
+          "cached_from": "20261204-093558-55212f9c"
+        }
+      ]
+    },
+    {
+      "path": "gme/assets/game/native/d7/d7e81051-9a63-48c4-a75a-848e1eb07cf2.a109b.mp3",
+      "sha256": "46a21e6425ecdc0c7a2b14ffe5b4665c969767057e73903e30ee03063cfe4039",
+      "bytes": 136776,
+      "original_url": "https://uat-wbgame.jlfafafa3.com/gme/assets/game/native/d7/d7e81051-9a63-48c4-a75a-848e1eb07cf2.a109b.mp3",
+      "sources": [
+        {
+          "session": "20261204-093558-55212f9c",
+          "cached_from": null
+        },
+        {
+          "session": "20261204-094222-f98d239a",
+          "cached_from": "20261204-093558-55212f9c"
+        }
+      ]
+    },
+    {
+      "path": "astarte2/3.6/web-mobile/assets/other/native/e2/e249afed-4536-4d9c-b1e2-d004ab257fe0.01fa4.mp3",
+      "sha256": "dd429421dc79d6f3f52ab218bd738b9d0d4d373c90cc1becf98eb4d55fc55900",
+      "bytes": 3959,
+      "original_url": "https://uat-wbgame.jlfafafa3.com/astarte2/3.6/web-mobile/assets/other/native/e2/e249afed-4536-4d9c-b1e2-d004ab257fe0.01fa4.mp3",
+      "sources": [
+        {
+          "session": "20261204-093558-55212f9c",
+          "cached_from": null
+        },
+        {
+          "session": "20261204-094222-f98d239a",
+          "cached_from": "20261204-093558-55212f9c"
+        }
+      ]
+    },
+    {
+      "path": "gme/assets/game/native/5f/5f77a4fd-b38a-4ba7-a10d-e807ef67fbf2.ee5dd.mp3",
+      "sha256": "4031297696ac759232e4bedfafb93f797127fd2f4905261770464a1f025224f1",
+      "bytes": 199326,
+      "original_url": "https://uat-wbgame.jlfafafa3.com/gme/assets/game/native/5f/5f77a4fd-b38a-4ba7-a10d-e807ef67fbf2.ee5dd.mp3",
+      "sources": [
+        {
+          "session": "20261204-093558-55212f9c",
+          "cached_from": null
+        },
+        {
+          "session": "20261204-094222-f98d239a",
+          "cached_from": "20261204-093558-55212f9c"
+        }
+      ]
+    },
+    {
+      "path": "gme/assets/game/native/7e/7eaa015e-22e8-483f-a728-bfb4c1d0174b.a5466.mp3",
+      "sha256": "5c487487b5a19f59027fd61a6a7011b01d9f55469848e6ba30a334c87cebeaaf",
+      "bytes": 106752,
+      "original_url": "https://uat-wbgame.jlfafafa3.com/gme/assets/game/native/7e/7eaa015e-22e8-483f-a728-bfb4c1d0174b.a5466.mp3",
+      "sources": [
+        {
+          "session": "20261204-093558-55212f9c",
+          "cached_from": null
+        },
+        {
+          "session": "20261204-094222-f98d239a",
+          "cached_from": "20261204-093558-55212f9c"
+        }
+      ]
+    },
+    {
+      "path": "gme/assets/game/native/41/41eb4a2c-8b95-4153-b322-9e665a3f6032.a2524.mp3",
+      "sha256": "fd5db1d2d23a42f9f4ee718ff4745268430607bc8f7fc3ed3d72c0352d255a3d",
+      "bytes": 424089,
+      "original_url": "https://uat-wbgame.jlfafafa3.com/gme/assets/game/native/41/41eb4a2c-8b95-4153-b322-9e665a3f6032.a2524.mp3",
+      "sources": [
+        {
+          "session": "20261204-093558-55212f9c",
+          "cached_from": null
+        },
+        {
+          "session": "20261204-094222-f98d239a",
+          "cached_from": "20261204-093558-55212f9c"
+        }
+      ]
+    },
+    {
+      "path": "astarte2/3.6/web-mobile/assets/other/native/a8/a80663d5-db58-4a3c-9d59-4f6d71bc2d67.65f74.mp3",
+      "sha256": "57a69937c1664dacfc03ce3a5ac405169caa884cf8a8a8b85cea3f3889629cea",
+      "bytes": 14750,
+      "original_url": "https://uat-wbgame.jlfafafa3.com/astarte2/3.6/web-mobile/assets/other/native/a8/a80663d5-db58-4a3c-9d59-4f6d71bc2d67.65f74.mp3",
+      "sources": [
+        {
+          "session": "20261204-093558-55212f9c",
+          "cached_from": null
+        },
+        {
+          "session": "20261204-094222-f98d239a",
+          "cached_from": "20261204-093558-55212f9c"
+        }
+      ]
+    },
+    {
+      "path": "astarte2/3.6/web-mobile/assets/other/native/01/01536f1c-cca7-4b2b-8ce7-42636457c3e4.c0eb8.mp3",
+      "sha256": "48371516675f757bd44e6abdb6843de071455ec8dc0bf3e0b7203fb23838b5b9",
+      "bytes": 2708,
+      "original_url": "https://uat-wbgame.jlfafafa3.com/astarte2/3.6/web-mobile/assets/other/native/01/01536f1c-cca7-4b2b-8ce7-42636457c3e4.c0eb8.mp3",
+      "sources": [
+        {
+          "session": "20261204-093558-55212f9c",
+          "cached_from": null
+        },
+        {
+          "session": "20261204-094222-f98d239a",
+          "cached_from": "20261204-093558-55212f9c"
+        }
+      ]
+    },
+    {
+      "path": "astarte2/3.6/web-mobile/assets/other/native/7f/7fecdd1a-aa6a-45ee-bd60-fc3692edec6b.1235c.mp3",
+      "sha256": "e43a4994aae31132c021cfdb6566f885300021c484caf1750b4b687b93b4fe41",
+      "bytes": 58200,
+      "original_url": "https://uat-wbgame.jlfafafa3.com/astarte2/3.6/web-mobile/assets/other/native/7f/7fecdd1a-aa6a-45ee-bd60-fc3692edec6b.1235c.mp3",
+      "sources": [
+        {
+          "session": "20261204-093558-55212f9c",
+          "cached_from": null
+        },
+        {
+          "session": "20261204-094222-f98d239a",
+          "cached_from": "20261204-093558-55212f9c"
+        }
+      ]
+    },
+    {
+      "path": "astarte2/3.6/web-mobile/assets/other/native/9e/9ed96bb3-de66-4502-a4c9-8303eaf6a14c.95f83.mp3",
+      "sha256": "1cf28eb27109fd8dc324a5576135ddcccea167602e621b812b79712110205d9d",
+      "bytes": 3125,
+      "original_url": "https://uat-wbgame.jlfafafa3.com/astarte2/3.6/web-mobile/assets/other/native/9e/9ed96bb3-de66-4502-a4c9-8303eaf6a14c.95f83.mp3",
+      "sources": [
+        {
+          "session": "20261204-093558-55212f9c",
+          "cached_from": null
+        },
+        {
+          "session": "20261204-094222-f98d239a",
+          "cached_from": "20261204-093558-55212f9c"
+        }
+      ]
+    },
+    {
+      "path": "astarte2/3.6/web-mobile/assets/other/native/70/70efe7a9-2da9-4751-a746-6dd9f21143f2.225ea.mp3",
+      "sha256": "d87338dfcb2d19b39d489fab3f69200c8352e80b1e20ac370f6572711d03f7dd",
+      "bytes": 2972,
+      "original_url": "https://uat-wbgame.jlfafafa3.com/astarte2/3.6/web-mobile/assets/other/native/70/70efe7a9-2da9-4751-a746-6dd9f21143f2.225ea.mp3",
+      "sources": [
+        {
+          "session": "20261204-093558-55212f9c",
+          "cached_from": null
+        },
+        {
+          "session": "20261204-094222-f98d239a",
+          "cached_from": "20261204-093558-55212f9c"
+        }
+      ]
+    },
+    {
+      "path": "astarte2/3.6/web-mobile/assets/other/native/22/2202566c-a217-4e40-ac2e-390ee269f472.7225d.mp3",
+      "sha256": "fac16f5a0468df3006b9ec3c8dc5ad5e35b7ccfa4a6267cc0fec56c9bf079619",
+      "bytes": 2291,
+      "original_url": "https://uat-wbgame.jlfafafa3.com/astarte2/3.6/web-mobile/assets/other/native/22/2202566c-a217-4e40-ac2e-390ee269f472.7225d.mp3",
+      "sources": [
+        {
+          "session": "20261204-093558-55212f9c",
+          "cached_from": null
+        },
+        {
+          "session": "20261204-094222-f98d239a",
+          "cached_from": "20261204-093558-55212f9c"
+        }
+      ]
+    },
+    {
+      "path": "gme/assets/game/native/67/67b39d14-1d72-4754-9c7e-6673bf309903.101c6.astc",
+      "sha256": "cad2fc23c583941aea0541d38a085155930eebf6f616fed427ccbf48c5287d8f",
+      "bytes": 37312,
+      "original_url": "https://uat-wbgame.jlfafafa3.com/gme/assets/game/native/67/67b39d14-1d72-4754-9c7e-6673bf309903.101c6.astc",
+      "sources": [
+        {
+          "session": "20261204-093558-55212f9c",
+          "cached_from": null
+        },
+        {
+          "session": "20261204-094222-f98d239a",
+          "cached_from": "20261204-093558-55212f9c"
+        }
+      ]
+    },
+    {
+      "path": "astarte2/3.6/web-mobile/assets/jiliMain/native/16/16edea480.cc1be.astc",
+      "sha256": "14aa514f31ed37bc0ed33ef898be02b7aeee8fb0e3c1d2c514dc16b7a5c0ccd3",
+      "bytes": 1456,
+      "original_url": "https://uat-wbgame.jlfafafa3.com/astarte2/3.6/web-mobile/assets/jiliMain/native/16/16edea480.cc1be.astc",
+      "sources": [
+        {
+          "session": "20261204-093558-55212f9c",
+          "cached_from": null
+        },
+        {
+          "session": "20261204-094222-f98d239a",
+          "cached_from": "20261204-093558-55212f9c"
+        }
+      ]
+    },
+    {
+      "path": "astarte2/3.6/web-mobile/assets/jili/native/15/15820c817.22998.astc",
+      "sha256": "2ba7c8a1592834e8351b0d0412e2974c6475820b2a91ce62f6ddddf111e5db18",
+      "bytes": 134080,
+      "original_url": "https://uat-wbgame.jlfafafa3.com/astarte2/3.6/web-mobile/assets/jili/native/15/15820c817.22998.astc",
+      "sources": [
+        {
+          "session": "20261204-093558-55212f9c",
+          "cached_from": null
+        },
+        {
+          "session": "20261204-094222-f98d239a",
+          "cached_from": "20261204-093558-55212f9c"
+        }
+      ]
+    },
+    {
+      "path": "astarte2/3.6/web-mobile/assets/cn/native/17/176f6ef70.c800e.astc",
+      "sha256": "1df4d525607dbd63f20d7341b33dcac338a88aa2ca49006f30118dcc91313f1d",
+      "bytes": 48976,
+      "original_url": "https://uat-wbgame.jlfafafa3.com/astarte2/3.6/web-mobile/assets/cn/native/17/176f6ef70.c800e.astc",
+      "sources": [
+        {
+          "session": "20261204-093558-55212f9c",
+          "cached_from": null
+        },
+        {
+          "session": "20261204-094222-f98d239a",
+          "cached_from": "20261204-093558-55212f9c"
+        }
+      ]
+    },
+    {
+      "path": "gme/assets/game/native/df/df4d9d69-d99f-4ec9-8c8b-fb0a0aa1ee83.7fb55.mp3",
+      "sha256": "13b42ce2a3e3c741dd96cae4c4c80e579c81b1f5a02b3a43d03600313f12e6c2",
+      "bytes": 36279,
+      "original_url": "https://uat-wbgame.jlfafafa3.com/gme/assets/game/native/df/df4d9d69-d99f-4ec9-8c8b-fb0a0aa1ee83.7fb55.mp3",
+      "sources": [
+        {
+          "session": "20261204-093558-55212f9c",
+          "cached_from": null
+        },
+        {
+          "session": "20261204-094222-f98d239a",
+          "cached_from": "20261204-093558-55212f9c"
+        }
+      ]
+    },
+    {
+      "path": "gme/assets/game/native/50/50940540-6bb1-46e5-b586-167dacbd0ac4.7cf3e.mp3",
+      "sha256": "dd890f6c6eb111fe0fc0a9b9263cb75099c19a884ee69936a0284ac1faba9f26",
+      "bytes": 17931,
+      "original_url": "https://uat-wbgame.jlfafafa3.com/gme/assets/game/native/50/50940540-6bb1-46e5-b586-167dacbd0ac4.7cf3e.mp3",
+      "sources": [
+        {
+          "session": "20261204-093558-55212f9c",
+          "cached_from": null
+        },
+        {
+          "session": "20261204-094222-f98d239a",
+          "cached_from": "20261204-093558-55212f9c"
+        }
+      ]
+    },
+    {
+      "path": "astarte2/3.6/web-mobile/assets/jili/native/17/17abd9622.b116f.astc",
+      "sha256": "6f34a2347f6bac66379189e1f4ea60761a541e27c0b3bba26520e5be56189412",
+      "bytes": 221632,
+      "original_url": "https://uat-wbgame.jlfafafa3.com/astarte2/3.6/web-mobile/assets/jili/native/17/17abd9622.b116f.astc",
+      "sources": [
+        {
+          "session": "20261204-093558-55212f9c",
+          "cached_from": null
+        },
+        {
+          "session": "20261204-094222-f98d239a",
+          "cached_from": "20261204-093558-55212f9c"
+        }
+      ]
+    },
+    {
+      "path": "astarte2/3.6/web-mobile/assets/cn/native/19/1981b39ec.03133.astc",
+      "sha256": "99a1ab29ef73b535af31405e9fcfcedcccf4779c2aff3e1f24d590891f5af3dd",
+      "bytes": 109456,
+      "original_url": "https://uat-wbgame.jlfafafa3.com/astarte2/3.6/web-mobile/assets/cn/native/19/1981b39ec.03133.astc",
+      "sources": [
+        {
+          "session": "20261204-093558-55212f9c",
+          "cached_from": null
+        },
+        {
+          "session": "20261204-094222-f98d239a",
+          "cached_from": "20261204-093558-55212f9c"
+        }
+      ]
+    },
+    {
+      "path": "gme/assets/game/native/6e/6ef48a3c-b087-43f5-a156-942f0f521d4a.9be23.mp3",
+      "sha256": "056f1314ff0cc0de6017e7761d55dda56faef9905c94a994f235d44919c1176e",
+      "bytes": 40032,
+      "original_url": "https://uat-wbgame.jlfafafa3.com/gme/assets/game/native/6e/6ef48a3c-b087-43f5-a156-942f0f521d4a.9be23.mp3",
+      "sources": [
+        {
+          "session": "20261204-093558-55212f9c",
+          "cached_from": null
+        },
+        {
+          "session": "20261204-094222-f98d239a",
+          "cached_from": "20261204-093558-55212f9c"
+        }
+      ]
+    },
+    {
+      "path": "gme/assets/game/native/1d/1d963456-89e0-41bf-9cba-2b09e0119e71.0abd9.mp3",
+      "sha256": "6e8bd75305a29bee620e26c736c97ecc72bccfc9aaa45032ad0ae7c80f3b4d65",
+      "bytes": 36279,
+      "original_url": "https://uat-wbgame.jlfafafa3.com/gme/assets/game/native/1d/1d963456-89e0-41bf-9cba-2b09e0119e71.0abd9.mp3",
+      "sources": [
+        {
+          "session": "20261204-093558-55212f9c",
+          "cached_from": null
+        },
+        {
+          "session": "20261204-094222-f98d239a",
+          "cached_from": "20261204-093558-55212f9c"
+        }
+      ]
+    },
+    {
+      "path": "gme/assets/game/native/ba/ba1f61e4-a945-4ab8-aaa4-84071124b216.06293.mp3",
+      "sha256": "778f4e620f43539cd4f25171c6c13d37a434bce04ed00e00833ed20b443d8451",
+      "bytes": 36279,
+      "original_url": "https://uat-wbgame.jlfafafa3.com/gme/assets/game/native/ba/ba1f61e4-a945-4ab8-aaa4-84071124b216.06293.mp3",
+      "sources": [
+        {
+          "session": "20261204-093558-55212f9c",
+          "cached_from": null
+        },
+        {
+          "session": "20261204-094222-f98d239a",
+          "cached_from": "20261204-093558-55212f9c"
+        }
+      ]
+    },
+    {
+      "path": "gme/assets/game/native/72/72fd95cb-adc6-46b2-9a7f-e41e26e48d2f.4a066.mp3",
+      "sha256": "2ddc62b76b1af9220bac8e0144da988db6be30d1db78d42abbc7f4d27b48c8a1",
+      "bytes": 36279,
+      "original_url": "https://uat-wbgame.jlfafafa3.com/gme/assets/game/native/72/72fd95cb-adc6-46b2-9a7f-e41e26e48d2f.4a066.mp3",
+      "sources": [
+        {
+          "session": "20261204-093558-55212f9c",
+          "cached_from": null
+        },
+        {
+          "session": "20261204-094222-f98d239a",
+          "cached_from": "20261204-093558-55212f9c"
+        }
+      ]
+    },
+    {
+      "path": "gme/assets/game/native/f4/f4bbcdb9-a1d0-41cc-b0b4-76cd1637fe1b.7a598.mp3",
+      "sha256": "737c241bebeac63ca551617ddd0c14a860c6b13307255f2b08dddeeba1f7cf99",
+      "bytes": 32943,
+      "original_url": "https://uat-wbgame.jlfafafa3.com/gme/assets/game/native/f4/f4bbcdb9-a1d0-41cc-b0b4-76cd1637fe1b.7a598.mp3",
+      "sources": [
+        {
+          "session": "20261204-093558-55212f9c",
+          "cached_from": null
+        },
+        {
+          "session": "20261204-094222-f98d239a",
+          "cached_from": "20261204-093558-55212f9c"
+        }
+      ]
+    },
+    {
+      "path": "gme/assets/game/native/43/4306a180-44ac-4f23-a186-ce56352b3627.0aad7.mp3",
+      "sha256": "ab6607af311ce68b170c6834e6e3be3e7b9a76bf1229ba519f1ab37df762f21e",
+      "bytes": 52125,
+      "original_url": "https://uat-wbgame.jlfafafa3.com/gme/assets/game/native/43/4306a180-44ac-4f23-a186-ce56352b3627.0aad7.mp3",
+      "sources": [
+        {
+          "session": "20261204-093558-55212f9c",
+          "cached_from": null
+        },
+        {
+          "session": "20261204-094222-f98d239a",
+          "cached_from": "20261204-093558-55212f9c"
+        }
+      ]
+    },
+    {
+      "path": "gme/assets/game/native/53/5326660c-29d3-4664-974c-090e90f33594.40b3f.mp3",
+      "sha256": "f5714d4f2b40e4c4c342e6951037b8ece4a833bbc4d836cf42930f2120fcdded",
+      "bytes": 22518,
+      "original_url": "https://uat-wbgame.jlfafafa3.com/gme/assets/game/native/53/5326660c-29d3-4664-974c-090e90f33594.40b3f.mp3",
+      "sources": [
+        {
+          "session": "20261204-093558-55212f9c",
+          "cached_from": null
+        },
+        {
+          "session": "20261204-094222-f98d239a",
+          "cached_from": "20261204-093558-55212f9c"
+        }
+      ]
+    },
+    {
+      "path": "gme/assets/game/native/63/630bb5d9-3984-4060-a27f-b71d2829f270.a2399.mp3",
+      "sha256": "da62b6f9a9740fda65681bd65f41106074011a54a8ccf581224951b5ff93dcf0",
+      "bytes": 22518,
+      "original_url": "https://uat-wbgame.jlfafafa3.com/gme/assets/game/native/63/630bb5d9-3984-4060-a27f-b71d2829f270.a2399.mp3",
+      "sources": [
+        {
+          "session": "20261204-093558-55212f9c",
+          "cached_from": null
+        },
+        {
+          "session": "20261204-094222-f98d239a",
+          "cached_from": "20261204-093558-55212f9c"
+        }
+      ]
+    },
+    {
+      "path": "gme/assets/game/native/43/43138895-5b0d-46b8-89a2-27efdb4de429.95e81.mp3",
+      "sha256": "708d3ab4e25ee528dda6d8cdda21a745055385d59967a86ccc4efd0f68c6ed18",
+      "bytes": 22518,
+      "original_url": "https://uat-wbgame.jlfafafa3.com/gme/assets/game/native/43/43138895-5b0d-46b8-89a2-27efdb4de429.95e81.mp3",
+      "sources": [
+        {
+          "session": "20261204-093558-55212f9c",
+          "cached_from": null
+        },
+        {
+          "session": "20261204-094222-f98d239a",
+          "cached_from": "20261204-093558-55212f9c"
+        }
+      ]
+    },
+    {
+      "path": "astarte2/3.6/web-mobile/assets/jili/native/c9/c9373368-bb29-423c-9c60-907a759ee348.3eb95.astc",
+      "sha256": "ec98b12fcc404b95902e4bd6f15c1adfecf0cb3787de40e2e5355da406fb54ab",
+      "bytes": 10832,
+      "original_url": "https://uat-wbgame.jlfafafa3.com/astarte2/3.6/web-mobile/assets/jili/native/c9/c9373368-bb29-423c-9c60-907a759ee348.3eb95.astc",
+      "sources": [
+        {
+          "session": "20261204-093558-55212f9c",
+          "cached_from": null
+        },
+        {
+          "session": "20261204-094222-f98d239a",
+          "cached_from": "20261204-093558-55212f9c"
+        }
+      ]
+    },
+    {
+      "path": "gme/assets/game/native/a4/a4d54eea-9b32-4f49-865f-955643de0963.524e5.mp3",
+      "sha256": "4443d6c4be24842b81e6c0f8828be2bb169cc6698d564956b6ee78a08f5c28c9",
+      "bytes": 22518,
+      "original_url": "https://uat-wbgame.jlfafafa3.com/gme/assets/game/native/a4/a4d54eea-9b32-4f49-865f-955643de0963.524e5.mp3",
+      "sources": [
+        {
+          "session": "20261204-093558-55212f9c",
+          "cached_from": null
+        },
+        {
+          "session": "20261204-094222-f98d239a",
+          "cached_from": "20261204-093558-55212f9c"
+        }
+      ]
+    },
+    {
+      "path": "astarte2/3.6/web-mobile/assets/jiliMain/native/11/11821491f.2337a.astc",
+      "sha256": "61d0edc35158e3294095878ea011ee053088daea7eee30ae4d23a0caf596bc49",
+      "bytes": 30288,
+      "original_url": "https://uat-wbgame.jlfafafa3.com/astarte2/3.6/web-mobile/assets/jiliMain/native/11/11821491f.2337a.astc",
+      "sources": [
+        {
+          "session": "20261204-093558-55212f9c",
+          "cached_from": null
+        },
+        {
+          "session": "20261204-094222-f98d239a",
+          "cached_from": "20261204-093558-55212f9c"
+        }
+      ]
+    },
+    {
+      "path": "astarte2/3.6/web-mobile/assets/jili/native/68/689f2fa5-d968-43eb-b377-cd863cbb4fbd.e44c1.bin",
+      "sha256": "a2c72f192b4866a01e1fb8655d126d851ac12dc35b3ccb524d6abd0c6a517094",
+      "bytes": 12391,
+      "original_url": "https://uat-wbgame.jlfafafa3.com/astarte2/3.6/web-mobile/assets/jili/native/68/689f2fa5-d968-43eb-b377-cd863cbb4fbd.e44c1.bin",
+      "sources": [
+        {
+          "session": "20261204-093558-55212f9c",
+          "cached_from": null
+        },
+        {
+          "session": "20261204-094222-f98d239a",
+          "cached_from": "20261204-093558-55212f9c"
+        }
+      ]
+    },
+    {
+      "path": "astarte2/3.6/web-mobile/assets/jili/native/f2/f282725e-8f8b-4b12-9899-d59575966623.000a8.astc",
+      "sha256": "1c1b6fa18f2cdc5e6c90ef26caeac567940c0bdebaf8e8e53a0ab3871b012e7e",
+      "bytes": 5648,
+      "original_url": "https://uat-wbgame.jlfafafa3.com/astarte2/3.6/web-mobile/assets/jili/native/f2/f282725e-8f8b-4b12-9899-d59575966623.000a8.astc",
+      "sources": [
+        {
+          "session": "20261204-093558-55212f9c",
+          "cached_from": null
+        },
+        {
+          "session": "20261204-094222-f98d239a",
+          "cached_from": "20261204-093558-55212f9c"
+        }
+      ]
+    },
+    {
+      "path": "astarte2/3.6/web-mobile/assets/jili/native/c0/c0a3e3be-74fa-4d01-8ca0-73126b2bf0a9.22f04.bin",
+      "sha256": "3fb630513857ec06037819a91a379c9665b560a68d10678f7f844057ff912410",
+      "bytes": 14987,
+      "original_url": "https://uat-wbgame.jlfafafa3.com/astarte2/3.6/web-mobile/assets/jili/native/c0/c0a3e3be-74fa-4d01-8ca0-73126b2bf0a9.22f04.bin",
+      "sources": [
+        {
+          "session": "20261204-093558-55212f9c",
+          "cached_from": null
+        },
+        {
+          "session": "20261204-094222-f98d239a",
+          "cached_from": "20261204-093558-55212f9c"
+        }
+      ]
+    },
+    {
+      "path": "astarte2/3.6/web-mobile/assets/jili/native/bd/bd5b1333-dafb-49f1-b275-9390b9054bc0.75b64.astc",
+      "sha256": "ce8b41991e4c6e576ccc64490839d932379b6cc85c6241156313b2bb3044f8a3",
+      "bytes": 1312,
+      "original_url": "https://uat-wbgame.jlfafafa3.com/astarte2/3.6/web-mobile/assets/jili/native/bd/bd5b1333-dafb-49f1-b275-9390b9054bc0.75b64.astc",
+      "sources": [
+        {
+          "session": "20261204-093558-55212f9c",
+          "cached_from": null
+        },
+        {
+          "session": "20261204-094222-f98d239a",
+          "cached_from": "20261204-093558-55212f9c"
+        }
+      ]
+    },
+    {
+      "path": "astarte2/3.6/web-mobile/assets/jili/native/db/db9b3883-8538-4809-abc3-30a92c400d04.559d4.bin",
+      "sha256": "2b561dbec5bdf84303268bb4ba25c2b49e8a28809353d2a13397681d8529fe63",
+      "bytes": 59549,
+      "original_url": "https://uat-wbgame.jlfafafa3.com/astarte2/3.6/web-mobile/assets/jili/native/db/db9b3883-8538-4809-abc3-30a92c400d04.559d4.bin",
+      "sources": [
+        {
+          "session": "20261204-093558-55212f9c",
+          "cached_from": null
+        },
+        {
+          "session": "20261204-094222-f98d239a",
+          "cached_from": "20261204-093558-55212f9c"
+        }
+      ]
+    },
+    {
+      "path": "astarte2/3.6/web-mobile/assets/jili/native/e0/e03520a1-87b0-40d1-8dbd-6fd4c4ae9e9c.e4fba.astc",
+      "sha256": "fe925d0c4adef029408747458fc34442bb4c76a9836da01b50d45f62423ea6ec",
+      "bytes": 170464,
+      "original_url": "https://uat-wbgame.jlfafafa3.com/astarte2/3.6/web-mobile/assets/jili/native/e0/e03520a1-87b0-40d1-8dbd-6fd4c4ae9e9c.e4fba.astc",
+      "sources": [
+        {
+          "session": "20261204-093558-55212f9c",
+          "cached_from": null
+        },
+        {
+          "session": "20261204-094222-f98d239a",
+          "cached_from": "20261204-093558-55212f9c"
+        }
+      ]
+    },
+    {
+      "path": "astarte2/3.6/web-mobile/assets/jiliMain/native/19/195f5ebaf.9ea96.astc",
+      "sha256": "63ee64090657339f3cd4d20d8d628140fce45e38b815fba2bb9778eb89998a18",
+      "bytes": 39456,
+      "original_url": "https://uat-wbgame.jlfafafa3.com/astarte2/3.6/web-mobile/assets/jiliMain/native/19/195f5ebaf.9ea96.astc",
+      "sources": [
+        {
+          "session": "20261204-093558-55212f9c",
+          "cached_from": null
+        },
+        {
+          "session": "20261204-094222-f98d239a",
+          "cached_from": "20261204-093558-55212f9c"
+        }
+      ]
+    },
+    {
+      "path": "astarte2/3.6/web-mobile/assets/jili/native/15/154f30a7-66d2-417c-aa11-83ac91ce0aaf.4d61b.astc",
+      "sha256": "68e2007dda833a3f0ef1aaaaf95c72975479d53fd46ee7fb3c892f67ce14d278",
+      "bytes": 287776,
+      "original_url": "https://uat-wbgame.jlfafafa3.com/astarte2/3.6/web-mobile/assets/jili/native/15/154f30a7-66d2-417c-aa11-83ac91ce0aaf.4d61b.astc",
+      "sources": [
+        {
+          "session": "20261204-093558-55212f9c",
+          "cached_from": null
+        },
+        {
+          "session": "20261204-094222-f98d239a",
+          "cached_from": "20261204-093558-55212f9c"
+        }
+      ]
+    },
+    {
+      "path": "gme/assets/game/native/06/0667d537-38cc-4437-84c3-9ef06dd1535a.7492e.mp3",
+      "sha256": "13968a95f1627077c5f151ba2493fce0242bdc1d81c28132c7a55f58a47c6457",
+      "bytes": 60604,
+      "original_url": "https://uat-wbgame.jlfafafa3.com/gme/assets/game/native/06/0667d537-38cc-4437-84c3-9ef06dd1535a.7492e.mp3",
+      "sources": [
+        {
+          "session": "20261204-093558-55212f9c",
+          "cached_from": null
+        },
+        {
+          "session": "20261204-094222-f98d239a",
+          "cached_from": "20261204-093558-55212f9c"
+        }
+      ]
+    },
+    {
+      "path": "gme/assets/game/native/49/4958643a-7221-4019-9bb0-a728c42ec94a.e725b.mp3",
+      "sha256": "5ed4fa57935a76cc6558849c436c6bcb3a593603ce2586d18a683fa753358d41",
+      "bytes": 40032,
+      "original_url": "https://uat-wbgame.jlfafafa3.com/gme/assets/game/native/49/4958643a-7221-4019-9bb0-a728c42ec94a.e725b.mp3",
+      "sources": [
+        {
+          "session": "20261204-093558-55212f9c",
+          "cached_from": null
+        },
+        {
+          "session": "20261204-094222-f98d239a",
+          "cached_from": "20261204-093558-55212f9c"
+        }
+      ]
+    },
+    {
+      "path": "astarte2/3.6/web-mobile/assets/jili/native/13/13dad6fb6.3e475.astc",
+      "sha256": "094add8fe058c04e9387b9546ab7413adc8bfc319e8514cbbab03da7f748434b",
+      "bytes": 314656,
+      "original_url": "https://uat-wbgame.jlfafafa3.com/astarte2/3.6/web-mobile/assets/jili/native/13/13dad6fb6.3e475.astc",
+      "sources": [
+        {
+          "session": "20261204-093558-55212f9c",
+          "cached_from": null
+        },
+        {
+          "session": "20261204-094222-f98d239a",
+          "cached_from": "20261204-093558-55212f9c"
+        }
+      ]
+    },
+    {
+      "path": "gme/assets/game/native/d7/d78585a6-b772-4bed-884b-2d241dfb3991.23d10.mp3",
+      "sha256": "d74e407f343a224287ed08b792c1768a6a51b2c7bc754ce2bbf403d8602dcc2d",
+      "bytes": 82337,
+      "original_url": "https://uat-wbgame.jlfafafa3.com/gme/assets/game/native/d7/d78585a6-b772-4bed-884b-2d241dfb3991.23d10.mp3",
+      "sources": [
+        {
+          "session": "20261204-093558-55212f9c",
+          "cached_from": null
+        },
+        {
+          "session": "20261204-094222-f98d239a",
+          "cached_from": "20261204-093558-55212f9c"
+        }
+      ]
+    },
+    {
+      "path": "gme/assets/game/native/84/84edf796-75ec-429b-a817-201f103f13ec.81cf8.mp3",
+      "sha256": "0796014e5305b1c1d5cef184bd02489b6ab69d04cc0f74e2dd77064c257a2b8c",
+      "bytes": 38781,
+      "original_url": "https://uat-wbgame.jlfafafa3.com/gme/assets/game/native/84/84edf796-75ec-429b-a817-201f103f13ec.81cf8.mp3",
+      "sources": [
+        {
+          "session": "20261204-093558-55212f9c",
+          "cached_from": null
+        },
+        {
+          "session": "20261204-094222-f98d239a",
+          "cached_from": "20261204-093558-55212f9c"
+        }
+      ]
+    },
+    {
+      "path": "gme/assets/game/native/40/405e6788-d932-447e-9d2c-f06d5187ee61.76041.mp3",
+      "sha256": "4f9cdc7f8dec2004ada7a6621349937ac407fe385328a2f7c96d1c65849376d1",
+      "bytes": 38781,
+      "original_url": "https://uat-wbgame.jlfafafa3.com/gme/assets/game/native/40/405e6788-d932-447e-9d2c-f06d5187ee61.76041.mp3",
+      "sources": [
+        {
+          "session": "20261204-093558-55212f9c",
+          "cached_from": null
+        },
+        {
+          "session": "20261204-094222-f98d239a",
+          "cached_from": "20261204-093558-55212f9c"
+        }
+      ]
+    },
+    {
+      "path": "gme/assets/game/native/b6/b602365f-0bd0-4b21-a5cc-b1ff423c8463.28842.mp3",
+      "sha256": "fc49d8bbbe2145fc0f4fe31dbc1f149ebbdfa21ef248d3404f90947326dace65",
+      "bytes": 258540,
+      "original_url": "https://uat-wbgame.jlfafafa3.com/gme/assets/game/native/b6/b602365f-0bd0-4b21-a5cc-b1ff423c8463.28842.mp3",
+      "sources": [
+        {
+          "session": "20261204-093558-55212f9c",
+          "cached_from": null
+        },
+        {
+          "session": "20261204-094222-f98d239a",
+          "cached_from": "20261204-093558-55212f9c"
+        }
+      ]
+    },
+    {
+      "path": "gme/assets/game/native/d7/d70b4bfa-1394-427d-9677-b7425613f2de.3b361.mp3",
+      "sha256": "2e3e6d8dc97f85640210f4d9642591a7b411bd273392506b1f63d4373693046c",
+      "bytes": 38781,
+      "original_url": "https://uat-wbgame.jlfafafa3.com/gme/assets/game/native/d7/d70b4bfa-1394-427d-9677-b7425613f2de.3b361.mp3",
+      "sources": [
+        {
+          "session": "20261204-093558-55212f9c",
+          "cached_from": null
+        },
+        {
+          "session": "20261204-094222-f98d239a",
+          "cached_from": "20261204-093558-55212f9c"
+        }
+      ]
+    },
+    {
+      "path": "gme/assets/game/native/55/552bb0e7-b7d4-4a3c-8bd2-b55d83ed26d4.f363a.mp3",
+      "sha256": "4b2b50806d9af3090cf44b99c2170db32b0936ec98f3900efba2c8703126c7aa",
+      "bytes": 38781,
+      "original_url": "https://uat-wbgame.jlfafafa3.com/gme/assets/game/native/55/552bb0e7-b7d4-4a3c-8bd2-b55d83ed26d4.f363a.mp3",
+      "sources": [
+        {
+          "session": "20261204-093558-55212f9c",
+          "cached_from": null
+        },
+        {
+          "session": "20261204-094222-f98d239a",
+          "cached_from": "20261204-093558-55212f9c"
+        }
+      ]
+    },
+    {
+      "path": "gme/assets/game/native/d6/d680baca-f7f7-4f98-8b7d-b36548b73776.e661e.mp3",
+      "sha256": "eaaf1b0869c6e427129c1d6aa985b59e804256d1a5c7200fe8d9720cc223ff7b",
+      "bytes": 22101,
+      "original_url": "https://uat-wbgame.jlfafafa3.com/gme/assets/game/native/d6/d680baca-f7f7-4f98-8b7d-b36548b73776.e661e.mp3",
+      "sources": [
+        {
+          "session": "20261204-093558-55212f9c",
+          "cached_from": null
+        },
+        {
+          "session": "20261204-094222-f98d239a",
+          "cached_from": "20261204-093558-55212f9c"
+        }
+      ]
+    },
+    {
+      "path": "gme/assets/game/native/33/331346d9-0068-465a-8419-1fe6ceb1c768.62e70.mp3",
+      "sha256": "2d44c081c1a8144941763affd6eba0fd1ffc12cb8db79e04fed4e38548b48a7d",
+      "bytes": 22101,
+      "original_url": "https://uat-wbgame.jlfafafa3.com/gme/assets/game/native/33/331346d9-0068-465a-8419-1fe6ceb1c768.62e70.mp3",
+      "sources": [
+        {
+          "session": "20261204-093558-55212f9c",
+          "cached_from": null
+        },
+        {
+          "session": "20261204-094222-f98d239a",
+          "cached_from": "20261204-093558-55212f9c"
+        }
+      ]
+    },
+    {
+      "path": "gme/assets/game/native/fb/fb016a64-1b53-49b9-828b-2b6b2e7cfe00.375f1.mp3",
+      "sha256": "d4996d73f4bc3771e72a8769dd3b2a83db107ddff3fbb9925d4af866dc61057f",
+      "bytes": 22101,
+      "original_url": "https://uat-wbgame.jlfafafa3.com/gme/assets/game/native/fb/fb016a64-1b53-49b9-828b-2b6b2e7cfe00.375f1.mp3",
+      "sources": [
+        {
+          "session": "20261204-093558-55212f9c",
+          "cached_from": null
+        },
+        {
+          "session": "20261204-094222-f98d239a",
+          "cached_from": "20261204-093558-55212f9c"
+        }
+      ]
+    },
+    {
+      "path": "gme/assets/game/native/6c/6cc98b4c-3605-4387-b576-4a9a321af5be.476a8.mp3",
+      "sha256": "b5ed409cd313a3ce674466d9197898d27716cdf2520819bce2490e9febd5ac2c",
+      "bytes": 5014,
+      "original_url": "https://uat-wbgame.jlfafafa3.com/gme/assets/game/native/6c/6cc98b4c-3605-4387-b576-4a9a321af5be.476a8.mp3",
+      "sources": [
+        {
+          "session": "20261204-093558-55212f9c",
+          "cached_from": null
+        },
+        {
+          "session": "20261204-094222-f98d239a",
+          "cached_from": "20261204-093558-55212f9c"
+        }
+      ]
+    },
+    {
+      "path": "gme/assets/game/native/dd/ddd4639b-0eb4-4f03-b1d4-fa5ccd568e1c.0a1e6.mp3",
+      "sha256": "2aeea3eedd07205c30c98a67d27cbad922d6cf8a248dfca803fc677e0888eebe",
+      "bytes": 24240,
+      "original_url": "https://uat-wbgame.jlfafafa3.com/gme/assets/game/native/dd/ddd4639b-0eb4-4f03-b1d4-fa5ccd568e1c.0a1e6.mp3",
+      "sources": [
+        {
+          "session": "20261204-093558-55212f9c",
+          "cached_from": null
+        },
+        {
+          "session": "20261204-094222-f98d239a",
+          "cached_from": "20261204-093558-55212f9c"
+        }
+      ]
+    },
+    {
+      "path": "gme/assets/game/native/e8/e801765f-bb49-4404-9f55-76020a814a5b.47325.mp3",
+      "sha256": "69e16213d902b1dd8d0351f6f9db8bd168b89444dc00be5032d718b6306069c3",
+      "bytes": 55044,
+      "original_url": "https://uat-wbgame.jlfafafa3.com/gme/assets/game/native/e8/e801765f-bb49-4404-9f55-76020a814a5b.47325.mp3",
+      "sources": [
+        {
+          "session": "20261204-093558-55212f9c",
+          "cached_from": null
+        },
+        {
+          "session": "20261204-094222-f98d239a",
+          "cached_from": "20261204-093558-55212f9c"
+        }
+      ]
+    },
+    {
+      "path": "gme/assets/game/native/79/797e2e6c-4c21-4566-880f-878e0f67c1d6.e9c9e.mp3",
+      "sha256": "6f8c2f0770071a5e7394d84fab8d285cc12cb243c63d4b2e2994236e85dbbf9c",
+      "bytes": 86319,
+      "original_url": "https://uat-wbgame.jlfafafa3.com/gme/assets/game/native/79/797e2e6c-4c21-4566-880f-878e0f67c1d6.e9c9e.mp3",
+      "sources": [
+        {
+          "session": "20261204-093558-55212f9c",
+          "cached_from": null
+        },
+        {
+          "session": "20261204-094222-f98d239a",
+          "cached_from": "20261204-093558-55212f9c"
+        }
+      ]
+    },
+    {
+      "path": "gme/assets/game/native/75/75c3d295-98a1-461b-a2fe-24fe62b07620.fbda3.mp3",
+      "sha256": "91744a92550d61d8b73b19560fd055e2653b4c80a9cbd54c51c392a766d0a97c",
+      "bytes": 57129,
+      "original_url": "https://uat-wbgame.jlfafafa3.com/gme/assets/game/native/75/75c3d295-98a1-461b-a2fe-24fe62b07620.fbda3.mp3",
+      "sources": [
+        {
+          "session": "20261204-093558-55212f9c",
+          "cached_from": null
+        },
+        {
+          "session": "20261204-094222-f98d239a",
+          "cached_from": "20261204-093558-55212f9c"
+        }
+      ]
+    },
+    {
+      "path": "gme/assets/game/native/ff/ff44f0eb-b9d1-4747-b6a1-c45c640d1c5b.3d88b.mp3",
+      "sha256": "36b322944aeedcac011681f47dfaa780f1ed2e8d103b1e90c022315786c71d40",
+      "bytes": 90072,
+      "original_url": "https://uat-wbgame.jlfafafa3.com/gme/assets/game/native/ff/ff44f0eb-b9d1-4747-b6a1-c45c640d1c5b.3d88b.mp3",
+      "sources": [
+        {
+          "session": "20261204-093558-55212f9c",
+          "cached_from": null
+        },
+        {
+          "session": "20261204-094222-f98d239a",
+          "cached_from": "20261204-093558-55212f9c"
+        }
+      ]
+    },
+    {
+      "path": "gme/assets/game/native/01/01cf3dc5-59a8-408b-a234-e9bf66e956d3.5cf87.mp3",
+      "sha256": "2187579bc613bcd77829a4f684e6f9e2ea23af1eb5acd0c00e706a35815a9768",
+      "bytes": 40032,
+      "original_url": "https://uat-wbgame.jlfafafa3.com/gme/assets/game/native/01/01cf3dc5-59a8-408b-a234-e9bf66e956d3.5cf87.mp3",
+      "sources": [
+        {
+          "session": "20261204-093558-55212f9c",
+          "cached_from": null
+        },
+        {
+          "session": "20261204-094222-f98d239a",
+          "cached_from": "20261204-093558-55212f9c"
+        }
+      ]
+    },
+    {
+      "path": "gme/assets/game/native/de/de81af7d-6477-4053-8ce5-1c06a974b291.deefb.mp3",
+      "sha256": "c6348f817f3c03b58b6edf0053698eb7cfb0c66e517d42af312dc2ef7cfbac9c",
+      "bytes": 40032,
+      "original_url": "https://uat-wbgame.jlfafafa3.com/gme/assets/game/native/de/de81af7d-6477-4053-8ce5-1c06a974b291.deefb.mp3",
+      "sources": [
+        {
+          "session": "20261204-093558-55212f9c",
+          "cached_from": null
+        },
+        {
+          "session": "20261204-094222-f98d239a",
+          "cached_from": "20261204-093558-55212f9c"
+        }
+      ]
+    },
+    {
+      "path": "gme/assets/game/native/92/92b00a94-2e2e-4650-b946-d2c7e3d67646.c83de.mp3",
+      "sha256": "bdd43be055169a706087a00c2cd147ab065c8be1f3dad16d85fd3c01328a494b",
+      "bytes": 40032,
+      "original_url": "https://uat-wbgame.jlfafafa3.com/gme/assets/game/native/92/92b00a94-2e2e-4650-b946-d2c7e3d67646.c83de.mp3",
+      "sources": [
+        {
+          "session": "20261204-093558-55212f9c",
+          "cached_from": null
+        },
+        {
+          "session": "20261204-094222-f98d239a",
+          "cached_from": "20261204-093558-55212f9c"
+        }
+      ]
+    },
+    {
+      "path": "gme/assets/game/native/53/5307508b-6a78-4afb-bc75-6c461c2bcddd.085cd.mp3",
+      "sha256": "9700eb064bf6a79c6df851acc2cb333774b80f48fdeb84b1f051825eefed4cc5",
+      "bytes": 36696,
+      "original_url": "https://uat-wbgame.jlfafafa3.com/gme/assets/game/native/53/5307508b-6a78-4afb-bc75-6c461c2bcddd.085cd.mp3",
+      "sources": [
+        {
+          "session": "20261204-093558-55212f9c",
+          "cached_from": null
+        },
+        {
+          "session": "20261204-094222-f98d239a",
+          "cached_from": "20261204-093558-55212f9c"
+        }
+      ]
+    },
+    {
+      "path": "gme/assets/game/native/bd/bd2679f0-7050-4b88-9c3c-9e7ba88a17ce.4358e.mp3",
+      "sha256": "9b0348b017836bc4de752947121dc8758ab9ff827517243538f7c40a6e3f86e1",
+      "bytes": 32016,
+      "original_url": "https://uat-wbgame.jlfafafa3.com/gme/assets/game/native/bd/bd2679f0-7050-4b88-9c3c-9e7ba88a17ce.4358e.mp3",
+      "sources": [
+        {
+          "session": "20261204-093558-55212f9c",
+          "cached_from": null
+        },
+        {
+          "session": "20261204-094222-f98d239a",
+          "cached_from": "20261204-093558-55212f9c"
+        }
+      ]
+    },
+    {
+      "path": "gme/assets/game/native/b5/b5d76ba9-23cb-47eb-8e7a-34b2404e59c2.307a2.mp3",
+      "sha256": "0bd081ff4d7d9b809e081542bce9c8df134bd9585b52b752cabad274745ec366",
+      "bytes": 41700,
+      "original_url": "https://uat-wbgame.jlfafafa3.com/gme/assets/game/native/b5/b5d76ba9-23cb-47eb-8e7a-34b2404e59c2.307a2.mp3",
+      "sources": [
+        {
+          "session": "20261204-093558-55212f9c",
+          "cached_from": null
+        },
+        {
+          "session": "20261204-094222-f98d239a",
+          "cached_from": "20261204-093558-55212f9c"
+        }
+      ]
+    },
+    {
+      "path": "gme/assets/game/native/70/704366ec-cbd1-4160-af82-e1d2214effdb.dda8c.mp3",
+      "sha256": "5a1660a43def57f4540cb5a5cf2fc47407ea02d100864e6dd0cba5eec19e88eb",
+      "bytes": 41700,
+      "original_url": "https://uat-wbgame.jlfafafa3.com/gme/assets/game/native/70/704366ec-cbd1-4160-af82-e1d2214effdb.dda8c.mp3",
+      "sources": [
+        {
+          "session": "20261204-093558-55212f9c",
+          "cached_from": null
+        },
+        {
+          "session": "20261204-094222-f98d239a",
+          "cached_from": "20261204-093558-55212f9c"
+        }
+      ]
+    },
+    {
+      "path": "gme/assets/game/native/ef/ef47c7cc-9de7-45d6-9c15-51aecd2ed6d1.ed860.mp3",
+      "sha256": "6fd442c9759b3915e4b2f5f32902fbf5f296f226b405b4405e6996018d53b57d",
+      "bytes": 27105,
+      "original_url": "https://uat-wbgame.jlfafafa3.com/gme/assets/game/native/ef/ef47c7cc-9de7-45d6-9c15-51aecd2ed6d1.ed860.mp3",
+      "sources": [
+        {
+          "session": "20261204-093558-55212f9c",
+          "cached_from": null
+        },
+        {
+          "session": "20261204-094222-f98d239a",
+          "cached_from": "20261204-093558-55212f9c"
+        }
+      ]
+    },
+    {
+      "path": "gme/assets/game/native/36/3645b48f-9784-44a1-968f-1229268a6d9c.8227d.mp3",
+      "sha256": "fdbdb996a619fca28a65b8cd0324bc2b9d537df06c881459477342b099b453d4",
+      "bytes": 25854,
+      "original_url": "https://uat-wbgame.jlfafafa3.com/gme/assets/game/native/36/3645b48f-9784-44a1-968f-1229268a6d9c.8227d.mp3",
+      "sources": [
+        {
+          "session": "20261204-093558-55212f9c",
+          "cached_from": null
+        },
+        {
+          "session": "20261204-094222-f98d239a",
+          "cached_from": "20261204-093558-55212f9c"
+        }
+      ]
+    },
+    {
+      "path": "gme/assets/game/native/87/8730ae15-1aac-43b3-8696-d015c2120b8f.88802.mp3",
+      "sha256": "eb4e8384c84929cd0651245934c579df6a8c4832c2a0accae2ab4cee50edf6be",
+      "bytes": 25020,
+      "original_url": "https://uat-wbgame.jlfafafa3.com/gme/assets/game/native/87/8730ae15-1aac-43b3-8696-d015c2120b8f.88802.mp3",
+      "sources": [
+        {
+          "session": "20261204-093558-55212f9c",
+          "cached_from": null
+        },
+        {
+          "session": "20261204-094222-f98d239a",
+          "cached_from": "20261204-093558-55212f9c"
+        }
+      ]
+    },
+    {
+      "path": "gme/assets/game/native/94/942e9e11-8fd2-4c5e-9b79-eff60ef87907.4759f.mp3",
+      "sha256": "deffd7fddd22d7845a1d763af2a00dceda39a4e5c2a689bb54a4e75b9e76f735",
+      "bytes": 84234,
+      "original_url": "https://uat-wbgame.jlfafafa3.com/gme/assets/game/native/94/942e9e11-8fd2-4c5e-9b79-eff60ef87907.4759f.mp3",
+      "sources": [
+        {
+          "session": "20261204-093558-55212f9c",
+          "cached_from": null
+        },
+        {
+          "session": "20261204-094222-f98d239a",
+          "cached_from": "20261204-093558-55212f9c"
+        }
+      ]
+    },
+    {
+      "path": "gme/assets/game/native/aa/aab57620-7cfa-4cd8-af76-d72470ac5b65.b758c.mp3",
+      "sha256": "057653508f8e2ca63639072f22964900b3115447a06666bed75de7731edc7e0c",
+      "bytes": 548772,
+      "original_url": "https://uat-wbgame.jlfafafa3.com/gme/assets/game/native/aa/aab57620-7cfa-4cd8-af76-d72470ac5b65.b758c.mp3",
+      "sources": [
+        {
+          "session": "20261204-093558-55212f9c",
+          "cached_from": null
+        },
+        {
+          "session": "20261204-094222-f98d239a",
+          "cached_from": "20261204-093558-55212f9c"
+        }
+      ]
+    },
+    {
+      "path": "astarte2/3.6/web-mobile/assets/jili/native/24/24c419ea-63a8-4ea1-a9d0-7fc469489bbc.841f5.png",
+      "sha256": "cbca4eb7ae6158b9d65fc6495828b6c3a540085f8c704b1780f0690f0f0eba71",
+      "bytes": 1439,
+      "original_url": "https://uat-wbgame.jlfafafa3.com/astarte2/3.6/web-mobile/assets/jili/native/24/24c419ea-63a8-4ea1-a9d0-7fc469489bbc.841f5.png",
+      "sources": [
+        {
+          "session": "20261204-093558-55212f9c",
+          "cached_from": null
+        },
+        {
+          "session": "20261204-094222-f98d239a",
+          "cached_from": "20261204-093558-55212f9c"
+        }
+      ]
+    },
+    {
+      "path": "astarte2/3.6/web-mobile/assets/jili/native/aa/aa0fdae4-433c-47e9-aa8a-3fd6f9179be4.0c634.png",
+      "sha256": "d480acf86b5ecc7cf1d7c257babc0a205415c53a47793b9905d3232b3e6fbf84",
+      "bytes": 2069,
+      "original_url": "https://uat-wbgame.jlfafafa3.com/astarte2/3.6/web-mobile/assets/jili/native/aa/aa0fdae4-433c-47e9-aa8a-3fd6f9179be4.0c634.png",
+      "sources": [
+        {
+          "session": "20261204-093558-55212f9c",
+          "cached_from": null
+        },
+        {
+          "session": "20261204-094222-f98d239a",
+          "cached_from": "20261204-093558-55212f9c"
+        }
+      ]
+    },
+    {
+      "path": "astarte2/3.6/web-mobile/assets/jili/native/a2/a2c8b88e-e90f-4c5e-bf3f-1a0c7520ab51.78477.png",
+      "sha256": "896a65d4755c20780b428641110f72022ab3dd3f63695d17ce10159fa95abfc0",
+      "bytes": 27450,
+      "original_url": "https://uat-wbgame.jlfafafa3.com/astarte2/3.6/web-mobile/assets/jili/native/a2/a2c8b88e-e90f-4c5e-bf3f-1a0c7520ab51.78477.png",
+      "sources": [
+        {
+          "session": "20261204-093558-55212f9c",
+          "cached_from": null
+        },
+        {
+          "session": "20261204-094222-f98d239a",
+          "cached_from": "20261204-093558-55212f9c"
+        }
+      ]
+    },
+    {
+      "path": "astarte2/3.6/web-mobile/assets/jili/native/d0/d0c74a7a-86ea-400d-a22d-c1abbebdfa32.092d7.png",
+      "sha256": "55e09cc51e0f19c46a3b08e5c826d96a303ea50ed298ca1402ae7ab5459991fb",
+      "bytes": 58995,
+      "original_url": "https://uat-wbgame.jlfafafa3.com/astarte2/3.6/web-mobile/assets/jili/native/d0/d0c74a7a-86ea-400d-a22d-c1abbebdfa32.092d7.png",
+      "sources": [
+        {
+          "session": "20261204-093558-55212f9c",
+          "cached_from": null
+        },
+        {
+          "session": "20261204-094222-f98d239a",
+          "cached_from": "20261204-093558-55212f9c"
+        }
+      ]
+    },
+    {
+      "path": "astarte2/3.6/web-mobile/assets/jili/native/e9/e988d278-0fda-46d8-a001-ae5b6389cb0b.7ef3a.png",
+      "sha256": "8133131e38b1efbf3c72f1d8d5ffaff04087c1d0826327405c86af99bc7e2dcc",
+      "bytes": 103285,
+      "original_url": "https://uat-wbgame.jlfafafa3.com/astarte2/3.6/web-mobile/assets/jili/native/e9/e988d278-0fda-46d8-a001-ae5b6389cb0b.7ef3a.png",
+      "sources": [
+        {
+          "session": "20261204-093558-55212f9c",
+          "cached_from": null
+        },
+        {
+          "session": "20261204-094222-f98d239a",
+          "cached_from": "20261204-093558-55212f9c"
+        }
+      ]
+    },
+    {
+      "path": "astarte2/3.6/web-mobile/assets/jili/native/cf/cf928e79-7b97-4f4d-a8bf-4297b2f826a1.346a6.mp3",
+      "sha256": "52395316143f19b1d24b00c9ce592d78da74e205a75eea22e4863f8523f3e821",
+      "bytes": 6940,
+      "original_url": "https://uat-wbgame.jlfafafa3.com/astarte2/3.6/web-mobile/assets/jili/native/cf/cf928e79-7b97-4f4d-a8bf-4297b2f826a1.346a6.mp3",
+      "sources": [
+        {
+          "session": "20261204-093558-55212f9c",
+          "cached_from": null
+        },
+        {
+          "session": "20261204-094222-f98d239a",
+          "cached_from": "20261204-093558-55212f9c"
+        }
+      ]
+    },
+    {
+      "path": "astarte2/3.6/web-mobile/assets/jili/native/19/1962af651.24c9c.astc",
+      "sha256": "ff09c752265a1a1686dab4ab927ffe3a10f3ed86b2d0d49813e93901fe9a29dc",
+      "bytes": 80656,
+      "original_url": "https://uat-wbgame.jlfafafa3.com/astarte2/3.6/web-mobile/assets/jili/native/19/1962af651.24c9c.astc",
+      "sources": [
+        {
+          "session": "20261204-093558-55212f9c",
+          "cached_from": null
+        },
+        {
+          "session": "20261204-094222-f98d239a",
+          "cached_from": "20261204-093558-55212f9c"
+        }
+      ]
+    },
+    {
+      "path": "astarte2/3.6/web-mobile/assets/jiliMain/native/1b/1b621784c.e21b5.astc",
+      "sha256": "09ac8adc72f1d3de534a2127f1cfb98fae19369d97de65be7465af351f2c0dd6",
+      "bytes": 118352,
+      "original_url": "https://uat-wbgame.jlfafafa3.com/astarte2/3.6/web-mobile/assets/jiliMain/native/1b/1b621784c.e21b5.astc",
+      "sources": [
+        {
+          "session": "20261204-093558-55212f9c",
+          "cached_from": null
+        },
+        {
+          "session": "20261204-094222-f98d239a",
+          "cached_from": "20261204-093558-55212f9c"
+        }
+      ]
+    },
+    {
+      "path": "astarte2/3.6/web-mobile/assets/jili/native/1b/1bfc2db47.4be55.astc",
+      "sha256": "591323cc8c008a9e854ffa7210e93411eea0e5bb5b5881134c02f6e1816daf52",
+      "bytes": 92496,
+      "original_url": "https://uat-wbgame.jlfafafa3.com/astarte2/3.6/web-mobile/assets/jili/native/1b/1bfc2db47.4be55.astc",
+      "sources": [
+        {
+          "session": "20261204-093558-55212f9c",
+          "cached_from": null
+        },
+        {
+          "session": "20261204-094222-f98d239a",
+          "cached_from": "20261204-093558-55212f9c"
+        }
+      ]
+    },
+    {
+      "path": "astarte2/3.6/web-mobile/assets/jili/native/16/166a618a4.69f94.astc",
+      "sha256": "cae1a41a3226823e854f9f623509fda69bf6c86381d3b7dc42f9cca5785bc523",
+      "bytes": 172384,
+      "original_url": "https://uat-wbgame.jlfafafa3.com/astarte2/3.6/web-mobile/assets/jili/native/16/166a618a4.69f94.astc",
+      "sources": [
+        {
+          "session": "20261204-093558-55212f9c",
+          "cached_from": null
+        },
+        {
+          "session": "20261204-094222-f98d239a",
+          "cached_from": "20261204-093558-55212f9c"
+        }
+      ]
+    },
+    {
+      "path": "astarte2/3.6/web-mobile/assets/jili/native/15/15860bf53.6810e.astc",
+      "sha256": "bb79c812b7ef5e0e0023f4334d0e5df5438234b7381253001411fff65b137945",
+      "bytes": 334096,
+      "original_url": "https://uat-wbgame.jlfafafa3.com/astarte2/3.6/web-mobile/assets/jili/native/15/15860bf53.6810e.astc",
+      "sources": [
+        {
+          "session": "20261204-093558-55212f9c",
+          "cached_from": null
+        },
+        {
+          "session": "20261204-094222-f98d239a",
+          "cached_from": "20261204-093558-55212f9c"
+        }
+      ]
+    },
+    {
+      "path": "astarte2/3.6/web-mobile/assets/jili/native/81/81ecd4c1-4136-46af-87c4-3fb8d80e8a9c.57350.mp3",
+      "sha256": "28d65cc39dd42d3b838df6b996b47a32004d6af8ab8bdb054f64ee5417c2db4d",
+      "bytes": 33337,
+      "original_url": "https://uat-wbgame.jlfafafa3.com/astarte2/3.6/web-mobile/assets/jili/native/81/81ecd4c1-4136-46af-87c4-3fb8d80e8a9c.57350.mp3",
+      "sources": [
+        {
+          "session": "20261204-093558-55212f9c",
+          "cached_from": null
+        },
+        {
+          "session": "20261204-094222-f98d239a",
+          "cached_from": "20261204-093558-55212f9c"
+        }
+      ]
+    },
+    {
+      "path": "astarte2/3.6/web-mobile/assets/jili/native/a3/a380cb6a-615d-4ff1-806c-3afc46eb7393.40a1a.mp3",
+      "sha256": "a48829b226115dab62816f3136680a5cba6183342de6dfad752b83c8333bdf71",
+      "bytes": 26089,
+      "original_url": "https://uat-wbgame.jlfafafa3.com/astarte2/3.6/web-mobile/assets/jili/native/a3/a380cb6a-615d-4ff1-806c-3afc46eb7393.40a1a.mp3",
+      "sources": [
+        {
+          "session": "20261204-093558-55212f9c",
+          "cached_from": null
+        },
+        {
+          "session": "20261204-094222-f98d239a",
+          "cached_from": "20261204-093558-55212f9c"
+        }
+      ]
+    },
+    {
+      "path": "astarte2/3.6/web-mobile/assets/jili/native/a1/a17de53a-0051-497e-a833-17da513c97e6.93f29.mp3",
+      "sha256": "34615da332709f9bf5bed3c88a74341f72e7cf68c7960a9d9fba6b5580f400cf",
+      "bytes": 138631,
+      "original_url": "https://uat-wbgame.jlfafafa3.com/astarte2/3.6/web-mobile/assets/jili/native/a1/a17de53a-0051-497e-a833-17da513c97e6.93f29.mp3",
+      "sources": [
+        {
+          "session": "20261204-093558-55212f9c",
+          "cached_from": null
+        },
+        {
+          "session": "20261204-094222-f98d239a",
+          "cached_from": "20261204-093558-55212f9c"
+        }
+      ]
+    },
+    {
+      "path": "astarte2/3.6/web-mobile/assets/jili/native/30/308454d2-7e6f-4c8d-8f5a-9c01c393fbff.ca1b1.mp3",
+      "sha256": "7512614b69edfdfe1e0e11e53d64d88c79bf51ab7d9e06fea843ff9bbb578c89",
+      "bytes": 108538,
+      "original_url": "https://uat-wbgame.jlfafafa3.com/astarte2/3.6/web-mobile/assets/jili/native/30/308454d2-7e6f-4c8d-8f5a-9c01c393fbff.ca1b1.mp3",
+      "sources": [
+        {
+          "session": "20261204-093558-55212f9c",
+          "cached_from": null
+        },
+        {
+          "session": "20261204-094222-f98d239a",
+          "cached_from": "20261204-093558-55212f9c"
+        }
+      ]
+    },
+    {
+      "path": "astarte2/3.6/web-mobile/assets/jili/native/02/02ccec23-010b-4332-8679-f88e181566d1.15e68.mp3",
+      "sha256": "a7158a92d70e43a0a57218098b22bb1a4df40c1514669aa4db19f43ed185e058",
+      "bytes": 74133,
+      "original_url": "https://uat-wbgame.jlfafafa3.com/astarte2/3.6/web-mobile/assets/jili/native/02/02ccec23-010b-4332-8679-f88e181566d1.15e68.mp3",
+      "sources": [
+        {
+          "session": "20261204-093558-55212f9c",
+          "cached_from": null
+        },
+        {
+          "session": "20261204-094222-f98d239a",
+          "cached_from": "20261204-093558-55212f9c"
+        }
+      ]
+    },
+    {
+      "path": "astarte2/3.6/web-mobile/assets/cn/native/13/13e76b688.51748.astc",
+      "sha256": "aec11839c86592fe4ff6afbfaf091ef4d9c878552f8c76c94d5b23e4cef3d4ae",
+      "bytes": 48400,
+      "original_url": "https://uat-wbgame.jlfafafa3.com/astarte2/3.6/web-mobile/assets/cn/native/13/13e76b688.51748.astc",
+      "sources": [
+        {
+          "session": "20261204-093558-55212f9c",
+          "cached_from": null
+        },
+        {
+          "session": "20261204-094222-f98d239a",
+          "cached_from": "20261204-093558-55212f9c"
+        }
+      ]
+    },
+    {
+      "path": "astarte2/3.6/web-mobile/assets/jili/native/18/18c30d4c0.e051f.astc",
+      "sha256": "bfbcd51dc693e58d77aacf05f19c81e4d9e295a202c6979818741eb321bf4cb6",
+      "bytes": 20784,
+      "original_url": "https://uat-wbgame.jlfafafa3.com/astarte2/3.6/web-mobile/assets/jili/native/18/18c30d4c0.e051f.astc",
+      "sources": [
+        {
+          "session": "20261204-093558-55212f9c",
+          "cached_from": null
+        },
+        {
+          "session": "20261204-094222-f98d239a",
+          "cached_from": "20261204-093558-55212f9c"
+        }
+      ]
+    },
+    {
+      "path": "astarte2/3.6/web-mobile/assets/jili/native/bd/bd12c280-b08c-4c48-995b-6aaa323a5233.59819.bin",
+      "sha256": "e4e7f44bd8d6bc086fd0a4fa27b0977f5d8ddc5e94d25ad2eda00e24c841fcaa",
+      "bytes": 4730,
+      "original_url": "https://uat-wbgame.jlfafafa3.com/astarte2/3.6/web-mobile/assets/jili/native/bd/bd12c280-b08c-4c48-995b-6aaa323a5233.59819.bin",
+      "sources": [
+        {
+          "session": "20261204-093558-55212f9c",
+          "cached_from": null
+        },
+        {
+          "session": "20261204-094222-f98d239a",
+          "cached_from": "20261204-093558-55212f9c"
+        }
+      ]
+    },
+    {
+      "path": "astarte2/3.6/web-mobile/assets/jiliMain/native/11/11bdc4b0-64a8-4eb7-a2a7-9fb9e233e977.65417.png",
+      "sha256": "ce8ea507742d05c3d3b074f924932226db1c28c72cc75f2f009ce1cbdcb3b1e0",
+      "bytes": 1062,
+      "original_url": "https://uat-wbgame.jlfafafa3.com/astarte2/3.6/web-mobile/assets/jiliMain/native/11/11bdc4b0-64a8-4eb7-a2a7-9fb9e233e977.65417.png",
+      "sources": [
+        {
+          "session": "20261204-093558-55212f9c",
+          "cached_from": null
+        },
+        {
+          "session": "20261204-094222-f98d239a",
+          "cached_from": "20261204-093558-55212f9c"
+        }
+      ]
+    },
+    {
+      "path": "astarte2/3.6/web-mobile/assets/jiliMain/native/bd/bd1bcaba-bd7d-4a71-b143-997c882383e4.17df6.png",
+      "sha256": "8ef04a526f87afa6cf01dd327bd5fc2d8c4c3a51210d4d86a121419130a38f6e",
+      "bytes": 1038,
+      "original_url": "https://uat-wbgame.jlfafafa3.com/astarte2/3.6/web-mobile/assets/jiliMain/native/bd/bd1bcaba-bd7d-4a71-b143-997c882383e4.17df6.png",
+      "sources": [
+        {
+          "session": "20261204-093558-55212f9c",
+          "cached_from": null
+        },
+        {
+          "session": "20261204-094222-f98d239a",
+          "cached_from": "20261204-093558-55212f9c"
+        }
+      ]
+    },
+    {
+      "path": "astarte2/3.6/web-mobile/assets/jili/native/ed/edb27b42-d9ec-4d6d-8979-25af7d4204cf.346a6.mp3",
+      "sha256": "52395316143f19b1d24b00c9ce592d78da74e205a75eea22e4863f8523f3e821",
+      "bytes": 6940,
+      "original_url": "https://uat-wbgame.jlfafafa3.com/astarte2/3.6/web-mobile/assets/jili/native/ed/edb27b42-d9ec-4d6d-8979-25af7d4204cf.346a6.mp3",
+      "sources": [
+        {
+          "session": "20261204-093558-55212f9c",
+          "cached_from": null
+        },
+        {
+          "session": "20261204-094222-f98d239a",
+          "cached_from": "20261204-093558-55212f9c"
+        }
+      ]
+    },
+    {
+      "path": "astarte2/3.6/web-mobile/assets/jili/native/1a/1a36a30ee.28f91.astc",
+      "sha256": "ba59383eacbda76d5fec8245bc155c6c55b622a8e84a029c1c21ed84cf6f3bd3",
+      "bytes": 467872,
+      "original_url": "https://uat-wbgame.jlfafafa3.com/astarte2/3.6/web-mobile/assets/jili/native/1a/1a36a30ee.28f91.astc",
+      "sources": [
+        {
+          "session": "20261204-093558-55212f9c",
+          "cached_from": null
+        },
+        {
+          "session": "20261204-094222-f98d239a",
+          "cached_from": "20261204-093558-55212f9c"
+        }
+      ]
+    },
+    {
+      "path": "astarte2/3.6/web-mobile/assets/jili/native/14/14aa289b7.f0da6.astc",
+      "sha256": "1fdbf5b5b241bec638b06965e3afe3aa3ffd18f8d18b3ab9f5bc096554e58675",
+      "bytes": 413152,
+      "original_url": "https://uat-wbgame.jlfafafa3.com/astarte2/3.6/web-mobile/assets/jili/native/14/14aa289b7.f0da6.astc",
+      "sources": [
+        {
+          "session": "20261204-093558-55212f9c",
+          "cached_from": null
+        },
+        {
+          "session": "20261204-094222-f98d239a",
+          "cached_from": "20261204-093558-55212f9c"
+        }
+      ]
+    },
+    {
+      "path": "astarte2/3.6/web-mobile/assets/jili/native/10/105b3a82-aa08-4819-88bc-8caad8c7719a.57350.mp3",
+      "sha256": "28d65cc39dd42d3b838df6b996b47a32004d6af8ab8bdb054f64ee5417c2db4d",
+      "bytes": 33337,
+      "original_url": "https://uat-wbgame.jlfafafa3.com/astarte2/3.6/web-mobile/assets/jili/native/10/105b3a82-aa08-4819-88bc-8caad8c7719a.57350.mp3",
+      "sources": [
+        {
+          "session": "20261204-093558-55212f9c",
+          "cached_from": null
+        },
+        {
+          "session": "20261204-094222-f98d239a",
+          "cached_from": "20261204-093558-55212f9c"
+        }
+      ]
+    },
+    {
+      "path": "astarte2/3.6/web-mobile/assets/jili/native/14/14d8a05d9.9a8a6.astc",
+      "sha256": "a79bea16237d9a6c082f0b8025ff8924c192aff3262b3ce588efe24c68a46188",
+      "bytes": 47536,
+      "original_url": "https://uat-wbgame.jlfafafa3.com/astarte2/3.6/web-mobile/assets/jili/native/14/14d8a05d9.9a8a6.astc",
+      "sources": [
+        {
+          "session": "20261204-093558-55212f9c",
+          "cached_from": null
+        },
+        {
+          "session": "20261204-094222-f98d239a",
+          "cached_from": "20261204-093558-55212f9c"
+        }
+      ]
+    },
+    {
+      "path": "astarte2/3.6/web-mobile/assets/jili/native/06/067f06aa-a569-4ae4-a6c4-d0c93154c9f9.40a1a.mp3",
+      "sha256": "a48829b226115dab62816f3136680a5cba6183342de6dfad752b83c8333bdf71",
+      "bytes": 26089,
+      "original_url": "https://uat-wbgame.jlfafafa3.com/astarte2/3.6/web-mobile/assets/jili/native/06/067f06aa-a569-4ae4-a6c4-d0c93154c9f9.40a1a.mp3",
+      "sources": [
+        {
+          "session": "20261204-093558-55212f9c",
+          "cached_from": null
+        },
+        {
+          "session": "20261204-094222-f98d239a",
+          "cached_from": "20261204-093558-55212f9c"
+        }
+      ]
+    },
+    {
+      "path": "astarte2/3.6/web-mobile/assets/jili/native/ae/aeb314ab-666a-490c-a0b8-f529e5adab13.15e68.mp3",
+      "sha256": "a7158a92d70e43a0a57218098b22bb1a4df40c1514669aa4db19f43ed185e058",
+      "bytes": 74133,
+      "original_url": "https://uat-wbgame.jlfafafa3.com/astarte2/3.6/web-mobile/assets/jili/native/ae/aeb314ab-666a-490c-a0b8-f529e5adab13.15e68.mp3",
+      "sources": [
+        {
+          "session": "20261204-093558-55212f9c",
+          "cached_from": null
+        },
+        {
+          "session": "20261204-094222-f98d239a",
+          "cached_from": "20261204-093558-55212f9c"
+        }
+      ]
+    },
+    {
+      "path": "astarte2/3.6/web-mobile/assets/jili/native/15/15e1d2b32.c0c4b.astc",
+      "sha256": "26e491a4a95d9f56ee88d1dbd106929b56f55e9f415974bec037143fbb068dc5",
+      "bytes": 32272,
+      "original_url": "https://uat-wbgame.jlfafafa3.com/astarte2/3.6/web-mobile/assets/jili/native/15/15e1d2b32.c0c4b.astc",
+      "sources": [
+        {
+          "session": "20261204-093558-55212f9c",
+          "cached_from": null
+        },
+        {
+          "session": "20261204-094222-f98d239a",
+          "cached_from": "20261204-093558-55212f9c"
+        }
+      ]
+    },
+    {
+      "path": "astarte2/3.6/web-mobile/assets/jili/native/0f/0f4867b9-0c27-4ced-9221-48e2503ab976.ca1b1.mp3",
+      "sha256": "7512614b69edfdfe1e0e11e53d64d88c79bf51ab7d9e06fea843ff9bbb578c89",
+      "bytes": 108538,
+      "original_url": "https://uat-wbgame.jlfafafa3.com/astarte2/3.6/web-mobile/assets/jili/native/0f/0f4867b9-0c27-4ced-9221-48e2503ab976.ca1b1.mp3",
+      "sources": [
+        {
+          "session": "20261204-093558-55212f9c",
+          "cached_from": null
+        },
+        {
+          "session": "20261204-094222-f98d239a",
+          "cached_from": "20261204-093558-55212f9c"
+        }
+      ]
+    },
+    {
+      "path": "astarte2/3.6/web-mobile/assets/jili/native/7a/7aaf61a2-a29f-4c13-93a9-6c49286e12c5.93f29.mp3",
+      "sha256": "34615da332709f9bf5bed3c88a74341f72e7cf68c7960a9d9fba6b5580f400cf",
+      "bytes": 138631,
+      "original_url": "https://uat-wbgame.jlfafafa3.com/astarte2/3.6/web-mobile/assets/jili/native/7a/7aaf61a2-a29f-4c13-93a9-6c49286e12c5.93f29.mp3",
+      "sources": [
+        {
+          "session": "20261204-093558-55212f9c",
+          "cached_from": null
+        },
+        {
+          "session": "20261204-094222-f98d239a",
+          "cached_from": "20261204-093558-55212f9c"
+        }
+      ]
+    },
+    {
+      "path": "astarte2/3.6/web-mobile/assets/jiliMain/native/15/158e7e52-3220-4cd7-9694-713e0e6e8278.7661e.png",
+      "sha256": "48b6e2053d7f7176d4a7f60aaa0ed472df2c79223c318f5f23afc76b10cef278",
+      "bytes": 1422,
+      "original_url": "https://uat-wbgame.jlfafafa3.com/astarte2/3.6/web-mobile/assets/jiliMain/native/15/158e7e52-3220-4cd7-9694-713e0e6e8278.7661e.png",
+      "sources": [
+        {
+          "session": "20261204-093558-55212f9c",
+          "cached_from": null
+        },
+        {
+          "session": "20261204-094222-f98d239a",
+          "cached_from": "20261204-093558-55212f9c"
+        }
+      ]
+    },
+    {
+      "path": "astarte2/3.6/web-mobile/assets/jili/native/ab/ab0941bc-1c9f-4b24-ba59-27266c3cae05.c11d9.png",
+      "sha256": "88060be29b9f9baa97b44dde99a1ecf61d28df35a833fb1f77e2a3d94dc2bde4",
+      "bytes": 943,
+      "original_url": "https://uat-wbgame.jlfafafa3.com/astarte2/3.6/web-mobile/assets/jili/native/ab/ab0941bc-1c9f-4b24-ba59-27266c3cae05.c11d9.png",
+      "sources": [
+        {
+          "session": "20261204-093558-55212f9c",
+          "cached_from": null
+        },
+        {
+          "session": "20261204-094222-f98d239a",
+          "cached_from": "20261204-093558-55212f9c"
+        }
+      ]
+    },
+    {
+      "path": "astarte2/3.6/web-mobile/assets/jili/native/88/8875f0a2-de64-47dc-b08f-09714fae272e.553ba.png",
+      "sha256": "7b5b9a462c1bed02bc650c91c3209a64e1872f2dea536e61811d14f0ada2b641",
+      "bytes": 1500,
+      "original_url": "https://uat-wbgame.jlfafafa3.com/astarte2/3.6/web-mobile/assets/jili/native/88/8875f0a2-de64-47dc-b08f-09714fae272e.553ba.png",
+      "sources": [
+        {
+          "session": "20261204-093558-55212f9c",
+          "cached_from": null
+        },
+        {
+          "session": "20261204-094222-f98d239a",
+          "cached_from": "20261204-093558-55212f9c"
+        }
+      ]
+    },
+    {
+      "path": "astarte2/3.6/web-mobile/assets/jiliMain/native/2b/2b1849d8-2ff5-4421-b254-5afc43f0afa7.55a97.png",
+      "sha256": "ee89b9d8b25490be91f109bc9bbc9035322837355a5c8b77cbedc2fe8cbd1070",
+      "bytes": 2098,
+      "original_url": "https://uat-wbgame.jlfafafa3.com/astarte2/3.6/web-mobile/assets/jiliMain/native/2b/2b1849d8-2ff5-4421-b254-5afc43f0afa7.55a97.png",
+      "sources": [
+        {
+          "session": "20261204-093558-55212f9c",
+          "cached_from": null
+        },
+        {
+          "session": "20261204-094222-f98d239a",
+          "cached_from": "20261204-093558-55212f9c"
+        }
+      ]
+    },
+    {
+      "path": "astarte2/3.6/web-mobile/assets/jili/native/e6/e62dcf55-aa21-4816-a27d-a7ad802ef6a9.ca150.png",
+      "sha256": "995c9e08d2a2ead880f61d3c0ad98f744543d48716c15fc9e03456808ddb5c9e",
+      "bytes": 16954,
+      "original_url": "https://uat-wbgame.jlfafafa3.com/astarte2/3.6/web-mobile/assets/jili/native/e6/e62dcf55-aa21-4816-a27d-a7ad802ef6a9.ca150.png",
+      "sources": [
+        {
+          "session": "20261204-093558-55212f9c",
+          "cached_from": null
+        },
+        {
+          "session": "20261204-094222-f98d239a",
+          "cached_from": "20261204-093558-55212f9c"
+        }
+      ]
+    },
+    {
+      "path": "astarte2/3.6/web-mobile/assets/cn/native/1d/1d813a660.fe3d7.astc",
+      "sha256": "fecf12e8dbafb600b519dfcb6a7784dd5dbd5b031ab69378fbef308892abe18a",
+      "bytes": 46256,
+      "original_url": "https://uat-wbgame.jlfafafa3.com/astarte2/3.6/web-mobile/assets/cn/native/1d/1d813a660.fe3d7.astc",
+      "sources": [
+        {
+          "session": "20261204-093558-55212f9c",
+          "cached_from": null
+        },
+        {
+          "session": "20261204-094222-f98d239a",
+          "cached_from": "20261204-093558-55212f9c"
+        }
+      ]
+    },
+    {
+      "path": "smallicon/ItemCards/644_cn.plist",
+      "sha256": "5e17e869481b0c3e9e5b0056bb26ce673d5402faf4466093dbd31f642b77300d",
+      "bytes": 2849,
+      "original_url": "https://uat-wbgame.jlfafafa3.com/smallicon/ItemCards/644_cn.plist",
+      "sources": [
+        {
+          "session": "20261204-093558-55212f9c",
+          "cached_from": null
+        },
+        {
+          "session": "20261204-094222-f98d239a",
+          "cached_from": "20261204-093558-55212f9c"
+        }
+      ]
+    },
+    {
+      "path": "smallicon/Icons/644_cn.jpg",
+      "sha256": "31cac584d13dae52b49722bfdf518f7c5cc6a182f8c3a80b9574e06103700be0",
+      "bytes": 32336,
+      "original_url": "https://uat-wbgame.jlfafafa3.com/smallicon/Icons/644_cn.jpg",
+      "sources": [
+        {
+          "session": "20261204-093558-55212f9c",
+          "cached_from": null
+        },
+        {
+          "session": "20261204-094222-f98d239a",
+          "cached_from": "20261204-093558-55212f9c"
+        }
+      ]
+    },
+    {
+      "path": "astarte2/3.6/web-mobile/assets/jili/native/b7/b7bc5b8e-f4e5-42f6-81fd-ff9033b97f5f.3c280.png",
+      "sha256": "ed8423b7ab6e5daf7d3bc424833e9e0361c4e3e7abe4023a499b7905c6d2a02f",
+      "bytes": 11650,
+      "original_url": "https://uat-wbgame.jlfafafa3.com/astarte2/3.6/web-mobile/assets/jili/native/b7/b7bc5b8e-f4e5-42f6-81fd-ff9033b97f5f.3c280.png",
+      "sources": [
+        {
+          "session": "20261204-093558-55212f9c",
+          "cached_from": null
+        },
+        {
+          "session": "20261204-094222-f98d239a",
+          "cached_from": "20261204-093558-55212f9c"
+        }
+      ]
+    },
+    {
+      "path": "astarte2/3.6/web-mobile/assets/jiliMain/native/1d/1d073e540.49ffa.astc",
+      "sha256": "b53533945a13f2cf1fef600727783b30c8103019093449b2d64c222176b80aea",
+      "bytes": 173696,
+      "original_url": "https://uat-wbgame.jlfafafa3.com/astarte2/3.6/web-mobile/assets/jiliMain/native/1d/1d073e540.49ffa.astc",
+      "sources": [
+        {
+          "session": "20261204-093558-55212f9c",
+          "cached_from": null
+        },
+        {
+          "session": "20261204-094222-f98d239a",
+          "cached_from": "20261204-093558-55212f9c"
+        }
+      ]
+    },
+    {
+      "path": "astarte2/3.6/web-mobile/assets/jili/native/ca/ca6c5509-3b9d-46dd-aa33-ca271ff448f0.34904.png",
+      "sha256": "1809d33d06e232592d87e9beb0c1e285583d7644c2a0349482cbda23b1a725c3",
+      "bytes": 4371,
+      "original_url": "https://uat-wbgame.jlfafafa3.com/astarte2/3.6/web-mobile/assets/jili/native/ca/ca6c5509-3b9d-46dd-aa33-ca271ff448f0.34904.png",
+      "sources": [
+        {
+          "session": "20261204-093558-55212f9c",
+          "cached_from": null
+        },
+        {
+          "session": "20261204-094222-f98d239a",
+          "cached_from": "20261204-093558-55212f9c"
+        }
+      ]
+    },
+    {
+      "path": "smallicon/Icons/108_cn.jpg",
+      "sha256": "6d1a42143cde6e3a7a1766e09cb228c4ca8bbc34c0a88f042c82fc57c4a6aef3",
+      "bytes": 14405,
+      "original_url": "https://uat-wbgame.jlfafafa3.com/smallicon/Icons/108_cn.jpg",
+      "sources": [
+        {
+          "session": "20261204-093558-55212f9c",
+          "cached_from": null
+        },
+        {
+          "session": "20261204-094222-f98d239a",
+          "cached_from": "20261204-093558-55212f9c"
+        }
+      ]
+    },
+    {
+      "path": "smallicon/Icons/106_cn.jpg",
+      "sha256": "8edd0a2d743149aee9974cebf935731e71abcdfb918ba960ffef1286d3d420e7",
+      "bytes": 14747,
+      "original_url": "https://uat-wbgame.jlfafafa3.com/smallicon/Icons/106_cn.jpg",
+      "sources": [
+        {
+          "session": "20261204-093558-55212f9c",
+          "cached_from": null
+        },
+        {
+          "session": "20261204-094222-f98d239a",
+          "cached_from": "20261204-093558-55212f9c"
+        }
+      ]
+    },
+    {
+      "path": "smallicon/Icons/102_cn.jpg",
+      "sha256": "1197439c6d445d6435ae0a16a863e33766fa139f1037d13fcd4809d0cbba32d5",
+      "bytes": 14326,
+      "original_url": "https://uat-wbgame.jlfafafa3.com/smallicon/Icons/102_cn.jpg",
+      "sources": [
+        {
+          "session": "20261204-093558-55212f9c",
+          "cached_from": null
+        },
+        {
+          "session": "20261204-094222-f98d239a",
+          "cached_from": "20261204-093558-55212f9c"
+        }
+      ]
+    },
+    {
+      "path": "smallicon/Icons/103_cn.jpg",
+      "sha256": "cac5eab491cde18981707c29113f5f33cfde17ac33c8b9491922093e09592b31",
+      "bytes": 16909,
+      "original_url": "https://uat-wbgame.jlfafafa3.com/smallicon/Icons/103_cn.jpg",
+      "sources": [
+        {
+          "session": "20261204-093558-55212f9c",
+          "cached_from": null
+        },
+        {
+          "session": "20261204-094222-f98d239a",
+          "cached_from": "20261204-093558-55212f9c"
+        }
+      ]
+    },
+    {
+      "path": "smallicon/Icons/58_cn.jpg",
+      "sha256": "5c091b5bb48199d59af604ec0bc0c1d14057ceed7d618106119275a8e4eee0b1",
+      "bytes": 18486,
+      "original_url": "https://uat-wbgame.jlfafafa3.com/smallicon/Icons/58_cn.jpg",
+      "sources": [
+        {
+          "session": "20261204-093558-55212f9c",
+          "cached_from": null
+        },
+        {
+          "session": "20261204-094222-f98d239a",
+          "cached_from": "20261204-093558-55212f9c"
+        }
+      ]
+    },
+    {
+      "path": "smallicon/Icons/49_cn.jpg",
+      "sha256": "cc8aaa553c1f66625cb8edf03f4aeb2113a949d76daddf844ad5ace02bdeb73c",
+      "bytes": 15261,
+      "original_url": "https://uat-wbgame.jlfafafa3.com/smallicon/Icons/49_cn.jpg",
+      "sources": [
+        {
+          "session": "20261204-093558-55212f9c",
+          "cached_from": null
+        },
+        {
+          "session": "20261204-094222-f98d239a",
+          "cached_from": "20261204-093558-55212f9c"
+        }
+      ]
+    },
+    {
+      "path": "smallicon/Icons/51_cn.jpg",
+      "sha256": "bedc5ef51db2c5678b4d613608c127e47784814c504e3c486d4b2f57f20675c1",
+      "bytes": 16548,
+      "original_url": "https://uat-wbgame.jlfafafa3.com/smallicon/Icons/51_cn.jpg",
+      "sources": [
+        {
+          "session": "20261204-093558-55212f9c",
+          "cached_from": null
+        },
+        {
+          "session": "20261204-094222-f98d239a",
+          "cached_from": "20261204-093558-55212f9c"
+        }
+      ]
+    },
+    {
+      "path": "smallicon/Icons/45_cn.jpg",
+      "sha256": "bc6e04f65541b5f8457f9258097fc40f7e455051404ecdc6cc6243b6b2fc4093",
+      "bytes": 13243,
+      "original_url": "https://uat-wbgame.jlfafafa3.com/smallicon/Icons/45_cn.jpg",
+      "sources": [
+        {
+          "session": "20261204-093558-55212f9c",
+          "cached_from": null
+        },
+        {
+          "session": "20261204-094222-f98d239a",
+          "cached_from": "20261204-093558-55212f9c"
+        }
+      ]
+    },
+    {
+      "path": "smallicon/Icons/47_cn.jpg",
+      "sha256": "b303cfda9f6ed08ff38dd9d5988e2f553d63e7fe0caf7f8d4022cdae7bb3f64d",
+      "bytes": 15101,
+      "original_url": "https://uat-wbgame.jlfafafa3.com/smallicon/Icons/47_cn.jpg",
+      "sources": [
+        {
+          "session": "20261204-093558-55212f9c",
+          "cached_from": null
+        },
+        {
+          "session": "20261204-094222-f98d239a",
+          "cached_from": "20261204-093558-55212f9c"
+        }
+      ]
+    },
+    {
+      "path": "smallicon/Icons/38_cn.jpg",
+      "sha256": "e1649eb584f4b0d81bccd09a806225a4fc8599719cb948964045412040b5fc60",
+      "bytes": 16148,
+      "original_url": "https://uat-wbgame.jlfafafa3.com/smallicon/Icons/38_cn.jpg",
+      "sources": [
+        {
+          "session": "20261204-093558-55212f9c",
+          "cached_from": null
+        },
+        {
+          "session": "20261204-094222-f98d239a",
+          "cached_from": "20261204-093558-55212f9c"
+        }
+      ]
+    },
+    {
+      "path": "smallicon/Icons/35_cn.jpg",
+      "sha256": "d6097d445efaea985dcad603385d8fd11afd3224b2977fc30fb39b320f4ec353",
+      "bytes": 14426,
+      "original_url": "https://uat-wbgame.jlfafafa3.com/smallicon/Icons/35_cn.jpg",
+      "sources": [
+        {
+          "session": "20261204-093558-55212f9c",
+          "cached_from": null
+        },
+        {
+          "session": "20261204-094222-f98d239a",
+          "cached_from": "20261204-093558-55212f9c"
+        }
+      ]
+    },
+    {
+      "path": "smallicon/ItemCards/644_cn.png",
+      "sha256": "5b7587862b0319353121dea60adf33aa7aa98aca422e19a2bafd53eeee4b4536",
+      "bytes": 213798,
+      "original_url": "https://uat-wbgame.jlfafafa3.com/smallicon/ItemCards/644_cn.png",
+      "sources": [
+        {
+          "session": "20261204-093558-55212f9c",
+          "cached_from": null
+        },
+        {
+          "session": "20261204-094222-f98d239a",
+          "cached_from": "20261204-093558-55212f9c"
+        }
+      ]
+    },
+    {
+      "path": "smallicon/Icons/17_cn.jpg",
+      "sha256": "0bada750124445707d110fcce9fe597f99877eb9c553ca4b719b2274a68c9ee3",
+      "bytes": 12827,
+      "original_url": "https://uat-wbgame.jlfafafa3.com/smallicon/Icons/17_cn.jpg",
+      "sources": [
+        {
+          "session": "20261204-093558-55212f9c",
+          "cached_from": null
+        },
+        {
+          "session": "20261204-094222-f98d239a",
+          "cached_from": "20261204-093558-55212f9c"
+        }
+      ]
+    },
+    {
+      "path": "smallicon/Icons/30_cn.jpg",
+      "sha256": "f73cc892e5012d52c03f99ffe23c8edcedd0cf80c4bc483a3013a7ccbc5960f7",
+      "bytes": 14968,
+      "original_url": "https://uat-wbgame.jlfafafa3.com/smallicon/Icons/30_cn.jpg",
+      "sources": [
+        {
+          "session": "20261204-093558-55212f9c",
+          "cached_from": null
+        },
+        {
+          "session": "20261204-094222-f98d239a",
+          "cached_from": "20261204-093558-55212f9c"
+        }
+      ]
+    },
+    {
+      "path": "astarte2/3.6/web-mobile/assets/jili/native/13/132d2650d.48129.astc",
+      "sha256": "002fef83eb008200f900c96c66d2e1b700a0e443df5f08197ab2906b5124bc20",
+      "bytes": 232576,
+      "original_url": "https://uat-wbgame.jlfafafa3.com/astarte2/3.6/web-mobile/assets/jili/native/13/132d2650d.48129.astc",
+      "sources": [
+        {
+          "session": "20261204-093558-55212f9c",
+          "cached_from": null
+        },
+        {
+          "session": "20261204-094222-f98d239a",
+          "cached_from": "20261204-093558-55212f9c"
+        }
+      ]
+    },
+    {
+      "path": "astarte2/3.6/web-mobile/assets/jili/native/53/53cd037d-8e20-4e65-b0bd-f96e0755b387.ca150.png",
+      "sha256": "995c9e08d2a2ead880f61d3c0ad98f744543d48716c15fc9e03456808ddb5c9e",
+      "bytes": 16954,
+      "original_url": "https://uat-wbgame.jlfafafa3.com/astarte2/3.6/web-mobile/assets/jili/native/53/53cd037d-8e20-4e65-b0bd-f96e0755b387.ca150.png",
+      "sources": [
+        {
+          "session": "20261204-093558-55212f9c",
+          "cached_from": null
+        },
+        {
+          "session": "20261204-094222-f98d239a",
+          "cached_from": "20261204-093558-55212f9c"
+        }
+      ]
+    },
+    {
+      "path": "smallicon/Icons/9_cn.jpg",
+      "sha256": "17303473a514b4f539b40594446e190b493e6a18ff78dc4f858902d93fae2a90",
+      "bytes": 18014,
+      "original_url": "https://uat-wbgame.jlfafafa3.com/smallicon/Icons/9_cn.jpg",
+      "sources": [
+        {
+          "session": "20261204-093558-55212f9c",
+          "cached_from": null
+        },
+        {
+          "session": "20261204-094222-f98d239a",
+          "cached_from": "20261204-093558-55212f9c"
+        }
+      ]
+    },
+    {
+      "path": "smallicon/Icons/2_cn.jpg",
+      "sha256": "abbac8b95ca97941b9fb3221cded541574c6aa0fe9399b87e82a8b26bd5d7f7d",
+      "bytes": 14403,
+      "original_url": "https://uat-wbgame.jlfafafa3.com/smallicon/Icons/2_cn.jpg",
+      "sources": [
+        {
+          "session": "20261204-093558-55212f9c",
+          "cached_from": null
+        },
+        {
+          "session": "20261204-094222-f98d239a",
+          "cached_from": "20261204-093558-55212f9c"
+        }
+      ]
+    },
+    {
+      "path": "astarte2/3.6/web-mobile/assets/jili/native/55/5573b11e-8f83-455a-9f64-29b7d1005be1.1fcc9.png",
+      "sha256": "b3b4a97313fae102f97d1633d550fd4dc049d6890baa4140c1c404df3be90203",
+      "bytes": 7173,
+      "original_url": "https://uat-wbgame.jlfafafa3.com/astarte2/3.6/web-mobile/assets/jili/native/55/5573b11e-8f83-455a-9f64-29b7d1005be1.1fcc9.png",
+      "sources": [
+        {
+          "session": "20261204-093558-55212f9c",
+          "cached_from": null
+        },
+        {
+          "session": "20261204-094222-f98d239a",
+          "cached_from": "20261204-093558-55212f9c"
+        }
+      ]
+    },
+    {
+      "path": "astarte2/3.6/web-mobile/assets/jili/native/fe/fef37957-612a-4480-9b8f-b4070b7ad165.21c7a.png",
+      "sha256": "b7203cde8f615909de487a1eba6b32584422b2f8175477d886bb2f33c375f98d",
+      "bytes": 11687,
+      "original_url": "https://uat-wbgame.jlfafafa3.com/astarte2/3.6/web-mobile/assets/jili/native/fe/fef37957-612a-4480-9b8f-b4070b7ad165.21c7a.png",
+      "sources": [
+        {
+          "session": "20261204-093558-55212f9c",
+          "cached_from": null
+        },
+        {
+          "session": "20261204-094222-f98d239a",
+          "cached_from": "20261204-093558-55212f9c"
+        }
+      ]
+    },
+    {
+      "path": "astarte2/3.6/web-mobile/assets/jili/native/9a/9a633273-ceb3-410b-9a3a-5960b738561c.6cdf1.png",
+      "sha256": "a42b51cb9c4b43d4bfd346e8bd2a00e743ac7afe5261b3f0cc3408becd03fb4a",
+      "bytes": 11393,
+      "original_url": "https://uat-wbgame.jlfafafa3.com/astarte2/3.6/web-mobile/assets/jili/native/9a/9a633273-ceb3-410b-9a3a-5960b738561c.6cdf1.png",
+      "sources": [
+        {
+          "session": "20261204-093558-55212f9c",
+          "cached_from": null
+        },
+        {
+          "session": "20261204-094222-f98d239a",
+          "cached_from": "20261204-093558-55212f9c"
+        }
+      ]
+    },
+    {
+      "path": "astarte2/3.6/web-mobile/assets/jili/native/b0/b0a0556f-f338-4c44-a6f0-9734d154c616.3fe52.png",
+      "sha256": "e919f4a4c3f4d87e486b906b41dd0839a38dfaa13cb6cbbc16176e7d92376325",
+      "bytes": 12768,
+      "original_url": "https://uat-wbgame.jlfafafa3.com/astarte2/3.6/web-mobile/assets/jili/native/b0/b0a0556f-f338-4c44-a6f0-9734d154c616.3fe52.png",
+      "sources": [
+        {
+          "session": "20261204-093558-55212f9c",
+          "cached_from": null
+        },
+        {
+          "session": "20261204-094222-f98d239a",
+          "cached_from": "20261204-093558-55212f9c"
+        }
+      ]
+    },
+    {
+      "path": "astarte2/3.6/web-mobile/assets/jili/native/85/855a3546-fc38-4227-ba5f-2f23d17dad81.2c16f.png",
+      "sha256": "0650958de0faaf670fa8956074ec4af0f6f7d8535a856232637db52e4608c374",
+      "bytes": 6484,
+      "original_url": "https://uat-wbgame.jlfafafa3.com/astarte2/3.6/web-mobile/assets/jili/native/85/855a3546-fc38-4227-ba5f-2f23d17dad81.2c16f.png",
+      "sources": [
+        {
+          "session": "20261204-093558-55212f9c",
+          "cached_from": null
+        },
+        {
+          "session": "20261204-094222-f98d239a",
+          "cached_from": "20261204-093558-55212f9c"
+        }
+      ]
+    }
+  ],
+  "complete_asset_audit": false,
+  "note": "Only public static assets copied; no keys, cookies, SSO URLs, raw packets or credentials."
+}

@@ -1,0 +1,139 @@
+
+NearWin.png
+size: 456,456
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+FX/FX_Fog_1
+  rotate: false
+  xy: 215, 257
+  size: 95, 96
+  orig: 96, 96
+  offset: 0, 0
+  index: -1
+FX/FX_Fog_2
+  rotate: false
+  xy: 1, 9
+  size: 114, 204
+  orig: 114, 204
+  offset: 0, 0
+  index: -1
+FX/FX_Fog_3
+  rotate: true
+  xy: 242, 69
+  size: 128, 118
+  orig: 128, 128
+  offset: 0, 7
+  index: -1
+FX/FX_Light_02
+  rotate: false
+  xy: 312, 225
+  size: 128, 128
+  orig: 128, 128
+  offset: 0, 0
+  index: -1
+FX/FX_Light_1
+  rotate: false
+  xy: 256, 10
+  size: 120, 57
+  orig: 120, 57
+  offset: 0, 0
+  index: -1
+FX/FX_Light_4_1
+  rotate: false
+  xy: 362, 71
+  size: 80, 80
+  orig: 80, 80
+  offset: 0, 0
+  index: -1
+FX/FX_Ray_11
+  rotate: false
+  xy: 211, 49
+  size: 29, 187
+  orig: 29, 187
+  offset: 0, 0
+  index: -1
+FX/FX_Ray_2
+  rotate: true
+  xy: 414, 389
+  size: 65, 40
+  orig: 65, 40
+  offset: 0, 0
+  index: -1
+FX/FX_Star_3_1
+  rotate: true
+  xy: 215, 428
+  size: 26, 32
+  orig: 41, 38
+  offset: 8, 4
+  index: -1
+FX/FX_Star_7_3
+  rotate: true
+  xy: 211, 2
+  size: 45, 43
+  orig: 64, 64
+  offset: 12, 10
+  index: -1
+FX/FX_Star_7_5
+  rotate: false
+  xy: 242, 199
+  size: 61, 56
+  orig: 66, 69
+  offset: 4, 4
+  index: -1
+FX/FX_Star_8_1
+  rotate: false
+  xy: 378, 13
+  size: 56, 56
+  orig: 61, 63
+  offset: 4, 2
+  index: -1
+FX/FX_particles_1
+  rotate: false
+  xy: 378, 153
+  size: 70, 70
+  orig: 70, 70
+  offset: 0, 0
+  index: -1
+FX/fire_small_01
+  rotate: true
+  xy: 256, 355
+  size: 99, 156
+  orig: 99, 156
+  offset: 0, 0
+  index: -1
+FX/fire_small_02
+  rotate: false
+  xy: 43, 223
+  size: 128, 231
+  orig: 128, 231
+  offset: 0, 0
+  index: -1
+FX/sd01_0
+  rotate: false
+  xy: 173, 238
+  size: 40, 216
+  orig: 40, 218
+  offset: 0, 2
+  index: -1
+FX/sd02_0
+  rotate: false
+  xy: 169, 3
+  size: 40, 218
+  orig: 40, 218
+  offset: 0, 0
+  index: -1
+FX/sd03_0
+  rotate: false
+  xy: 1, 215
+  size: 40, 239
+  orig: 40, 242
+  offset: 0, 0
+  index: -1
+FX/sd04_0
+  rotate: false
+  xy: 117, 3
+  size: 50, 218
+  orig: 50, 231
+  offset: 0, 6
+  index: -1

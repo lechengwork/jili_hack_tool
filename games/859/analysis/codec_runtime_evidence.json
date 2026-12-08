@@ -1,0 +1,21 @@
+{
+  "sha256": "a6968d7c60842a158892327100fe5e5e20c53adb35a818d3bb488496cda3d625",
+  "guard_values": {
+    "K8x": false,
+    "U2h": false,
+    "U65": false,
+    "s8X": false
+  },
+  "native_aliases": {
+    "Object": "Object",
+    "Array": "Array",
+    "Number": "Number",
+    "parseInt": "parseInt",
+    "Boolean": "Boolean",
+    "String": "String",
+    "TypeError": "TypeError",
+    "isFinite": "isFinite"
+  },
+  "source_session": "20261204-091728-c299b40b",
+  "scope": "Static codec guard evidence only; no strings, URL, token or session key"
+}

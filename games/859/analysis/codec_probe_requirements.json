@@ -1,0 +1,24 @@
+{
+  "source_relative": "fg5jp/assets/main/index.60c60.js",
+  "sha256": "a6968d7c60842a158892327100fe5e5e20c53adb35a818d3bb488496cda3d625",
+  "guard_methods": [
+    "K8x",
+    "U2h",
+    "U65",
+    "s8X"
+  ],
+  "evidence": "zero-argument boolean branches in original fg5jpProto factory after source-bound string substitutions; no inferred values",
+  "factory_sha256": "fefc130f2d61fc3b5e65aa0c4c9f89e21077e17c7308930cb96b8cc5275c69c8",
+  "outer_constants_sha256": "c2a048f88d9a59f9a386efbabd3012678d68b165dc0dccd77afd73ec3053755a",
+  "helper_contracts": {
+    "x4p3AR": "Array",
+    "q$EfKB": "TypeError",
+    "M2OSos": "Object",
+    "C2K_iU": "Number",
+    "B2hUpG": "isFinite",
+    "N3wlN7": "String",
+    "J0G1R5": "Boolean",
+    "F4m4Ou": "parseInt"
+  },
+  "helper_contract_scope": "Isolated protobuf harness standard builtins, based on original factory operations; not claimed as measured browser alias identities. Original encode/decode bodies unchanged; independently loaded schema and real payload checks required."
+}

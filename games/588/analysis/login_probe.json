@@ -1,0 +1,18 @@
+{
+  "platform_id": 1843,
+  "name": "3 Super Ace",
+  "official_reference": "https://jiligames.com/PlusIntro/588?showGame=true",
+  "candidate_game_id": 588,
+  "verified_at": "2026-12-03",
+  "login_http_status": 200,
+  "login_code": 0,
+  "login_url_present": true,
+  "returned_host": "uat-history.tadagaming.com",
+  "returned_path": "/zh-CN/guide",
+  "returned_gameID": [
+    "3"
+  ],
+  "capture_started": false,
+  "math_ready": false,
+  "note": "Absent from complete 260-game JILI GetGameList under existing BRL test agent; original ID not yet verified by playable launch."
+}

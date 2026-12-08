@@ -1,0 +1,194 @@
+{
+  "AwardReel": [
+    {
+      "number": 1,
+      "name": "symbol",
+      "type": "int32",
+      "repeated": false
+    },
+    {
+      "number": 2,
+      "name": "totalCount",
+      "type": "uint32",
+      "repeated": false
+    },
+    {
+      "number": 3,
+      "name": "maxColumn",
+      "type": "uint32",
+      "repeated": false
+    },
+    {
+      "number": 4,
+      "name": "win",
+      "type": "double",
+      "repeated": false
+    }
+  ],
+  "Combo": [
+    {
+      "number": 1,
+      "name": "change",
+      "type": "Cell",
+      "repeated": true
+    },
+    {
+      "number": 2,
+      "name": "ghostChange",
+      "type": "Cell",
+      "repeated": true
+    },
+    {
+      "number": 3,
+      "name": "award",
+      "type": "AwardReel",
+      "repeated": true
+    },
+    {
+      "number": 4,
+      "name": "win",
+      "type": "double",
+      "repeated": false
+    }
+  ],
+  "Plate": [
+    {
+      "number": 1,
+      "name": "column",
+      "type": "ColumnData",
+      "repeated": true
+    },
+    {
+      "number": 2,
+      "name": "combo",
+      "type": "Combo",
+      "repeated": true
+    },
+    {
+      "number": 3,
+      "name": "win",
+      "type": "double",
+      "repeated": false
+    }
+  ],
+  "AllPlate": [
+    {
+      "number": 1,
+      "name": "plate",
+      "type": "Plate",
+      "repeated": true
+    },
+    {
+      "number": 2,
+      "name": "win",
+      "type": "double",
+      "repeated": false
+    },
+    {
+      "number": 3,
+      "name": "bonusInfo",
+      "type": "BonusInfo",
+      "repeated": false
+    }
+  ],
+  "ColumnData": [
+    {
+      "number": 1,
+      "name": "row",
+      "type": "Cell",
+      "repeated": true
+    }
+  ],
+  "Cell": [
+    {
+      "number": 1,
+      "name": "symbol",
+      "type": "int32",
+      "repeated": false
+    },
+    {
+      "number": 2,
+      "name": "isGold",
+      "type": "bool",
+      "repeated": false
+    },
+    {
+      "number": 3,
+      "name": "row",
+      "type": "int32",
+      "repeated": false
+    },
+    {
+      "number": 4,
+      "name": "column",
+      "type": "int32",
+      "repeated": false
+    }
+  ],
+  "BonusInfo": [
+    {
+      "number": 1,
+      "name": "type",
+      "type": "int32",
+      "repeated": true
+    },
+    {
+      "number": 2,
+      "name": "freeCount",
+      "type": "int32",
+      "repeated": false
+    },
+    {
+      "number": 3,
+      "name": "comboOdds",
+      "type": "double",
+      "repeated": false
+    }
+  ],
+  "SpinRequest": [
+    {
+      "number": 1,
+      "name": "f1",
+      "type": "double",
+      "repeated": false
+    },
+    {
+      "number": 25,
+      "name": "f25",
+      "type": "opaque",
+      "repeated": false
+    }
+  ],
+  "SpinResult": [
+    {
+      "number": 1,
+      "name": "data",
+      "type": "AllPlate",
+      "repeated": false
+    },
+    {
+      "number": 2,
+      "name": "f2",
+      "type": "opaque",
+      "repeated": false
+    },
+    {
+      "number": 6,
+      "name": "f6",
+      "type": "double",
+      "repeated": false
+    },
+    {
+      "number": 20,
+      "name": "roundIndexV2",
+      "type": "uint64",
+      "repeated": false
+    },
+    {
+      "number": 23,
+      "name": "spinReq",
+      "type": "SpinRequest",
+      "repeated": false
+    }
+  ]
+}

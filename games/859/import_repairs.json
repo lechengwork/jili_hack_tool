@@ -1,0 +1,1588 @@
+{
+  "task": "859 exact original import restoration",
+  "started_at": "2026-12-04T10:08:18.998886+08:00",
+  "pid": 20150,
+  "pgid": 20150,
+  "timeout_seconds": 300,
+  "concurrency": 1,
+  "memory_limit_bytes": 536870912,
+  "outcomes": [
+    {
+      "target": "fg5jp/assets/gameLite/import/0f/0f113a496.7a19e.json",
+      "config": "fg5jp/assets/gameLite/config.c150c.json",
+      "uuid": "0f113a496",
+      "version": "7a19e",
+      "extension": ".json",
+      "method": "original config UUID/revision and extensionMap or Cocos JSON default",
+      "status": "restored",
+      "original_url": "https://uat-wbgame.jlfafafa3.com/fg5jp/assets/gameLite/import/0f/0f113a496.7a19e.json",
+      "sha256": "154da4db791261c8bc01436ff8b7f4a6d4f8938af9521208ec8c5e07874f5e80",
+      "bytes": 3557882,
+      "binary_metadata_parsed": true
+    },
+    {
+      "target": "fg5jp/assets/game/import/09/09bce0e3-601a-4d85-961b-2929573f421b.78524.bin",
+      "config": "fg5jp/assets/game/config.c5f89.json",
+      "uuid": "09bce0e3-601a-4d85-961b-2929573f421b",
+      "version": "78524",
+      "extension": ".bin",
+      "original_extension": ".cconb",
+      "downloader_rewrite_evidence": {
+        "engine": "fg5jp/cocos-js/_virtual_cc-CHL0DISL.js",
+        "sha256": "e4ed7cfe21b1a889f2960414073c31a4585a24461ac4f02d6d182453e2ef547c",
+        "operation": "original Cocos downloader prefers .cconb -> .bin, then .cconb fallback"
+      },
+      "method": "original config UUID/revision, extensionMap/default JSON and source-proven Cocos download path",
+      "status": "restored",
+      "original_url": "https://uat-wbgame.jlfafafa3.com/fg5jp/assets/game/import/09/09bce0e3-601a-4d85-961b-2929573f421b.78524.bin",
+      "sha256": "eb94ab8ff2b0326c7d3a0e15e720347e4654e9c59621be6bec8e9a8034dc0e1d",
+      "bytes": 898,
+      "binary_metadata_parsed": false
+    },
+    {
+      "target": "fg5jp/assets/game/import/25/255d3a28-6f5e-4674-a8e0-3d07570caea1.fe939.bin",
+      "config": "fg5jp/assets/game/config.c5f89.json",
+      "uuid": "255d3a28-6f5e-4674-a8e0-3d07570caea1",
+      "version": "fe939",
+      "extension": ".bin",
+      "original_extension": ".cconb",
+      "downloader_rewrite_evidence": {
+        "engine": "fg5jp/cocos-js/_virtual_cc-CHL0DISL.js",
+        "sha256": "e4ed7cfe21b1a889f2960414073c31a4585a24461ac4f02d6d182453e2ef547c",
+        "operation": "original Cocos downloader prefers .cconb -> .bin, then .cconb fallback"
+      },
+      "method": "original config UUID/revision, extensionMap/default JSON and source-proven Cocos download path",
+      "status": "restored",
+      "original_url": "https://uat-wbgame.jlfafafa3.com/fg5jp/assets/game/import/25/255d3a28-6f5e-4674-a8e0-3d07570caea1.fe939.bin",
+      "sha256": "2b0c3b25e214bd2bae27e6e9872f31a9bade91ed5d7b8152c3890af9a941a109",
+      "bytes": 5152,
+      "binary_metadata_parsed": false
+    },
+    {
+      "target": "fg5jp/assets/game/import/44/44f6ffad-10e5-4f70-a6f4-b4c8a6a01517.8a2b2.bin",
+      "config": "fg5jp/assets/game/config.c5f89.json",
+      "uuid": "44f6ffad-10e5-4f70-a6f4-b4c8a6a01517",
+      "version": "8a2b2",
+      "extension": ".bin",
+      "original_extension": ".cconb",
+      "downloader_rewrite_evidence": {
+        "engine": "fg5jp/cocos-js/_virtual_cc-CHL0DISL.js",
+        "sha256": "e4ed7cfe21b1a889f2960414073c31a4585a24461ac4f02d6d182453e2ef547c",
+        "operation": "original Cocos downloader prefers .cconb -> .bin, then .cconb fallback"
+      },
+      "method": "original config UUID/revision, extensionMap/default JSON and source-proven Cocos download path",
+      "status": "restored",
+      "original_url": "https://uat-wbgame.jlfafafa3.com/fg5jp/assets/game/import/44/44f6ffad-10e5-4f70-a6f4-b4c8a6a01517.8a2b2.bin",
+      "sha256": "2cad978bc1ebf97cdb4335007c2e87fd426a7fe8e6463053326060820f202858",
+      "bytes": 19332,
+      "binary_metadata_parsed": false
+    },
+    {
+      "target": "fg5jp/assets/game/import/54/54842f92-9ccb-45ba-91de-02ecd51bd3ea.e86ff.bin",
+      "config": "fg5jp/assets/game/config.c5f89.json",
+      "uuid": "54842f92-9ccb-45ba-91de-02ecd51bd3ea",
+      "version": "e86ff",
+      "extension": ".bin",
+      "original_extension": ".cconb",
+      "downloader_rewrite_evidence": {
+        "engine": "fg5jp/cocos-js/_virtual_cc-CHL0DISL.js",
+        "sha256": "e4ed7cfe21b1a889f2960414073c31a4585a24461ac4f02d6d182453e2ef547c",
+        "operation": "original Cocos downloader prefers .cconb -> .bin, then .cconb fallback"
+      },
+      "method": "original config UUID/revision, extensionMap/default JSON and source-proven Cocos download path",
+      "status": "restored",
+      "original_url": "https://uat-wbgame.jlfafafa3.com/fg5jp/assets/game/import/54/54842f92-9ccb-45ba-91de-02ecd51bd3ea.e86ff.bin",
+      "sha256": "ccbd969520d566aa43337cb5ecf36edf7364f849c603f3671933ec44c04982f4",
+      "bytes": 1870,
+      "binary_metadata_parsed": false
+    },
+    {
+      "target": "fg5jp/assets/game/import/57/572fdca9-9f98-4728-ae4a-6a86f1c110ae.bde59.bin",
+      "config": "fg5jp/assets/game/config.c5f89.json",
+      "uuid": "572fdca9-9f98-4728-ae4a-6a86f1c110ae",
+      "version": "bde59",
+      "extension": ".bin",
+      "original_extension": ".cconb",
+      "downloader_rewrite_evidence": {
+        "engine": "fg5jp/cocos-js/_virtual_cc-CHL0DISL.js",
+        "sha256": "e4ed7cfe21b1a889f2960414073c31a4585a24461ac4f02d6d182453e2ef547c",
+        "operation": "original Cocos downloader prefers .cconb -> .bin, then .cconb fallback"
+      },
+      "method": "original config UUID/revision, extensionMap/default JSON and source-proven Cocos download path",
+      "status": "restored",
+      "original_url": "https://uat-wbgame.jlfafafa3.com/fg5jp/assets/game/import/57/572fdca9-9f98-4728-ae4a-6a86f1c110ae.bde59.bin",
+      "sha256": "ec0315c4b1a7a6a37ceb66b82ceeb9fce35be4495a0aa071a1852e203925f291",
+      "bytes": 2456,
+      "binary_metadata_parsed": false
+    },
+    {
+      "target": "fg5jp/assets/game/import/6d/6d595abe-5b71-411f-afeb-57a74c9d14e4.cbe9c.bin",
+      "config": "fg5jp/assets/game/config.c5f89.json",
+      "uuid": "6d595abe-5b71-411f-afeb-57a74c9d14e4",
+      "version": "cbe9c",
+      "extension": ".bin",
+      "original_extension": ".cconb",
+      "downloader_rewrite_evidence": {
+        "engine": "fg5jp/cocos-js/_virtual_cc-CHL0DISL.js",
+        "sha256": "e4ed7cfe21b1a889f2960414073c31a4585a24461ac4f02d6d182453e2ef547c",
+        "operation": "original Cocos downloader prefers .cconb -> .bin, then .cconb fallback"
+      },
+      "method": "original config UUID/revision, extensionMap/default JSON and source-proven Cocos download path",
+      "status": "restored",
+      "original_url": "https://uat-wbgame.jlfafafa3.com/fg5jp/assets/game/import/6d/6d595abe-5b71-411f-afeb-57a74c9d14e4.cbe9c.bin",
+      "sha256": "3e2e2668c791e69380e957df8dee2f0a3251e870b43cbc2ea3071bbffa9007a7",
+      "bytes": 20420,
+      "binary_metadata_parsed": false
+    },
+    {
+      "target": "fg5jp/assets/game/import/7d/7d86bb83-6942-413c-95cb-0babd41df9be.a1a55.bin",
+      "config": "fg5jp/assets/game/config.c5f89.json",
+      "uuid": "7d86bb83-6942-413c-95cb-0babd41df9be",
+      "version": "a1a55",
+      "extension": ".bin",
+      "original_extension": ".cconb",
+      "downloader_rewrite_evidence": {
+        "engine": "fg5jp/cocos-js/_virtual_cc-CHL0DISL.js",
+        "sha256": "e4ed7cfe21b1a889f2960414073c31a4585a24461ac4f02d6d182453e2ef547c",
+        "operation": "original Cocos downloader prefers .cconb -> .bin, then .cconb fallback"
+      },
+      "method": "original config UUID/revision, extensionMap/default JSON and source-proven Cocos download path",
+      "status": "restored",
+      "original_url": "https://uat-wbgame.jlfafafa3.com/fg5jp/assets/game/import/7d/7d86bb83-6942-413c-95cb-0babd41df9be.a1a55.bin",
+      "sha256": "c3334019c9ee1ab4bd1d0595757f31867bd3c7fe55ec040400bd89113e56aa70",
+      "bytes": 33572,
+      "binary_metadata_parsed": false
+    },
+    {
+      "target": "fg5jp/assets/game/import/b0/b0241e07-38fe-4a05-9f81-36c9905b31e5.b9525.bin",
+      "config": "fg5jp/assets/game/config.c5f89.json",
+      "uuid": "b0241e07-38fe-4a05-9f81-36c9905b31e5",
+      "version": "b9525",
+      "extension": ".bin",
+      "original_extension": ".cconb",
+      "downloader_rewrite_evidence": {
+        "engine": "fg5jp/cocos-js/_virtual_cc-CHL0DISL.js",
+        "sha256": "e4ed7cfe21b1a889f2960414073c31a4585a24461ac4f02d6d182453e2ef547c",
+        "operation": "original Cocos downloader prefers .cconb -> .bin, then .cconb fallback"
+      },
+      "method": "original config UUID/revision, extensionMap/default JSON and source-proven Cocos download path",
+      "status": "restored",
+      "original_url": "https://uat-wbgame.jlfafafa3.com/fg5jp/assets/game/import/b0/b0241e07-38fe-4a05-9f81-36c9905b31e5.b9525.bin",
+      "sha256": "0093c24db8be37410bc51e815a68d71a71b43dc76b867e20d635b07710c8c68e",
+      "bytes": 535103,
+      "binary_metadata_parsed": false
+    },
+    {
+      "target": "fg5jp/assets/game/import/c0/c0a1e984-185d-4a09-9e5b-de1720504714.cf722.bin",
+      "config": "fg5jp/assets/game/config.c5f89.json",
+      "uuid": "c0a1e984-185d-4a09-9e5b-de1720504714",
+      "version": "cf722",
+      "extension": ".bin",
+      "original_extension": ".cconb",
+      "downloader_rewrite_evidence": {
+        "engine": "fg5jp/cocos-js/_virtual_cc-CHL0DISL.js",
+        "sha256": "e4ed7cfe21b1a889f2960414073c31a4585a24461ac4f02d6d182453e2ef547c",
+        "operation": "original Cocos downloader prefers .cconb -> .bin, then .cconb fallback"
+      },
+      "method": "original config UUID/revision, extensionMap/default JSON and source-proven Cocos download path",
+      "status": "restored",
+      "original_url": "https://uat-wbgame.jlfafafa3.com/fg5jp/assets/game/import/c0/c0a1e984-185d-4a09-9e5b-de1720504714.cf722.bin",
+      "sha256": "9f6708701aec95edb25496644a1762eb6133d4e3e9fe1620ea0247b4d4722c2c",
+      "bytes": 236509,
+      "binary_metadata_parsed": false
+    },
+    {
+      "target": "fg5jp/assets/game/import/dc/dca26819-206b-4e78-971a-d7871b6dddf3.59e89.bin",
+      "config": "fg5jp/assets/game/config.c5f89.json",
+      "uuid": "dca26819-206b-4e78-971a-d7871b6dddf3",
+      "version": "59e89",
+      "extension": ".bin",
+      "original_extension": ".cconb",
+      "downloader_rewrite_evidence": {
+        "engine": "fg5jp/cocos-js/_virtual_cc-CHL0DISL.js",
+        "sha256": "e4ed7cfe21b1a889f2960414073c31a4585a24461ac4f02d6d182453e2ef547c",
+        "operation": "original Cocos downloader prefers .cconb -> .bin, then .cconb fallback"
+      },
+      "method": "original config UUID/revision, extensionMap/default JSON and source-proven Cocos download path",
+      "status": "restored",
+      "original_url": "https://uat-wbgame.jlfafafa3.com/fg5jp/assets/game/import/dc/dca26819-206b-4e78-971a-d7871b6dddf3.59e89.bin",
+      "sha256": "967605c29960d29cff8f83712947e9838ff1608b523b4e2f364434a24b159230",
+      "bytes": 898,
+      "binary_metadata_parsed": false
+    },
+    {
+      "target": "fg5jp/assets/game/import/ec/ec3183ba-667f-4387-9001-c1085c09b76e.40668.bin",
+      "config": "fg5jp/assets/game/config.c5f89.json",
+      "uuid": "ec3183ba-667f-4387-9001-c1085c09b76e",
+      "version": "40668",
+      "extension": ".bin",
+      "original_extension": ".cconb",
+      "downloader_rewrite_evidence": {
+        "engine": "fg5jp/cocos-js/_virtual_cc-CHL0DISL.js",
+        "sha256": "e4ed7cfe21b1a889f2960414073c31a4585a24461ac4f02d6d182453e2ef547c",
+        "operation": "original Cocos downloader prefers .cconb -> .bin, then .cconb fallback"
+      },
+      "method": "original config UUID/revision, extensionMap/default JSON and source-proven Cocos download path",
+      "status": "restored",
+      "original_url": "https://uat-wbgame.jlfafafa3.com/fg5jp/assets/game/import/ec/ec3183ba-667f-4387-9001-c1085c09b76e.40668.bin",
+      "sha256": "91ff121be3528e16919b1fc647a0dcfbf38c903165e9f512a960d7ba1f326ed1",
+      "bytes": 2154,
+      "binary_metadata_parsed": false
+    },
+    {
+      "target": "fg5jp/assets/game/import/ee/eeb58b52-72e4-43a3-aaad-14d95180701b.f71b4.bin",
+      "config": "fg5jp/assets/game/config.c5f89.json",
+      "uuid": "eeb58b52-72e4-43a3-aaad-14d95180701b",
+      "version": "f71b4",
+      "extension": ".bin",
+      "original_extension": ".cconb",
+      "downloader_rewrite_evidence": {
+        "engine": "fg5jp/cocos-js/_virtual_cc-CHL0DISL.js",
+        "sha256": "e4ed7cfe21b1a889f2960414073c31a4585a24461ac4f02d6d182453e2ef547c",
+        "operation": "original Cocos downloader prefers .cconb -> .bin, then .cconb fallback"
+      },
+      "method": "original config UUID/revision, extensionMap/default JSON and source-proven Cocos download path",
+      "status": "restored",
+      "original_url": "https://uat-wbgame.jlfafafa3.com/fg5jp/assets/game/import/ee/eeb58b52-72e4-43a3-aaad-14d95180701b.f71b4.bin",
+      "sha256": "dcdfc72e57e319b69912844188ecbd087dccb2818062ca00bf17bda401254196",
+      "bytes": 18798,
+      "binary_metadata_parsed": false
+    },
+    {
+      "target": "fg5jp/assets/game/import/f9/f9522573-8fb4-433a-9405-3cc9a350e675.4bb50.bin",
+      "config": "fg5jp/assets/game/config.c5f89.json",
+      "uuid": "f9522573-8fb4-433a-9405-3cc9a350e675",
+      "version": "4bb50",
+      "extension": ".bin",
+      "original_extension": ".cconb",
+      "downloader_rewrite_evidence": {
+        "engine": "fg5jp/cocos-js/_virtual_cc-CHL0DISL.js",
+        "sha256": "e4ed7cfe21b1a889f2960414073c31a4585a24461ac4f02d6d182453e2ef547c",
+        "operation": "original Cocos downloader prefers .cconb -> .bin, then .cconb fallback"
+      },
+      "method": "original config UUID/revision, extensionMap/default JSON and source-proven Cocos download path",
+      "status": "restored",
+      "original_url": "https://uat-wbgame.jlfafafa3.com/fg5jp/assets/game/import/f9/f9522573-8fb4-433a-9405-3cc9a350e675.4bb50.bin",
+      "sha256": "e947a6ed3dd7236b13de8c025f5fea745ad09236a72d9eb0f13fde9248d94584",
+      "bytes": 394175,
+      "binary_metadata_parsed": false
+    },
+    {
+      "target": "fg5jp/assets/gameLite/import/02/02aa11b4-bf5b-4721-a4a3-a7d3c4c32f8f.320d7.bin",
+      "config": "fg5jp/assets/gameLite/config.c150c.json",
+      "uuid": "02aa11b4-bf5b-4721-a4a3-a7d3c4c32f8f",
+      "version": "320d7",
+      "extension": ".bin",
+      "original_extension": ".cconb",
+      "downloader_rewrite_evidence": {
+        "engine": "fg5jp/cocos-js/_virtual_cc-CHL0DISL.js",
+        "sha256": "e4ed7cfe21b1a889f2960414073c31a4585a24461ac4f02d6d182453e2ef547c",
+        "operation": "original Cocos downloader prefers .cconb -> .bin, then .cconb fallback"
+      },
+      "method": "original config UUID/revision, extensionMap/default JSON and source-proven Cocos download path",
+      "status": "restored",
+      "original_url": "https://uat-wbgame.jlfafafa3.com/fg5jp/assets/gameLite/import/02/02aa11b4-bf5b-4721-a4a3-a7d3c4c32f8f.320d7.bin",
+      "sha256": "b483fd006f30997e01966b392c57eec37975a6ed793244c150713d36f0a6e9c3",
+      "bytes": 31540,
+      "binary_metadata_parsed": false
+    },
+    {
+      "target": "fg5jp/assets/gameLite/import/03/039bd2ae-2061-4d53-8928-469db02277b5.47b92.bin",
+      "config": "fg5jp/assets/gameLite/config.c150c.json",
+      "uuid": "039bd2ae-2061-4d53-8928-469db02277b5",
+      "version": "47b92",
+      "extension": ".bin",
+      "original_extension": ".cconb",
+      "downloader_rewrite_evidence": {
+        "engine": "fg5jp/cocos-js/_virtual_cc-CHL0DISL.js",
+        "sha256": "e4ed7cfe21b1a889f2960414073c31a4585a24461ac4f02d6d182453e2ef547c",
+        "operation": "original Cocos downloader prefers .cconb -> .bin, then .cconb fallback"
+      },
+      "method": "original config UUID/revision, extensionMap/default JSON and source-proven Cocos download path",
+      "status": "restored",
+      "original_url": "https://uat-wbgame.jlfafafa3.com/fg5jp/assets/gameLite/import/03/039bd2ae-2061-4d53-8928-469db02277b5.47b92.bin",
+      "sha256": "0d0a7d6d50d2b34053bdfc07aceaacad02cac9744219f92649c2ea315317f703",
+      "bytes": 5384,
+      "binary_metadata_parsed": false
+    },
+    {
+      "target": "fg5jp/assets/gameLite/import/09/09e8b7b2-c9c2-42f4-85ce-d23c86243b6a.7a9b7.bin",
+      "config": "fg5jp/assets/gameLite/config.c150c.json",
+      "uuid": "09e8b7b2-c9c2-42f4-85ce-d23c86243b6a",
+      "version": "7a9b7",
+      "extension": ".bin",
+      "original_extension": ".cconb",
+      "downloader_rewrite_evidence": {
+        "engine": "fg5jp/cocos-js/_virtual_cc-CHL0DISL.js",
+        "sha256": "e4ed7cfe21b1a889f2960414073c31a4585a24461ac4f02d6d182453e2ef547c",
+        "operation": "original Cocos downloader prefers .cconb -> .bin, then .cconb fallback"
+      },
+      "method": "original config UUID/revision, extensionMap/default JSON and source-proven Cocos download path",
+      "status": "restored",
+      "original_url": "https://uat-wbgame.jlfafafa3.com/fg5jp/assets/gameLite/import/09/09e8b7b2-c9c2-42f4-85ce-d23c86243b6a.7a9b7.bin",
+      "sha256": "c314c74a4554dea38cd8879caafbdda0e96d33f15b14a0f1e7143da967ecd2ef",
+      "bytes": 1906,
+      "binary_metadata_parsed": false
+    },
+    {
+      "target": "fg5jp/assets/gameLite/import/0b/0b472086-d93e-43c4-901f-5e64fc87503e.08cb8.bin",
+      "config": "fg5jp/assets/gameLite/config.c150c.json",
+      "uuid": "0b472086-d93e-43c4-901f-5e64fc87503e",
+      "version": "08cb8",
+      "extension": ".bin",
+      "original_extension": ".cconb",
+      "downloader_rewrite_evidence": {
+        "engine": "fg5jp/cocos-js/_virtual_cc-CHL0DISL.js",
+        "sha256": "e4ed7cfe21b1a889f2960414073c31a4585a24461ac4f02d6d182453e2ef547c",
+        "operation": "original Cocos downloader prefers .cconb -> .bin, then .cconb fallback"
+      },
+      "method": "original config UUID/revision, extensionMap/default JSON and source-proven Cocos download path",
+      "status": "restored",
+      "original_url": "https://uat-wbgame.jlfafafa3.com/fg5jp/assets/gameLite/import/0b/0b472086-d93e-43c4-901f-5e64fc87503e.08cb8.bin",
+      "sha256": "220283092ac2b5ee63aaf728e57c08aa42881da4958ee456d6549631a156cde1",
+      "bytes": 6086,
+      "binary_metadata_parsed": false
+    },
+    {
+      "target": "fg5jp/assets/gameLite/import/0c/0c1ae525-57a8-49c3-81a7-ea2020dae8fa.ac66f.bin",
+      "config": "fg5jp/assets/gameLite/config.c150c.json",
+      "uuid": "0c1ae525-57a8-49c3-81a7-ea2020dae8fa",
+      "version": "ac66f",
+      "extension": ".bin",
+      "original_extension": ".cconb",
+      "downloader_rewrite_evidence": {
+        "engine": "fg5jp/cocos-js/_virtual_cc-CHL0DISL.js",
+        "sha256": "e4ed7cfe21b1a889f2960414073c31a4585a24461ac4f02d6d182453e2ef547c",
+        "operation": "original Cocos downloader prefers .cconb -> .bin, then .cconb fallback"
+      },
+      "method": "original config UUID/revision, extensionMap/default JSON and source-proven Cocos download path",
+      "status": "restored",
+      "original_url": "https://uat-wbgame.jlfafafa3.com/fg5jp/assets/gameLite/import/0c/0c1ae525-57a8-49c3-81a7-ea2020dae8fa.ac66f.bin",
+      "sha256": "490f6f9575de2bc5f956ec38bb734971d1de73ba3202d8b39607f31f8e2ab2f3",
+      "bytes": 17454,
+      "binary_metadata_parsed": false
+    },
+    {
+      "target": "fg5jp/assets/gameLite/import/0e/0eb8d765-239e-4b47-a037-e8ef571db1d3.ce842.bin",
+      "config": "fg5jp/assets/gameLite/config.c150c.json",
+      "uuid": "0eb8d765-239e-4b47-a037-e8ef571db1d3",
+      "version": "ce842",
+      "extension": ".bin",
+      "original_extension": ".cconb",
+      "downloader_rewrite_evidence": {
+        "engine": "fg5jp/cocos-js/_virtual_cc-CHL0DISL.js",
+        "sha256": "e4ed7cfe21b1a889f2960414073c31a4585a24461ac4f02d6d182453e2ef547c",
+        "operation": "original Cocos downloader prefers .cconb -> .bin, then .cconb fallback"
+      },
+      "method": "original config UUID/revision, extensionMap/default JSON and source-proven Cocos download path",
+      "status": "restored",
+      "original_url": "https://uat-wbgame.jlfafafa3.com/fg5jp/assets/gameLite/import/0e/0eb8d765-239e-4b47-a037-e8ef571db1d3.ce842.bin",
+      "sha256": "0bb9457ee34c44b0409163d2ba4d6235888da423449099838fc0f0874fa46cfa",
+      "bytes": 2000,
+      "binary_metadata_parsed": false
+    },
+    {
+      "target": "fg5jp/assets/gameLite/import/0f/0fd89e33-f356-4482-bf4f-5d1f7361ea07.a9417.bin",
+      "config": "fg5jp/assets/gameLite/config.c150c.json",
+      "uuid": "0fd89e33-f356-4482-bf4f-5d1f7361ea07",
+      "version": "a9417",
+      "extension": ".bin",
+      "original_extension": ".cconb",
+      "downloader_rewrite_evidence": {
+        "engine": "fg5jp/cocos-js/_virtual_cc-CHL0DISL.js",
+        "sha256": "e4ed7cfe21b1a889f2960414073c31a4585a24461ac4f02d6d182453e2ef547c",
+        "operation": "original Cocos downloader prefers .cconb -> .bin, then .cconb fallback"
+      },
+      "method": "original config UUID/revision, extensionMap/default JSON and source-proven Cocos download path",
+      "status": "restored",
+      "original_url": "https://uat-wbgame.jlfafafa3.com/fg5jp/assets/gameLite/import/0f/0fd89e33-f356-4482-bf4f-5d1f7361ea07.a9417.bin",
+      "sha256": "d66b4bfa5b4a43b344a315ccc809423f142b3d3e7afd20cc19016521553a797a",
+      "bytes": 30814,
+      "binary_metadata_parsed": false
+    },
+    {
+      "target": "fg5jp/assets/gameLite/import/11/11fe94a6-7071-40b7-862d-248a7c208702.87372.bin",
+      "config": "fg5jp/assets/gameLite/config.c150c.json",
+      "uuid": "11fe94a6-7071-40b7-862d-248a7c208702",
+      "version": "87372",
+      "extension": ".bin",
+      "original_extension": ".cconb",
+      "downloader_rewrite_evidence": {
+        "engine": "fg5jp/cocos-js/_virtual_cc-CHL0DISL.js",
+        "sha256": "e4ed7cfe21b1a889f2960414073c31a4585a24461ac4f02d6d182453e2ef547c",
+        "operation": "original Cocos downloader prefers .cconb -> .bin, then .cconb fallback"
+      },
+      "method": "original config UUID/revision, extensionMap/default JSON and source-proven Cocos download path",
+      "status": "restored",
+      "original_url": "https://uat-wbgame.jlfafafa3.com/fg5jp/assets/gameLite/import/11/11fe94a6-7071-40b7-862d-248a7c208702.87372.bin",
+      "sha256": "67245f3ef86c20cb18a6517273173f02e89c56fc33a21cecc9c0f1823c3c5944",
+      "bytes": 6302,
+      "binary_metadata_parsed": false
+    },
+    {
+      "target": "fg5jp/assets/gameLite/import/12/12ca74c6-f8cf-4c9e-bb63-d9ae990f4916.6364b.bin",
+      "config": "fg5jp/assets/gameLite/config.c150c.json",
+      "uuid": "12ca74c6-f8cf-4c9e-bb63-d9ae990f4916",
+      "version": "6364b",
+      "extension": ".bin",
+      "original_extension": ".cconb",
+      "downloader_rewrite_evidence": {
+        "engine": "fg5jp/cocos-js/_virtual_cc-CHL0DISL.js",
+        "sha256": "e4ed7cfe21b1a889f2960414073c31a4585a24461ac4f02d6d182453e2ef547c",
+        "operation": "original Cocos downloader prefers .cconb -> .bin, then .cconb fallback"
+      },
+      "method": "original config UUID/revision, extensionMap/default JSON and source-proven Cocos download path",
+      "status": "restored",
+      "original_url": "https://uat-wbgame.jlfafafa3.com/fg5jp/assets/gameLite/import/12/12ca74c6-f8cf-4c9e-bb63-d9ae990f4916.6364b.bin",
+      "sha256": "c401045073ccc1f1f682924a0eaf3f4e5ccbbf387424643498c4ee0981a326f9",
+      "bytes": 5416,
+      "binary_metadata_parsed": false
+    },
+    {
+      "target": "fg5jp/assets/gameLite/import/13/13767736-19d6-48e3-8df5-6ac5a368ecbc.a08ee.bin",
+      "config": "fg5jp/assets/gameLite/config.c150c.json",
+      "uuid": "13767736-19d6-48e3-8df5-6ac5a368ecbc",
+      "version": "a08ee",
+      "extension": ".bin",
+      "original_extension": ".cconb",
+      "downloader_rewrite_evidence": {
+        "engine": "fg5jp/cocos-js/_virtual_cc-CHL0DISL.js",
+        "sha256": "e4ed7cfe21b1a889f2960414073c31a4585a24461ac4f02d6d182453e2ef547c",
+        "operation": "original Cocos downloader prefers .cconb -> .bin, then .cconb fallback"
+      },
+      "method": "original config UUID/revision, extensionMap/default JSON and source-proven Cocos download path",
+      "status": "restored",
+      "original_url": "https://uat-wbgame.jlfafafa3.com/fg5jp/assets/gameLite/import/13/13767736-19d6-48e3-8df5-6ac5a368ecbc.a08ee.bin",
+      "sha256": "c15f1199f71d8ab30589d8843b62f13aac0d2d958379fd1b20350a54ca3cdc8d",
+      "bytes": 5516,
+      "binary_metadata_parsed": false
+    },
+    {
+      "target": "fg5jp/assets/gameLite/import/14/14b5d718-427a-4cdc-b397-db2e6518af47.665f1.bin",
+      "config": "fg5jp/assets/gameLite/config.c150c.json",
+      "uuid": "14b5d718-427a-4cdc-b397-db2e6518af47",
+      "version": "665f1",
+      "extension": ".bin",
+      "original_extension": ".cconb",
+      "downloader_rewrite_evidence": {
+        "engine": "fg5jp/cocos-js/_virtual_cc-CHL0DISL.js",
+        "sha256": "e4ed7cfe21b1a889f2960414073c31a4585a24461ac4f02d6d182453e2ef547c",
+        "operation": "original Cocos downloader prefers .cconb -> .bin, then .cconb fallback"
+      },
+      "method": "original config UUID/revision, extensionMap/default JSON and source-proven Cocos download path",
+      "status": "restored",
+      "original_url": "https://uat-wbgame.jlfafafa3.com/fg5jp/assets/gameLite/import/14/14b5d718-427a-4cdc-b397-db2e6518af47.665f1.bin",
+      "sha256": "b8d00c09c287eff0a732b6024691446dfb6d582e8938ba90e15c7029c217b02d",
+      "bytes": 10924,
+      "binary_metadata_parsed": false
+    },
+    {
+      "target": "fg5jp/assets/gameLite/import/23/23ced498-1bea-44f7-8f3c-0c80fe8d9035.88ce9.bin",
+      "config": "fg5jp/assets/gameLite/config.c150c.json",
+      "uuid": "23ced498-1bea-44f7-8f3c-0c80fe8d9035",
+      "version": "88ce9",
+      "extension": ".bin",
+      "original_extension": ".cconb",
+      "downloader_rewrite_evidence": {
+        "engine": "fg5jp/cocos-js/_virtual_cc-CHL0DISL.js",
+        "sha256": "e4ed7cfe21b1a889f2960414073c31a4585a24461ac4f02d6d182453e2ef547c",
+        "operation": "original Cocos downloader prefers .cconb -> .bin, then .cconb fallback"
+      },
+      "method": "original config UUID/revision, extensionMap/default JSON and source-proven Cocos download path",
+      "status": "restored",
+      "original_url": "https://uat-wbgame.jlfafafa3.com/fg5jp/assets/gameLite/import/23/23ced498-1bea-44f7-8f3c-0c80fe8d9035.88ce9.bin",
+      "sha256": "f27ff77aa2a0d7c5dd589f0802a81137ed06a822b6c3fbd7f55b40d2284d75e8",
+      "bytes": 3074,
+      "binary_metadata_parsed": false
+    },
+    {
+      "target": "fg5jp/assets/gameLite/import/27/271a70c1-08bc-48a7-aa84-3e8183f624a2.6419a.bin",
+      "config": "fg5jp/assets/gameLite/config.c150c.json",
+      "uuid": "271a70c1-08bc-48a7-aa84-3e8183f624a2",
+      "version": "6419a",
+      "extension": ".bin",
+      "original_extension": ".cconb",
+      "downloader_rewrite_evidence": {
+        "engine": "fg5jp/cocos-js/_virtual_cc-CHL0DISL.js",
+        "sha256": "e4ed7cfe21b1a889f2960414073c31a4585a24461ac4f02d6d182453e2ef547c",
+        "operation": "original Cocos downloader prefers .cconb -> .bin, then .cconb fallback"
+      },
+      "method": "original config UUID/revision, extensionMap/default JSON and source-proven Cocos download path",
+      "status": "restored",
+      "original_url": "https://uat-wbgame.jlfafafa3.com/fg5jp/assets/gameLite/import/27/271a70c1-08bc-48a7-aa84-3e8183f624a2.6419a.bin",
+      "sha256": "abd8c0c7c3a55957536be0f9115bf3c8bd412e772530439d03b537611c4d2ed2",
+      "bytes": 3578,
+      "binary_metadata_parsed": false
+    },
+    {
+      "target": "fg5jp/assets/gameLite/import/29/29d4fd2c-5291-43cb-8ddf-631e00074256.0d07c.bin",
+      "config": "fg5jp/assets/gameLite/config.c150c.json",
+      "uuid": "29d4fd2c-5291-43cb-8ddf-631e00074256",
+      "version": "0d07c",
+      "extension": ".bin",
+      "original_extension": ".cconb",
+      "downloader_rewrite_evidence": {
+        "engine": "fg5jp/cocos-js/_virtual_cc-CHL0DISL.js",
+        "sha256": "e4ed7cfe21b1a889f2960414073c31a4585a24461ac4f02d6d182453e2ef547c",
+        "operation": "original Cocos downloader prefers .cconb -> .bin, then .cconb fallback"
+      },
+      "method": "original config UUID/revision, extensionMap/default JSON and source-proven Cocos download path",
+      "status": "restored",
+      "original_url": "https://uat-wbgame.jlfafafa3.com/fg5jp/assets/gameLite/import/29/29d4fd2c-5291-43cb-8ddf-631e00074256.0d07c.bin",
+      "sha256": "64b82744a3eb684adcb773be310b8e7fd199c43d454efeb26effbab21ca2096d",
+      "bytes": 3458,
+      "binary_metadata_parsed": false
+    },
+    {
+      "target": "fg5jp/assets/gameLite/import/2f/2f4bf179-410e-41ee-9247-e8e6e0379747.f0028.bin",
+      "config": "fg5jp/assets/gameLite/config.c150c.json",
+      "uuid": "2f4bf179-410e-41ee-9247-e8e6e0379747",
+      "version": "f0028",
+      "extension": ".bin",
+      "original_extension": ".cconb",
+      "downloader_rewrite_evidence": {
+        "engine": "fg5jp/cocos-js/_virtual_cc-CHL0DISL.js",
+        "sha256": "e4ed7cfe21b1a889f2960414073c31a4585a24461ac4f02d6d182453e2ef547c",
+        "operation": "original Cocos downloader prefers .cconb -> .bin, then .cconb fallback"
+      },
+      "method": "original config UUID/revision, extensionMap/default JSON and source-proven Cocos download path",
+      "status": "restored",
+      "original_url": "https://uat-wbgame.jlfafafa3.com/fg5jp/assets/gameLite/import/2f/2f4bf179-410e-41ee-9247-e8e6e0379747.f0028.bin",
+      "sha256": "d9ccb31a87ea868e823b1ea696e80232f6796a3a001506fca7de42b49d8074b3",
+      "bytes": 11004,
+      "binary_metadata_parsed": false
+    },
+    {
+      "target": "fg5jp/assets/gameLite/import/36/368bd07e-4946-460d-bbf0-44d83688931e.49b34.bin",
+      "config": "fg5jp/assets/gameLite/config.c150c.json",
+      "uuid": "368bd07e-4946-460d-bbf0-44d83688931e",
+      "version": "49b34",
+      "extension": ".bin",
+      "original_extension": ".cconb",
+      "downloader_rewrite_evidence": {
+        "engine": "fg5jp/cocos-js/_virtual_cc-CHL0DISL.js",
+        "sha256": "e4ed7cfe21b1a889f2960414073c31a4585a24461ac4f02d6d182453e2ef547c",
+        "operation": "original Cocos downloader prefers .cconb -> .bin, then .cconb fallback"
+      },
+      "method": "original config UUID/revision, extensionMap/default JSON and source-proven Cocos download path",
+      "status": "restored",
+      "original_url": "https://uat-wbgame.jlfafafa3.com/fg5jp/assets/gameLite/import/36/368bd07e-4946-460d-bbf0-44d83688931e.49b34.bin",
+      "sha256": "d2dd84e4d84fa41c1b0d62f803f266f47b965724a715a9c53252428ab4852aef",
+      "bytes": 2396,
+      "binary_metadata_parsed": false
+    },
+    {
+      "target": "fg5jp/assets/gameLite/import/43/43756523-86c6-4a73-948f-b9ad3f603e11.78255.bin",
+      "config": "fg5jp/assets/gameLite/config.c150c.json",
+      "uuid": "43756523-86c6-4a73-948f-b9ad3f603e11",
+      "version": "78255",
+      "extension": ".bin",
+      "original_extension": ".cconb",
+      "downloader_rewrite_evidence": {
+        "engine": "fg5jp/cocos-js/_virtual_cc-CHL0DISL.js",
+        "sha256": "e4ed7cfe21b1a889f2960414073c31a4585a24461ac4f02d6d182453e2ef547c",
+        "operation": "original Cocos downloader prefers .cconb -> .bin, then .cconb fallback"
+      },
+      "method": "original config UUID/revision, extensionMap/default JSON and source-proven Cocos download path",
+      "status": "restored",
+      "original_url": "https://uat-wbgame.jlfafafa3.com/fg5jp/assets/gameLite/import/43/43756523-86c6-4a73-948f-b9ad3f603e11.78255.bin",
+      "sha256": "6b0c6bea9850f454a331695c9d8131629e0031d5fed0c172f5e9b1e94bb5c69a",
+      "bytes": 1688,
+      "binary_metadata_parsed": false
+    },
+    {
+      "target": "fg5jp/assets/gameLite/import/48/48055e96-19dc-4b7d-b358-24f873e4a788.2703b.bin",
+      "config": "fg5jp/assets/gameLite/config.c150c.json",
+      "uuid": "48055e96-19dc-4b7d-b358-24f873e4a788",
+      "version": "2703b",
+      "extension": ".bin",
+      "original_extension": ".cconb",
+      "downloader_rewrite_evidence": {
+        "engine": "fg5jp/cocos-js/_virtual_cc-CHL0DISL.js",
+        "sha256": "e4ed7cfe21b1a889f2960414073c31a4585a24461ac4f02d6d182453e2ef547c",
+        "operation": "original Cocos downloader prefers .cconb -> .bin, then .cconb fallback"
+      },
+      "method": "original config UUID/revision, extensionMap/default JSON and source-proven Cocos download path",
+      "status": "restored",
+      "original_url": "https://uat-wbgame.jlfafafa3.com/fg5jp/assets/gameLite/import/48/48055e96-19dc-4b7d-b358-24f873e4a788.2703b.bin",
+      "sha256": "b1c8ca815459771e038ce66bbadb6b35f9bc82f0900c4ef1f49d0ed78ce9ec4e",
+      "bytes": 2104,
+      "binary_metadata_parsed": false
+    },
+    {
+      "target": "fg5jp/assets/gameLite/import/59/593f6dd3-3d61-48e2-9d5b-d429e054434f.b9525.bin",
+      "config": "fg5jp/assets/gameLite/config.c150c.json",
+      "uuid": "593f6dd3-3d61-48e2-9d5b-d429e054434f",
+      "version": "b9525",
+      "extension": ".bin",
+      "original_extension": ".cconb",
+      "downloader_rewrite_evidence": {
+        "engine": "fg5jp/cocos-js/_virtual_cc-CHL0DISL.js",
+        "sha256": "e4ed7cfe21b1a889f2960414073c31a4585a24461ac4f02d6d182453e2ef547c",
+        "operation": "original Cocos downloader prefers .cconb -> .bin, then .cconb fallback"
+      },
+      "method": "original config UUID/revision, extensionMap/default JSON and source-proven Cocos download path",
+      "status": "restored",
+      "original_url": "https://uat-wbgame.jlfafafa3.com/fg5jp/assets/gameLite/import/59/593f6dd3-3d61-48e2-9d5b-d429e054434f.b9525.bin",
+      "sha256": "0093c24db8be37410bc51e815a68d71a71b43dc76b867e20d635b07710c8c68e",
+      "bytes": 535103,
+      "binary_metadata_parsed": false
+    },
+    {
+      "target": "fg5jp/assets/gameLite/import/69/69fda7ba-79f3-407e-924c-f0561f6af17a.78524.bin",
+      "config": "fg5jp/assets/gameLite/config.c150c.json",
+      "uuid": "69fda7ba-79f3-407e-924c-f0561f6af17a",
+      "version": "78524",
+      "extension": ".bin",
+      "original_extension": ".cconb",
+      "downloader_rewrite_evidence": {
+        "engine": "fg5jp/cocos-js/_virtual_cc-CHL0DISL.js",
+        "sha256": "e4ed7cfe21b1a889f2960414073c31a4585a24461ac4f02d6d182453e2ef547c",
+        "operation": "original Cocos downloader prefers .cconb -> .bin, then .cconb fallback"
+      },
+      "method": "original config UUID/revision, extensionMap/default JSON and source-proven Cocos download path",
+      "status": "restored",
+      "original_url": "https://uat-wbgame.jlfafafa3.com/fg5jp/assets/gameLite/import/69/69fda7ba-79f3-407e-924c-f0561f6af17a.78524.bin",
+      "sha256": "eb94ab8ff2b0326c7d3a0e15e720347e4654e9c59621be6bec8e9a8034dc0e1d",
+      "bytes": 898,
+      "binary_metadata_parsed": false
+    },
+    {
+      "target": "fg5jp/assets/gameLite/import/6e/6e285caf-16c6-4222-9695-bde10d7bb663.26416.bin",
+      "config": "fg5jp/assets/gameLite/config.c150c.json",
+      "uuid": "6e285caf-16c6-4222-9695-bde10d7bb663",
+      "version": "26416",
+      "extension": ".bin",
+      "original_extension": ".cconb",
+      "downloader_rewrite_evidence": {
+        "engine": "fg5jp/cocos-js/_virtual_cc-CHL0DISL.js",
+        "sha256": "e4ed7cfe21b1a889f2960414073c31a4585a24461ac4f02d6d182453e2ef547c",
+        "operation": "original Cocos downloader prefers .cconb -> .bin, then .cconb fallback"
+      },
+      "method": "original config UUID/revision, extensionMap/default JSON and source-proven Cocos download path",
+      "status": "restored",
+      "original_url": "https://uat-wbgame.jlfafafa3.com/fg5jp/assets/gameLite/import/6e/6e285caf-16c6-4222-9695-bde10d7bb663.26416.bin",
+      "sha256": "5faf9d0ecb35e63ef630568e969f11eb9367aa59d362c3368e932715aff6b77d",
+      "bytes": 1404,
+      "binary_metadata_parsed": false
+    },
+    {
+      "target": "fg5jp/assets/gameLite/import/73/734bd82d-3dc2-422c-87c5-218129dc4eb0.06e3f.bin",
+      "config": "fg5jp/assets/gameLite/config.c150c.json",
+      "uuid": "734bd82d-3dc2-422c-87c5-218129dc4eb0",
+      "version": "06e3f",
+      "extension": ".bin",
+      "original_extension": ".cconb",
+      "downloader_rewrite_evidence": {
+        "engine": "fg5jp/cocos-js/_virtual_cc-CHL0DISL.js",
+        "sha256": "e4ed7cfe21b1a889f2960414073c31a4585a24461ac4f02d6d182453e2ef547c",
+        "operation": "original Cocos downloader prefers .cconb -> .bin, then .cconb fallback"
+      },
+      "method": "original config UUID/revision, extensionMap/default JSON and source-proven Cocos download path",
+      "status": "restored",
+      "original_url": "https://uat-wbgame.jlfafafa3.com/fg5jp/assets/gameLite/import/73/734bd82d-3dc2-422c-87c5-218129dc4eb0.06e3f.bin",
+      "sha256": "1a78f3da36cf3e4c2625d9b014bce7ae61cc84958cafc631d58c583581a85333",
+      "bytes": 79974,
+      "binary_metadata_parsed": false
+    },
+    {
+      "target": "fg5jp/assets/gameLite/import/74/74f94697-3669-44ea-8720-08607820a278.4bb50.bin",
+      "config": "fg5jp/assets/gameLite/config.c150c.json",
+      "uuid": "74f94697-3669-44ea-8720-08607820a278",
+      "version": "4bb50",
+      "extension": ".bin",
+      "original_extension": ".cconb",
+      "downloader_rewrite_evidence": {
+        "engine": "fg5jp/cocos-js/_virtual_cc-CHL0DISL.js",
+        "sha256": "e4ed7cfe21b1a889f2960414073c31a4585a24461ac4f02d6d182453e2ef547c",
+        "operation": "original Cocos downloader prefers .cconb -> .bin, then .cconb fallback"
+      },
+      "method": "original config UUID/revision, extensionMap/default JSON and source-proven Cocos download path",
+      "status": "restored",
+      "original_url": "https://uat-wbgame.jlfafafa3.com/fg5jp/assets/gameLite/import/74/74f94697-3669-44ea-8720-08607820a278.4bb50.bin",
+      "sha256": "e947a6ed3dd7236b13de8c025f5fea745ad09236a72d9eb0f13fde9248d94584",
+      "bytes": 394175,
+      "binary_metadata_parsed": false
+    },
+    {
+      "target": "fg5jp/assets/gameLite/import/75/75218a07-b2be-4558-89fa-e292da2a735c.cbe9c.bin",
+      "config": "fg5jp/assets/gameLite/config.c150c.json",
+      "uuid": "75218a07-b2be-4558-89fa-e292da2a735c",
+      "version": "cbe9c",
+      "extension": ".bin",
+      "original_extension": ".cconb",
+      "downloader_rewrite_evidence": {
+        "engine": "fg5jp/cocos-js/_virtual_cc-CHL0DISL.js",
+        "sha256": "e4ed7cfe21b1a889f2960414073c31a4585a24461ac4f02d6d182453e2ef547c",
+        "operation": "original Cocos downloader prefers .cconb -> .bin, then .cconb fallback"
+      },
+      "method": "original config UUID/revision, extensionMap/default JSON and source-proven Cocos download path",
+      "status": "restored",
+      "original_url": "https://uat-wbgame.jlfafafa3.com/fg5jp/assets/gameLite/import/75/75218a07-b2be-4558-89fa-e292da2a735c.cbe9c.bin",
+      "sha256": "3e2e2668c791e69380e957df8dee2f0a3251e870b43cbc2ea3071bbffa9007a7",
+      "bytes": 20420,
+      "binary_metadata_parsed": false
+    },
+    {
+      "target": "fg5jp/assets/gameLite/import/75/753c59de-97e1-4214-99c2-2498afe2ac1c.8009a.bin",
+      "config": "fg5jp/assets/gameLite/config.c150c.json",
+      "uuid": "753c59de-97e1-4214-99c2-2498afe2ac1c",
+      "version": "8009a",
+      "extension": ".bin",
+      "original_extension": ".cconb",
+      "downloader_rewrite_evidence": {
+        "engine": "fg5jp/cocos-js/_virtual_cc-CHL0DISL.js",
+        "sha256": "e4ed7cfe21b1a889f2960414073c31a4585a24461ac4f02d6d182453e2ef547c",
+        "operation": "original Cocos downloader prefers .cconb -> .bin, then .cconb fallback"
+      },
+      "method": "original config UUID/revision, extensionMap/default JSON and source-proven Cocos download path",
+      "status": "restored",
+      "original_url": "https://uat-wbgame.jlfafafa3.com/fg5jp/assets/gameLite/import/75/753c59de-97e1-4214-99c2-2498afe2ac1c.8009a.bin",
+      "sha256": "ae2c7c6ba7841522e5a5242bd431ae8d3ac3c2e3021e1fcf1c06222e15449bc9",
+      "bytes": 1764,
+      "binary_metadata_parsed": false
+    },
+    {
+      "target": "fg5jp/assets/gameLite/import/77/77b40ebf-3b11-433c-8b3d-bea0723ad5e6.46518.bin",
+      "config": "fg5jp/assets/gameLite/config.c150c.json",
+      "uuid": "77b40ebf-3b11-433c-8b3d-bea0723ad5e6",
+      "version": "46518",
+      "extension": ".bin",
+      "original_extension": ".cconb",
+      "downloader_rewrite_evidence": {
+        "engine": "fg5jp/cocos-js/_virtual_cc-CHL0DISL.js",
+        "sha256": "e4ed7cfe21b1a889f2960414073c31a4585a24461ac4f02d6d182453e2ef547c",
+        "operation": "original Cocos downloader prefers .cconb -> .bin, then .cconb fallback"
+      },
+      "method": "original config UUID/revision, extensionMap/default JSON and source-proven Cocos download path",
+      "status": "restored",
+      "original_url": "https://uat-wbgame.jlfafafa3.com/fg5jp/assets/gameLite/import/77/77b40ebf-3b11-433c-8b3d-bea0723ad5e6.46518.bin",
+      "sha256": "73be37804bab1f1e8e4e6b7a3e5706ac2157e78f84ae19a09427f295400b2ba7",
+      "bytes": 1540,
+      "binary_metadata_parsed": false
+    },
+    {
+      "target": "fg5jp/assets/gameLite/import/7a/7a92160e-f8b3-40b3-9421-6234d4afbac8.a1a55.bin",
+      "config": "fg5jp/assets/gameLite/config.c150c.json",
+      "uuid": "7a92160e-f8b3-40b3-9421-6234d4afbac8",
+      "version": "a1a55",
+      "extension": ".bin",
+      "original_extension": ".cconb",
+      "downloader_rewrite_evidence": {
+        "engine": "fg5jp/cocos-js/_virtual_cc-CHL0DISL.js",
+        "sha256": "e4ed7cfe21b1a889f2960414073c31a4585a24461ac4f02d6d182453e2ef547c",
+        "operation": "original Cocos downloader prefers .cconb -> .bin, then .cconb fallback"
+      },
+      "method": "original config UUID/revision, extensionMap/default JSON and source-proven Cocos download path",
+      "status": "restored",
+      "original_url": "https://uat-wbgame.jlfafafa3.com/fg5jp/assets/gameLite/import/7a/7a92160e-f8b3-40b3-9421-6234d4afbac8.a1a55.bin",
+      "sha256": "c3334019c9ee1ab4bd1d0595757f31867bd3c7fe55ec040400bd89113e56aa70",
+      "bytes": 33572,
+      "binary_metadata_parsed": false
+    },
+    {
+      "target": "fg5jp/assets/gameLite/import/7f/7f95cae5-d6d0-4099-8aa4-cfc828c7a387.d014a.bin",
+      "config": "fg5jp/assets/gameLite/config.c150c.json",
+      "uuid": "7f95cae5-d6d0-4099-8aa4-cfc828c7a387",
+      "version": "d014a",
+      "extension": ".bin",
+      "original_extension": ".cconb",
+      "downloader_rewrite_evidence": {
+        "engine": "fg5jp/cocos-js/_virtual_cc-CHL0DISL.js",
+        "sha256": "e4ed7cfe21b1a889f2960414073c31a4585a24461ac4f02d6d182453e2ef547c",
+        "operation": "original Cocos downloader prefers .cconb -> .bin, then .cconb fallback"
+      },
+      "method": "original config UUID/revision, extensionMap/default JSON and source-proven Cocos download path",
+      "status": "restored",
+      "original_url": "https://uat-wbgame.jlfafafa3.com/fg5jp/assets/gameLite/import/7f/7f95cae5-d6d0-4099-8aa4-cfc828c7a387.d014a.bin",
+      "sha256": "07af622f400a33c7caccd77cf7ac3d129d33c8d6bb95c512688f7cf81901e429",
+      "bytes": 5086,
+      "binary_metadata_parsed": false
+    },
+    {
+      "target": "fg5jp/assets/gameLite/import/81/81057bb2-6e5a-41aa-8f51-0200cbccb4f5.e86ff.bin",
+      "config": "fg5jp/assets/gameLite/config.c150c.json",
+      "uuid": "81057bb2-6e5a-41aa-8f51-0200cbccb4f5",
+      "version": "e86ff",
+      "extension": ".bin",
+      "original_extension": ".cconb",
+      "downloader_rewrite_evidence": {
+        "engine": "fg5jp/cocos-js/_virtual_cc-CHL0DISL.js",
+        "sha256": "e4ed7cfe21b1a889f2960414073c31a4585a24461ac4f02d6d182453e2ef547c",
+        "operation": "original Cocos downloader prefers .cconb -> .bin, then .cconb fallback"
+      },
+      "method": "original config UUID/revision, extensionMap/default JSON and source-proven Cocos download path",
+      "status": "restored",
+      "original_url": "https://uat-wbgame.jlfafafa3.com/fg5jp/assets/gameLite/import/81/81057bb2-6e5a-41aa-8f51-0200cbccb4f5.e86ff.bin",
+      "sha256": "ccbd969520d566aa43337cb5ecf36edf7364f849c603f3671933ec44c04982f4",
+      "bytes": 1870,
+      "binary_metadata_parsed": false
+    },
+    {
+      "target": "fg5jp/assets/gameLite/import/84/84527e5c-c45f-48d2-a40a-ceef3ef363a3.0d358.bin",
+      "config": "fg5jp/assets/gameLite/config.c150c.json",
+      "uuid": "84527e5c-c45f-48d2-a40a-ceef3ef363a3",
+      "version": "0d358",
+      "extension": ".bin",
+      "original_extension": ".cconb",
+      "downloader_rewrite_evidence": {
+        "engine": "fg5jp/cocos-js/_virtual_cc-CHL0DISL.js",
+        "sha256": "e4ed7cfe21b1a889f2960414073c31a4585a24461ac4f02d6d182453e2ef547c",
+        "operation": "original Cocos downloader prefers .cconb -> .bin, then .cconb fallback"
+      },
+      "method": "original config UUID/revision, extensionMap/default JSON and source-proven Cocos download path",
+      "status": "restored",
+      "original_url": "https://uat-wbgame.jlfafafa3.com/fg5jp/assets/gameLite/import/84/84527e5c-c45f-48d2-a40a-ceef3ef363a3.0d358.bin",
+      "sha256": "d71f88632625cc7275a18156748edb747540b9711c1c320e65e31d303bc5f2f3",
+      "bytes": 4892,
+      "binary_metadata_parsed": false
+    },
+    {
+      "target": "fg5jp/assets/gameLite/import/88/88f10db3-0fc8-4a4d-86c7-dc426c2e3af3.cf722.bin",
+      "config": "fg5jp/assets/gameLite/config.c150c.json",
+      "uuid": "88f10db3-0fc8-4a4d-86c7-dc426c2e3af3",
+      "version": "cf722",
+      "extension": ".bin",
+      "original_extension": ".cconb",
+      "downloader_rewrite_evidence": {
+        "engine": "fg5jp/cocos-js/_virtual_cc-CHL0DISL.js",
+        "sha256": "e4ed7cfe21b1a889f2960414073c31a4585a24461ac4f02d6d182453e2ef547c",
+        "operation": "original Cocos downloader prefers .cconb -> .bin, then .cconb fallback"
+      },
+      "method": "original config UUID/revision, extensionMap/default JSON and source-proven Cocos download path",
+      "status": "restored",
+      "original_url": "https://uat-wbgame.jlfafafa3.com/fg5jp/assets/gameLite/import/88/88f10db3-0fc8-4a4d-86c7-dc426c2e3af3.cf722.bin",
+      "sha256": "9f6708701aec95edb25496644a1762eb6133d4e3e9fe1620ea0247b4d4722c2c",
+      "bytes": 236509,
+      "binary_metadata_parsed": false
+    },
+    {
+      "target": "fg5jp/assets/gameLite/import/8a/8a764431-9b71-4711-a6e6-50ea9b299e60.f71b4.bin",
+      "config": "fg5jp/assets/gameLite/config.c150c.json",
+      "uuid": "8a764431-9b71-4711-a6e6-50ea9b299e60",
+      "version": "f71b4",
+      "extension": ".bin",
+      "original_extension": ".cconb",
+      "downloader_rewrite_evidence": {
+        "engine": "fg5jp/cocos-js/_virtual_cc-CHL0DISL.js",
+        "sha256": "e4ed7cfe21b1a889f2960414073c31a4585a24461ac4f02d6d182453e2ef547c",
+        "operation": "original Cocos downloader prefers .cconb -> .bin, then .cconb fallback"
+      },
+      "method": "original config UUID/revision, extensionMap/default JSON and source-proven Cocos download path",
+      "status": "restored",
+      "original_url": "https://uat-wbgame.jlfafafa3.com/fg5jp/assets/gameLite/import/8a/8a764431-9b71-4711-a6e6-50ea9b299e60.f71b4.bin",
+      "sha256": "dcdfc72e57e319b69912844188ecbd087dccb2818062ca00bf17bda401254196",
+      "bytes": 18798,
+      "binary_metadata_parsed": false
+    },
+    {
+      "target": "fg5jp/assets/gameLite/import/90/907df542-b38b-4ce2-8a01-d7087acd92b6.2c527.bin",
+      "config": "fg5jp/assets/gameLite/config.c150c.json",
+      "uuid": "907df542-b38b-4ce2-8a01-d7087acd92b6",
+      "version": "2c527",
+      "extension": ".bin",
+      "original_extension": ".cconb",
+      "downloader_rewrite_evidence": {
+        "engine": "fg5jp/cocos-js/_virtual_cc-CHL0DISL.js",
+        "sha256": "e4ed7cfe21b1a889f2960414073c31a4585a24461ac4f02d6d182453e2ef547c",
+        "operation": "original Cocos downloader prefers .cconb -> .bin, then .cconb fallback"
+      },
+      "method": "original config UUID/revision, extensionMap/default JSON and source-proven Cocos download path",
+      "status": "restored",
+      "original_url": "https://uat-wbgame.jlfafafa3.com/fg5jp/assets/gameLite/import/90/907df542-b38b-4ce2-8a01-d7087acd92b6.2c527.bin",
+      "sha256": "08e1ca1b58c889b96a7e09bcf07bfdf0e027419832a736f3cb2a868d1f51b8fa",
+      "bytes": 5062,
+      "binary_metadata_parsed": false
+    },
+    {
+      "target": "fg5jp/assets/gameLite/import/95/95546c20-2f02-4859-8b75-932b998695c8.9e0f1.bin",
+      "config": "fg5jp/assets/gameLite/config.c150c.json",
+      "uuid": "95546c20-2f02-4859-8b75-932b998695c8",
+      "version": "9e0f1",
+      "extension": ".bin",
+      "original_extension": ".cconb",
+      "downloader_rewrite_evidence": {
+        "engine": "fg5jp/cocos-js/_virtual_cc-CHL0DISL.js",
+        "sha256": "e4ed7cfe21b1a889f2960414073c31a4585a24461ac4f02d6d182453e2ef547c",
+        "operation": "original Cocos downloader prefers .cconb -> .bin, then .cconb fallback"
+      },
+      "method": "original config UUID/revision, extensionMap/default JSON and source-proven Cocos download path",
+      "status": "restored",
+      "original_url": "https://uat-wbgame.jlfafafa3.com/fg5jp/assets/gameLite/import/95/95546c20-2f02-4859-8b75-932b998695c8.9e0f1.bin",
+      "sha256": "f7b165fd5e9399ee449297559ec3894138381547852dfc59b213be27c00906f4",
+      "bytes": 152492,
+      "binary_metadata_parsed": false
+    },
+    {
+      "target": "fg5jp/assets/gameLite/import/99/9939a8d8-b9dc-46c0-9c8c-292b756ff41a.7d189.bin",
+      "config": "fg5jp/assets/gameLite/config.c150c.json",
+      "uuid": "9939a8d8-b9dc-46c0-9c8c-292b756ff41a",
+      "version": "7d189",
+      "extension": ".bin",
+      "original_extension": ".cconb",
+      "downloader_rewrite_evidence": {
+        "engine": "fg5jp/cocos-js/_virtual_cc-CHL0DISL.js",
+        "sha256": "e4ed7cfe21b1a889f2960414073c31a4585a24461ac4f02d6d182453e2ef547c",
+        "operation": "original Cocos downloader prefers .cconb -> .bin, then .cconb fallback"
+      },
+      "method": "original config UUID/revision, extensionMap/default JSON and source-proven Cocos download path",
+      "status": "restored",
+      "original_url": "https://uat-wbgame.jlfafafa3.com/fg5jp/assets/gameLite/import/99/9939a8d8-b9dc-46c0-9c8c-292b756ff41a.7d189.bin",
+      "sha256": "48fcca08655077c969b991dc885142d30bf940f7590ba76b7e22f1b2c3149170",
+      "bytes": 6708,
+      "binary_metadata_parsed": false
+    },
+    {
+      "target": "fg5jp/assets/gameLite/import/99/995b81a4-8d0c-4656-a7e1-70da82cbe173.59e89.bin",
+      "config": "fg5jp/assets/gameLite/config.c150c.json",
+      "uuid": "995b81a4-8d0c-4656-a7e1-70da82cbe173",
+      "version": "59e89",
+      "extension": ".bin",
+      "original_extension": ".cconb",
+      "downloader_rewrite_evidence": {
+        "engine": "fg5jp/cocos-js/_virtual_cc-CHL0DISL.js",
+        "sha256": "e4ed7cfe21b1a889f2960414073c31a4585a24461ac4f02d6d182453e2ef547c",
+        "operation": "original Cocos downloader prefers .cconb -> .bin, then .cconb fallback"
+      },
+      "method": "original config UUID/revision, extensionMap/default JSON and source-proven Cocos download path",
+      "status": "restored",
+      "original_url": "https://uat-wbgame.jlfafafa3.com/fg5jp/assets/gameLite/import/99/995b81a4-8d0c-4656-a7e1-70da82cbe173.59e89.bin",
+      "sha256": "967605c29960d29cff8f83712947e9838ff1608b523b4e2f364434a24b159230",
+      "bytes": 898,
+      "binary_metadata_parsed": false
+    },
+    {
+      "target": "fg5jp/assets/gameLite/import/9b/9b9b20eb-8321-45c3-8f57-d8a9b8640eef.6e990.bin",
+      "config": "fg5jp/assets/gameLite/config.c150c.json",
+      "uuid": "9b9b20eb-8321-45c3-8f57-d8a9b8640eef",
+      "version": "6e990",
+      "extension": ".bin",
+      "original_extension": ".cconb",
+      "downloader_rewrite_evidence": {
+        "engine": "fg5jp/cocos-js/_virtual_cc-CHL0DISL.js",
+        "sha256": "e4ed7cfe21b1a889f2960414073c31a4585a24461ac4f02d6d182453e2ef547c",
+        "operation": "original Cocos downloader prefers .cconb -> .bin, then .cconb fallback"
+      },
+      "method": "original config UUID/revision, extensionMap/default JSON and source-proven Cocos download path",
+      "status": "restored",
+      "original_url": "https://uat-wbgame.jlfafafa3.com/fg5jp/assets/gameLite/import/9b/9b9b20eb-8321-45c3-8f57-d8a9b8640eef.6e990.bin",
+      "sha256": "fbbe7d8a86c766531b3e96b9b68c7d8a805b9c18365a36a3cda89adc0a7e9438",
+      "bytes": 1938,
+      "binary_metadata_parsed": false
+    },
+    {
+      "target": "fg5jp/assets/gameLite/import/a1/a1265434-e87d-4390-8203-ea2ee97adb6c.e3208.bin",
+      "config": "fg5jp/assets/gameLite/config.c150c.json",
+      "uuid": "a1265434-e87d-4390-8203-ea2ee97adb6c",
+      "version": "e3208",
+      "extension": ".bin",
+      "original_extension": ".cconb",
+      "downloader_rewrite_evidence": {
+        "engine": "fg5jp/cocos-js/_virtual_cc-CHL0DISL.js",
+        "sha256": "e4ed7cfe21b1a889f2960414073c31a4585a24461ac4f02d6d182453e2ef547c",
+        "operation": "original Cocos downloader prefers .cconb -> .bin, then .cconb fallback"
+      },
+      "method": "original config UUID/revision, extensionMap/default JSON and source-proven Cocos download path",
+      "status": "restored",
+      "original_url": "https://uat-wbgame.jlfafafa3.com/fg5jp/assets/gameLite/import/a1/a1265434-e87d-4390-8203-ea2ee97adb6c.e3208.bin",
+      "sha256": "4f0235f9f8162aeefa6b5da1046ee7eac7e26dbc4d1d598a6b34288e55d1572d",
+      "bytes": 41098,
+      "binary_metadata_parsed": false
+    },
+    {
+      "target": "fg5jp/assets/gameLite/import/ab/ab52387f-5a51-4a8d-a191-51054329584a.6e7bf.bin",
+      "config": "fg5jp/assets/gameLite/config.c150c.json",
+      "uuid": "ab52387f-5a51-4a8d-a191-51054329584a",
+      "version": "6e7bf",
+      "extension": ".bin",
+      "original_extension": ".cconb",
+      "downloader_rewrite_evidence": {
+        "engine": "fg5jp/cocos-js/_virtual_cc-CHL0DISL.js",
+        "sha256": "e4ed7cfe21b1a889f2960414073c31a4585a24461ac4f02d6d182453e2ef547c",
+        "operation": "original Cocos downloader prefers .cconb -> .bin, then .cconb fallback"
+      },
+      "method": "original config UUID/revision, extensionMap/default JSON and source-proven Cocos download path",
+      "status": "restored",
+      "original_url": "https://uat-wbgame.jlfafafa3.com/fg5jp/assets/gameLite/import/ab/ab52387f-5a51-4a8d-a191-51054329584a.6e7bf.bin",
+      "sha256": "a9531d4f5aa9eefedc02e893d90f7a29dab00782546e9a0d8f94d268d8b443d3",
+      "bytes": 24878,
+      "binary_metadata_parsed": false
+    },
+    {
+      "target": "fg5jp/assets/gameLite/import/ad/ade9470c-108b-4f63-936d-2c225921f557.222ff.bin",
+      "config": "fg5jp/assets/gameLite/config.c150c.json",
+      "uuid": "ade9470c-108b-4f63-936d-2c225921f557",
+      "version": "222ff",
+      "extension": ".bin",
+      "original_extension": ".cconb",
+      "downloader_rewrite_evidence": {
+        "engine": "fg5jp/cocos-js/_virtual_cc-CHL0DISL.js",
+        "sha256": "e4ed7cfe21b1a889f2960414073c31a4585a24461ac4f02d6d182453e2ef547c",
+        "operation": "original Cocos downloader prefers .cconb -> .bin, then .cconb fallback"
+      },
+      "method": "original config UUID/revision, extensionMap/default JSON and source-proven Cocos download path",
+      "status": "restored",
+      "original_url": "https://uat-wbgame.jlfafafa3.com/fg5jp/assets/gameLite/import/ad/ade9470c-108b-4f63-936d-2c225921f557.222ff.bin",
+      "sha256": "8ce56922fec69b4d227d9089789c150844336e9f28729c746058f98a2be90b56",
+      "bytes": 21592,
+      "binary_metadata_parsed": false
+    },
+    {
+      "target": "fg5jp/assets/gameLite/import/b1/b18f7db7-cd38-40e4-8605-3e03b74e3ae8.e7bf5.bin",
+      "config": "fg5jp/assets/gameLite/config.c150c.json",
+      "uuid": "b18f7db7-cd38-40e4-8605-3e03b74e3ae8",
+      "version": "e7bf5",
+      "extension": ".bin",
+      "original_extension": ".cconb",
+      "downloader_rewrite_evidence": {
+        "engine": "fg5jp/cocos-js/_virtual_cc-CHL0DISL.js",
+        "sha256": "e4ed7cfe21b1a889f2960414073c31a4585a24461ac4f02d6d182453e2ef547c",
+        "operation": "original Cocos downloader prefers .cconb -> .bin, then .cconb fallback"
+      },
+      "method": "original config UUID/revision, extensionMap/default JSON and source-proven Cocos download path",
+      "status": "restored",
+      "original_url": "https://uat-wbgame.jlfafafa3.com/fg5jp/assets/gameLite/import/b1/b18f7db7-cd38-40e4-8605-3e03b74e3ae8.e7bf5.bin",
+      "sha256": "644779ec46b601559b098fc7300a034ed33ce26aa4171ca12a58c35cf58f7ebd",
+      "bytes": 22964,
+      "binary_metadata_parsed": false
+    },
+    {
+      "target": "fg5jp/assets/gameLite/import/b6/b68e1503-68b0-402a-b2b1-5712b3f04823.b27ba.bin",
+      "config": "fg5jp/assets/gameLite/config.c150c.json",
+      "uuid": "b68e1503-68b0-402a-b2b1-5712b3f04823",
+      "version": "b27ba",
+      "extension": ".bin",
+      "original_extension": ".cconb",
+      "downloader_rewrite_evidence": {
+        "engine": "fg5jp/cocos-js/_virtual_cc-CHL0DISL.js",
+        "sha256": "e4ed7cfe21b1a889f2960414073c31a4585a24461ac4f02d6d182453e2ef547c",
+        "operation": "original Cocos downloader prefers .cconb -> .bin, then .cconb fallback"
+      },
+      "method": "original config UUID/revision, extensionMap/default JSON and source-proven Cocos download path",
+      "status": "restored",
+      "original_url": "https://uat-wbgame.jlfafafa3.com/fg5jp/assets/gameLite/import/b6/b68e1503-68b0-402a-b2b1-5712b3f04823.b27ba.bin",
+      "sha256": "9c0a5d200b6a5754bf68de68b1234b2ceb936b8c4d1cdf51462634712387323c",
+      "bytes": 47868,
+      "binary_metadata_parsed": false
+    },
+    {
+      "target": "fg5jp/assets/gameLite/import/b7/b7ce4256-7857-4003-862f-b7224fad84ed.9df93.bin",
+      "config": "fg5jp/assets/gameLite/config.c150c.json",
+      "uuid": "b7ce4256-7857-4003-862f-b7224fad84ed",
+      "version": "9df93",
+      "extension": ".bin",
+      "original_extension": ".cconb",
+      "downloader_rewrite_evidence": {
+        "engine": "fg5jp/cocos-js/_virtual_cc-CHL0DISL.js",
+        "sha256": "e4ed7cfe21b1a889f2960414073c31a4585a24461ac4f02d6d182453e2ef547c",
+        "operation": "original Cocos downloader prefers .cconb -> .bin, then .cconb fallback"
+      },
+      "method": "original config UUID/revision, extensionMap/default JSON and source-proven Cocos download path",
+      "status": "restored",
+      "original_url": "https://uat-wbgame.jlfafafa3.com/fg5jp/assets/gameLite/import/b7/b7ce4256-7857-4003-862f-b7224fad84ed.9df93.bin",
+      "sha256": "97b78e1f29d82ea54ca9c2048bf8a7814e9544325979aba8cf72b38764527c1b",
+      "bytes": 3356,
+      "binary_metadata_parsed": false
+    },
+    {
+      "target": "fg5jp/assets/gameLite/import/c3/c32771a4-4117-44b8-9db8-33825272217e.a3590.bin",
+      "config": "fg5jp/assets/gameLite/config.c150c.json",
+      "uuid": "c32771a4-4117-44b8-9db8-33825272217e",
+      "version": "a3590",
+      "extension": ".bin",
+      "original_extension": ".cconb",
+      "downloader_rewrite_evidence": {
+        "engine": "fg5jp/cocos-js/_virtual_cc-CHL0DISL.js",
+        "sha256": "e4ed7cfe21b1a889f2960414073c31a4585a24461ac4f02d6d182453e2ef547c",
+        "operation": "original Cocos downloader prefers .cconb -> .bin, then .cconb fallback"
+      },
+      "method": "original config UUID/revision, extensionMap/default JSON and source-proven Cocos download path",
+      "status": "restored",
+      "original_url": "https://uat-wbgame.jlfafafa3.com/fg5jp/assets/gameLite/import/c3/c32771a4-4117-44b8-9db8-33825272217e.a3590.bin",
+      "sha256": "a08e901d61e8d092e0af24ae04cb5dc4c423b722b538e3b3cbae3526dda9281f",
+      "bytes": 97518,
+      "binary_metadata_parsed": false
+    },
+    {
+      "target": "fg5jp/assets/gameLite/import/c7/c738ec98-bc6d-47b5-b989-6d2fe9e20135.0ce69.bin",
+      "config": "fg5jp/assets/gameLite/config.c150c.json",
+      "uuid": "c738ec98-bc6d-47b5-b989-6d2fe9e20135",
+      "version": "0ce69",
+      "extension": ".bin",
+      "original_extension": ".cconb",
+      "downloader_rewrite_evidence": {
+        "engine": "fg5jp/cocos-js/_virtual_cc-CHL0DISL.js",
+        "sha256": "e4ed7cfe21b1a889f2960414073c31a4585a24461ac4f02d6d182453e2ef547c",
+        "operation": "original Cocos downloader prefers .cconb -> .bin, then .cconb fallback"
+      },
+      "method": "original config UUID/revision, extensionMap/default JSON and source-proven Cocos download path",
+      "status": "restored",
+      "original_url": "https://uat-wbgame.jlfafafa3.com/fg5jp/assets/gameLite/import/c7/c738ec98-bc6d-47b5-b989-6d2fe9e20135.0ce69.bin",
+      "sha256": "432846d0b0c5f6ddaf611150199ae16e9d5d53006d35939052c4f409f5997a15",
+      "bytes": 64074,
+      "binary_metadata_parsed": false
+    },
+    {
+      "target": "fg5jp/assets/gameLite/import/c8/c8badf1d-f172-4137-9da9-6d12123d9f16.74d71.bin",
+      "config": "fg5jp/assets/gameLite/config.c150c.json",
+      "uuid": "c8badf1d-f172-4137-9da9-6d12123d9f16",
+      "version": "74d71",
+      "extension": ".bin",
+      "original_extension": ".cconb",
+      "downloader_rewrite_evidence": {
+        "engine": "fg5jp/cocos-js/_virtual_cc-CHL0DISL.js",
+        "sha256": "e4ed7cfe21b1a889f2960414073c31a4585a24461ac4f02d6d182453e2ef547c",
+        "operation": "original Cocos downloader prefers .cconb -> .bin, then .cconb fallback"
+      },
+      "method": "original config UUID/revision, extensionMap/default JSON and source-proven Cocos download path",
+      "status": "restored",
+      "original_url": "https://uat-wbgame.jlfafafa3.com/fg5jp/assets/gameLite/import/c8/c8badf1d-f172-4137-9da9-6d12123d9f16.74d71.bin",
+      "sha256": "7bcffcf0961148edf8f624113496f9278d4e5dba108a6e87b85fedebae5985d9",
+      "bytes": 121898,
+      "binary_metadata_parsed": false
+    },
+    {
+      "target": "fg5jp/assets/gameLite/import/c9/c90d0858-c43f-4985-8c49-86ca98f99084.7d219.bin",
+      "config": "fg5jp/assets/gameLite/config.c150c.json",
+      "uuid": "c90d0858-c43f-4985-8c49-86ca98f99084",
+      "version": "7d219",
+      "extension": ".bin",
+      "original_extension": ".cconb",
+      "downloader_rewrite_evidence": {
+        "engine": "fg5jp/cocos-js/_virtual_cc-CHL0DISL.js",
+        "sha256": "e4ed7cfe21b1a889f2960414073c31a4585a24461ac4f02d6d182453e2ef547c",
+        "operation": "original Cocos downloader prefers .cconb -> .bin, then .cconb fallback"
+      },
+      "method": "original config UUID/revision, extensionMap/default JSON and source-proven Cocos download path",
+      "status": "restored",
+      "original_url": "https://uat-wbgame.jlfafafa3.com/fg5jp/assets/gameLite/import/c9/c90d0858-c43f-4985-8c49-86ca98f99084.7d219.bin",
+      "sha256": "9d36fe91ca228d8ccd5d0275913eb6726c5187115c4da1487b7ccfe8cc2ca6e9",
+      "bytes": 14679,
+      "binary_metadata_parsed": false
+    },
+    {
+      "target": "fg5jp/assets/gameLite/import/cb/cb0a05bb-9b13-4b9a-af63-ec102a6137b7.40668.bin",
+      "config": "fg5jp/assets/gameLite/config.c150c.json",
+      "uuid": "cb0a05bb-9b13-4b9a-af63-ec102a6137b7",
+      "version": "40668",
+      "extension": ".bin",
+      "original_extension": ".cconb",
+      "downloader_rewrite_evidence": {
+        "engine": "fg5jp/cocos-js/_virtual_cc-CHL0DISL.js",
+        "sha256": "e4ed7cfe21b1a889f2960414073c31a4585a24461ac4f02d6d182453e2ef547c",
+        "operation": "original Cocos downloader prefers .cconb -> .bin, then .cconb fallback"
+      },
+      "method": "original config UUID/revision, extensionMap/default JSON and source-proven Cocos download path",
+      "status": "restored",
+      "original_url": "https://uat-wbgame.jlfafafa3.com/fg5jp/assets/gameLite/import/cb/cb0a05bb-9b13-4b9a-af63-ec102a6137b7.40668.bin",
+      "sha256": "91ff121be3528e16919b1fc647a0dcfbf38c903165e9f512a960d7ba1f326ed1",
+      "bytes": 2154,
+      "binary_metadata_parsed": false
+    },
+    {
+      "target": "fg5jp/assets/gameLite/import/cc/ccb25405-24c5-4965-93de-ff716dc1346c.4d876.bin",
+      "config": "fg5jp/assets/gameLite/config.c150c.json",
+      "uuid": "ccb25405-24c5-4965-93de-ff716dc1346c",
+      "version": "4d876",
+      "extension": ".bin",
+      "original_extension": ".cconb",
+      "downloader_rewrite_evidence": {
+        "engine": "fg5jp/cocos-js/_virtual_cc-CHL0DISL.js",
+        "sha256": "e4ed7cfe21b1a889f2960414073c31a4585a24461ac4f02d6d182453e2ef547c",
+        "operation": "original Cocos downloader prefers .cconb -> .bin, then .cconb fallback"
+      },
+      "method": "original config UUID/revision, extensionMap/default JSON and source-proven Cocos download path",
+      "status": "restored",
+      "original_url": "https://uat-wbgame.jlfafafa3.com/fg5jp/assets/gameLite/import/cc/ccb25405-24c5-4965-93de-ff716dc1346c.4d876.bin",
+      "sha256": "3d3ea5f09f2d5f4f2775820d4c97a3b044164c603acbce907fd78c20a6ac724b",
+      "bytes": 10718,
+      "binary_metadata_parsed": false
+    },
+    {
+      "target": "fg5jp/assets/gameLite/import/d0/d03a5ab4-0f95-43c8-9bc3-f23c071a581a.2bf5c.bin",
+      "config": "fg5jp/assets/gameLite/config.c150c.json",
+      "uuid": "d03a5ab4-0f95-43c8-9bc3-f23c071a581a",
+      "version": "2bf5c",
+      "extension": ".bin",
+      "original_extension": ".cconb",
+      "downloader_rewrite_evidence": {
+        "engine": "fg5jp/cocos-js/_virtual_cc-CHL0DISL.js",
+        "sha256": "e4ed7cfe21b1a889f2960414073c31a4585a24461ac4f02d6d182453e2ef547c",
+        "operation": "original Cocos downloader prefers .cconb -> .bin, then .cconb fallback"
+      },
+      "method": "original config UUID/revision, extensionMap/default JSON and source-proven Cocos download path",
+      "status": "restored",
+      "original_url": "https://uat-wbgame.jlfafafa3.com/fg5jp/assets/gameLite/import/d0/d03a5ab4-0f95-43c8-9bc3-f23c071a581a.2bf5c.bin",
+      "sha256": "42fa51679616fd61300c8e7c1327f5403a10aa106ff700a8b0fff571d2b93842",
+      "bytes": 5988,
+      "binary_metadata_parsed": false
+    },
+    {
+      "target": "fg5jp/assets/gameLite/import/d7/d7761e24-c4c2-44e6-bdbc-551e093e509a.c32d5.bin",
+      "config": "fg5jp/assets/gameLite/config.c150c.json",
+      "uuid": "d7761e24-c4c2-44e6-bdbc-551e093e509a",
+      "version": "c32d5",
+      "extension": ".bin",
+      "original_extension": ".cconb",
+      "downloader_rewrite_evidence": {
+        "engine": "fg5jp/cocos-js/_virtual_cc-CHL0DISL.js",
+        "sha256": "e4ed7cfe21b1a889f2960414073c31a4585a24461ac4f02d6d182453e2ef547c",
+        "operation": "original Cocos downloader prefers .cconb -> .bin, then .cconb fallback"
+      },
+      "method": "original config UUID/revision, extensionMap/default JSON and source-proven Cocos download path",
+      "status": "restored",
+      "original_url": "https://uat-wbgame.jlfafafa3.com/fg5jp/assets/gameLite/import/d7/d7761e24-c4c2-44e6-bdbc-551e093e509a.c32d5.bin",
+      "sha256": "183244fdbf2c89fc5db7e4bd5e4fd7b1bf1f02c747def596233dac3f2f9a3ea7",
+      "bytes": 728,
+      "binary_metadata_parsed": false
+    },
+    {
+      "target": "fg5jp/assets/gameLite/import/dc/dca445e1-6818-4e59-a31b-9cc203f65281.b2a0f.bin",
+      "config": "fg5jp/assets/gameLite/config.c150c.json",
+      "uuid": "dca445e1-6818-4e59-a31b-9cc203f65281",
+      "version": "b2a0f",
+      "extension": ".bin",
+      "original_extension": ".cconb",
+      "downloader_rewrite_evidence": {
+        "engine": "fg5jp/cocos-js/_virtual_cc-CHL0DISL.js",
+        "sha256": "e4ed7cfe21b1a889f2960414073c31a4585a24461ac4f02d6d182453e2ef547c",
+        "operation": "original Cocos downloader prefers .cconb -> .bin, then .cconb fallback"
+      },
+      "method": "original config UUID/revision, extensionMap/default JSON and source-proven Cocos download path",
+      "status": "restored",
+      "original_url": "https://uat-wbgame.jlfafafa3.com/fg5jp/assets/gameLite/import/dc/dca445e1-6818-4e59-a31b-9cc203f65281.b2a0f.bin",
+      "sha256": "cb71f5ed8467a619b7da5e98cb0549f2b01e7ede0fd8f95cc77aedd8b584050c",
+      "bytes": 5064,
+      "binary_metadata_parsed": false
+    },
+    {
+      "target": "fg5jp/assets/gameLite/import/de/de2c4796-a8a1-46b1-823c-78a5176ce488.5e7bc.bin",
+      "config": "fg5jp/assets/gameLite/config.c150c.json",
+      "uuid": "de2c4796-a8a1-46b1-823c-78a5176ce488",
+      "version": "5e7bc",
+      "extension": ".bin",
+      "original_extension": ".cconb",
+      "downloader_rewrite_evidence": {
+        "engine": "fg5jp/cocos-js/_virtual_cc-CHL0DISL.js",
+        "sha256": "e4ed7cfe21b1a889f2960414073c31a4585a24461ac4f02d6d182453e2ef547c",
+        "operation": "original Cocos downloader prefers .cconb -> .bin, then .cconb fallback"
+      },
+      "method": "original config UUID/revision, extensionMap/default JSON and source-proven Cocos download path",
+      "status": "restored",
+      "original_url": "https://uat-wbgame.jlfafafa3.com/fg5jp/assets/gameLite/import/de/de2c4796-a8a1-46b1-823c-78a5176ce488.5e7bc.bin",
+      "sha256": "92305b3b1b9c53c5b95d15229599e77802c5d423eb1575d8d4503d6984330030",
+      "bytes": 7664,
+      "binary_metadata_parsed": false
+    },
+    {
+      "target": "fg5jp/assets/gameLite/import/de/dec2fd72-b9fd-4482-acad-768dd6c27086.8a2b2.bin",
+      "config": "fg5jp/assets/gameLite/config.c150c.json",
+      "uuid": "dec2fd72-b9fd-4482-acad-768dd6c27086",
+      "version": "8a2b2",
+      "extension": ".bin",
+      "original_extension": ".cconb",
+      "downloader_rewrite_evidence": {
+        "engine": "fg5jp/cocos-js/_virtual_cc-CHL0DISL.js",
+        "sha256": "e4ed7cfe21b1a889f2960414073c31a4585a24461ac4f02d6d182453e2ef547c",
+        "operation": "original Cocos downloader prefers .cconb -> .bin, then .cconb fallback"
+      },
+      "method": "original config UUID/revision, extensionMap/default JSON and source-proven Cocos download path",
+      "status": "restored",
+      "original_url": "https://uat-wbgame.jlfafafa3.com/fg5jp/assets/gameLite/import/de/dec2fd72-b9fd-4482-acad-768dd6c27086.8a2b2.bin",
+      "sha256": "2cad978bc1ebf97cdb4335007c2e87fd426a7fe8e6463053326060820f202858",
+      "bytes": 19332,
+      "binary_metadata_parsed": false
+    },
+    {
+      "target": "fg5jp/assets/gameLite/import/e0/e0b53b05-1f79-4cef-9600-6449aa27eaef.0c7b6.bin",
+      "config": "fg5jp/assets/gameLite/config.c150c.json",
+      "uuid": "e0b53b05-1f79-4cef-9600-6449aa27eaef",
+      "version": "0c7b6",
+      "extension": ".bin",
+      "original_extension": ".cconb",
+      "downloader_rewrite_evidence": {
+        "engine": "fg5jp/cocos-js/_virtual_cc-CHL0DISL.js",
+        "sha256": "e4ed7cfe21b1a889f2960414073c31a4585a24461ac4f02d6d182453e2ef547c",
+        "operation": "original Cocos downloader prefers .cconb -> .bin, then .cconb fallback"
+      },
+      "method": "original config UUID/revision, extensionMap/default JSON and source-proven Cocos download path",
+      "status": "restored",
+      "original_url": "https://uat-wbgame.jlfafafa3.com/fg5jp/assets/gameLite/import/e0/e0b53b05-1f79-4cef-9600-6449aa27eaef.0c7b6.bin",
+      "sha256": "9c451f6bded3a07f9dd752d8aeee8f49cd2f93d7da655c7867bfa9ee9cf2b5d9",
+      "bytes": 54946,
+      "binary_metadata_parsed": false
+    },
+    {
+      "target": "fg5jp/assets/gameLite/import/e1/e15b15c4-c9f9-4837-8e0b-feb6d148a6ef.063a2.bin",
+      "config": "fg5jp/assets/gameLite/config.c150c.json",
+      "uuid": "e15b15c4-c9f9-4837-8e0b-feb6d148a6ef",
+      "version": "063a2",
+      "extension": ".bin",
+      "original_extension": ".cconb",
+      "downloader_rewrite_evidence": {
+        "engine": "fg5jp/cocos-js/_virtual_cc-CHL0DISL.js",
+        "sha256": "e4ed7cfe21b1a889f2960414073c31a4585a24461ac4f02d6d182453e2ef547c",
+        "operation": "original Cocos downloader prefers .cconb -> .bin, then .cconb fallback"
+      },
+      "method": "original config UUID/revision, extensionMap/default JSON and source-proven Cocos download path",
+      "status": "restored",
+      "original_url": "https://uat-wbgame.jlfafafa3.com/fg5jp/assets/gameLite/import/e1/e15b15c4-c9f9-4837-8e0b-feb6d148a6ef.063a2.bin",
+      "sha256": "a47d41db7354ef5c69d187e914f443137425008f2d625e61da10af718b0f77a3",
+      "bytes": 152908,
+      "binary_metadata_parsed": false
+    },
+    {
+      "target": "fg5jp/assets/gameLite/import/e2/e2d49355-fabc-4087-bda0-15684356ae79.353c2.bin",
+      "config": "fg5jp/assets/gameLite/config.c150c.json",
+      "uuid": "e2d49355-fabc-4087-bda0-15684356ae79",
+      "version": "353c2",
+      "extension": ".bin",
+      "original_extension": ".cconb",
+      "downloader_rewrite_evidence": {
+        "engine": "fg5jp/cocos-js/_virtual_cc-CHL0DISL.js",
+        "sha256": "e4ed7cfe21b1a889f2960414073c31a4585a24461ac4f02d6d182453e2ef547c",
+        "operation": "original Cocos downloader prefers .cconb -> .bin, then .cconb fallback"
+      },
+      "method": "original config UUID/revision, extensionMap/default JSON and source-proven Cocos download path",
+      "status": "restored",
+      "original_url": "https://uat-wbgame.jlfafafa3.com/fg5jp/assets/gameLite/import/e2/e2d49355-fabc-4087-bda0-15684356ae79.353c2.bin",
+      "sha256": "903b01ab6fbfd8c514e2f6024dacaaf44bb17df71a584998daa84796d280cdbb",
+      "bytes": 126466,
+      "binary_metadata_parsed": false
+    },
+    {
+      "target": "fg5jp/assets/gameLite/import/e2/e2d6bf90-ab6f-4000-ac5c-90e601da5aa9.cb969.bin",
+      "config": "fg5jp/assets/gameLite/config.c150c.json",
+      "uuid": "e2d6bf90-ab6f-4000-ac5c-90e601da5aa9",
+      "version": "cb969",
+      "extension": ".bin",
+      "original_extension": ".cconb",
+      "downloader_rewrite_evidence": {
+        "engine": "fg5jp/cocos-js/_virtual_cc-CHL0DISL.js",
+        "sha256": "e4ed7cfe21b1a889f2960414073c31a4585a24461ac4f02d6d182453e2ef547c",
+        "operation": "original Cocos downloader prefers .cconb -> .bin, then .cconb fallback"
+      },
+      "method": "original config UUID/revision, extensionMap/default JSON and source-proven Cocos download path",
+      "status": "restored",
+      "original_url": "https://uat-wbgame.jlfafafa3.com/fg5jp/assets/gameLite/import/e2/e2d6bf90-ab6f-4000-ac5c-90e601da5aa9.cb969.bin",
+      "sha256": "7a28fa72cd39519e6b4f098b32702cc4f837f15e4a33682f83c064d7d9457255",
+      "bytes": 5152,
+      "binary_metadata_parsed": false
+    },
+    {
+      "target": "fg5jp/assets/gameLite/import/e2/e2ee902e-e010-44c9-9025-1c2730f784c7.ef5f1.bin",
+      "config": "fg5jp/assets/gameLite/config.c150c.json",
+      "uuid": "e2ee902e-e010-44c9-9025-1c2730f784c7",
+      "version": "ef5f1",
+      "extension": ".bin",
+      "original_extension": ".cconb",
+      "downloader_rewrite_evidence": {
+        "engine": "fg5jp/cocos-js/_virtual_cc-CHL0DISL.js",
+        "sha256": "e4ed7cfe21b1a889f2960414073c31a4585a24461ac4f02d6d182453e2ef547c",
+        "operation": "original Cocos downloader prefers .cconb -> .bin, then .cconb fallback"
+      },
+      "method": "original config UUID/revision, extensionMap/default JSON and source-proven Cocos download path",
+      "status": "restored",
+      "original_url": "https://uat-wbgame.jlfafafa3.com/fg5jp/assets/gameLite/import/e2/e2ee902e-e010-44c9-9025-1c2730f784c7.ef5f1.bin",
+      "sha256": "997d479d2e575f439aeeca16ed94cf447c12a64d0caa145e220692fdc6a2a99e",
+      "bytes": 54890,
+      "binary_metadata_parsed": false
+    },
+    {
+      "target": "fg5jp/assets/gameLite/import/e4/e4819aa3-15a6-44fe-8258-f4a29d1719ae.fe571.bin",
+      "config": "fg5jp/assets/gameLite/config.c150c.json",
+      "uuid": "e4819aa3-15a6-44fe-8258-f4a29d1719ae",
+      "version": "fe571",
+      "extension": ".bin",
+      "original_extension": ".cconb",
+      "downloader_rewrite_evidence": {
+        "engine": "fg5jp/cocos-js/_virtual_cc-CHL0DISL.js",
+        "sha256": "e4ed7cfe21b1a889f2960414073c31a4585a24461ac4f02d6d182453e2ef547c",
+        "operation": "original Cocos downloader prefers .cconb -> .bin, then .cconb fallback"
+      },
+      "method": "original config UUID/revision, extensionMap/default JSON and source-proven Cocos download path",
+      "status": "restored",
+      "original_url": "https://uat-wbgame.jlfafafa3.com/fg5jp/assets/gameLite/import/e4/e4819aa3-15a6-44fe-8258-f4a29d1719ae.fe571.bin",
+      "sha256": "0619ec435c17ca15e04743465c927b163ef34f11f8d2e18de6e1b185dcdf0613",
+      "bytes": 17026,
+      "binary_metadata_parsed": false
+    },
+    {
+      "target": "fg5jp/assets/gameLite/import/e8/e89b6081-8ecd-4c8e-93b7-9fc90892187f.1dfb6.bin",
+      "config": "fg5jp/assets/gameLite/config.c150c.json",
+      "uuid": "e89b6081-8ecd-4c8e-93b7-9fc90892187f",
+      "version": "1dfb6",
+      "extension": ".bin",
+      "original_extension": ".cconb",
+      "downloader_rewrite_evidence": {
+        "engine": "fg5jp/cocos-js/_virtual_cc-CHL0DISL.js",
+        "sha256": "e4ed7cfe21b1a889f2960414073c31a4585a24461ac4f02d6d182453e2ef547c",
+        "operation": "original Cocos downloader prefers .cconb -> .bin, then .cconb fallback"
+      },
+      "method": "original config UUID/revision, extensionMap/default JSON and source-proven Cocos download path",
+      "status": "restored",
+      "original_url": "https://uat-wbgame.jlfafafa3.com/fg5jp/assets/gameLite/import/e8/e89b6081-8ecd-4c8e-93b7-9fc90892187f.1dfb6.bin",
+      "sha256": "723a9d61f9a14260959ae1236c59ec9d9a1532006dde67ea660323cbd2748e59",
+      "bytes": 2074,
+      "binary_metadata_parsed": false
+    },
+    {
+      "target": "fg5jp/assets/gameLite/import/e9/e9c8cf20-a7af-4d68-b020-35ad3c3c79d8.0899d.bin",
+      "config": "fg5jp/assets/gameLite/config.c150c.json",
+      "uuid": "e9c8cf20-a7af-4d68-b020-35ad3c3c79d8",
+      "version": "0899d",
+      "extension": ".bin",
+      "original_extension": ".cconb",
+      "downloader_rewrite_evidence": {
+        "engine": "fg5jp/cocos-js/_virtual_cc-CHL0DISL.js",
+        "sha256": "e4ed7cfe21b1a889f2960414073c31a4585a24461ac4f02d6d182453e2ef547c",
+        "operation": "original Cocos downloader prefers .cconb -> .bin, then .cconb fallback"
+      },
+      "method": "original config UUID/revision, extensionMap/default JSON and source-proven Cocos download path",
+      "status": "restored",
+      "original_url": "https://uat-wbgame.jlfafafa3.com/fg5jp/assets/gameLite/import/e9/e9c8cf20-a7af-4d68-b020-35ad3c3c79d8.0899d.bin",
+      "sha256": "348e551094f7f016feb4c530a8caa7075a5dd51b14ecd8c9f8efd97c668bf751",
+      "bytes": 17598,
+      "binary_metadata_parsed": false
+    },
+    {
+      "target": "fg5jp/assets/gameLite/import/ea/eacda15a-bd63-4d0b-8c2b-42eba57bf398.408e3.bin",
+      "config": "fg5jp/assets/gameLite/config.c150c.json",
+      "uuid": "eacda15a-bd63-4d0b-8c2b-42eba57bf398",
+      "version": "408e3",
+      "extension": ".bin",
+      "original_extension": ".cconb",
+      "downloader_rewrite_evidence": {
+        "engine": "fg5jp/cocos-js/_virtual_cc-CHL0DISL.js",
+        "sha256": "e4ed7cfe21b1a889f2960414073c31a4585a24461ac4f02d6d182453e2ef547c",
+        "operation": "original Cocos downloader prefers .cconb -> .bin, then .cconb fallback"
+      },
+      "method": "original config UUID/revision, extensionMap/default JSON and source-proven Cocos download path",
+      "status": "restored",
+      "original_url": "https://uat-wbgame.jlfafafa3.com/fg5jp/assets/gameLite/import/ea/eacda15a-bd63-4d0b-8c2b-42eba57bf398.408e3.bin",
+      "sha256": "2215b8f5a500773e7ea6f2ef9f233322316ff735760cc0fccc05d82fb84c6ae9",
+      "bytes": 1722,
+      "binary_metadata_parsed": false
+    },
+    {
+      "target": "fg5jp/assets/gameLite/import/ed/ed61a626-da21-44ca-802a-393df95435cb.76205.bin",
+      "config": "fg5jp/assets/gameLite/config.c150c.json",
+      "uuid": "ed61a626-da21-44ca-802a-393df95435cb",
+      "version": "76205",
+      "extension": ".bin",
+      "original_extension": ".cconb",
+      "downloader_rewrite_evidence": {
+        "engine": "fg5jp/cocos-js/_virtual_cc-CHL0DISL.js",
+        "sha256": "e4ed7cfe21b1a889f2960414073c31a4585a24461ac4f02d6d182453e2ef547c",
+        "operation": "original Cocos downloader prefers .cconb -> .bin, then .cconb fallback"
+      },
+      "method": "original config UUID/revision, extensionMap/default JSON and source-proven Cocos download path",
+      "status": "restored",
+      "original_url": "https://uat-wbgame.jlfafafa3.com/fg5jp/assets/gameLite/import/ed/ed61a626-da21-44ca-802a-393df95435cb.76205.bin",
+      "sha256": "3d3164d44238e7095d5660fce4c47b88d04db2d8b122019cc36cdb720faeebc7",
+      "bytes": 84002,
+      "binary_metadata_parsed": false
+    },
+    {
+      "target": "fg5jp/assets/gameLite/import/f3/f377971f-1499-4777-94a9-659bc0aa04db.fe939.bin",
+      "config": "fg5jp/assets/gameLite/config.c150c.json",
+      "uuid": "f377971f-1499-4777-94a9-659bc0aa04db",
+      "version": "fe939",
+      "extension": ".bin",
+      "original_extension": ".cconb",
+      "downloader_rewrite_evidence": {
+        "engine": "fg5jp/cocos-js/_virtual_cc-CHL0DISL.js",
+        "sha256": "e4ed7cfe21b1a889f2960414073c31a4585a24461ac4f02d6d182453e2ef547c",
+        "operation": "original Cocos downloader prefers .cconb -> .bin, then .cconb fallback"
+      },
+      "method": "original config UUID/revision, extensionMap/default JSON and source-proven Cocos download path",
+      "status": "restored",
+      "original_url": "https://uat-wbgame.jlfafafa3.com/fg5jp/assets/gameLite/import/f3/f377971f-1499-4777-94a9-659bc0aa04db.fe939.bin",
+      "sha256": "2b0c3b25e214bd2bae27e6e9872f31a9bade91ed5d7b8152c3890af9a941a109",
+      "bytes": 5152,
+      "binary_metadata_parsed": false
+    },
+    {
+      "target": "fg5jp/assets/gameLite/import/f8/f822f57b-96a8-442f-ad63-07d490b34289.cb244.bin",
+      "config": "fg5jp/assets/gameLite/config.c150c.json",
+      "uuid": "f822f57b-96a8-442f-ad63-07d490b34289",
+      "version": "cb244",
+      "extension": ".bin",
+      "original_extension": ".cconb",
+      "downloader_rewrite_evidence": {
+        "engine": "fg5jp/cocos-js/_virtual_cc-CHL0DISL.js",
+        "sha256": "e4ed7cfe21b1a889f2960414073c31a4585a24461ac4f02d6d182453e2ef547c",
+        "operation": "original Cocos downloader prefers .cconb -> .bin, then .cconb fallback"
+      },
+      "method": "original config UUID/revision, extensionMap/default JSON and source-proven Cocos download path",
+      "status": "restored",
+      "original_url": "https://uat-wbgame.jlfafafa3.com/fg5jp/assets/gameLite/import/f8/f822f57b-96a8-442f-ad63-07d490b34289.cb244.bin",
+      "sha256": "e3a0a7824d70b3c32238f23dbab59ab6f0b568f4e3555847607e0bdf4564c149",
+      "bytes": 1906,
+      "binary_metadata_parsed": false
+    },
+    {
+      "target": "fg5jp/assets/gameLite/import/fa/fa789d07-a857-4862-a6f0-4467997b57c2.42ca2.bin",
+      "config": "fg5jp/assets/gameLite/config.c150c.json",
+      "uuid": "fa789d07-a857-4862-a6f0-4467997b57c2",
+      "version": "42ca2",
+      "extension": ".bin",
+      "original_extension": ".cconb",
+      "downloader_rewrite_evidence": {
+        "engine": "fg5jp/cocos-js/_virtual_cc-CHL0DISL.js",
+        "sha256": "e4ed7cfe21b1a889f2960414073c31a4585a24461ac4f02d6d182453e2ef547c",
+        "operation": "original Cocos downloader prefers .cconb -> .bin, then .cconb fallback"
+      },
+      "method": "original config UUID/revision, extensionMap/default JSON and source-proven Cocos download path",
+      "status": "restored",
+      "original_url": "https://uat-wbgame.jlfafafa3.com/fg5jp/assets/gameLite/import/fa/fa789d07-a857-4862-a6f0-4467997b57c2.42ca2.bin",
+      "sha256": "88121f32e660281177641cf74c385e55ac4854861b3f1c49c29cb70f323dd257",
+      "bytes": 23998,
+      "binary_metadata_parsed": false
+    },
+    {
+      "target": "fg5jp/assets/gameLite/import/fd/fd0eb848-a9bc-49bd-afbd-8d359002c3ca.968bf.bin",
+      "config": "fg5jp/assets/gameLite/config.c150c.json",
+      "uuid": "fd0eb848-a9bc-49bd-afbd-8d359002c3ca",
+      "version": "968bf",
+      "extension": ".bin",
+      "original_extension": ".cconb",
+      "downloader_rewrite_evidence": {
+        "engine": "fg5jp/cocos-js/_virtual_cc-CHL0DISL.js",
+        "sha256": "e4ed7cfe21b1a889f2960414073c31a4585a24461ac4f02d6d182453e2ef547c",
+        "operation": "original Cocos downloader prefers .cconb -> .bin, then .cconb fallback"
+      },
+      "method": "original config UUID/revision, extensionMap/default JSON and source-proven Cocos download path",
+      "status": "restored",
+      "original_url": "https://uat-wbgame.jlfafafa3.com/fg5jp/assets/gameLite/import/fd/fd0eb848-a9bc-49bd-afbd-8d359002c3ca.968bf.bin",
+      "sha256": "be6232160e83264a5454bd333f412ace5e14de2c74b47d41cd03d5472af9ced6",
+      "bytes": 50810,
+      "binary_metadata_parsed": false
+    },
+    {
+      "target": "fg5jp/assets/gameLite/import/ff/ff5e98dc-d14d-4076-9be6-58c61320d381.bde59.bin",
+      "config": "fg5jp/assets/gameLite/config.c150c.json",
+      "uuid": "ff5e98dc-d14d-4076-9be6-58c61320d381",
+      "version": "bde59",
+      "extension": ".bin",
+      "original_extension": ".cconb",
+      "downloader_rewrite_evidence": {
+        "engine": "fg5jp/cocos-js/_virtual_cc-CHL0DISL.js",
+        "sha256": "e4ed7cfe21b1a889f2960414073c31a4585a24461ac4f02d6d182453e2ef547c",
+        "operation": "original Cocos downloader prefers .cconb -> .bin, then .cconb fallback"
+      },
+      "method": "original config UUID/revision, extensionMap/default JSON and source-proven Cocos download path",
+      "status": "restored",
+      "original_url": "https://uat-wbgame.jlfafafa3.com/fg5jp/assets/gameLite/import/ff/ff5e98dc-d14d-4076-9be6-58c61320d381.bde59.bin",
+      "sha256": "ec0315c4b1a7a6a37ceb66b82ceeb9fce35be4495a0aa071a1852e203925f291",
+      "bytes": 2456,
+      "binary_metadata_parsed": false
+    }
+  ],
+  "complete_asset_audit": false,
+  "updated_at": "2026-12-04T10:08:20.848475+08:00",
+  "finished_at": "2026-12-04T10:08:20.849514+08:00",
+  "planned_targets": 83,
+  "pending_targets": 0,
+  "all_targets_attempted": true
+}

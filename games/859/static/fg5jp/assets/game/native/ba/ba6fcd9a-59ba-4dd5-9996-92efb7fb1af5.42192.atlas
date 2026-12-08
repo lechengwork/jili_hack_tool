@@ -1,0 +1,41 @@
+
+GameIntro_Frame.png
+size: 477,477
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+FX/FireSpark01_2
+  rotate: false
+  xy: 378, 374
+  size: 55, 101
+  orig: 66, 101
+  offset: 10, 0
+  index: -1
+FX/Frame_FX_08
+  rotate: false
+  xy: 2, 270
+  size: 374, 205
+  orig: 389, 217
+  offset: 15, 0
+  index: -1
+FX/Frame_FX_Wipe
+  rotate: true
+  xy: 435, 374
+  size: 91, 25
+  orig: 97, 25
+  offset: 3, 0
+  index: -1
+FX/Frame_Glow
+  rotate: false
+  xy: 426, 302
+  size: 49, 70
+  orig: 49, 70
+  offset: 0, 0
+  index: -1
+FX/Frame_Light
+  rotate: false
+  xy: 378, 254
+  size: 46, 118
+  orig: 57, 120
+  offset: 6, 1
+  index: -1

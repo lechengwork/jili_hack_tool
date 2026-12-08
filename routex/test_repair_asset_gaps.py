@@ -84,6 +84,21 @@ class RepairTests(unittest.TestCase):
         self.assertEqual(r['restored'], 0)
         self.assertEqual(r['failed_or_unavailable'], 1)
 
+    def test_standalone_native_name_uses_exact_import_revision(self):
+        folder = self.static / 'game'
+        uid = 'abc123def'
+        imports = folder / 'import/ab'
+        imports.mkdir(parents=True)
+        (imports / (uid + '.new01.json')).write_text(json.dumps(
+            [1, 0, 0, [["cc.Asset", ["_name", "_native"], 1]],
+             [[0, 0, 1, 3]], [[0, "Symbol_10", ".atlas"], -1], 0]))
+        (imports / (uid + '.old01.json')).write_text(json.dumps([0, 'old', '.skel']))
+        cfg = {'uuids': [uid], 'versions': {'import': ['0', 'new01']}, 'packs': {}}
+        with patch.object(repairer, 'image_format_evidence', return_value=[{'source': 'fixture'}]):
+            records = repairer.native_metadata(folder, cfg, self.static)[uid]
+        self.assertEqual([r['native_name'] for r in records], ['.atlas'])
+        self.assertEqual(records[0]['metadata'], 'game/import/ab/abc123def.new01.json')
+
 
 if __name__ == '__main__':
     unittest.main()
