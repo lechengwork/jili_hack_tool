@@ -1,0 +1,342 @@
+
+Multiplier_Upgrade.png
+size: 1026,1026
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+CoinsGroup1
+  rotate: false
+  xy: 590, 973
+  size: 58, 52
+  orig: 640, 110
+  offset: 284, 31
+  index: -1
+CoinsGroup2
+  rotate: false
+  xy: 765, 971
+  size: 64, 54
+  orig: 640, 110
+  offset: 222, 28
+  index: -1
+CoinsGroup3
+  rotate: false
+  xy: 831, 971
+  size: 64, 54
+  orig: 640, 110
+  offset: 339, 29
+  index: -1
+CoinsGroup4
+  rotate: false
+  xy: 1, 928
+  size: 83, 58
+  orig: 640, 110
+  offset: 150, 21
+  index: -1
+CoinsGroup5
+  rotate: false
+  xy: 86, 923
+  size: 81, 58
+  orig: 640, 110
+  offset: 395, 22
+  index: -1
+CoinsGroup6
+  rotate: false
+  xy: 169, 921
+  size: 74, 60
+  orig: 640, 110
+  offset: 93, 14
+  index: -1
+CoinsGroup7
+  rotate: false
+  xy: 245, 920
+  size: 85, 61
+  orig: 640, 110
+  offset: 459, 14
+  index: -1
+EXP_CenterLight01_00
+  rotate: false
+  xy: 395, 829
+  size: 79, 79
+  orig: 100, 100
+  offset: 11, 10
+  index: -1
+Gold1
+  rotate: false
+  xy: 102, 984
+  size: 64, 41
+  orig: 64, 56
+  offset: 0, 8
+  index: -1
+MulBoard_03-2
+  rotate: false
+  xy: 1, 485
+  size: 1000, 98
+  orig: 1000, 106
+  offset: 0, 8
+  index: -1
+MulBoard_Num
+  rotate: false
+  xy: 413, 910
+  size: 344, 61
+  orig: 640, 110
+  offset: 147, 21
+  index: -1
+MulBoard_SweepFX/EXP_MulBoard_SweepFX_00
+  rotate: false
+  xy: 4, 1018
+  size: 11, 7
+  orig: 300, 140
+  offset: 148, 81
+  index: -1
+MulBoard_SweepFX/EXP_MulBoard_SweepFX_01
+  rotate: false
+  xy: 17, 994
+  size: 33, 31
+  orig: 300, 140
+  offset: 147, 57
+  index: -1
+MulBoard_SweepFX/EXP_MulBoard_SweepFX_02
+  rotate: true
+  xy: 362, 981
+  size: 44, 49
+  orig: 300, 140
+  offset: 147, 44
+  index: -1
+MulBoard_SweepFX/EXP_MulBoard_SweepFX_03
+  rotate: false
+  xy: 413, 976
+  size: 63, 49
+  orig: 300, 140
+  offset: 146, 44
+  index: -1
+MulBoard_SweepFX/EXP_MulBoard_SweepFX_04
+  rotate: false
+  xy: 332, 916
+  size: 79, 63
+  orig: 300, 140
+  offset: 146, 44
+  index: -1
+MulBoard_SweepFX/EXP_MulBoard_SweepFX_05
+  rotate: false
+  xy: 1, 849
+  size: 93, 72
+  orig: 300, 140
+  offset: 146, 43
+  index: -1
+MulBoard_SweepFX/EXP_MulBoard_SweepFX_06
+  rotate: true
+  xy: 935, 787
+  size: 109, 90
+  orig: 300, 140
+  offset: 146, 25
+  index: -1
+MulBoard_SweepFX/EXP_MulBoard_SweepFX_07
+  rotate: false
+  xy: 288, 734
+  size: 127, 93
+  orig: 300, 140
+  offset: 146, 25
+  index: -1
+MulBoard_SweepFX/EXP_MulBoard_SweepFX_08
+  rotate: false
+  xy: 1, 749
+  size: 138, 91
+  orig: 300, 140
+  offset: 146, 24
+  index: -1
+MulBoard_SweepFX/EXP_MulBoard_SweepFX_09
+  rotate: false
+  xy: 141, 747
+  size: 145, 92
+  orig: 300, 140
+  offset: 147, 22
+  index: -1
+MulBoard_SweepFX/EXP_MulBoard_SweepFX_10
+  rotate: false
+  xy: 788, 707
+  size: 145, 98
+  orig: 300, 140
+  offset: 147, 18
+  index: -1
+MulBoard_SweepFX/EXP_MulBoard_SweepFX_11
+  rotate: false
+  xy: 1, 644
+  size: 140, 101
+  orig: 300, 140
+  offset: 147, 16
+  index: -1
+MulBoard_SweepFX/EXP_MulBoard_SweepFX_12
+  rotate: false
+  xy: 417, 729
+  size: 138, 97
+  orig: 300, 140
+  offset: 148, 15
+  index: -1
+MulBoard_SweepFX/EXP_MulBoard_SweepFX_13
+  rotate: false
+  xy: 897, 969
+  size: 112, 56
+  orig: 300, 140
+  offset: 173, 33
+  index: -1
+MulBoard_SweepFX/EXP_MulBoard_SweepFX_14
+  rotate: false
+  xy: 168, 983
+  size: 78, 42
+  orig: 300, 140
+  offset: 204, 44
+  index: -1
+MulBoard_SweepFX/EXP_MulBoard_SweepFX_15
+  rotate: false
+  xy: 52, 988
+  size: 48, 37
+  orig: 300, 140
+  offset: 233, 44
+  index: -1
+MulBoard_SweepFX/EXP_MulBoard_SweepFX_16
+  rotate: false
+  xy: 1, 1024
+  size: 1, 1
+  orig: 300, 140
+  offset: 299, 0
+  index: -1
+NUM/3FG_On_X15
+  rotate: false
+  xy: 476, 828
+  size: 121, 80
+  orig: 144, 100
+  offset: 3, 6
+  index: -1
+NUM/3FG_On_X3
+  rotate: false
+  xy: 96, 842
+  size: 100, 77
+  orig: 144, 100
+  offset: 23, 11
+  index: -1
+NUM/3FG_On_X6
+  rotate: false
+  xy: 198, 841
+  size: 95, 77
+  orig: 144, 100
+  offset: 19, 17
+  index: -1
+NUM/3FG_On_X9
+  rotate: false
+  xy: 295, 837
+  size: 98, 77
+  orig: 144, 100
+  offset: 21, 16
+  index: -1
+OrangeCoins/EXP_OrangeCoins_00
+  rotate: true
+  xy: 248, 983
+  size: 42, 112
+  orig: 128, 128
+  offset: 44, 3
+  index: -1
+OrangeCoins/EXP_OrangeCoins_01
+  rotate: true
+  xy: 650, 973
+  size: 52, 113
+  orig: 128, 128
+  offset: 46, 2
+  index: -1
+OrangeCoins/EXP_OrangeCoins_02
+  rotate: true
+  xy: 759, 901
+  size: 68, 116
+  orig: 128, 128
+  offset: 38, 0
+  index: -1
+OrangeCoins/EXP_OrangeCoins_03
+  rotate: true
+  xy: 710, 814
+  size: 85, 114
+  orig: 128, 128
+  offset: 30, 2
+  index: -1
+OrangeCoins/EXP_OrangeCoins_04
+  rotate: true
+  xy: 557, 727
+  size: 97, 119
+  orig: 128, 128
+  offset: 22, 5
+  index: -1
+OrangeCoins/EXP_OrangeCoins_05
+  rotate: true
+  xy: 143, 638
+  size: 107, 125
+  orig: 128, 128
+  offset: 12, 3
+  index: -1
+OrangeCoins/EXP_OrangeCoins_06
+  rotate: true
+  xy: 389, 609
+  size: 118, 126
+  orig: 128, 128
+  offset: 6, 2
+  index: -1
+OrangeCoins/EXP_OrangeCoins_07
+  rotate: true
+  xy: 769, 585
+  size: 120, 126
+  orig: 128, 128
+  offset: 4, 2
+  index: -1
+OrangeCoins/EXP_OrangeCoins_08
+  rotate: true
+  xy: 517, 607
+  size: 118, 124
+  orig: 128, 128
+  offset: 5, 0
+  index: -1
+OrangeCoins/EXP_OrangeCoins_09
+  rotate: true
+  xy: 270, 622
+  size: 110, 117
+  orig: 128, 128
+  offset: 7, 1
+  index: -1
+OrangeCoins/EXP_OrangeCoins_10
+  rotate: true
+  xy: 678, 715
+  size: 97, 108
+  orig: 128, 128
+  offset: 13, 8
+  index: -1
+OrangeCoins/EXP_OrangeCoins_11
+  rotate: true
+  xy: 826, 807
+  size: 89, 107
+  orig: 128, 128
+  offset: 15, 9
+  index: -1
+OrangeCoins/EXP_OrangeCoins_12
+  rotate: true
+  xy: 599, 826
+  size: 82, 109
+  orig: 128, 128
+  offset: 16, 7
+  index: -1
+OrangeCoins/EXP_OrangeCoins_13
+  rotate: true
+  xy: 877, 898
+  size: 69, 109
+  orig: 128, 128
+  offset: 21, 6
+  index: -1
+OrangeCoins/EXP_OrangeCoins_14
+  rotate: true
+  xy: 478, 974
+  size: 51, 110
+  orig: 128, 128
+  offset: 31, 5
+  index: -1
+StarShine01b_00
+  rotate: true
+  xy: 643, 595
+  size: 118, 124
+  orig: 128, 128
+  offset: 1, 1
+  index: -1

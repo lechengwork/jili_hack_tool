@@ -1,0 +1,16 @@
+{
+  "version": "20261204-domain1",
+  "scope": "859 localhost replay only",
+  "files": {
+    "astarte2/3.8/web-mobile/assets/other/index.0d949.js": {
+      "source_sha256": "58641c99b5e5e2aaca0ac200cdebebcf6492d5c77034ea8bfc61cc00dbfbe7c2",
+      "output_sha256": "de940bbe3e1a8a4e669f8fcd28bdb612e3b67abd1ee009dcbe645b2578d7f3e2",
+      "bytes": 5029417
+    },
+    "astarte2/3.8/web-mobile/src/chunks/bundle.5e901.js": {
+      "source_sha256": "d5a21543bffb68aa6470b34f129b74aa3192f1bdcf28baa2a481c92066c4198f",
+      "output_sha256": "92c0bcbb75bb16322963c160d3091f0bc4bef8c318e386b1af7dd3ef57affbba",
+      "bytes": 1023351
+    }
+  }
+}

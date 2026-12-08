@@ -1,0 +1,1154 @@
+
+Train_Pot.png
+size: 1716,1716
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+Coin_Shadow
+  rotate: false
+  xy: 1117, 462
+  size: 67, 35
+  orig: 80, 80
+  offset: 7, 23
+  index: -1
+FX/1f_sphere_1
+  rotate: false
+  xy: 1506, 1097
+  size: 32, 32
+  orig: 32, 32
+  offset: 0, 0
+  index: -1
+FX/BG_Line_Light01
+  rotate: false
+  xy: 963, 601
+  size: 118, 46
+  orig: 120, 57
+  offset: 1, 6
+  index: -1
+FX/BG_Line_Light02
+  rotate: false
+  xy: 1017, 244
+  size: 118, 46
+  orig: 120, 57
+  offset: 1, 6
+  index: -1
+FX/BagLight
+  rotate: false
+  xy: 787, 1101
+  size: 298, 141
+  orig: 298, 280
+  offset: 0, 139
+  index: -1
+FX/FX_Cloud
+  rotate: false
+  xy: 1017, 305
+  size: 122, 125
+  orig: 128, 128
+  offset: 3, 2
+  index: -1
+FX/FX_Light_1_alpha
+  rotate: true
+  xy: 707, 82
+  size: 155, 156
+  orig: 200, 200
+  offset: 22, 22
+  index: -1
+FX/FX_Light_1_alpha_B
+  rotate: true
+  xy: 1335, 1086
+  size: 155, 78
+  orig: 200, 110
+  offset: 22, 16
+  index: -1
+FX/FX_RainbowGlare_Arc
+  rotate: true
+  xy: 462, 141
+  size: 279, 164
+  orig: 279, 164
+  offset: 0, 0
+  index: -1
+FX/FX_Ray_05
+  rotate: false
+  xy: 1100, 1083
+  size: 220, 158
+  orig: 256, 256
+  offset: 18, 49
+  index: -1
+FX/FX_Star_Y
+  rotate: true
+  xy: 1233, 350
+  size: 56, 57
+  orig: 74, 74
+  offset: 9, 8
+  index: -1
+FX/GoldRing_W
+  rotate: false
+  xy: 448, 532
+  size: 230, 227
+  orig: 256, 256
+  offset: 12, 14
+  index: -1
+FX/Particle/Particle_4-6
+  rotate: false
+  xy: 15, 1261
+  size: 425, 440
+  orig: 480, 480
+  offset: 26, 23
+  index: -1
+FX/Shine_4-2
+  rotate: false
+  xy: 15, 367
+  size: 236, 259
+  orig: 300, 300
+  offset: 29, 33
+  index: -1
+FX/SmallStar1
+  rotate: false
+  xy: 965, 118
+  size: 115, 111
+  orig: 115, 111
+  offset: 0, 0
+  index: -1
+FX/SmallStar1_B
+  rotate: false
+  xy: 462, 15
+  size: 115, 111
+  orig: 115, 111
+  offset: 0, 0
+  index: -1
+FX/Spark003B
+  rotate: true
+  xy: 1017, 445
+  size: 141, 85
+  orig: 147, 107
+  offset: 3, 2
+  index: -1
+FX/rainbow_light1
+  rotate: false
+  xy: 1081, 23
+  size: 85, 79
+  orig: 94, 94
+  offset: 6, 10
+  index: -1
+FX/ray_flare
+  rotate: true
+  xy: 266, 370
+  size: 256, 117
+  orig: 288, 157
+  offset: 13, 20
+  index: -1
+FX/ruby_s
+  rotate: false
+  xy: 1239, 260
+  size: 38, 13
+  orig: 46, 21
+  offset: 4, 4
+  index: -1
+FX/smoke
+  rotate: true
+  xy: 427, 774
+  size: 174, 289
+  orig: 174, 289
+  offset: 0, 0
+  index: -1
+Pot/Car
+  rotate: true
+  xy: 641, 131
+  size: 289, 51
+  orig: 312, 217
+  offset: 11, 0
+  index: -1
+Pot/FX/Add_Mss
+  rotate: false
+  xy: 731, 689
+  size: 219, 213
+  orig: 226, 218
+  offset: 6, 2
+  index: -1
+Sequence/Train_Red_Wheel_Black/Train_Red_Wheel_Black_1_35
+  rotate: false
+  xy: 1454, 988
+  size: 93, 94
+  orig: 100, 100
+  offset: 4, 3
+  index: -1
+Sequence/Train_Red_Wheel_Black/Train_Red_Wheel_Black_1_37
+  rotate: false
+  xy: 1454, 879
+  size: 93, 94
+  orig: 100, 100
+  offset: 4, 3
+  index: -1
+Sequence/Train_Red_Wheel_Black/Train_Red_Wheel_Black_1_39
+  rotate: false
+  xy: 1470, 770
+  size: 92, 94
+  orig: 100, 100
+  offset: 4, 3
+  index: -1
+Sequence/Train_Red_Wheel_Black/Train_Red_Wheel_Black_1_41
+  rotate: false
+  xy: 1470, 661
+  size: 92, 94
+  orig: 100, 100
+  offset: 4, 4
+  index: -1
+Sequence/Train_Red_Wheel_Black/Train_Red_Wheel_Black_1_43
+  rotate: true
+  xy: 1522, 1253
+  size: 92, 96
+  orig: 100, 100
+  offset: 4, 4
+  index: -1
+Sequence/Train_Red_Wheel_Black/Train_Red_Wheel_Black_1_45
+  rotate: true
+  xy: 1507, 1146
+  size: 92, 96
+  orig: 100, 100
+  offset: 4, 4
+  index: -1
+Sequence/Train_Red_Wheel_Black/Train_Red_Wheel_Black_1_47
+  rotate: true
+  xy: 1185, 44
+  size: 92, 93
+  orig: 100, 100
+  offset: 4, 4
+  index: -1
+Sequence/Train_Red_Wheel_Black/Train_Red_Wheel_Black_1_49
+  rotate: true
+  xy: 1577, 594
+  size: 92, 93
+  orig: 100, 100
+  offset: 4, 4
+  index: -1
+Sequence/Train_Red_Wheel_Black/Train_Red_Wheel_Black_1_51
+  rotate: false
+  xy: 1577, 701
+  size: 93, 93
+  orig: 100, 100
+  offset: 4, 4
+  index: -1
+Sequence/Train_Red_Wheel_Black/Train_Red_Wheel_Black_1_53
+  rotate: false
+  xy: 1340, 588
+  size: 93, 93
+  orig: 100, 100
+  offset: 4, 4
+  index: -1
+Sequence/Train_Red_Wheel_Black/Train_Red_Wheel_Black_1_55
+  rotate: false
+  xy: 1448, 553
+  size: 93, 93
+  orig: 100, 100
+  offset: 4, 4
+  index: -1
+Sequence/Train_Red_Wheel_Black/Train_Red_Wheel_Black_1_57
+  rotate: true
+  xy: 1556, 487
+  size: 92, 93
+  orig: 100, 100
+  offset: 4, 4
+  index: -1
+Sequence/Train_Red_Wheel_Black/Train_Red_Wheel_Black_1_59
+  rotate: false
+  xy: 1448, 445
+  size: 93, 93
+  orig: 100, 100
+  offset: 4, 4
+  index: -1
+Sequence/Train_Red_Wheel_Black/Train_Red_Wheel_Black_1_61
+  rotate: false
+  xy: 1185, 151
+  size: 93, 94
+  orig: 100, 100
+  offset: 4, 3
+  index: -1
+Sequence/Train_Red_Wheel_Black/Train_Red_Wheel_Black_1_63
+  rotate: false
+  xy: 1562, 1027
+  size: 93, 94
+  orig: 100, 100
+  offset: 4, 3
+  index: -1
+Sequence/Train_Red_Wheel_Black/Train_Red_Wheel_Black_1_65
+  rotate: false
+  xy: 1556, 379
+  size: 93, 93
+  orig: 100, 100
+  offset: 4, 4
+  index: -1
+Sequence/Train_Red_Wheel_Black/Train_Red_Wheel_Black_1_66
+  rotate: false
+  xy: 1233, 421
+  size: 93, 93
+  orig: 100, 100
+  offset: 4, 4
+  index: -1
+Sequence/Train_Red_Wheel_Black/Train_Red_Wheel_Black_1_69
+  rotate: false
+  xy: 1305, 313
+  size: 93, 93
+  orig: 100, 100
+  offset: 4, 4
+  index: -1
+Sequence/Train_Red_Wheel_Black/Train_Red_Wheel_Black_1_73
+  rotate: false
+  xy: 1562, 918
+  size: 93, 94
+  orig: 100, 100
+  offset: 4, 3
+  index: -1
+Sequence/Train_Red_Wheel_Black/Train_Red_Wheel_Black_1_77
+  rotate: false
+  xy: 1577, 809
+  size: 93, 94
+  orig: 100, 100
+  offset: 4, 3
+  index: -1
+Sequence/Train_Red_Wheel_S1_BLACK/Train_Red_Wheel_S_20
+  rotate: false
+  xy: 1413, 302
+  size: 42, 42
+  orig: 45, 47
+  offset: 2, 2
+  index: -1
+Sequence/Train_Red_Wheel_S1_BLACK/Train_Red_Wheel_S_22
+  rotate: false
+  xy: 1590, 322
+  size: 42, 42
+  orig: 45, 47
+  offset: 2, 2
+  index: -1
+Sequence/Train_Red_Wheel_S1_BLACK/Train_Red_Wheel_S_24
+  rotate: false
+  xy: 1293, 215
+  size: 42, 42
+  orig: 45, 47
+  offset: 2, 2
+  index: -1
+Sequence/Train_Red_Wheel_S1_BLACK/Train_Red_Wheel_S_26
+  rotate: false
+  xy: 1293, 158
+  size: 42, 42
+  orig: 45, 47
+  offset: 2, 2
+  index: -1
+Sequence/Train_Red_Wheel_S1_BLACK/Train_Red_Wheel_S_28
+  rotate: false
+  xy: 1293, 101
+  size: 42, 42
+  orig: 45, 47
+  offset: 2, 2
+  index: -1
+Sequence/Train_Red_Wheel_S1_BLACK/Train_Red_Wheel_S_30
+  rotate: false
+  xy: 1293, 44
+  size: 42, 42
+  orig: 45, 47
+  offset: 2, 2
+  index: -1
+Sequence/Train_Red_Wheel_S1_BLACK/Train_Red_Wheel_S_32
+  rotate: false
+  xy: 1411, 245
+  size: 42, 42
+  orig: 45, 47
+  offset: 2, 2
+  index: -1
+Sequence/Train_Red_Wheel_S1_BLACK/Train_Red_Wheel_S_34
+  rotate: false
+  xy: 1647, 305
+  size: 42, 42
+  orig: 45, 47
+  offset: 2, 2
+  index: -1
+Sequence/Train_Red_Wheel_S1_BLACK/Train_Red_Wheel_S_36
+  rotate: false
+  xy: 1470, 266
+  size: 42, 42
+  orig: 45, 47
+  offset: 2, 2
+  index: -1
+Sequence/Train_Red_Wheel_S1_BLACK/Train_Red_Wheel_S_38
+  rotate: false
+  xy: 1527, 263
+  size: 42, 42
+  orig: 45, 47
+  offset: 2, 2
+  index: -1
+Sequence/Train_Red_Wheel_S1_BLACK/Train_Red_Wheel_S_40
+  rotate: false
+  xy: 1590, 265
+  size: 42, 42
+  orig: 45, 47
+  offset: 2, 2
+  index: -1
+Sequence/Train_Red_Wheel_S1_BLACK/Train_Red_Wheel_S_42
+  rotate: false
+  xy: 1647, 248
+  size: 42, 42
+  orig: 45, 47
+  offset: 2, 2
+  index: -1
+Sequence/Train_Red_Wheel_S1_BLACK/Train_Red_Wheel_S_44
+  rotate: false
+  xy: 1468, 209
+  size: 42, 42
+  orig: 45, 47
+  offset: 2, 2
+  index: -1
+Sequence/Train_Red_Wheel_S1_BLACK/Train_Red_Wheel_S_46
+  rotate: false
+  xy: 1525, 206
+  size: 42, 42
+  orig: 45, 47
+  offset: 2, 2
+  index: -1
+Sequence/Train_Red_Wheel_S1_BLACK/Train_Red_Wheel_S_48
+  rotate: false
+  xy: 1350, 215
+  size: 42, 42
+  orig: 45, 47
+  offset: 2, 2
+  index: -1
+Sequence/Train_Red_Wheel_S1_BLACK/Train_Red_Wheel_S_50
+  rotate: false
+  xy: 1350, 158
+  size: 42, 42
+  orig: 45, 47
+  offset: 2, 2
+  index: -1
+Sequence/Train_Red_Wheel_S1_BLACK/Train_Red_Wheel_S_52
+  rotate: false
+  xy: 1350, 101
+  size: 42, 42
+  orig: 45, 47
+  offset: 2, 2
+  index: -1
+Sequence/Train_Red_Wheel_S1_BLACK/Train_Red_Wheel_S_54
+  rotate: false
+  xy: 1350, 44
+  size: 42, 42
+  orig: 45, 47
+  offset: 2, 2
+  index: -1
+Sequence/Train_Red_Wheel_S1_BLACK/Train_Red_Wheel_S_56
+  rotate: false
+  xy: 1407, 188
+  size: 42, 42
+  orig: 45, 47
+  offset: 2, 2
+  index: -1
+Sequence/Train_Red_Wheel_S1_BLACK/Train_Red_Wheel_S_58
+  rotate: false
+  xy: 1407, 131
+  size: 42, 42
+  orig: 45, 47
+  offset: 2, 2
+  index: -1
+Sequence/Train_Red_Wheel_S1_BLACK/Train_Red_Wheel_S_60
+  rotate: false
+  xy: 1407, 74
+  size: 42, 42
+  orig: 45, 47
+  offset: 2, 2
+  index: -1
+Sequence/Train_Red_Wheel_S1_BLACK/Train_Red_Wheel_S_62
+  rotate: false
+  xy: 1464, 152
+  size: 42, 42
+  orig: 45, 47
+  offset: 2, 2
+  index: -1
+TXT/Txt_Train_2X
+  rotate: true
+  xy: 878, 82
+  size: 110, 72
+  orig: 113, 75
+  offset: 2, 1
+  index: -1
+TXT/Txt_Train_3X
+  rotate: true
+  xy: 1095, 117
+  size: 112, 75
+  orig: 115, 77
+  offset: 2, 1
+  index: -1
+TXT/Txt_Train_4X
+  rotate: false
+  xy: 1114, 641
+  size: 114, 75
+  orig: 116, 76
+  offset: 1, 0
+  index: -1
+TXT/Txt_Train_5X
+  rotate: true
+  xy: 1117, 512
+  size: 114, 76
+  orig: 118, 79
+  offset: 2, 1
+  index: -1
+TXT/Txt_Train_GRAND
+  rotate: true
+  xy: 1211, 735
+  size: 236, 57
+  orig: 240, 61
+  offset: 1, 2
+  index: -1
+TXT/Txt_Train_MAJOR
+  rotate: false
+  xy: 592, 15
+  size: 212, 52
+  orig: 218, 56
+  offset: 3, 2
+  index: -1
+TXT/Txt_Train_MINI
+  rotate: false
+  xy: 1503, 1360
+  size: 161, 49
+  orig: 166, 52
+  offset: 2, 2
+  index: -1
+TXT/Txt_Train_MINOR
+  rotate: true
+  xy: 895, 207
+  size: 223, 51
+  orig: 228, 53
+  offset: 2, 1
+  index: -1
+Train02_Gold
+  rotate: false
+  xy: 693, 601
+  size: 255, 73
+  orig: 255, 73
+  offset: 0, 0
+  index: -1
+Train_A/FX/Light
+  rotate: false
+  xy: 1340, 696
+  size: 115, 113
+  orig: 128, 128
+  offset: 4, 7
+  index: -1
+Pot/FX/Light
+  rotate: false
+  xy: 1340, 696
+  size: 115, 113
+  orig: 128, 128
+  offset: 4, 7
+  index: -1
+Train_F/FX/Light
+  rotate: false
+  xy: 1340, 696
+  size: 115, 113
+  orig: 128, 128
+  offset: 4, 7
+  index: -1
+Train_A/FX/Particles
+  rotate: false
+  xy: 707, 252
+  size: 173, 178
+  orig: 192, 178
+  offset: 8, 0
+  index: -1
+Train_Blue/Blue_Pendulum_01
+  rotate: false
+  xy: 428, 1210
+  size: 12, 36
+  orig: 12, 36
+  offset: 0, 0
+  index: -1
+Train_Blue/Blue_Pendulum_02
+  rotate: false
+  xy: 1365, 274
+  size: 31, 24
+  orig: 31, 27
+  offset: 0, 3
+  index: -1
+Train_Blue/Blue_Pendulum_02B
+  rotate: true
+  xy: 373, 653
+  size: 11, 10
+  orig: 11, 10
+  offset: 0, 0
+  index: -1
+Train_Blue/Blue_Pendulum_03
+  rotate: false
+  xy: 787, 1266
+  size: 11, 33
+  orig: 11, 33
+  offset: 0, 0
+  index: -1
+Train_Blue/Blue_Wheel_Bracket1
+  rotate: true
+  xy: 1401, 429
+  size: 55, 32
+  orig: 55, 32
+  offset: 0, 0
+  index: -1
+Train_Blue/Blue_Wheel_Bracket2
+  rotate: false
+  xy: 1273, 15
+  size: 76, 14
+  orig: 76, 14
+  offset: 0, 0
+  index: -1
+Train_Blue/Blue_Wheel_Bracket3
+  rotate: false
+  xy: 1428, 1097
+  size: 63, 32
+  orig: 63, 32
+  offset: 0, 0
+  index: -1
+Train_Blue/Train_Blue_Body_1
+  rotate: false
+  xy: 455, 1515
+  size: 343, 186
+  orig: 343, 186
+  offset: 0, 0
+  index: -1
+Train_Blue/Train_Blue_Body_1B
+  rotate: false
+  xy: 448, 435
+  size: 240, 82
+  orig: 240, 82
+  offset: 0, 0
+  index: -1
+Train_Blue/Train_Blue_Body_2
+  rotate: false
+  xy: 428, 1048
+  size: 306, 70
+  orig: 306, 70
+  offset: 0, 0
+  index: -1
+Train_Blue/Train_Blue_Body_2B
+  rotate: false
+  xy: 749, 967
+  size: 295, 34
+  orig: 295, 36
+  offset: 0, 0
+  index: -1
+Train_Blue/Train_Blue_Body_3
+  rotate: false
+  xy: 1171, 1535
+  size: 317, 166
+  orig: 317, 167
+  offset: 0, 0
+  index: -1
+Train_Blue/Train_Blue_Body_3B
+  rotate: true
+  xy: 1670, 1063
+  size: 58, 31
+  orig: 63, 36
+  offset: 3, 3
+  index: -1
+Train_Blue/Train_Blue_Metal_Sheet
+  rotate: true
+  xy: 1208, 529
+  size: 97, 64
+  orig: 97, 64
+  offset: 0, 0
+  index: -1
+Train_Blue/Train_Blue_Wheel_S1
+  rotate: false
+  xy: 1470, 323
+  size: 44, 46
+  orig: 44, 46
+  offset: 0, 0
+  index: -1
+Train_Blue/Train_Blue_Wheel_S6
+  rotate: false
+  xy: 1577, 151
+  size: 39, 40
+  orig: 45, 45
+  offset: 3, 3
+  index: -1
+Train_Blue/Train_Blue_Wheel_S6_BG
+  rotate: true
+  xy: 1283, 724
+  size: 247, 42
+  orig: 252, 48
+  offset: 2, 3
+  index: -1
+Train_Blue/Train_Blue_Wheel_S7
+  rotate: false
+  xy: 1521, 150
+  size: 41, 41
+  orig: 44, 45
+  offset: 1, 1
+  index: -1
+Train_Gold/Gold_Wheel_Bracket1
+  rotate: false
+  xy: 1271, 677
+  size: 54, 32
+  orig: 54, 32
+  offset: 0, 0
+  index: -1
+Train_Gold/Gold_Wheel_Bracket2
+  rotate: true
+  xy: 1664, 508
+  size: 71, 8
+  orig: 77, 13
+  offset: 3, 2
+  index: -1
+Train_Gold/Gold_Wheel_Bracket3
+  rotate: false
+  xy: 1444, 1256
+  size: 63, 34
+  orig: 63, 34
+  offset: 0, 0
+  index: -1
+Train_Gold/Gold_Wheel_Bracket5
+  rotate: false
+  xy: 1299, 272
+  size: 51, 26
+  orig: 57, 30
+  offset: 3, 3
+  index: -1
+Train_Gold/Train_Gold_Body_1
+  rotate: false
+  xy: 15, 842
+  size: 343, 186
+  orig: 343, 186
+  offset: 0, 0
+  index: -1
+Train_Gold/Train_Gold_Body_1B
+  rotate: false
+  xy: 703, 445
+  size: 240, 82
+  orig: 240, 82
+  offset: 0, 0
+  index: -1
+Train_Gold/Train_Gold_Body_2
+  rotate: false
+  xy: 813, 1257
+  size: 306, 70
+  orig: 306, 70
+  offset: 0, 0
+  index: -1
+Train_Gold/Train_Gold_Body_2B
+  rotate: false
+  xy: 749, 917
+  size: 293, 35
+  orig: 293, 37
+  offset: 0, 0
+  index: -1
+Train_Gold/Train_Gold_Body_3
+  rotate: true
+  xy: 15, 35
+  size: 317, 166
+  orig: 317, 167
+  offset: 0, 0
+  index: -1
+Train_Gold/Train_Gold_Body_3B
+  rotate: true
+  xy: 1664, 435
+  size: 58, 29
+  orig: 63, 35
+  offset: 3, 3
+  index: -1
+Train_Gold/Train_Gold_Body_4
+  rotate: true
+  xy: 1062, 680
+  size: 291, 37
+  orig: 295, 37
+  offset: 0, 0
+  index: -1
+Train_Gold/Train_Gold_Body_5
+  rotate: false
+  xy: 693, 542
+  size: 269, 44
+  orig: 277, 47
+  offset: 7, 2
+  index: -1
+Train_Gold/Train_Gold_Metal_Sheet
+  rotate: true
+  xy: 1154, 350
+  size: 97, 64
+  orig: 97, 64
+  offset: 0, 0
+  index: -1
+Train_Gold/Train_Gold_POT
+  rotate: true
+  xy: 1503, 1424
+  size: 277, 195
+  orig: 277, 195
+  offset: 0, 0
+  index: -1
+Train_Gold/Train_Gold_Wheel_1
+  rotate: false
+  xy: 1154, 260
+  size: 70, 75
+  orig: 70, 75
+  offset: 0, 0
+  index: -1
+Train_Gold/Train_Gold_Wheel_2
+  rotate: false
+  xy: 1364, 499
+  size: 69, 74
+  orig: 69, 74
+  offset: 0, 0
+  index: -1
+Train_Gold/Train_Gold_Wheel_S1
+  rotate: false
+  xy: 1407, 18
+  size: 41, 41
+  orig: 45, 46
+  offset: 2, 2
+  index: -1
+Train_Gold/Train_Gold_Wheel_S6
+  rotate: false
+  xy: 1582, 208
+  size: 39, 40
+  orig: 45, 45
+  offset: 3, 3
+  index: -1
+Train_Gold/Train_Gold_Wheel_S6_BG
+  rotate: true
+  xy: 1340, 824
+  size: 247, 42
+  orig: 252, 48
+  offset: 2, 3
+  index: -1
+Train_Gold/Train_Gold_Wheel_S7
+  rotate: true
+  xy: 1464, 41
+  size: 39, 40
+  orig: 45, 45
+  offset: 3, 3
+  index: -1
+Train_Green/Green_Pendulum_01
+  rotate: false
+  xy: 693, 723
+  size: 13, 36
+  orig: 13, 36
+  offset: 0, 0
+  index: -1
+Train_Green/Green_Pendulum_02
+  rotate: true
+  xy: 1478, 1309
+  size: 30, 24
+  orig: 30, 28
+  offset: 0, 4
+  index: -1
+Train_Green/Green_Pendulum_02B
+  rotate: true
+  xy: 428, 1184
+  size: 11, 12
+  orig: 11, 12
+  offset: 0, 0
+  index: -1
+Train_Green/Green_Pendulum_03
+  rotate: true
+  xy: 977, 575
+  size: 11, 25
+  orig: 11, 25
+  offset: 0, 0
+  index: -1
+Train_Green/Green_Wheel_Bracket1
+  rotate: true
+  xy: 1670, 994
+  size: 54, 31
+  orig: 54, 31
+  offset: 0, 0
+  index: -1
+Train_Green/Green_Wheel_Bracket2
+  rotate: true
+  xy: 1243, 645
+  size: 75, 13
+  orig: 75, 13
+  offset: 0, 0
+  index: -1
+Train_Green/Green_Wheel_Bracket3
+  rotate: false
+  xy: 592, 82
+  size: 65, 34
+  orig: 65, 34
+  offset: 0, 0
+  index: -1
+Train_Green/Train_Green_Body_1
+  rotate: false
+  xy: 455, 1314
+  size: 343, 186
+  orig: 343, 186
+  offset: 0, 0
+  index: -1
+Train_Green/Train_Green_Body_1B
+  rotate: true
+  xy: 965, 662
+  size: 240, 82
+  orig: 240, 82
+  offset: 0, 0
+  index: -1
+Train_Green/Train_Green_Body_2
+  rotate: true
+  xy: 377, 49
+  size: 306, 70
+  orig: 306, 70
+  offset: 0, 0
+  index: -1
+Train_Green/Train_Green_Body_2B
+  rotate: false
+  xy: 1168, 1305
+  size: 295, 34
+  orig: 295, 36
+  offset: 0, 0
+  index: -1
+Train_Green/Train_Green_Body_3
+  rotate: true
+  xy: 196, 35
+  size: 317, 166
+  orig: 317, 167
+  offset: 0, 0
+  index: -1
+Train_Green/Train_Green_Body_3B
+  rotate: true
+  xy: 1293, 605
+  size: 57, 32
+  orig: 63, 38
+  offset: 3, 3
+  index: -1
+Train_Green/Train_Green_Metal_Sheet
+  rotate: true
+  xy: 1428, 1144
+  size: 97, 64
+  orig: 97, 64
+  offset: 0, 0
+  index: -1
+Train_Green/Train_Green_WheelS6
+  rotate: true
+  xy: 1636, 194
+  size: 39, 40
+  orig: 45, 44
+  offset: 3, 3
+  index: -1
+Train_Green/Train_Green_WheelS6_BG
+  rotate: true
+  xy: 1397, 824
+  size: 247, 42
+  orig: 252, 48
+  offset: 2, 3
+  index: -1
+Train_Green/Train_Green_WheelS7
+  rotate: false
+  xy: 1464, 95
+  size: 41, 42
+  orig: 45, 46
+  offset: 3, 3
+  index: -1
+Train_Green/Train_Green_Wheel_S1
+  rotate: false
+  xy: 1341, 438
+  size: 45, 46
+  orig: 45, 46
+  offset: 0, 0
+  index: -1
+Train_Green_Body_Add
+  rotate: false
+  xy: 15, 1043
+  size: 398, 203
+  orig: 405, 237
+  offset: 1, 14
+  index: -1
+Train_Green_Body_Add2
+  rotate: false
+  xy: 813, 1342
+  size: 340, 158
+  orig: 345, 175
+  offset: 2, 14
+  index: -1
+Train_Purple/Purple_Metal_Sheet
+  rotate: true
+  xy: 1633, 1248
+  size: 97, 64
+  orig: 97, 64
+  offset: 0, 0
+  index: -1
+Train_Purple/Purple_Wheel_Bracket1
+  rotate: true
+  xy: 1413, 359
+  size: 55, 32
+  orig: 55, 32
+  offset: 0, 0
+  index: -1
+Train_Purple/Purple_Wheel_Bracket2
+  rotate: false
+  xy: 965, 90
+  size: 77, 13
+  orig: 77, 13
+  offset: 0, 0
+  index: -1
+Train_Purple/Train_Purple_Body_1
+  rotate: false
+  xy: 813, 1515
+  size: 343, 186
+  orig: 343, 186
+  offset: 0, 0
+  index: -1
+Train_Purple/Train_Purple_Body_1B
+  rotate: false
+  xy: 1070, 986
+  size: 240, 82
+  orig: 240, 82
+  offset: 0, 0
+  index: -1
+Train_Purple/Train_Purple_Body_2
+  rotate: false
+  xy: 749, 1016
+  size: 306, 70
+  orig: 306, 70
+  offset: 0, 0
+  index: -1
+Train_Purple/Train_Purple_Body_2B
+  rotate: true
+  xy: 398, 370
+  size: 294, 35
+  orig: 294, 37
+  offset: 0, 0
+  index: -1
+Train_Purple/Train_Purple_Body_3
+  rotate: false
+  xy: 1171, 1354
+  size: 317, 166
+  orig: 317, 167
+  offset: 0, 0
+  index: -1
+Train_Purple/Train_Purple_Body_3B
+  rotate: true
+  xy: 1287, 530
+  size: 60, 33
+  orig: 66, 39
+  offset: 3, 3
+  index: -1
+Train_Purple/Train_Purple_Wheel_S1
+  rotate: true
+  xy: 1529, 320
+  size: 44, 46
+  orig: 44, 46
+  offset: 0, 0
+  index: -1
+Train_Purple/Train_Purple_Wheel_S6
+  rotate: false
+  xy: 1631, 139
+  size: 40, 40
+  orig: 45, 45
+  offset: 3, 3
+  index: -1
+Train_Purple/Train_Purple_Wheel_S6_BG
+  rotate: true
+  xy: 961, 280
+  size: 247, 41
+  orig: 253, 47
+  offset: 3, 3
+  index: -1
+Train_Purple/Train_Purple_Wheel_S7
+  rotate: false
+  xy: 1520, 94
+  size: 41, 41
+  orig: 47, 47
+  offset: 3, 3
+  index: -1
+Train_Red/Red_Wheel_Bracket1
+  rotate: true
+  xy: 1670, 925
+  size: 54, 31
+  orig: 54, 31
+  offset: 0, 0
+  index: -1
+Train_Red/Red_Wheel_Bracket2
+  rotate: false
+  xy: 1181, 15
+  size: 77, 14
+  orig: 77, 14
+  offset: 0, 0
+  index: -1
+Train_Red/Train_Red_Body_1
+  rotate: false
+  xy: 15, 641
+  size: 343, 186
+  orig: 343, 186
+  offset: 0, 0
+  index: -1
+Train_Red/Train_Red_Body_1B
+  rotate: true
+  xy: 1114, 731
+  size: 240, 82
+  orig: 240, 82
+  offset: 0, 0
+  index: -1
+Train_Red/Train_Red_Body_2
+  rotate: false
+  xy: 428, 963
+  size: 306, 70
+  orig: 306, 70
+  offset: 0, 0
+  index: -1
+Train_Red/Train_Red_Body_2B
+  rotate: false
+  xy: 1134, 1256
+  size: 295, 34
+  orig: 295, 36
+  offset: 0, 0
+  index: -1
+Train_Red/Train_Red_Body_3
+  rotate: false
+  xy: 455, 1133
+  size: 317, 166
+  orig: 317, 167
+  offset: 0, 0
+  index: -1
+Train_Red/Train_Red_Body_3B
+  rotate: true
+  xy: 1664, 362
+  size: 58, 30
+  orig: 62, 35
+  offset: 1, 2
+  index: -1
+Train_Red/Train_Red_Metal_Sheet
+  rotate: true
+  xy: 1618, 1136
+  size: 97, 64
+  orig: 97, 64
+  offset: 0, 0
+  index: -1
+Train_Red/Train_Red_Wheel_S1
+  rotate: false
+  xy: 1239, 288
+  size: 45, 47
+  orig: 45, 47
+  offset: 0, 0
+  index: -1
+Train_Red/Train_Red_Wheel_S2
+  rotate: false
+  xy: 1460, 384
+  size: 45, 46
+  orig: 45, 46
+  offset: 0, 0
+  index: -1
+Train_Red/Train_Red_Wheel_S6
+  rotate: false
+  xy: 1577, 96
+  size: 39, 40
+  orig: 45, 44
+  offset: 3, 3
+  index: -1
+Train_Red/Train_Red_Wheel_S6_BG
+  rotate: false
+  xy: 819, 25
+  size: 247, 42
+  orig: 252, 48
+  offset: 2, 3
+  index: -1
+Train_Red/Train_Red_Wheel_S7
+  rotate: true
+  xy: 1519, 40
+  size: 39, 40
+  orig: 45, 45
+  offset: 3, 3
+  index: -1
+Train_Shadow
+  rotate: true
+  xy: 373, 679
+  size: 349, 39
+  orig: 349, 39
+  offset: 0, 0
+  index: -1

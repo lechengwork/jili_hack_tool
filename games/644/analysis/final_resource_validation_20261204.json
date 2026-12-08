@@ -1,0 +1,352 @@
+{
+  "timestamp": "2026-12-04T11:13:38.940283+08:00",
+  "scope": "three-game owned paths, bounded receipts and process inspection; unrelated user applications preserved",
+  "live_owned_path_processes": [],
+  "receipt_checks": [
+    {
+      "path": "games/588/analysis/runs/build-replay-20261204-a/receipt.json",
+      "closed": true,
+      "remaining_process_group": false,
+      "reason": "worker exited"
+    },
+    {
+      "path": "games/588/analysis/runs/asset-http-20261204-a/receipt.json",
+      "closed": true,
+      "remaining_process_group": false,
+      "reason": "worker exited"
+    },
+    {
+      "path": "games/588/analysis/runs/final-replay-20261204-a/receipt.json",
+      "closed": true,
+      "remaining_process_group": false,
+      "reason": "worker exited"
+    },
+    {
+      "path": "games/588/replay/runs/build-sources-20261203-1830/receipt.json",
+      "closed": true,
+      "remaining_process_group": false,
+      "reason": "worker exited"
+    },
+    {
+      "path": "games/588/replay/runs/modes-20261204-a/receipt.json",
+      "closed": true,
+      "remaining_process_group": false,
+      "reason": "owner stopped or lost"
+    },
+    {
+      "path": "games/588/replay/runs/ccon-20261203-1840/receipt.json",
+      "closed": true,
+      "remaining_process_group": false,
+      "reason": "worker exited"
+    },
+    {
+      "path": "games/588/replay/runs/protocol-20261203-1835/receipt.json",
+      "closed": true,
+      "remaining_process_group": false,
+      "reason": "worker exited"
+    },
+    {
+      "path": "games/588/replay/runs/assets-20261203-1845/receipt.json",
+      "closed": true,
+      "remaining_process_group": false,
+      "reason": "worker exited"
+    },
+    {
+      "path": "games/588/replay/runs/compat-20261204-a/receipt.json",
+      "closed": true,
+      "remaining_process_group": false,
+      "reason": "owner stopped or lost"
+    },
+    {
+      "path": "games/588/replay/runs/view-20261203-184500-d734787a/receipt.json",
+      "closed": true,
+      "remaining_process_group": false,
+      "reason": "owner stopped or lost"
+    },
+    {
+      "path": "games/588/replay/runs/view-20261204-103517-91b7aeda/receipt.json",
+      "closed": true,
+      "remaining_process_group": false,
+      "reason": "worker exited"
+    },
+    {
+      "path": "games/588/native_repair_run.json",
+      "closed": true,
+      "remaining_process_group": false,
+      "reason": null
+    },
+    {
+      "path": "games/588/import_repair_run.json",
+      "closed": true,
+      "remaining_process_group": false,
+      "reason": null
+    },
+    {
+      "path": "games/588/webcap/20261203-140505-67f84e18/run_receipt.json",
+      "closed": true,
+      "remaining_process_group": null,
+      "reason": null
+    },
+    {
+      "path": "games/588/webcap/20261203-142448-f7e9262d/run_receipt.json",
+      "closed": true,
+      "remaining_process_group": null,
+      "reason": null
+    },
+    {
+      "path": "games/588/webcap/20261203-143146-2d04f2ef/run_receipt.json",
+      "closed": true,
+      "remaining_process_group": null,
+      "reason": null
+    },
+    {
+      "path": "games/859/analysis/runs/verify-replay-20261204-a/receipt.json",
+      "closed": true,
+      "remaining_process_group": false,
+      "reason": "worker exited"
+    },
+    {
+      "path": "games/859/analysis/runs/binp-20261204-a/receipt.json",
+      "closed": true,
+      "remaining_process_group": false,
+      "reason": "worker exited"
+    },
+    {
+      "path": "games/859/analysis/runs/inventory-20261204-0948/receipt.json",
+      "closed": true,
+      "remaining_process_group": false,
+      "reason": "worker exited"
+    },
+    {
+      "path": "games/859/analysis/runs/ccon-20261204-1020/receipt.json",
+      "closed": true,
+      "remaining_process_group": false,
+      "reason": "worker exited"
+    },
+    {
+      "path": "games/859/analysis/runs/asset-http-20261204-b/receipt.json",
+      "closed": true,
+      "remaining_process_group": false,
+      "reason": "worker exited"
+    },
+    {
+      "path": "games/859/analysis/runs/asset-http-20261204-c/receipt.json",
+      "closed": true,
+      "remaining_process_group": false,
+      "reason": "worker exited"
+    },
+    {
+      "path": "games/859/analysis/runs/finish-20261204-0933/receipt.json",
+      "closed": true,
+      "remaining_process_group": false,
+      "reason": "worker exited"
+    },
+    {
+      "path": "games/859/analysis/runs/adapter-20261204-0930/receipt.json",
+      "closed": true,
+      "remaining_process_group": false,
+      "reason": "worker exited"
+    },
+    {
+      "path": "games/859/analysis/runs/shared-audit-regression-20261204-1016/receipt.json",
+      "closed": true,
+      "remaining_process_group": false,
+      "reason": "worker exited"
+    },
+    {
+      "path": "games/859/analysis/runs/binp-20261204-b/receipt.json",
+      "closed": true,
+      "remaining_process_group": false,
+      "reason": "worker exited"
+    },
+    {
+      "path": "games/859/analysis/runs/build-replay-20261204-a/receipt.json",
+      "closed": true,
+      "remaining_process_group": false,
+      "reason": "worker exited"
+    },
+    {
+      "path": "games/859/analysis/runs/uuid-20261204-1015/receipt.json",
+      "closed": true,
+      "remaining_process_group": false,
+      "reason": "worker exited"
+    },
+    {
+      "path": "games/859/analysis/runs/asset-http-20261204-a/receipt.json",
+      "closed": true,
+      "remaining_process_group": false,
+      "reason": "worker exited"
+    },
+    {
+      "path": "games/859/analysis/runs/final-replay-20261204-a/receipt.json",
+      "closed": true,
+      "remaining_process_group": false,
+      "reason": "worker exited"
+    },
+    {
+      "path": "games/859/replay/runs/compat-20261204-b/receipt.json",
+      "closed": true,
+      "remaining_process_group": false,
+      "reason": "owner stopped or lost"
+    },
+    {
+      "path": "games/859/replay/runs/compat-20261204-c/receipt.json",
+      "closed": true,
+      "remaining_process_group": false,
+      "reason": "owner stopped or lost"
+    },
+    {
+      "path": "games/859/replay/runs/native-host-20261204-a/receipt.json",
+      "closed": true,
+      "remaining_process_group": false,
+      "reason": "owner stopped or lost"
+    },
+    {
+      "path": "games/859/replay/runs/compat-20261204-a/receipt.json",
+      "closed": true,
+      "remaining_process_group": false,
+      "reason": "hard timeout"
+    },
+    {
+      "path": "games/859/native_repair_run.json",
+      "closed": true,
+      "remaining_process_group": false,
+      "reason": null
+    },
+    {
+      "path": "games/859/import_repair_run.json",
+      "closed": true,
+      "remaining_process_group": false,
+      "reason": null
+    },
+    {
+      "path": "games/859/webcap/20261204-091728-c299b40b/run_receipt.json",
+      "closed": true,
+      "remaining_process_group": null,
+      "reason": null
+    },
+    {
+      "path": "games/859/webcap/20261203-180932-cede0ad0/run_receipt.json",
+      "closed": true,
+      "remaining_process_group": null,
+      "reason": null
+    },
+    {
+      "path": "games/859/webcap/20261203-150319-cc8c9dfe/run_receipt.json",
+      "closed": true,
+      "remaining_process_group": null,
+      "reason": null
+    },
+    {
+      "path": "games/644/analysis/runs/ccon-20261204-a/receipt.json",
+      "closed": true,
+      "remaining_process_group": false,
+      "reason": "worker exited"
+    },
+    {
+      "path": "games/644/analysis/runs/verify-replay-20261204-a/receipt.json",
+      "closed": true,
+      "remaining_process_group": false,
+      "reason": "worker exited"
+    },
+    {
+      "path": "games/644/analysis/runs/metadata-tests-20261204-a/receipt.json",
+      "closed": true,
+      "remaining_process_group": false,
+      "reason": "worker exited"
+    },
+    {
+      "path": "games/644/analysis/runs/inventory-20261204-1025/receipt.json",
+      "closed": true,
+      "remaining_process_group": false,
+      "reason": "worker exited"
+    },
+    {
+      "path": "games/644/analysis/runs/asset-http-20261204-b/receipt.json",
+      "closed": true,
+      "remaining_process_group": false,
+      "reason": "worker exited"
+    },
+    {
+      "path": "games/644/analysis/runs/asset-tools-20261204-a/receipt.json",
+      "closed": true,
+      "remaining_process_group": false,
+      "reason": "worker exited"
+    },
+    {
+      "path": "games/644/analysis/runs/finish-20261204-0950/receipt.json",
+      "closed": true,
+      "remaining_process_group": false,
+      "reason": "worker exited"
+    },
+    {
+      "path": "games/644/analysis/runs/final-assets-20261204-a/receipt.json",
+      "closed": true,
+      "remaining_process_group": false,
+      "reason": "worker exited"
+    },
+    {
+      "path": "games/644/analysis/runs/build-replay-20261204-a/receipt.json",
+      "closed": true,
+      "remaining_process_group": false,
+      "reason": "worker exited"
+    },
+    {
+      "path": "games/644/analysis/runs/credential-20261204-a/receipt.json",
+      "closed": true,
+      "remaining_process_group": false,
+      "reason": "worker exited"
+    },
+    {
+      "path": "games/644/analysis/runs/asset-http-20261204-a/receipt.json",
+      "closed": true,
+      "remaining_process_group": false,
+      "reason": "worker exited"
+    },
+    {
+      "path": "games/644/analysis/runs/final-replay-20261204-a/receipt.json",
+      "closed": true,
+      "remaining_process_group": false,
+      "reason": "worker exited"
+    },
+    {
+      "path": "games/644/analysis/runs/adapter-20261204-0946/receipt.json",
+      "closed": true,
+      "remaining_process_group": false,
+      "reason": "worker exited"
+    },
+    {
+      "path": "games/644/replay/runs/view-20261204-105939-2f6eb3ff/receipt.json",
+      "closed": true,
+      "remaining_process_group": false,
+      "reason": "owner stopped or lost"
+    },
+    {
+      "path": "games/644/native_repair_run.json",
+      "closed": true,
+      "remaining_process_group": false,
+      "reason": null
+    },
+    {
+      "path": "games/644/import_repair_run.json",
+      "closed": true,
+      "remaining_process_group": false,
+      "reason": null
+    },
+    {
+      "path": "games/644/webcap/20261204-093558-55212f9c/run_receipt.json",
+      "closed": true,
+      "remaining_process_group": null,
+      "reason": null
+    },
+    {
+      "path": "games/644/webcap/20261204-094222-f98d239a/run_receipt.json",
+      "closed": true,
+      "remaining_process_group": null,
+      "reason": null
+    }
+  ],
+  "vm_stat": "Mach Virtual Memory Statistics: (page size of 16384 bytes)\nPages free:                                   119428.\nPages active:                                 485719.\nPages inactive:                               594774.\nPages speculative:                              1873.\nPages throttled:                                   0.\nPages wired down:                             177074.\nPages purgeable:                               32086.\n\"Translation faults\":                      948520329.\nPages copy-on-write:                        26371521.\nPages zero filled:                        1152534794.\nPages reactivated:                          64224068.\nPages purged:                                1871602.\nFile-backed pages:                            392449.\nAnonymous pages:                              689917.\nPages stored in compressor:                   301140.\nPages occupied by compressor:                 160537.\nDecompressions:                            216903827.\nCompressions:                              220267208.\nPageins:                                    19601847.\nPageouts:                                       3540.\nSwapins:                                      153640.\nSwapouts:                                     221784.\n",
+  "swap": "vm.swapusage: total = 2048.00M  used = 339.88M  free = 1708.12M  (encrypted)\n",
+  "owned_path_processes_gone": true
+}

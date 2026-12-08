@@ -1,0 +1,335 @@
+
+Scatter.png
+size: 1006,1006
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+5
+  rotate: true
+  xy: 913, 111
+  size: 25, 29
+  orig: 30, 36
+  offset: 2, 4
+  index: -1
+Scatter/FX4
+  rotate: true
+  xy: 4, 113
+  size: 500, 312
+  orig: 500, 312
+  offset: 0, 0
+  index: -1
+Scatter/FX5
+  rotate: false
+  xy: 320, 413
+  size: 200, 200
+  orig: 200, 200
+  offset: 0, 0
+  index: -1
+Scatter/FX6
+  rotate: false
+  xy: 588, 607
+  size: 140, 141
+  orig: 141, 141
+  offset: 0, 0
+  index: -1
+Scatter/Ptcl_02
+  rotate: false
+  xy: 4, 617
+  size: 451, 385
+  orig: 500, 500
+  offset: 24, 40
+  index: -1
+Scatter/Ptcl_06
+  rotate: false
+  xy: 713, 757
+  size: 251, 245
+  orig: 256, 256
+  offset: 4, 6
+  index: -1
+Scatter/Scatter_A_1
+  rotate: false
+  xy: 543, 34
+  size: 181, 59
+  orig: 188, 158
+  offset: 4, 4
+  index: -1
+Scatter/Scatter_A_1-2
+  rotate: true
+  xy: 892, 572
+  size: 181, 59
+  orig: 188, 158
+  offset: 4, 4
+  index: -1
+Scatter/Scatter_A_2
+  rotate: false
+  xy: 320, 266
+  size: 175, 143
+  orig: 188, 158
+  offset: 7, 5
+  index: -1
+Scatter/Scatter_A_3
+  rotate: true
+  xy: 955, 666
+  size: 48, 41
+  orig: 188, 158
+  offset: 71, 107
+  index: -1
+Scatter/Scatter_A_3-2
+  rotate: false
+  xy: 306, 12
+  size: 63, 50
+  orig: 188, 158
+  offset: 64, 107
+  index: -1
+Scatter/Scatter_A_4
+  rotate: false
+  xy: 683, 440
+  size: 155, 154
+  orig: 188, 158
+  offset: 17, 1
+  index: -1
+Scatter/Scatter_A_4-2
+  rotate: false
+  xy: 524, 289
+  size: 155, 154
+  orig: 188, 158
+  offset: 17, 1
+  index: -1
+Scatter/Scatter_A_5
+  rotate: false
+  xy: 683, 281
+  size: 155, 155
+  orig: 188, 158
+  offset: 17, 0
+  index: -1
+Scatter/Scatter_A_5-2
+  rotate: false
+  xy: 842, 413
+  size: 155, 155
+  orig: 188, 158
+  offset: 17, 0
+  index: -1
+Scatter/Scatter_A_6
+  rotate: false
+  xy: 543, 152
+  size: 133, 133
+  orig: 141, 141
+  offset: 4, 4
+  index: -1
+Scatter/Scatter_A_6-2
+  rotate: false
+  xy: 680, 144
+  size: 133, 133
+  orig: 141, 141
+  offset: 4, 4
+  index: -1
+Scatter/Scatter_A_6-3
+  rotate: false
+  xy: 842, 269
+  size: 141, 140
+  orig: 141, 141
+  offset: 0, 0
+  index: -1
+Scatter/Scatter_A_7
+  rotate: false
+  xy: 908, 26
+  size: 54, 56
+  orig: 188, 158
+  offset: 68, 48
+  index: -1
+Scatter/Scatter_A_8
+  rotate: false
+  xy: 425, 10
+  size: 39, 39
+  orig: 188, 158
+  offset: 75, 58
+  index: -1
+Scatter/Scatter_B_1
+  rotate: false
+  xy: 4, 50
+  size: 186, 59
+  orig: 188, 158
+  offset: 1, 4
+  index: -1
+Scatter/Scatter_B_3
+  rotate: false
+  xy: 812, 86
+  size: 97, 50
+  orig: 188, 158
+  offset: 47, 107
+  index: -1
+Scatter/Scatter_B_3-2
+  rotate: false
+  xy: 543, 97
+  size: 99, 51
+  orig: 188, 158
+  offset: 45, 107
+  index: -1
+Scatter/Scatter_B_4
+  rotate: true
+  xy: 481, 80
+  size: 182, 58
+  orig: 188, 158
+  offset: 4, 49
+  index: -1
+Scatter/Scatter_B_4-2
+  rotate: true
+  xy: 946, 90
+  size: 175, 55
+  orig: 188, 158
+  offset: 8, 50
+  index: -1
+Scatter/Scatter_B_5
+  rotate: true
+  xy: 732, 598
+  size: 155, 156
+  orig: 188, 158
+  offset: 18, 0
+  index: -1
+Scatter/Scatter_B_5-2
+  rotate: false
+  xy: 524, 447
+  size: 155, 156
+  orig: 188, 158
+  offset: 18, 0
+  index: -1
+Scatter/Scatter_B_7
+  rotate: false
+  xy: 459, 623
+  size: 125, 125
+  orig: 157, 157
+  offset: 17, 16
+  index: -1
+Scatter/Scatter_B_7-2
+  rotate: false
+  xy: 817, 140
+  size: 125, 125
+  orig: 157, 157
+  offset: 17, 16
+  index: -1
+Scatter/Scatter_B_7-3
+  rotate: false
+  xy: 320, 105
+  size: 157, 157
+  orig: 157, 157
+  offset: 0, 0
+  index: -1
+Scatter/Scatter_B_8
+  rotate: true
+  xy: 194, 4
+  size: 66, 69
+  orig: 188, 158
+  offset: 63, 42
+  index: -1
+Scatter/Scatter_B_8-2
+  rotate: false
+  xy: 728, 60
+  size: 80, 80
+  orig: 188, 158
+  offset: 56, 38
+  index: -1
+Scatter/Scatter_B_9
+  rotate: false
+  xy: 429, 53
+  size: 48, 48
+  orig: 188, 158
+  offset: 72, 54
+  index: -1
+Scatter/Scatter_B_9-2
+  rotate: false
+  xy: 373, 14
+  size: 48, 48
+  orig: 188, 158
+  offset: 72, 54
+  index: -1
+Scatter/Scatter_Text_Ref_00001
+  rotate: false
+  xy: 968, 928
+  size: 24, 35
+  orig: 188, 158
+  offset: 10, 16
+  index: -1
+Scatter/Scatter_Text_Ref_00002
+  rotate: true
+  xy: 955, 618
+  size: 44, 35
+  orig: 188, 158
+  offset: 10, 16
+  index: -1
+Scatter/Scatter_Text_Ref_00003
+  rotate: false
+  xy: 314, 66
+  size: 111, 35
+  orig: 188, 158
+  offset: 10, 16
+  index: -1
+Scatter/Scatter_Text_Ref_00004
+  rotate: false
+  xy: 4, 11
+  size: 161, 35
+  orig: 188, 158
+  offset: 16, 16
+  index: -1
+Scatter/Scatter_Text_Ref_00005
+  rotate: false
+  xy: 194, 74
+  size: 116, 35
+  orig: 188, 158
+  offset: 61, 16
+  index: -1
+Scatter/Scatter_Text_Ref_00006
+  rotate: false
+  xy: 812, 47
+  size: 92, 35
+  orig: 188, 158
+  offset: 85, 16
+  index: -1
+Scatter/Scatter_Text_Ref_00007
+  rotate: true
+  xy: 481, 4
+  size: 72, 35
+  orig: 188, 158
+  offset: 105, 16
+  index: -1
+Scatter/Scatter_Text_Ref_00008
+  rotate: true
+  xy: 267, 16
+  size: 54, 35
+  orig: 188, 158
+  offset: 123, 16
+  index: -1
+Scatter/Scatter_Text_Ref_00009
+  rotate: false
+  xy: 955, 718
+  size: 47, 35
+  orig: 188, 158
+  offset: 130, 16
+  index: -1
+Scatter/Scatter_Text_Ref_00010
+  rotate: true
+  xy: 955, 575
+  size: 39, 35
+  orig: 188, 158
+  offset: 138, 16
+  index: -1
+Scatter/Scatter_Text_Ref_00011
+  rotate: false
+  xy: 968, 967
+  size: 34, 35
+  orig: 188, 158
+  offset: 143, 16
+  index: -1
+Scatter/Scatter_Text_Ref_00012
+  rotate: false
+  xy: 646, 113
+  size: 25, 35
+  orig: 188, 158
+  offset: 152, 16
+  index: -1
+Scatter/Spark_2
+  rotate: false
+  xy: 459, 752
+  size: 250, 250
+  orig: 250, 250
+  offset: 0, 0
+  index: -1

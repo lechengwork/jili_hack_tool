@@ -1,0 +1,46 @@
+{
+  "platform_id": 1843,
+  "platform_id_source": "user supplied PM batch screenshot 2026-12-03",
+  "jili_game_id": 588,
+  "aggregate_game_id": "111000588",
+  "name": "3 Super Ace",
+  "verified_at": "2026-12-03",
+  "capture_currency": "THB",
+  "capture_account": {
+    "sub_agent": "try2",
+    "player_id": "player001",
+    "source": "user specified 2026-12-03"
+  },
+  "evidence": [
+    {
+      "source": "authenticated THB GetGameList",
+      "record": {
+        "id": "111000588",
+        "game_platform": "JILI",
+        "game_name_mm": "3 Super Ace",
+        "game_name_en": "3 Super Ace",
+        "game_name_ch": "3 超级王牌",
+        "game_name_th": "3 Super Ace",
+        "game_name_vn": "3 Super Ace",
+        "game_type": 4,
+        "game_no": "588",
+        "popular_game": false,
+        "enable_column": true,
+        "new_game": false,
+        "recommend_game": false,
+        "icon": "https://storage.googleapis.com/assets_jf/icons/en-us/111000588.png",
+        "create_datetime": "2026-03-27T13:19:31+08:00",
+        "update_datetime": "2026-03-30T16:52:40+08:00"
+      }
+    },
+    {
+      "source": "fresh THB LoginGame",
+      "origin": "https://uat-wbgame.jlfafafa3.com",
+      "path": "/fullhouse9/",
+      "query_gameID": "588"
+    }
+  ],
+  "capture_status": "not started",
+  "math_status": "original customProto extracted: 7 messages/21 synthetic codec comparisons; full outer application payload and real SPIN verification pending",
+  "asset_status": "entry and bundle config only; full metadata audit pending"
+}

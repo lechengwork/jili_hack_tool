@@ -1,0 +1,22 @@
+# Gold Mine Express／淘金快車 — JILI644／平台1842
+
+指定 THB try2/player001；不得使用機率團隊保留的 tryplayer004brl。當前原始 gameID、入口 `/gme/` 與已驗章 THB 初始化均已核對。
+
+逐局結果在 `math/<原始單號>.json`，真正完整輸入在 `request_math/`，證據在 `math_provenance/`。本款 `math_644.proto`、`math_schema.json`、`math_adapter.py` 提供雙向轉換；`gme_644.proto`／`protocol_schema.json` 是原始 gmeProto 八個訊息、41欄位，不套用696、588或859的盤面／倍率／模式語意。
+
+`data` 是原始 SpinAck，包含完整 RoundQueue、FreeTotalWin、TotalWin、RTP、RID、LID。各 RoundInfo 保留 PlateSymbol／PlateSymbolLog、ColumnFloat 的 PlateNum／PlateNumLog、AwardDataVec、Pots、Trains、Collects、FreeRemainRound／FreeNowRound／FreeTotalRound、各原始 Win 與 MaxFlag。不得將多 RoundQueue、火車／罐子／收集或免費演出壓成單張盤面。原廠 AwardTypeFlag／LastState 等 int32 數值照原樣保留，不猜 enum、倍率或財務換算。
+
+SDK 外層 `f6_bits`、請求 `f1_bits` 保留 wire-type1 的64位原始位元，JSON為十進位字串；尚未完整確認 SDK 型別及財務語意，未將它們猜成餘額／下注或換算金額。f2、f25 保留 bytes 整數陣列，spinReq 為伺服器副本，不保證與真正輸入相同。data.RID／LID 的 int32 與外層 roundIndexV2 分開，不互相替代。
+
+`_wire` 保存原始順序、存在性與未知欄位。`_unknown_fields` 明列尚未確認的 SDK 欄位號、wire type與原始值；保持唯讀，修改時拒絕編碼。已觀察到外層 f3 的8-byte值，未猜成另一財務欄位；不會在 round-trip 靜默遺失。不得移除 sidecar 後宣稱完整保真。uint64／fixed64 字串避免精度損失。
+
+原始 codec 環境 guard 四個值均已由本次瀏覽器取得，含 positive 與 negative 條件。隔離 harness 依原始 protobuf 函式操作契約使用標準 JS helpers，未宣稱混淆 helper 別名逐一在瀏覽器量測；wire encoder／decoder 主體未改。24組獨立 .proto 比對與真實完整 payload round-trip通過；暫存物件的 RoundQueue 盤面修改可往返原始 codec，未知欄位保留／拒絕編輯通過，未更動機率工作檔。
+
+每筆成功 SPIN 驗章、原始 SpinAck codec／完整應用層及請求 byte round-trip 通過後即時原子寫入 math。不覆蓋機率團隊改過的同單號檔，衝突保留在私人 session。首場診斷由被動 watcher 補即時輸出；原始 capture_status 的 BLOCKED 診斷計數不等於實際 adapter 錯誤，以 live_math_status及正式重驗收據為準。下一場 `./webcapture.sh 644` 已內建即時匯出。
+
+每次登入使用新URL及獨立 session／隨機值／金鑰，私人URL、GRV、金鑰及原始封包不交付／提交。已知素材清單／HTTP 與離線 replay 已通過，最新畫面範圍見本款 replay_browser_validation.json。任意 computed/dynamic URL、全部隨機演出、SDK 財務語意與 Windows 實機仍未驗收；有限樣本不代表全模式、機率分布或 RTP 驗證。
+
+
+## 2026-12-04 擷取與回放狀態
+
+39 筆 THB math 已完成獨立金鑰重推、驗章及完整請求／應用層 byte round-trip。來源與回放命令見本款 README；math 每次請求熱讀，未知欄位保持唯讀。已知素材清單及全部 3499 個鏡像檔通過真正 replay HTTP，WebP 329/329。原始及即時工作檔未被驗收測試修改。Windows、任意動態 URL 及完整 SDK 財務語意仍未驗收，最新驗收範圍以本節、README 與正式報告為準。

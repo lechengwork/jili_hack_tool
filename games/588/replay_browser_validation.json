@@ -1,0 +1,33 @@
+{
+  "game_id": 588,
+  "validated_at": "2026-12-04",
+  "entry_visible": true,
+  "manual_mock_spin_visible": true,
+  "observed_source_round": "25273-798610-00030588",
+  "evidence_run": "replay/runs/compat-20261204-a",
+  "method": "CUA IAB screenshot and mock server signed response log",
+  "scope": "ordinary spin; each of three visible purchase choices through full 10/10/15 free-spin animation and return/settlement; extra bet spin; not every random outcome or Windows",
+  "captured_special_performances_verified": true,
+  "windows_actual_device": false,
+  "sdk_domain_adapter": "source-pinned, reversible localhost SDK derivative; original static sources unchanged; no Date patch",
+  "real_upstream_access": false,
+  "visible_extra_bet_spin_verified": true,
+  "evidence_mode_run": "replay/runs/modes-20261204-a",
+  "observed_settlement_displays": [
+    81.45,
+    151.2,
+    344.85
+  ],
+  "settlement_scope": "display evidence only; no inference of financial normalization",
+  "mode_server_spins": 4,
+  "mode_server_unsupported": 0,
+  "missing_assets": [],
+  "missing_nonasset_services": [
+    "/rankingservice/user/GetMailList",
+    "/favoriteservice/OnLogin",
+    "/rankingservice/user/GetRankingListV2",
+    "/longhu/GetLonghuListV4"
+  ],
+  "console_scope": "one deprecated-parameters warning; no observed media/resource/runtime failure; offline CSP may block external telemetry",
+  "transport_trace_note": "old runner stored fetch/xhr routing observations under errors; final runner separates transport_diagnostics from actual errors"
+}

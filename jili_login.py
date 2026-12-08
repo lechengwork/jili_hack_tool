@@ -62,6 +62,18 @@ class LoginError(Exception):
         super().__init__(f"code={code} message={message}")
 
 
+def check_account_restrictions(player_id):
+    registry = BASE / "account_registry.json"
+    if not registry.exists():
+        return
+    restrictions = json.loads(registry.read_text(encoding="utf-8")).get(
+        "account_usage_restrictions", [])
+    for restriction in restrictions:
+        if (restriction.get("player_id") == player_id
+                and restriction.get("automation_login_allowed") is False):
+            raise LoginError("account_reserved", "Account is reserved; automated LoginGame is blocked: " + str(player_id))
+
+
 def login(gameid, player_id=None, game_id=None, verbose=True, account=None):
     import requests
 
@@ -85,6 +97,8 @@ def login(gameid, player_id=None, game_id=None, verbose=True, account=None):
         body["player_id"] = player_id
     if game_id:
         body["game_id"] = game_id
+
+    check_account_restrictions(body.get("player_id"))
 
     if "<" in url or any("<" in str(v) for v in headers.values()):
         sys.exit("[錯誤] config.json 的 login 還有沒填的佔位符（<api-host> / <JWT>）")

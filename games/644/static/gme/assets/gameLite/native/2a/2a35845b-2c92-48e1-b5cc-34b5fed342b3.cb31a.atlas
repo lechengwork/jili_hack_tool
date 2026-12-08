@@ -1,0 +1,538 @@
+
+FG_Compliment.png
+size: 1718,1718
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+FG_Compliment/00_Black
+  rotate: false
+  xy: 841, 285
+  size: 48, 48
+  orig: 48, 48
+  offset: 0, 0
+  index: -1
+FG_Compliment/FG_Compliment_Background
+  rotate: false
+  xy: 1, 1003
+  size: 960, 714
+  orig: 960, 714
+  offset: 0, 0
+  index: -1
+FG_Compliment/FG_Compliment_Background02
+  rotate: false
+  xy: 1568, 699
+  size: 96, 96
+  orig: 96, 96
+  offset: 0, 0
+  index: -1
+FG_Compliment/FG_Compliment_Background_light
+  rotate: false
+  xy: 1, 294
+  size: 510, 342
+  orig: 510, 342
+  offset: 0, 0
+  index: -1
+FG_Compliment/FG_Compliment_car
+  rotate: true
+  xy: 1443, 1393
+  size: 324, 211
+  orig: 324, 249
+  offset: 0, 38
+  index: -1
+FG_Compliment/FG_Compliment_car_tires01
+  rotate: false
+  xy: 1568, 499
+  size: 67, 102
+  orig: 67, 102
+  offset: 0, 0
+  index: -1
+FG_Compliment/FG_Compliment_car_tires02
+  rotate: false
+  xy: 1655, 1517
+  size: 59, 73
+  orig: 59, 73
+  offset: 0, 0
+  index: -1
+FG_Compliment/FG_Compliment_car_tires03
+  rotate: false
+  xy: 1555, 1032
+  size: 76, 86
+  orig: 76, 86
+  offset: 0, 0
+  index: -1
+FG_Compliment/FG_Compliment_ef01
+  rotate: false
+  xy: 990, 521
+  size: 288, 221
+  orig: 288, 221
+  offset: 0, 0
+  index: -1
+FG_Compliment/car02
+  rotate: false
+  xy: 655, 570
+  size: 334, 432
+  orig: 538, 538
+  offset: 102, 54
+  index: -1
+FG_Compliment/gold_01
+  rotate: false
+  xy: 1, 4
+  size: 291, 84
+  orig: 291, 84
+  offset: 0, 0
+  index: -1
+FG_Compliment/gold_02
+  rotate: true
+  xy: 1196, 98
+  size: 70, 59
+  orig: 71, 61
+  offset: 1, 1
+  index: -1
+FG_Compliment/gold_03
+  rotate: true
+  xy: 785, 25
+  size: 61, 55
+  orig: 62, 56
+  offset: 0, 0
+  index: -1
+FG_Compliment/gold_04
+  rotate: false
+  xy: 1665, 749
+  size: 52, 46
+  orig: 52, 46
+  offset: 0, 0
+  index: -1
+FG_Compliment/gold_05
+  rotate: false
+  xy: 1639, 464
+  size: 43, 34
+  orig: 45, 36
+  offset: 1, 1
+  index: -1
+FG_Compliment/gold_06
+  rotate: true
+  xy: 1357, 23
+  size: 65, 63
+  orig: 66, 64
+  offset: 1, 1
+  index: -1
+FG_Compliment/gold_07
+  rotate: false
+  xy: 1256, 99
+  size: 61, 55
+  orig: 62, 57
+  offset: 0, 1
+  index: -1
+FG_Compliment/gold_08
+  rotate: true
+  xy: 1625, 116
+  size: 57, 64
+  orig: 57, 64
+  offset: 0, 0
+  index: -1
+FG_Compliment/gold_09
+  rotate: true
+  xy: 512, 300
+  size: 47, 61
+  orig: 47, 61
+  offset: 0, 0
+  index: -1
+FG_Compliment/gold_10
+  rotate: false
+  xy: 1188, 13
+  size: 82, 84
+  orig: 83, 84
+  offset: 1, 0
+  index: -1
+FG_Compliment/gold_11
+  rotate: false
+  xy: 1549, 142
+  size: 75, 76
+  orig: 75, 78
+  offset: 0, 1
+  index: -1
+FG_Compliment/gold_12
+  rotate: true
+  xy: 1625, 174
+  size: 73, 58
+  orig: 73, 58
+  offset: 0, 0
+  index: -1
+FG_Compliment/gold_13
+  rotate: true
+  xy: 1488, 219
+  size: 234, 114
+  orig: 234, 114
+  offset: 0, 0
+  index: -1
+FG_Compliment/gold_14
+  rotate: true
+  xy: 1655, 1653
+  size: 64, 62
+  orig: 65, 63
+  offset: 1, 1
+  index: -1
+FG_Compliment/gold_15
+  rotate: false
+  xy: 293, 8
+  size: 95, 80
+  orig: 96, 81
+  offset: 1, 0
+  index: -1
+FG_Compliment/gold_16
+  rotate: true
+  xy: 1680, 867
+  size: 40, 37
+  orig: 41, 38
+  offset: 0, 1
+  index: -1
+FG_Compliment/gold_17
+  rotate: false
+  xy: 1568, 454
+  size: 70, 44
+  orig: 70, 44
+  offset: 0, 0
+  index: -1
+FG_Compliment/gold_18
+  rotate: true
+  xy: 841, 1
+  size: 41, 35
+  orig: 41, 35
+  offset: 0, 0
+  index: -1
+FG_Compliment/gold_19
+  rotate: true
+  xy: 947, 526
+  size: 43, 40
+  orig: 43, 40
+  offset: 0, 0
+  index: -1
+FG_Compliment/gold_20
+  rotate: true
+  xy: 1655, 1393
+  size: 49, 41
+  orig: 49, 41
+  offset: 0, 0
+  index: -1
+FG_Compliment/gold_21
+  rotate: true
+  xy: 1680, 827
+  size: 39, 37
+  orig: 39, 37
+  offset: 0, 0
+  index: -1
+FG_Compliment/gold_22
+  rotate: false
+  xy: 1665, 703
+  size: 46, 45
+  orig: 46, 45
+  offset: 0, 0
+  index: -1
+FG_Compliment/gold_23
+  rotate: false
+  xy: 492, 11
+  size: 90, 77
+  orig: 92, 79
+  offset: 1, 1
+  index: -1
+FG_Compliment/tires/1/FG_Compliment_car_tires01_1
+  rotate: true
+  xy: 389, 21
+  size: 67, 102
+  orig: 67, 102
+  offset: 0, 0
+  index: -1
+FG_Compliment/tires/1/FG_Compliment_car_tires01_2
+  rotate: false
+  xy: 1603, 351
+  size: 67, 102
+  orig: 67, 102
+  offset: 0, 0
+  index: -1
+FG_Compliment/tires/1/FG_Compliment_car_tires01_3
+  rotate: false
+  xy: 1603, 248
+  size: 67, 102
+  orig: 67, 102
+  offset: 0, 0
+  index: -1
+FG_Compliment/tires/1/FG_Compliment_car_tires01_4
+  rotate: false
+  xy: 1636, 499
+  size: 67, 102
+  orig: 67, 102
+  offset: 0, 0
+  index: -1
+FG_Compliment/tires/1/FG_Compliment_car_tires01_5
+  rotate: true
+  xy: 1256, 155
+  size: 67, 102
+  orig: 67, 102
+  offset: 0, 0
+  index: -1
+FG_Compliment/tires/1/FG_Compliment_car_tires01_6
+  rotate: true
+  xy: 1359, 155
+  size: 67, 102
+  orig: 67, 102
+  offset: 0, 0
+  index: -1
+FG_Compliment/tires/2/FG_Compliment_car_tires02_1
+  rotate: false
+  xy: 1196, 169
+  size: 59, 73
+  orig: 59, 73
+  offset: 0, 0
+  index: -1
+FG_Compliment/tires/2/FG_Compliment_car_tires02_2
+  rotate: false
+  xy: 1655, 1443
+  size: 59, 73
+  orig: 59, 73
+  offset: 0, 0
+  index: -1
+FG_Compliment/tires/2/FG_Compliment_car_tires02_3
+  rotate: true
+  xy: 1405, 92
+  size: 59, 73
+  orig: 59, 73
+  offset: 0, 0
+  index: -1
+FG_Compliment/tires/2/FG_Compliment_car_tires02_4
+  rotate: false
+  xy: 1421, 18
+  size: 59, 73
+  orig: 59, 73
+  offset: 0, 0
+  index: -1
+FG_Compliment/tires/2/FG_Compliment_car_tires02_5
+  rotate: false
+  xy: 1481, 78
+  size: 59, 73
+  orig: 59, 73
+  offset: 0, 0
+  index: -1
+FG_Compliment/tires/2/FG_Compliment_car_tires02_6
+  rotate: true
+  xy: 1541, 82
+  size: 59, 73
+  orig: 59, 73
+  offset: 0, 0
+  index: -1
+FG_Compliment/tires/3/FG_Compliment_car_tires03_1
+  rotate: false
+  xy: 1632, 1032
+  size: 67, 86
+  orig: 76, 86
+  offset: 5, 0
+  index: -1
+FG_Compliment/tires/3/FG_Compliment_car_tires03_2
+  rotate: false
+  xy: 583, 1
+  size: 67, 85
+  orig: 76, 86
+  offset: 7, 0
+  index: -1
+FG_Compliment/tires/3/FG_Compliment_car_tires03_3
+  rotate: false
+  xy: 719, 1
+  size: 65, 85
+  orig: 76, 86
+  offset: 6, 1
+  index: -1
+FG_Compliment/tires/3/FG_Compliment_car_tires03_4
+  rotate: true
+  xy: 1271, 23
+  size: 65, 85
+  orig: 76, 86
+  offset: 8, 1
+  index: -1
+FG_Compliment/tires/3/FG_Compliment_car_tires03_5
+  rotate: false
+  xy: 651, 1
+  size: 67, 85
+  orig: 76, 86
+  offset: 6, 1
+  index: -1
+FG_Compliment/tires/3/FG_Compliment_car_tires03_6
+  rotate: true
+  xy: 1462, 152
+  size: 66, 86
+  orig: 76, 86
+  offset: 7, 0
+  index: -1
+FX/Add_Flare
+  rotate: false
+  xy: 895, 521
+  size: 51, 48
+  orig: 77, 77
+  offset: 16, 14
+  index: -1
+FX/Add_Noise_Light
+  rotate: false
+  xy: 990, 743
+  size: 288, 288
+  orig: 288, 288
+  offset: 0, 0
+  index: -1
+FX/Add_Particles
+  rotate: false
+  xy: 1279, 743
+  size: 288, 288
+  orig: 288, 288
+  offset: 0, 0
+  index: -1
+FX/Add_Particles0
+  rotate: false
+  xy: 1279, 454
+  size: 288, 288
+  orig: 288, 288
+  offset: 0, 0
+  index: -1
+FX/Add_Ramp_Gradient
+  rotate: false
+  xy: 1568, 602
+  size: 96, 96
+  orig: 96, 96
+  offset: 0, 0
+  index: -1
+FX/Circle_02
+  rotate: false
+  xy: 841, 43
+  size: 230, 230
+  orig: 246, 246
+  offset: 8, 8
+  index: -1
+FX/FX_Radiance_01
+  rotate: false
+  xy: 1318, 89
+  size: 86, 65
+  orig: 86, 65
+  offset: 0, 0
+  index: -1
+FX/FX_Shine_g
+  rotate: false
+  xy: 1655, 1591
+  size: 62, 61
+  orig: 62, 61
+  offset: 0, 0
+  index: -1
+FX/FX_SmallRock
+  rotate: false
+  xy: 1568, 796
+  size: 111, 111
+  orig: 123, 123
+  offset: 7, 8
+  index: -1
+FX/FX_Smoke_3
+  rotate: true
+  xy: 512, 348
+  size: 288, 121
+  orig: 288, 121
+  offset: 0, 0
+  index: -1
+FX/FX_smoke
+  rotate: false
+  xy: 594, 87
+  size: 246, 246
+  orig: 246, 246
+  offset: 0, 0
+  index: -1
+FX/Fx_Scene
+  rotate: false
+  xy: 634, 334
+  size: 260, 235
+  orig: 277, 242
+  offset: 12, 6
+  index: -1
+FX/Glow_1
+  rotate: false
+  xy: 1257, 223
+  size: 230, 230
+  orig: 230, 230
+  offset: 0, 0
+  index: -1
+FX/Point1
+  rotate: false
+  xy: 1679, 1204
+  size: 38, 38
+  orig: 38, 38
+  offset: 0, 0
+  index: -1
+FX/Rainbow_02
+  rotate: false
+  xy: 1072, 13
+  size: 115, 105
+  orig: 123, 123
+  offset: 4, 9
+  index: -1
+FX/Rainbow_03_1_Resize_00
+  rotate: false
+  xy: 962, 1237
+  size: 480, 480
+  orig: 480, 480
+  offset: 0, 0
+  index: -1
+FX/Smoke_2
+  rotate: false
+  xy: 1, 637
+  size: 653, 365
+  orig: 653, 365
+  offset: 0, 0
+  index: -1
+FX/Smoke_3
+  rotate: false
+  xy: 1, 89
+  size: 592, 204
+  orig: 592, 204
+  offset: 0, 0
+  index: -1
+FX/Smoke_3_gold
+  rotate: false
+  xy: 962, 1032
+  size: 592, 204
+  orig: 592, 204
+  offset: 0, 0
+  index: -1
+FX/fx_shine_light
+  rotate: false
+  xy: 1555, 1119
+  size: 123, 123
+  orig: 123, 123
+  offset: 0, 0
+  index: -1
+FX/ray
+  rotate: true
+  xy: 1142, 243
+  size: 277, 114
+  orig: 292, 132
+  offset: 0, 18
+  index: -1
+FX/ring (1)
+  rotate: false
+  xy: 1072, 119
+  size: 123, 123
+  orig: 123, 123
+  offset: 0, 0
+  index: -1
+FX/ring (388)
+  rotate: false
+  xy: 1443, 1243
+  size: 246, 149
+  orig: 246, 246
+  offset: 0, 97
+  index: -1
+FX/smoke02
+  rotate: false
+  xy: 1568, 908
+  size: 123, 123
+  orig: 123, 123
+  offset: 0, 0
+  index: -1
+FX/swirl (222)
+  rotate: false
+  xy: 895, 274
+  size: 246, 246
+  orig: 246, 246
+  offset: 0, 0
+  index: -1

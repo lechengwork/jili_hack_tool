@@ -1,0 +1,21 @@
+{
+  "sha256": "c1f5b9727db4a61d6d68362fae47986cbcb0e7ce56b2571eced86fdfd62f7404",
+  "guard_values": {
+    "G5O": true,
+    "J6M": false,
+    "c3t": true,
+    "q2w": false
+  },
+  "native_aliases": {
+    "Object": "Object",
+    "Array": "Array",
+    "Number": "Number",
+    "parseInt": "parseInt",
+    "Boolean": "Boolean",
+    "String": "String",
+    "TypeError": "TypeError",
+    "isFinite": "isFinite"
+  },
+  "source_session": "20261204-094222-f98d239a",
+  "scope": "Observed original guard values only; no token, URL, key or string table"
+}

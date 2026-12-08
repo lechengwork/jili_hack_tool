@@ -1,0 +1,11 @@
+{
+  "currency": "THB",
+  "brand": "jili",
+  "session": "20261203-140505-67f84e18",
+  "codec_carrier_sha256": "3830c4aeb9ef0be1f135019d1dd24f62ac16c82d209d8affb62342324e37025a",
+  "provider_game_id": 588,
+  "round_id": "2527390117000010588",
+  "payload_sha256": "4272c1d6e647f4b0bcf835ea9b418024929f788e92b279918b360bd777b56521",
+  "signature_verified": true,
+  "complete_payload_roundtrip": true
+}

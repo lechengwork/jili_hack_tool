@@ -1,0 +1,46 @@
+{
+  "platform_id": 1841,
+  "platform_id_source": "user supplied PM batch screenshot 2026-12-03",
+  "jili_game_id": 859,
+  "aggregate_game_id": "111000859",
+  "name": "Fortune Garuda 500 JACKPOT",
+  "verified_at": "2026-12-03",
+  "capture_currency": "THB",
+  "capture_account": {
+    "sub_agent": "try2",
+    "player_id": "player001",
+    "source": "user specified 2026-12-03"
+  },
+  "evidence": [
+    {
+      "source": "authenticated THB GetGameList",
+      "record": {
+        "id": "111000859",
+        "game_platform": "JILI",
+        "game_name_mm": "Fortune Garuda 500 JACKPOT",
+        "game_name_en": "Fortune Garuda 500 JACKPOT",
+        "game_name_ch": "迦罗战神 500 JACKPOT",
+        "game_name_th": "Fortune Garuda 500 JACKPOT",
+        "game_name_vn": "Fortune Garuda 500 JACKPOT",
+        "game_type": 4,
+        "game_no": "859",
+        "popular_game": false,
+        "enable_column": true,
+        "new_game": false,
+        "recommend_game": false,
+        "icon": "https://storage.googleapis.com/assets_jf/icons/en-us/111000859.png",
+        "create_datetime": "2026-11-02T09:35:59+08:00",
+        "update_datetime": "2026-11-30T09:32:57+08:00"
+      }
+    },
+    {
+      "source": "fresh THB LoginGame",
+      "origin": "https://uat-wbgame.jlfafafa3.com",
+      "path": "/fg5jp/",
+      "query_gameID": "859"
+    }
+  ],
+  "capture_status": "not started",
+  "math_status": "codec extraction pending",
+  "asset_status": "entry and bundle config only; full metadata audit pending"
+}

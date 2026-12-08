@@ -1,0 +1,10 @@
+{
+  "ok": true,
+  "tests": [
+    "named Cell.symbol edit changes wire and is accepted by original codec",
+    "whole payload retains an unknown outer SDK field byte-for-byte",
+    "unverified unknown-field edits fail closed"
+  ],
+  "upstream": false,
+  "original_math_files_modified": false
+}

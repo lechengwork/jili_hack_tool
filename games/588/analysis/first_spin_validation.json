@@ -1,0 +1,22 @@
+{
+  "provider_game_id": 588,
+  "currency": "THB",
+  "session": "20261203-140505-67f84e18",
+  "signed_success_spin_responses": 2,
+  "published_unique_rounds": 2,
+  "round_ids": [
+    "2527379861000030588",
+    "2527380405000030588"
+  ],
+  "full_request_roundtrip": true,
+  "full_application_payload_roundtrip": true,
+  "original_AllPlate_codec_verified": true,
+  "request_echo_equals_actual_request": [
+    false,
+    false
+  ],
+  "request_note": "Actual input f25 is retained in request_math; the server echo can omit its content. Each complete frame is verified independently.",
+  "outer_SDK_fields": "f2/f6/request f1/f25 kept neutral; semantics unconfirmed",
+  "source": "real UAT, user-operated spins; no agent wager",
+  "coverage": "initial manual normal spins; special modes and full assets/replay not validated"
+}

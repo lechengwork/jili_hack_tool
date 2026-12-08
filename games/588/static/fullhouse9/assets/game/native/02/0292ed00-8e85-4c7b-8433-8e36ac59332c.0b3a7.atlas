@@ -1,0 +1,216 @@
+
+FG_Declare.png
+size: 1333,1333
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+1px
+  rotate: false
+  xy: 1288, 924
+  size: 1, 1
+  orig: 1, 1
+  offset: 0, 0
+  index: -1
+BG
+  rotate: false
+  xy: 2, 530
+  size: 321, 801
+  orig: 321, 801
+  offset: 0, 0
+  index: -1
+FX/BG_Pokers_1
+  rotate: true
+  xy: 1140, 94
+  size: 152, 110
+  orig: 154, 111
+  offset: 1, 1
+  index: -1
+FX/BG_Pokers_2
+  rotate: true
+  xy: 1108, 250
+  size: 154, 150
+  orig: 156, 152
+  offset: 1, 1
+  index: -1
+FX/BG_Pokers_3
+  rotate: true
+  xy: 659, 2
+  size: 112, 81
+  orig: 114, 84
+  offset: 1, 2
+  index: -1
+FX/BrustLight_01
+  rotate: true
+  xy: 633, 403
+  size: 264, 288
+  orig: 272, 300
+  offset: 5, 5
+  index: -1
+FX/BrustLight_03
+  rotate: false
+  xy: 928, 122
+  size: 208, 121
+  orig: 218, 128
+  offset: 5, 3
+  index: -1
+FX/Coin_1
+  rotate: true
+  xy: 308, 286
+  size: 76, 73
+  orig: 77, 73
+  offset: 0, 0
+  index: -1
+FX/Coin_2
+  rotate: false
+  xy: 308, 211
+  size: 70, 71
+  orig: 70, 71
+  offset: 0, 0
+  index: -1
+FX/Coin_3
+  rotate: false
+  xy: 1182, 737
+  size: 80, 80
+  orig: 80, 80
+  offset: 0, 0
+  index: -1
+FX/Flare_02
+  rotate: false
+  xy: 327, 366
+  size: 299, 261
+  orig: 337, 300
+  offset: 13, 7
+  index: -1
+FX/Light_01
+  rotate: false
+  xy: 1188, 664
+  size: 71, 69
+  orig: 76, 76
+  offset: 1, 3
+  index: -1
+FX/Particle_02
+  rotate: false
+  xy: 928, 2
+  size: 148, 116
+  orig: 164, 128
+  offset: 9, 8
+  index: -1
+FX/Particle_03
+  rotate: false
+  xy: 928, 247
+  size: 176, 157
+  orig: 189, 170
+  offset: 9, 1
+  index: -1
+FX/Ray_01
+  rotate: false
+  xy: 2, 59
+  size: 380, 115
+  orig: 380, 117
+  offset: 0, 1
+  index: -1
+FX/Shine_01
+  rotate: false
+  xy: 1080, 65
+  size: 50, 53
+  orig: 61, 63
+  offset: 6, 9
+  index: -1
+LV1_Poker_B
+  rotate: false
+  xy: 2, 178
+  size: 302, 348
+  orig: 302, 378
+  offset: 0, 23
+  index: -1
+LV1_Poker_G
+  rotate: false
+  xy: 327, 983
+  size: 302, 348
+  orig: 302, 378
+  offset: 0, 23
+  index: -1
+LV1_Poker_R
+  rotate: false
+  xy: 327, 631
+  size: 302, 348
+  orig: 302, 378
+  offset: 0, 23
+  index: -1
+LV2_Poker_B
+  rotate: false
+  xy: 633, 671
+  size: 274, 317
+  orig: 274, 317
+  offset: 0, 0
+  index: -1
+LV2_Poker_B2
+  rotate: false
+  xy: 911, 694
+  size: 267, 294
+  orig: 267, 294
+  offset: 0, 0
+  index: -1
+LV2_Poker_G
+  rotate: false
+  xy: 386, 66
+  size: 269, 296
+  orig: 269, 296
+  offset: 0, 0
+  index: -1
+LV2_Poker_R
+  rotate: false
+  xy: 946, 1014
+  size: 274, 317
+  orig: 274, 317
+  offset: 0, 0
+  index: -1
+LV3_Poker_B
+  rotate: false
+  xy: 925, 408
+  size: 259, 282
+  orig: 260, 282
+  offset: 0, 0
+  index: -1
+LV3_Poker_G
+  rotate: false
+  xy: 659, 118
+  size: 265, 281
+  orig: 265, 281
+  offset: 0, 0
+  index: -1
+LV3_Poker_R
+  rotate: false
+  xy: 633, 992
+  size: 309, 339
+  orig: 338, 380
+  offset: 11, 26
+  index: -1
+TM
+  rotate: false
+  xy: 744, 39
+  size: 114, 75
+  orig: 116, 77
+  offset: 1, 1
+  index: -1
+TXT_Multiplier_BG
+  rotate: true
+  xy: 1224, 821
+  size: 510, 60
+  orig: 511, 60
+  offset: 0, 0
+  index: -1
+TXT_Multiplier_X2
+  rotate: false
+  xy: 2, 11
+  size: 404, 44
+  orig: 404, 44
+  offset: 0, 0
+  index: -1
+TXT_Multiplier_X3
+  rotate: true
+  xy: 1288, 929
+  size: 402, 43
+  orig: 402, 44
+  offset: 0, 1
+  index: -1

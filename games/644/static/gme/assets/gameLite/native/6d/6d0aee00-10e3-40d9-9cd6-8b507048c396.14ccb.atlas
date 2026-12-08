@@ -1,0 +1,90 @@
+
+FX.png
+size: 320,320
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+FX/FX_Light_1
+  rotate: false
+  xy: 71, 223
+  size: 120, 57
+  orig: 120, 57
+  offset: 0, 0
+  index: -1
+FX/FX_Light_4
+  rotate: false
+  xy: 2, 145
+  size: 92, 76
+  orig: 92, 76
+  offset: 0, 0
+  index: -1
+FX/FX_Light_4_1
+  rotate: false
+  xy: 2, 63
+  size: 80, 80
+  orig: 80, 80
+  offset: 0, 0
+  index: -1
+FX/FX_Light_6
+  rotate: true
+  xy: 2, 242
+  size: 46, 67
+  orig: 46, 67
+  offset: 0, 0
+  index: -1
+FX/FX_fire_1
+  rotate: true
+  xy: 2, 290
+  size: 28, 136
+  orig: 28, 136
+  offset: 0, 0
+  index: -1
+FX/FX_fire_2_1
+  rotate: true
+  xy: 96, 142
+  size: 64, 222
+  orig: 64, 222
+  offset: 0, 0
+  index: -1
+FX/FX_fire_4_1
+  rotate: true
+  xy: 201, 282
+  size: 36, 59
+  orig: 36, 59
+  offset: 0, 0
+  index: -1
+FX/FX_fire_4_2
+  rotate: true
+  xy: 140, 282
+  size: 36, 59
+  orig: 36, 59
+  offset: 0, 0
+  index: -1
+FX/fx_particles_3
+  rotate: false
+  xy: 193, 208
+  size: 70, 70
+  orig: 70, 70
+  offset: 0, 0
+  index: -1
+FX/fx_particles_3_1
+  rotate: false
+  xy: 262, 280
+  size: 41, 38
+  orig: 41, 38
+  offset: 0, 0
+  index: -1
+FX/fx_particles_4
+  rotate: false
+  xy: 192, 35
+  size: 122, 105
+  orig: 122, 105
+  offset: 0, 0
+  index: -1
+FX/fx_particles_5
+  rotate: true
+  xy: 84, 46
+  size: 94, 106
+  orig: 94, 106
+  offset: 0, 0
+  index: -1

@@ -1,0 +1,16 @@
+{
+  "astarte2/3.6/web-mobile/assets/other/index.cc7c8.js": {
+    "sha256": "2e1708613ed59658a310d433e0c9e02026b4c9ef0a9e8cb7baead18f7ce42979",
+    "root_end": 879,
+    "reader": "S6c.call(o3k)",
+    "replacement": "_j(S6c,o3k)",
+    "date_lock": null
+  },
+  "astarte2/3.6/web-mobile/src/chunks/bundle.83310.js": {
+    "sha256": "30228883611422182d5c9c0f3690b8ade1dc36847c4285c45117f3d816dfbbd1",
+    "root_end": 879,
+    "reader": "q$j.call(o5V)",
+    "replacement": "_j(q$j,o5V)",
+    "date_lock": null
+  }
+}

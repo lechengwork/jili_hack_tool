@@ -1,0 +1,104 @@
+
+FX_Multiplier.png
+size: 496,496
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+FX_Multiplier/Add_Trail_gold
+  rotate: false
+  xy: 264, 51
+  size: 134, 38
+  orig: 150, 50
+  offset: 8, 6
+  index: -1
+FX_Multiplier/FX_Firelight_Red_3
+  rotate: true
+  xy: 412, 230
+  size: 108, 65
+  orig: 111, 69
+  offset: 1, 3
+  index: -1
+FX_Multiplier/FX_Glow
+  rotate: false
+  xy: 463, 453
+  size: 18, 40
+  orig: 40, 40
+  offset: 22, 0
+  index: -1
+FX_Multiplier/FX_Ray_10
+  rotate: true
+  xy: 244, 256
+  size: 82, 166
+  orig: 127, 178
+  offset: 21, 6
+  index: -1
+FX_Multiplier/TX_S1_shua_0010
+  rotate: false
+  xy: 264, 91
+  size: 134, 51
+  orig: 138, 53
+  offset: 3, 1
+  index: -1
+FX_Multiplier/TX_S1_shua_0014
+  rotate: false
+  xy: 226, 5
+  size: 135, 44
+  orig: 138, 50
+  offset: 3, 2
+  index: -1
+FX_Multiplier/TX_S1_shua_0016
+  rotate: false
+  xy: 363, 3
+  size: 130, 46
+  orig: 135, 49
+  offset: 2, 1
+  index: -1
+FX_Multiplier/TX_S1_shua_0018
+  rotate: true
+  xy: 400, 99
+  size: 129, 47
+  orig: 133, 53
+  offset: 2, 1
+  index: -1
+FX_Multiplier/daoguang_2
+  rotate: true
+  xy: 2, 22
+  size: 43, 163
+  orig: 44, 164
+  offset: 1, 0
+  index: -1
+FX_Multiplier/shachen
+  rotate: false
+  xy: 2, 67
+  size: 260, 184
+  orig: 260, 184
+  offset: 0, 0
+  index: -1
+FX_Multiplier/shachen2
+  rotate: false
+  xy: 244, 340
+  size: 217, 153
+  orig: 217, 153
+  offset: 0, 0
+  index: -1
+FX_Multiplier/shak
+  rotate: false
+  xy: 2, 253
+  size: 240, 240
+  orig: 240, 240
+  offset: 0, 0
+  index: -1
+Frame_R_1
+  rotate: false
+  xy: 264, 144
+  size: 127, 110
+  orig: 144, 144
+  offset: 8, 17
+  index: -1
+White
+  rotate: false
+  xy: 167, 9
+  size: 57, 56
+  orig: 80, 80
+  offset: 12, 12
+  index: -1

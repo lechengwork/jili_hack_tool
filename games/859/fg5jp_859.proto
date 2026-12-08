@@ -1,0 +1,65 @@
+syntax = "proto3";
+package fg5jp_859;
+// Current original fg5jpProto field names; no enum meanings inferred.
+
+message Column {
+  repeated int32 Column = 1;
+}
+
+message AwardData {
+  int32 Symbol = 1;
+  int32 Count = 2;
+  int32 Line = 3;
+  double Win = 4;
+}
+
+message SpinAck {
+  repeated Column PlateSymbol = 1;
+  repeated Column PlateNum = 2;
+  Column NudgeReel = 3;
+  int32 NudgeTimes = 4;
+  repeated int32 NudgeAdds = 5;
+  repeated AwardData AwardDataVec = 6;
+  int32 AwardTypeFlag = 7;
+  repeated double WheelResultOdds = 8;
+  repeated double WheelResultMults = 9;
+  double WheelWin = 10;
+  repeated int32 ShowData = 11;
+  repeated int32 Show1Multi = 12;
+  repeated int32 Show3Multi = 13;
+  repeated int32 Show5FakeR3 = 14;
+  repeated double Show6Odds = 15;
+  repeated int32 Show7Multi = 16;
+  repeated int32 SecondShowData = 17;
+  int32 PlateMult = 18;
+  double PlateWin = 19;
+  double BigJPWin = 20;
+  int32 BigJPType = 21;
+  double TotalWin = 22;
+  bool MaxFlag = 23;
+  double RTP = 24;
+  int32 Extra = 25;
+  int32 RID = 26;
+  int32 LID = 27;
+  JPInfo JPPoolBefore = 28;
+}
+
+message GameInfoData {
+  bool ShowExtra = 1;
+  repeated double Mul = 2;
+}
+
+message JPInfo {
+  double GrandFront = 1;
+  double GarudaFront = 2;
+}
+
+message JPNotice {
+  int64 AccountID = 1;
+  int32 ApiID = 2;
+  string NickName = 3;
+  double RatedJPWin = 4;
+  int64 TimeStamp = 5;
+  int32 GameID = 6;
+  int32 JPType = 7;
+}

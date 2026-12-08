@@ -1,0 +1,146 @@
+{
+  "task": "new-game source preparation",
+  "started_at": "2026-12-03T13:32:56+0800",
+  "pid": 3135,
+  "cwd": "/Users/dyson/Downloads/jili_hack_tool",
+  "timeout_seconds": 150,
+  "memory_limit_bytes": 536870912,
+  "concurrency": 1,
+  "platform_id": 1842,
+  "provider_game_id": 644,
+  "name": "Gold Mine Express",
+  "capture_started": false,
+  "math_ready": false,
+  "complete_asset_audit": false,
+  "files": {
+    "gme/index.html": {
+      "url": "https://uat-wbgame.jlfafafa3.com/gme/",
+      "bytes": 46678,
+      "sha256": "e781755770cfefb00a21c8ba9c2b3b84ccdac856a2db6c58d0954cd62afdc149",
+      "mime": "text/html"
+    },
+    "gme/src/polyfills.bundle.5adbf.js": {
+      "url": "https://uat-wbgame.jlfafafa3.com/gme/src/polyfills.bundle.5adbf.js",
+      "bytes": 14750,
+      "sha256": "f1e4ced3322168d6b9915e782e4c1cf1055d75f66f2b38e7fcd60f48cf89082b",
+      "mime": "application/javascript"
+    },
+    "gme/src/system.bundle.692e9.js": {
+      "url": "https://uat-wbgame.jlfafafa3.com/gme/src/system.bundle.692e9.js",
+      "bytes": 12028,
+      "sha256": "f2c184ae5bfab28d52006d71c514f194360c18f51f32de916818973f7e680b07",
+      "mime": "application/javascript"
+    },
+    "gme/src/import-map.f66ce.json": {
+      "url": "https://uat-wbgame.jlfafafa3.com/gme/src/import-map.f66ce.json",
+      "bytes": 46,
+      "sha256": "9b9e06d799450e96c0ab197eefbb28d8f116074a7676332f7bfad7fde51ef22e",
+      "mime": "application/json"
+    },
+    "gme/index.f1882.js": {
+      "url": "https://uat-wbgame.jlfafafa3.com/gme/index.f1882.js",
+      "bytes": 836,
+      "sha256": "9629604ca195a65850fea94eb8b47fab436aad06708977a60708deebe255c707",
+      "mime": "application/javascript"
+    },
+    "gme/application.c3ef0.js": {
+      "url": "https://uat-wbgame.jlfafafa3.com/gme/application.c3ef0.js",
+      "bytes": 5267,
+      "sha256": "0160102f6384f8d5e274e8a9d6b3f0bc162e8abe970db57b6e657cdd1eb0ed7b",
+      "mime": "application/javascript"
+    },
+    "gme/src/settings.4a905.json": {
+      "url": "https://uat-wbgame.jlfafafa3.com/gme/src/settings.4a905.json",
+      "bytes": 33033,
+      "sha256": "691a9f095ee968ce7a0287aead05defc1c89a982ac43bb480d6924ef567e9bd7",
+      "mime": "application/json"
+    },
+    "gme/assets/game/config.b26cd.json": {
+      "url": "https://uat-wbgame.jlfafafa3.com/gme/assets/game/config.b26cd.json",
+      "bytes": 217065,
+      "sha256": "bc169bd6da5363e62f0fd3f9fefce662c7457370ce5a9a661eaa3b8b61c3332b",
+      "mime": "application/json"
+    },
+    "gme/assets/game/index.b26cd.js": {
+      "url": "https://uat-wbgame.jlfafafa3.com/gme/assets/game/index.b26cd.js",
+      "bytes": 591,
+      "sha256": "d1576b1ada1236200f6eebf9b201b26c192638f998a404a5747295d2d298dc80",
+      "mime": "application/javascript"
+    },
+    "gme/assets/gameLite/config.79fd8.json": {
+      "url": "https://uat-wbgame.jlfafafa3.com/gme/assets/gameLite/config.79fd8.json",
+      "bytes": 188679,
+      "sha256": "1505ece8a5f79c1e77ed78737d381e81c27e971afda970230c92c38a2ebadc39",
+      "mime": "application/json"
+    },
+    "gme/assets/gameLite/index.79fd8.js": {
+      "url": "https://uat-wbgame.jlfafafa3.com/gme/assets/gameLite/index.79fd8.js",
+      "bytes": 603,
+      "sha256": "0a15e5d9dc66b3c12964b54140127d4709e229f7ee101a36660e205b99f44f78",
+      "mime": "application/javascript"
+    },
+    "gme/assets/internal/config.41b5e.json": {
+      "url": "https://uat-wbgame.jlfafafa3.com/gme/assets/internal/config.41b5e.json",
+      "bytes": 2740,
+      "sha256": "d8b9a4d55d37040d39e69bf5ed84ab9080e0ff4c137a1b3907741dbe9eb4fb7a",
+      "mime": "application/json"
+    },
+    "gme/assets/internal/index.41b5e.js": {
+      "url": "https://uat-wbgame.jlfafafa3.com/gme/assets/internal/index.41b5e.js",
+      "bytes": 603,
+      "sha256": "3d55f338580aae8f67ca7d0f71dfa8d1460696b7f7a3a93266fc539cda98ea26",
+      "mime": "application/javascript"
+    },
+    "gme/assets/main/config.13619.json": {
+      "url": "https://uat-wbgame.jlfafafa3.com/gme/assets/main/config.13619.json",
+      "bytes": 823,
+      "sha256": "de8c5ff8910d3a201cae2f355152cc0480100892a04319e6673b6ad1c7b20de4",
+      "mime": "application/json"
+    },
+    "gme/assets/main/index.13619.js": {
+      "url": "https://uat-wbgame.jlfafafa3.com/gme/assets/main/index.13619.js",
+      "bytes": 1417907,
+      "sha256": "c1f5b9727db4a61d6d68362fae47986cbcb0e7ce56b2571eced86fdfd62f7404",
+      "mime": "application/javascript"
+    },
+    "gme/assets/main/import/04/04df080e1.77550.json": {
+      "url": "https://uat-wbgame.jlfafafa3.com/gme/assets/main/import/04/04df080e1.77550.json",
+      "bytes": 5636,
+      "sha256": "d1f7f299b8ffb8ae65752311f710504cd1db0702e732a650a714733e2a2da913",
+      "mime": "application/json"
+    }
+  },
+  "login_http_status": 200,
+  "login_code": 0,
+  "login_url_present": true,
+  "returned_host": "uat-wbgame.jlfafafa3.com",
+  "returned_path": "/gme/",
+  "returned_gameID": [
+    "644"
+  ],
+  "origin": "https://uat-wbgame.jlfafafa3.com",
+  "entry_path": "/gme/",
+  "launch_game_id": "644",
+  "currency_configured": "THB",
+  "actual_currency": null,
+  "entry_scripts": [
+    "https://www.googletagmanager.com/gtag/js?id=G-MTXM3DWCZJ",
+    "src/polyfills.bundle.5adbf.js",
+    "src/system.bundle.692e9.js",
+    "src/import-map.f66ce.json"
+  ],
+  "entry_imports": [
+    "./index.f1882.js"
+  ],
+  "status": "entry_sources_saved",
+  "finished_at": "2026-12-03T13:32:57+0800",
+  "bundle_versions": {
+    "game": "b26cd",
+    "gameLite": "79fd8",
+    "internal": "41b5e",
+    "main": "13619"
+  },
+  "codec_source_status": "game bundles saved; schema and extraction pending",
+  "source_preparation_pid": 3156,
+  "source_preparation_finished_at": "2026-12-03T13:33:20+0800"
+}

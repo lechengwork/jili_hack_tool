@@ -1,0 +1,1342 @@
+{
+  "task": "859 exact original import restoration",
+  "started_at": "2026-12-04T10:00:08.817032+08:00",
+  "pid": 18059,
+  "pgid": 18059,
+  "timeout_seconds": 300,
+  "concurrency": 1,
+  "memory_limit_bytes": 536870912,
+  "outcomes": [
+    {
+      "target": "fg5jp/assets/gameLite/import/0f/0f113a496.7a19e.json",
+      "config": "fg5jp/assets/gameLite/config.c150c.json",
+      "uuid": "0f113a496",
+      "version": "7a19e",
+      "extension": ".json",
+      "method": "original config UUID/revision and extensionMap or Cocos JSON default",
+      "status": "restored",
+      "original_url": "https://uat-wbgame.jlfafafa3.com/fg5jp/assets/gameLite/import/0f/0f113a496.7a19e.json",
+      "sha256": "154da4db791261c8bc01436ff8b7f4a6d4f8938af9521208ec8c5e07874f5e80",
+      "bytes": 3557882,
+      "binary_metadata_parsed": true
+    },
+    {
+      "target": "fg5jp/assets/game/import/09/09bce0e3-601a-4d85-961b-2929573f421b.78524.bin",
+      "config": "fg5jp/assets/game/config.c5f89.json",
+      "uuid": "09bce0e3-601a-4d85-961b-2929573f421b",
+      "version": "78524",
+      "extension": ".bin",
+      "original_extension": ".cconb",
+      "downloader_rewrite_evidence": {
+        "engine": "fg5jp/cocos-js/_virtual_cc-CHL0DISL.js",
+        "sha256": "e4ed7cfe21b1a889f2960414073c31a4585a24461ac4f02d6d182453e2ef547c",
+        "operation": "original Cocos downloader prefers .cconb -> .bin, then .cconb fallback"
+      },
+      "method": "original config UUID/revision, extensionMap/default JSON and source-proven Cocos download path",
+      "status": "unresolved",
+      "error": "inconsistent CCON header"
+    },
+    {
+      "target": "fg5jp/assets/game/import/25/255d3a28-6f5e-4674-a8e0-3d07570caea1.fe939.bin",
+      "config": "fg5jp/assets/game/config.c5f89.json",
+      "uuid": "255d3a28-6f5e-4674-a8e0-3d07570caea1",
+      "version": "fe939",
+      "extension": ".bin",
+      "original_extension": ".cconb",
+      "downloader_rewrite_evidence": {
+        "engine": "fg5jp/cocos-js/_virtual_cc-CHL0DISL.js",
+        "sha256": "e4ed7cfe21b1a889f2960414073c31a4585a24461ac4f02d6d182453e2ef547c",
+        "operation": "original Cocos downloader prefers .cconb -> .bin, then .cconb fallback"
+      },
+      "method": "original config UUID/revision, extensionMap/default JSON and source-proven Cocos download path",
+      "status": "unresolved",
+      "error": "inconsistent CCON header"
+    },
+    {
+      "target": "fg5jp/assets/game/import/44/44f6ffad-10e5-4f70-a6f4-b4c8a6a01517.8a2b2.bin",
+      "config": "fg5jp/assets/game/config.c5f89.json",
+      "uuid": "44f6ffad-10e5-4f70-a6f4-b4c8a6a01517",
+      "version": "8a2b2",
+      "extension": ".bin",
+      "original_extension": ".cconb",
+      "downloader_rewrite_evidence": {
+        "engine": "fg5jp/cocos-js/_virtual_cc-CHL0DISL.js",
+        "sha256": "e4ed7cfe21b1a889f2960414073c31a4585a24461ac4f02d6d182453e2ef547c",
+        "operation": "original Cocos downloader prefers .cconb -> .bin, then .cconb fallback"
+      },
+      "method": "original config UUID/revision, extensionMap/default JSON and source-proven Cocos download path",
+      "status": "unresolved",
+      "error": "inconsistent CCON header"
+    },
+    {
+      "target": "fg5jp/assets/game/import/54/54842f92-9ccb-45ba-91de-02ecd51bd3ea.e86ff.bin",
+      "config": "fg5jp/assets/game/config.c5f89.json",
+      "uuid": "54842f92-9ccb-45ba-91de-02ecd51bd3ea",
+      "version": "e86ff",
+      "extension": ".bin",
+      "original_extension": ".cconb",
+      "downloader_rewrite_evidence": {
+        "engine": "fg5jp/cocos-js/_virtual_cc-CHL0DISL.js",
+        "sha256": "e4ed7cfe21b1a889f2960414073c31a4585a24461ac4f02d6d182453e2ef547c",
+        "operation": "original Cocos downloader prefers .cconb -> .bin, then .cconb fallback"
+      },
+      "method": "original config UUID/revision, extensionMap/default JSON and source-proven Cocos download path",
+      "status": "unresolved",
+      "error": "inconsistent CCON header"
+    },
+    {
+      "target": "fg5jp/assets/game/import/57/572fdca9-9f98-4728-ae4a-6a86f1c110ae.bde59.bin",
+      "config": "fg5jp/assets/game/config.c5f89.json",
+      "uuid": "572fdca9-9f98-4728-ae4a-6a86f1c110ae",
+      "version": "bde59",
+      "extension": ".bin",
+      "original_extension": ".cconb",
+      "downloader_rewrite_evidence": {
+        "engine": "fg5jp/cocos-js/_virtual_cc-CHL0DISL.js",
+        "sha256": "e4ed7cfe21b1a889f2960414073c31a4585a24461ac4f02d6d182453e2ef547c",
+        "operation": "original Cocos downloader prefers .cconb -> .bin, then .cconb fallback"
+      },
+      "method": "original config UUID/revision, extensionMap/default JSON and source-proven Cocos download path",
+      "status": "unresolved",
+      "error": "inconsistent CCON header"
+    },
+    {
+      "target": "fg5jp/assets/game/import/6d/6d595abe-5b71-411f-afeb-57a74c9d14e4.cbe9c.bin",
+      "config": "fg5jp/assets/game/config.c5f89.json",
+      "uuid": "6d595abe-5b71-411f-afeb-57a74c9d14e4",
+      "version": "cbe9c",
+      "extension": ".bin",
+      "original_extension": ".cconb",
+      "downloader_rewrite_evidence": {
+        "engine": "fg5jp/cocos-js/_virtual_cc-CHL0DISL.js",
+        "sha256": "e4ed7cfe21b1a889f2960414073c31a4585a24461ac4f02d6d182453e2ef547c",
+        "operation": "original Cocos downloader prefers .cconb -> .bin, then .cconb fallback"
+      },
+      "method": "original config UUID/revision, extensionMap/default JSON and source-proven Cocos download path",
+      "status": "unresolved",
+      "error": "inconsistent CCON header"
+    },
+    {
+      "target": "fg5jp/assets/game/import/7d/7d86bb83-6942-413c-95cb-0babd41df9be.a1a55.bin",
+      "config": "fg5jp/assets/game/config.c5f89.json",
+      "uuid": "7d86bb83-6942-413c-95cb-0babd41df9be",
+      "version": "a1a55",
+      "extension": ".bin",
+      "original_extension": ".cconb",
+      "downloader_rewrite_evidence": {
+        "engine": "fg5jp/cocos-js/_virtual_cc-CHL0DISL.js",
+        "sha256": "e4ed7cfe21b1a889f2960414073c31a4585a24461ac4f02d6d182453e2ef547c",
+        "operation": "original Cocos downloader prefers .cconb -> .bin, then .cconb fallback"
+      },
+      "method": "original config UUID/revision, extensionMap/default JSON and source-proven Cocos download path",
+      "status": "unresolved",
+      "error": "inconsistent CCON header"
+    },
+    {
+      "target": "fg5jp/assets/game/import/b0/b0241e07-38fe-4a05-9f81-36c9905b31e5.b9525.bin",
+      "config": "fg5jp/assets/game/config.c5f89.json",
+      "uuid": "b0241e07-38fe-4a05-9f81-36c9905b31e5",
+      "version": "b9525",
+      "extension": ".bin",
+      "original_extension": ".cconb",
+      "downloader_rewrite_evidence": {
+        "engine": "fg5jp/cocos-js/_virtual_cc-CHL0DISL.js",
+        "sha256": "e4ed7cfe21b1a889f2960414073c31a4585a24461ac4f02d6d182453e2ef547c",
+        "operation": "original Cocos downloader prefers .cconb -> .bin, then .cconb fallback"
+      },
+      "method": "original config UUID/revision, extensionMap/default JSON and source-proven Cocos download path",
+      "status": "unresolved",
+      "error": "inconsistent CCON header"
+    },
+    {
+      "target": "fg5jp/assets/game/import/c0/c0a1e984-185d-4a09-9e5b-de1720504714.cf722.bin",
+      "config": "fg5jp/assets/game/config.c5f89.json",
+      "uuid": "c0a1e984-185d-4a09-9e5b-de1720504714",
+      "version": "cf722",
+      "extension": ".bin",
+      "original_extension": ".cconb",
+      "downloader_rewrite_evidence": {
+        "engine": "fg5jp/cocos-js/_virtual_cc-CHL0DISL.js",
+        "sha256": "e4ed7cfe21b1a889f2960414073c31a4585a24461ac4f02d6d182453e2ef547c",
+        "operation": "original Cocos downloader prefers .cconb -> .bin, then .cconb fallback"
+      },
+      "method": "original config UUID/revision, extensionMap/default JSON and source-proven Cocos download path",
+      "status": "unresolved",
+      "error": "inconsistent CCON header"
+    },
+    {
+      "target": "fg5jp/assets/game/import/dc/dca26819-206b-4e78-971a-d7871b6dddf3.59e89.bin",
+      "config": "fg5jp/assets/game/config.c5f89.json",
+      "uuid": "dca26819-206b-4e78-971a-d7871b6dddf3",
+      "version": "59e89",
+      "extension": ".bin",
+      "original_extension": ".cconb",
+      "downloader_rewrite_evidence": {
+        "engine": "fg5jp/cocos-js/_virtual_cc-CHL0DISL.js",
+        "sha256": "e4ed7cfe21b1a889f2960414073c31a4585a24461ac4f02d6d182453e2ef547c",
+        "operation": "original Cocos downloader prefers .cconb -> .bin, then .cconb fallback"
+      },
+      "method": "original config UUID/revision, extensionMap/default JSON and source-proven Cocos download path",
+      "status": "unresolved",
+      "error": "inconsistent CCON header"
+    },
+    {
+      "target": "fg5jp/assets/game/import/ec/ec3183ba-667f-4387-9001-c1085c09b76e.40668.bin",
+      "config": "fg5jp/assets/game/config.c5f89.json",
+      "uuid": "ec3183ba-667f-4387-9001-c1085c09b76e",
+      "version": "40668",
+      "extension": ".bin",
+      "original_extension": ".cconb",
+      "downloader_rewrite_evidence": {
+        "engine": "fg5jp/cocos-js/_virtual_cc-CHL0DISL.js",
+        "sha256": "e4ed7cfe21b1a889f2960414073c31a4585a24461ac4f02d6d182453e2ef547c",
+        "operation": "original Cocos downloader prefers .cconb -> .bin, then .cconb fallback"
+      },
+      "method": "original config UUID/revision, extensionMap/default JSON and source-proven Cocos download path",
+      "status": "unresolved",
+      "error": "inconsistent CCON header"
+    },
+    {
+      "target": "fg5jp/assets/game/import/ee/eeb58b52-72e4-43a3-aaad-14d95180701b.f71b4.bin",
+      "config": "fg5jp/assets/game/config.c5f89.json",
+      "uuid": "eeb58b52-72e4-43a3-aaad-14d95180701b",
+      "version": "f71b4",
+      "extension": ".bin",
+      "original_extension": ".cconb",
+      "downloader_rewrite_evidence": {
+        "engine": "fg5jp/cocos-js/_virtual_cc-CHL0DISL.js",
+        "sha256": "e4ed7cfe21b1a889f2960414073c31a4585a24461ac4f02d6d182453e2ef547c",
+        "operation": "original Cocos downloader prefers .cconb -> .bin, then .cconb fallback"
+      },
+      "method": "original config UUID/revision, extensionMap/default JSON and source-proven Cocos download path",
+      "status": "unresolved",
+      "error": "inconsistent CCON header"
+    },
+    {
+      "target": "fg5jp/assets/game/import/f9/f9522573-8fb4-433a-9405-3cc9a350e675.4bb50.bin",
+      "config": "fg5jp/assets/game/config.c5f89.json",
+      "uuid": "f9522573-8fb4-433a-9405-3cc9a350e675",
+      "version": "4bb50",
+      "extension": ".bin",
+      "original_extension": ".cconb",
+      "downloader_rewrite_evidence": {
+        "engine": "fg5jp/cocos-js/_virtual_cc-CHL0DISL.js",
+        "sha256": "e4ed7cfe21b1a889f2960414073c31a4585a24461ac4f02d6d182453e2ef547c",
+        "operation": "original Cocos downloader prefers .cconb -> .bin, then .cconb fallback"
+      },
+      "method": "original config UUID/revision, extensionMap/default JSON and source-proven Cocos download path",
+      "status": "unresolved",
+      "error": "inconsistent CCON header"
+    },
+    {
+      "target": "fg5jp/assets/gameLite/import/02/02aa11b4-bf5b-4721-a4a3-a7d3c4c32f8f.320d7.bin",
+      "config": "fg5jp/assets/gameLite/config.c150c.json",
+      "uuid": "02aa11b4-bf5b-4721-a4a3-a7d3c4c32f8f",
+      "version": "320d7",
+      "extension": ".bin",
+      "original_extension": ".cconb",
+      "downloader_rewrite_evidence": {
+        "engine": "fg5jp/cocos-js/_virtual_cc-CHL0DISL.js",
+        "sha256": "e4ed7cfe21b1a889f2960414073c31a4585a24461ac4f02d6d182453e2ef547c",
+        "operation": "original Cocos downloader prefers .cconb -> .bin, then .cconb fallback"
+      },
+      "method": "original config UUID/revision, extensionMap/default JSON and source-proven Cocos download path",
+      "status": "unresolved",
+      "error": "inconsistent CCON header"
+    },
+    {
+      "target": "fg5jp/assets/gameLite/import/03/039bd2ae-2061-4d53-8928-469db02277b5.47b92.bin",
+      "config": "fg5jp/assets/gameLite/config.c150c.json",
+      "uuid": "039bd2ae-2061-4d53-8928-469db02277b5",
+      "version": "47b92",
+      "extension": ".bin",
+      "original_extension": ".cconb",
+      "downloader_rewrite_evidence": {
+        "engine": "fg5jp/cocos-js/_virtual_cc-CHL0DISL.js",
+        "sha256": "e4ed7cfe21b1a889f2960414073c31a4585a24461ac4f02d6d182453e2ef547c",
+        "operation": "original Cocos downloader prefers .cconb -> .bin, then .cconb fallback"
+      },
+      "method": "original config UUID/revision, extensionMap/default JSON and source-proven Cocos download path",
+      "status": "unresolved",
+      "error": "inconsistent CCON header"
+    },
+    {
+      "target": "fg5jp/assets/gameLite/import/09/09e8b7b2-c9c2-42f4-85ce-d23c86243b6a.7a9b7.bin",
+      "config": "fg5jp/assets/gameLite/config.c150c.json",
+      "uuid": "09e8b7b2-c9c2-42f4-85ce-d23c86243b6a",
+      "version": "7a9b7",
+      "extension": ".bin",
+      "original_extension": ".cconb",
+      "downloader_rewrite_evidence": {
+        "engine": "fg5jp/cocos-js/_virtual_cc-CHL0DISL.js",
+        "sha256": "e4ed7cfe21b1a889f2960414073c31a4585a24461ac4f02d6d182453e2ef547c",
+        "operation": "original Cocos downloader prefers .cconb -> .bin, then .cconb fallback"
+      },
+      "method": "original config UUID/revision, extensionMap/default JSON and source-proven Cocos download path",
+      "status": "unresolved",
+      "error": "inconsistent CCON header"
+    },
+    {
+      "target": "fg5jp/assets/gameLite/import/0b/0b472086-d93e-43c4-901f-5e64fc87503e.08cb8.bin",
+      "config": "fg5jp/assets/gameLite/config.c150c.json",
+      "uuid": "0b472086-d93e-43c4-901f-5e64fc87503e",
+      "version": "08cb8",
+      "extension": ".bin",
+      "original_extension": ".cconb",
+      "downloader_rewrite_evidence": {
+        "engine": "fg5jp/cocos-js/_virtual_cc-CHL0DISL.js",
+        "sha256": "e4ed7cfe21b1a889f2960414073c31a4585a24461ac4f02d6d182453e2ef547c",
+        "operation": "original Cocos downloader prefers .cconb -> .bin, then .cconb fallback"
+      },
+      "method": "original config UUID/revision, extensionMap/default JSON and source-proven Cocos download path",
+      "status": "unresolved",
+      "error": "inconsistent CCON header"
+    },
+    {
+      "target": "fg5jp/assets/gameLite/import/0c/0c1ae525-57a8-49c3-81a7-ea2020dae8fa.ac66f.bin",
+      "config": "fg5jp/assets/gameLite/config.c150c.json",
+      "uuid": "0c1ae525-57a8-49c3-81a7-ea2020dae8fa",
+      "version": "ac66f",
+      "extension": ".bin",
+      "original_extension": ".cconb",
+      "downloader_rewrite_evidence": {
+        "engine": "fg5jp/cocos-js/_virtual_cc-CHL0DISL.js",
+        "sha256": "e4ed7cfe21b1a889f2960414073c31a4585a24461ac4f02d6d182453e2ef547c",
+        "operation": "original Cocos downloader prefers .cconb -> .bin, then .cconb fallback"
+      },
+      "method": "original config UUID/revision, extensionMap/default JSON and source-proven Cocos download path",
+      "status": "unresolved",
+      "error": "inconsistent CCON header"
+    },
+    {
+      "target": "fg5jp/assets/gameLite/import/0e/0eb8d765-239e-4b47-a037-e8ef571db1d3.ce842.bin",
+      "config": "fg5jp/assets/gameLite/config.c150c.json",
+      "uuid": "0eb8d765-239e-4b47-a037-e8ef571db1d3",
+      "version": "ce842",
+      "extension": ".bin",
+      "original_extension": ".cconb",
+      "downloader_rewrite_evidence": {
+        "engine": "fg5jp/cocos-js/_virtual_cc-CHL0DISL.js",
+        "sha256": "e4ed7cfe21b1a889f2960414073c31a4585a24461ac4f02d6d182453e2ef547c",
+        "operation": "original Cocos downloader prefers .cconb -> .bin, then .cconb fallback"
+      },
+      "method": "original config UUID/revision, extensionMap/default JSON and source-proven Cocos download path",
+      "status": "unresolved",
+      "error": "inconsistent CCON header"
+    },
+    {
+      "target": "fg5jp/assets/gameLite/import/0f/0fd89e33-f356-4482-bf4f-5d1f7361ea07.a9417.bin",
+      "config": "fg5jp/assets/gameLite/config.c150c.json",
+      "uuid": "0fd89e33-f356-4482-bf4f-5d1f7361ea07",
+      "version": "a9417",
+      "extension": ".bin",
+      "original_extension": ".cconb",
+      "downloader_rewrite_evidence": {
+        "engine": "fg5jp/cocos-js/_virtual_cc-CHL0DISL.js",
+        "sha256": "e4ed7cfe21b1a889f2960414073c31a4585a24461ac4f02d6d182453e2ef547c",
+        "operation": "original Cocos downloader prefers .cconb -> .bin, then .cconb fallback"
+      },
+      "method": "original config UUID/revision, extensionMap/default JSON and source-proven Cocos download path",
+      "status": "unresolved",
+      "error": "inconsistent CCON header"
+    },
+    {
+      "target": "fg5jp/assets/gameLite/import/11/11fe94a6-7071-40b7-862d-248a7c208702.87372.bin",
+      "config": "fg5jp/assets/gameLite/config.c150c.json",
+      "uuid": "11fe94a6-7071-40b7-862d-248a7c208702",
+      "version": "87372",
+      "extension": ".bin",
+      "original_extension": ".cconb",
+      "downloader_rewrite_evidence": {
+        "engine": "fg5jp/cocos-js/_virtual_cc-CHL0DISL.js",
+        "sha256": "e4ed7cfe21b1a889f2960414073c31a4585a24461ac4f02d6d182453e2ef547c",
+        "operation": "original Cocos downloader prefers .cconb -> .bin, then .cconb fallback"
+      },
+      "method": "original config UUID/revision, extensionMap/default JSON and source-proven Cocos download path",
+      "status": "unresolved",
+      "error": "inconsistent CCON header"
+    },
+    {
+      "target": "fg5jp/assets/gameLite/import/12/12ca74c6-f8cf-4c9e-bb63-d9ae990f4916.6364b.bin",
+      "config": "fg5jp/assets/gameLite/config.c150c.json",
+      "uuid": "12ca74c6-f8cf-4c9e-bb63-d9ae990f4916",
+      "version": "6364b",
+      "extension": ".bin",
+      "original_extension": ".cconb",
+      "downloader_rewrite_evidence": {
+        "engine": "fg5jp/cocos-js/_virtual_cc-CHL0DISL.js",
+        "sha256": "e4ed7cfe21b1a889f2960414073c31a4585a24461ac4f02d6d182453e2ef547c",
+        "operation": "original Cocos downloader prefers .cconb -> .bin, then .cconb fallback"
+      },
+      "method": "original config UUID/revision, extensionMap/default JSON and source-proven Cocos download path",
+      "status": "unresolved",
+      "error": "inconsistent CCON header"
+    },
+    {
+      "target": "fg5jp/assets/gameLite/import/13/13767736-19d6-48e3-8df5-6ac5a368ecbc.a08ee.bin",
+      "config": "fg5jp/assets/gameLite/config.c150c.json",
+      "uuid": "13767736-19d6-48e3-8df5-6ac5a368ecbc",
+      "version": "a08ee",
+      "extension": ".bin",
+      "original_extension": ".cconb",
+      "downloader_rewrite_evidence": {
+        "engine": "fg5jp/cocos-js/_virtual_cc-CHL0DISL.js",
+        "sha256": "e4ed7cfe21b1a889f2960414073c31a4585a24461ac4f02d6d182453e2ef547c",
+        "operation": "original Cocos downloader prefers .cconb -> .bin, then .cconb fallback"
+      },
+      "method": "original config UUID/revision, extensionMap/default JSON and source-proven Cocos download path",
+      "status": "unresolved",
+      "error": "inconsistent CCON header"
+    },
+    {
+      "target": "fg5jp/assets/gameLite/import/14/14b5d718-427a-4cdc-b397-db2e6518af47.665f1.bin",
+      "config": "fg5jp/assets/gameLite/config.c150c.json",
+      "uuid": "14b5d718-427a-4cdc-b397-db2e6518af47",
+      "version": "665f1",
+      "extension": ".bin",
+      "original_extension": ".cconb",
+      "downloader_rewrite_evidence": {
+        "engine": "fg5jp/cocos-js/_virtual_cc-CHL0DISL.js",
+        "sha256": "e4ed7cfe21b1a889f2960414073c31a4585a24461ac4f02d6d182453e2ef547c",
+        "operation": "original Cocos downloader prefers .cconb -> .bin, then .cconb fallback"
+      },
+      "method": "original config UUID/revision, extensionMap/default JSON and source-proven Cocos download path",
+      "status": "unresolved",
+      "error": "inconsistent CCON header"
+    },
+    {
+      "target": "fg5jp/assets/gameLite/import/23/23ced498-1bea-44f7-8f3c-0c80fe8d9035.88ce9.bin",
+      "config": "fg5jp/assets/gameLite/config.c150c.json",
+      "uuid": "23ced498-1bea-44f7-8f3c-0c80fe8d9035",
+      "version": "88ce9",
+      "extension": ".bin",
+      "original_extension": ".cconb",
+      "downloader_rewrite_evidence": {
+        "engine": "fg5jp/cocos-js/_virtual_cc-CHL0DISL.js",
+        "sha256": "e4ed7cfe21b1a889f2960414073c31a4585a24461ac4f02d6d182453e2ef547c",
+        "operation": "original Cocos downloader prefers .cconb -> .bin, then .cconb fallback"
+      },
+      "method": "original config UUID/revision, extensionMap/default JSON and source-proven Cocos download path",
+      "status": "unresolved",
+      "error": "inconsistent CCON header"
+    },
+    {
+      "target": "fg5jp/assets/gameLite/import/27/271a70c1-08bc-48a7-aa84-3e8183f624a2.6419a.bin",
+      "config": "fg5jp/assets/gameLite/config.c150c.json",
+      "uuid": "271a70c1-08bc-48a7-aa84-3e8183f624a2",
+      "version": "6419a",
+      "extension": ".bin",
+      "original_extension": ".cconb",
+      "downloader_rewrite_evidence": {
+        "engine": "fg5jp/cocos-js/_virtual_cc-CHL0DISL.js",
+        "sha256": "e4ed7cfe21b1a889f2960414073c31a4585a24461ac4f02d6d182453e2ef547c",
+        "operation": "original Cocos downloader prefers .cconb -> .bin, then .cconb fallback"
+      },
+      "method": "original config UUID/revision, extensionMap/default JSON and source-proven Cocos download path",
+      "status": "unresolved",
+      "error": "inconsistent CCON header"
+    },
+    {
+      "target": "fg5jp/assets/gameLite/import/29/29d4fd2c-5291-43cb-8ddf-631e00074256.0d07c.bin",
+      "config": "fg5jp/assets/gameLite/config.c150c.json",
+      "uuid": "29d4fd2c-5291-43cb-8ddf-631e00074256",
+      "version": "0d07c",
+      "extension": ".bin",
+      "original_extension": ".cconb",
+      "downloader_rewrite_evidence": {
+        "engine": "fg5jp/cocos-js/_virtual_cc-CHL0DISL.js",
+        "sha256": "e4ed7cfe21b1a889f2960414073c31a4585a24461ac4f02d6d182453e2ef547c",
+        "operation": "original Cocos downloader prefers .cconb -> .bin, then .cconb fallback"
+      },
+      "method": "original config UUID/revision, extensionMap/default JSON and source-proven Cocos download path",
+      "status": "unresolved",
+      "error": "inconsistent CCON header"
+    },
+    {
+      "target": "fg5jp/assets/gameLite/import/2f/2f4bf179-410e-41ee-9247-e8e6e0379747.f0028.bin",
+      "config": "fg5jp/assets/gameLite/config.c150c.json",
+      "uuid": "2f4bf179-410e-41ee-9247-e8e6e0379747",
+      "version": "f0028",
+      "extension": ".bin",
+      "original_extension": ".cconb",
+      "downloader_rewrite_evidence": {
+        "engine": "fg5jp/cocos-js/_virtual_cc-CHL0DISL.js",
+        "sha256": "e4ed7cfe21b1a889f2960414073c31a4585a24461ac4f02d6d182453e2ef547c",
+        "operation": "original Cocos downloader prefers .cconb -> .bin, then .cconb fallback"
+      },
+      "method": "original config UUID/revision, extensionMap/default JSON and source-proven Cocos download path",
+      "status": "unresolved",
+      "error": "inconsistent CCON header"
+    },
+    {
+      "target": "fg5jp/assets/gameLite/import/36/368bd07e-4946-460d-bbf0-44d83688931e.49b34.bin",
+      "config": "fg5jp/assets/gameLite/config.c150c.json",
+      "uuid": "368bd07e-4946-460d-bbf0-44d83688931e",
+      "version": "49b34",
+      "extension": ".bin",
+      "original_extension": ".cconb",
+      "downloader_rewrite_evidence": {
+        "engine": "fg5jp/cocos-js/_virtual_cc-CHL0DISL.js",
+        "sha256": "e4ed7cfe21b1a889f2960414073c31a4585a24461ac4f02d6d182453e2ef547c",
+        "operation": "original Cocos downloader prefers .cconb -> .bin, then .cconb fallback"
+      },
+      "method": "original config UUID/revision, extensionMap/default JSON and source-proven Cocos download path",
+      "status": "unresolved",
+      "error": "inconsistent CCON header"
+    },
+    {
+      "target": "fg5jp/assets/gameLite/import/43/43756523-86c6-4a73-948f-b9ad3f603e11.78255.bin",
+      "config": "fg5jp/assets/gameLite/config.c150c.json",
+      "uuid": "43756523-86c6-4a73-948f-b9ad3f603e11",
+      "version": "78255",
+      "extension": ".bin",
+      "original_extension": ".cconb",
+      "downloader_rewrite_evidence": {
+        "engine": "fg5jp/cocos-js/_virtual_cc-CHL0DISL.js",
+        "sha256": "e4ed7cfe21b1a889f2960414073c31a4585a24461ac4f02d6d182453e2ef547c",
+        "operation": "original Cocos downloader prefers .cconb -> .bin, then .cconb fallback"
+      },
+      "method": "original config UUID/revision, extensionMap/default JSON and source-proven Cocos download path",
+      "status": "unresolved",
+      "error": "inconsistent CCON header"
+    },
+    {
+      "target": "fg5jp/assets/gameLite/import/48/48055e96-19dc-4b7d-b358-24f873e4a788.2703b.bin",
+      "config": "fg5jp/assets/gameLite/config.c150c.json",
+      "uuid": "48055e96-19dc-4b7d-b358-24f873e4a788",
+      "version": "2703b",
+      "extension": ".bin",
+      "original_extension": ".cconb",
+      "downloader_rewrite_evidence": {
+        "engine": "fg5jp/cocos-js/_virtual_cc-CHL0DISL.js",
+        "sha256": "e4ed7cfe21b1a889f2960414073c31a4585a24461ac4f02d6d182453e2ef547c",
+        "operation": "original Cocos downloader prefers .cconb -> .bin, then .cconb fallback"
+      },
+      "method": "original config UUID/revision, extensionMap/default JSON and source-proven Cocos download path",
+      "status": "unresolved",
+      "error": "inconsistent CCON header"
+    },
+    {
+      "target": "fg5jp/assets/gameLite/import/59/593f6dd3-3d61-48e2-9d5b-d429e054434f.b9525.bin",
+      "config": "fg5jp/assets/gameLite/config.c150c.json",
+      "uuid": "593f6dd3-3d61-48e2-9d5b-d429e054434f",
+      "version": "b9525",
+      "extension": ".bin",
+      "original_extension": ".cconb",
+      "downloader_rewrite_evidence": {
+        "engine": "fg5jp/cocos-js/_virtual_cc-CHL0DISL.js",
+        "sha256": "e4ed7cfe21b1a889f2960414073c31a4585a24461ac4f02d6d182453e2ef547c",
+        "operation": "original Cocos downloader prefers .cconb -> .bin, then .cconb fallback"
+      },
+      "method": "original config UUID/revision, extensionMap/default JSON and source-proven Cocos download path",
+      "status": "unresolved",
+      "error": "inconsistent CCON header"
+    },
+    {
+      "target": "fg5jp/assets/gameLite/import/69/69fda7ba-79f3-407e-924c-f0561f6af17a.78524.bin",
+      "config": "fg5jp/assets/gameLite/config.c150c.json",
+      "uuid": "69fda7ba-79f3-407e-924c-f0561f6af17a",
+      "version": "78524",
+      "extension": ".bin",
+      "original_extension": ".cconb",
+      "downloader_rewrite_evidence": {
+        "engine": "fg5jp/cocos-js/_virtual_cc-CHL0DISL.js",
+        "sha256": "e4ed7cfe21b1a889f2960414073c31a4585a24461ac4f02d6d182453e2ef547c",
+        "operation": "original Cocos downloader prefers .cconb -> .bin, then .cconb fallback"
+      },
+      "method": "original config UUID/revision, extensionMap/default JSON and source-proven Cocos download path",
+      "status": "unresolved",
+      "error": "inconsistent CCON header"
+    },
+    {
+      "target": "fg5jp/assets/gameLite/import/6e/6e285caf-16c6-4222-9695-bde10d7bb663.26416.bin",
+      "config": "fg5jp/assets/gameLite/config.c150c.json",
+      "uuid": "6e285caf-16c6-4222-9695-bde10d7bb663",
+      "version": "26416",
+      "extension": ".bin",
+      "original_extension": ".cconb",
+      "downloader_rewrite_evidence": {
+        "engine": "fg5jp/cocos-js/_virtual_cc-CHL0DISL.js",
+        "sha256": "e4ed7cfe21b1a889f2960414073c31a4585a24461ac4f02d6d182453e2ef547c",
+        "operation": "original Cocos downloader prefers .cconb -> .bin, then .cconb fallback"
+      },
+      "method": "original config UUID/revision, extensionMap/default JSON and source-proven Cocos download path",
+      "status": "unresolved",
+      "error": "inconsistent CCON header"
+    },
+    {
+      "target": "fg5jp/assets/gameLite/import/73/734bd82d-3dc2-422c-87c5-218129dc4eb0.06e3f.bin",
+      "config": "fg5jp/assets/gameLite/config.c150c.json",
+      "uuid": "734bd82d-3dc2-422c-87c5-218129dc4eb0",
+      "version": "06e3f",
+      "extension": ".bin",
+      "original_extension": ".cconb",
+      "downloader_rewrite_evidence": {
+        "engine": "fg5jp/cocos-js/_virtual_cc-CHL0DISL.js",
+        "sha256": "e4ed7cfe21b1a889f2960414073c31a4585a24461ac4f02d6d182453e2ef547c",
+        "operation": "original Cocos downloader prefers .cconb -> .bin, then .cconb fallback"
+      },
+      "method": "original config UUID/revision, extensionMap/default JSON and source-proven Cocos download path",
+      "status": "unresolved",
+      "error": "inconsistent CCON header"
+    },
+    {
+      "target": "fg5jp/assets/gameLite/import/74/74f94697-3669-44ea-8720-08607820a278.4bb50.bin",
+      "config": "fg5jp/assets/gameLite/config.c150c.json",
+      "uuid": "74f94697-3669-44ea-8720-08607820a278",
+      "version": "4bb50",
+      "extension": ".bin",
+      "original_extension": ".cconb",
+      "downloader_rewrite_evidence": {
+        "engine": "fg5jp/cocos-js/_virtual_cc-CHL0DISL.js",
+        "sha256": "e4ed7cfe21b1a889f2960414073c31a4585a24461ac4f02d6d182453e2ef547c",
+        "operation": "original Cocos downloader prefers .cconb -> .bin, then .cconb fallback"
+      },
+      "method": "original config UUID/revision, extensionMap/default JSON and source-proven Cocos download path",
+      "status": "unresolved",
+      "error": "inconsistent CCON header"
+    },
+    {
+      "target": "fg5jp/assets/gameLite/import/75/75218a07-b2be-4558-89fa-e292da2a735c.cbe9c.bin",
+      "config": "fg5jp/assets/gameLite/config.c150c.json",
+      "uuid": "75218a07-b2be-4558-89fa-e292da2a735c",
+      "version": "cbe9c",
+      "extension": ".bin",
+      "original_extension": ".cconb",
+      "downloader_rewrite_evidence": {
+        "engine": "fg5jp/cocos-js/_virtual_cc-CHL0DISL.js",
+        "sha256": "e4ed7cfe21b1a889f2960414073c31a4585a24461ac4f02d6d182453e2ef547c",
+        "operation": "original Cocos downloader prefers .cconb -> .bin, then .cconb fallback"
+      },
+      "method": "original config UUID/revision, extensionMap/default JSON and source-proven Cocos download path",
+      "status": "unresolved",
+      "error": "inconsistent CCON header"
+    },
+    {
+      "target": "fg5jp/assets/gameLite/import/75/753c59de-97e1-4214-99c2-2498afe2ac1c.8009a.bin",
+      "config": "fg5jp/assets/gameLite/config.c150c.json",
+      "uuid": "753c59de-97e1-4214-99c2-2498afe2ac1c",
+      "version": "8009a",
+      "extension": ".bin",
+      "original_extension": ".cconb",
+      "downloader_rewrite_evidence": {
+        "engine": "fg5jp/cocos-js/_virtual_cc-CHL0DISL.js",
+        "sha256": "e4ed7cfe21b1a889f2960414073c31a4585a24461ac4f02d6d182453e2ef547c",
+        "operation": "original Cocos downloader prefers .cconb -> .bin, then .cconb fallback"
+      },
+      "method": "original config UUID/revision, extensionMap/default JSON and source-proven Cocos download path",
+      "status": "unresolved",
+      "error": "inconsistent CCON header"
+    },
+    {
+      "target": "fg5jp/assets/gameLite/import/77/77b40ebf-3b11-433c-8b3d-bea0723ad5e6.46518.bin",
+      "config": "fg5jp/assets/gameLite/config.c150c.json",
+      "uuid": "77b40ebf-3b11-433c-8b3d-bea0723ad5e6",
+      "version": "46518",
+      "extension": ".bin",
+      "original_extension": ".cconb",
+      "downloader_rewrite_evidence": {
+        "engine": "fg5jp/cocos-js/_virtual_cc-CHL0DISL.js",
+        "sha256": "e4ed7cfe21b1a889f2960414073c31a4585a24461ac4f02d6d182453e2ef547c",
+        "operation": "original Cocos downloader prefers .cconb -> .bin, then .cconb fallback"
+      },
+      "method": "original config UUID/revision, extensionMap/default JSON and source-proven Cocos download path",
+      "status": "unresolved",
+      "error": "inconsistent CCON header"
+    },
+    {
+      "target": "fg5jp/assets/gameLite/import/7a/7a92160e-f8b3-40b3-9421-6234d4afbac8.a1a55.bin",
+      "config": "fg5jp/assets/gameLite/config.c150c.json",
+      "uuid": "7a92160e-f8b3-40b3-9421-6234d4afbac8",
+      "version": "a1a55",
+      "extension": ".bin",
+      "original_extension": ".cconb",
+      "downloader_rewrite_evidence": {
+        "engine": "fg5jp/cocos-js/_virtual_cc-CHL0DISL.js",
+        "sha256": "e4ed7cfe21b1a889f2960414073c31a4585a24461ac4f02d6d182453e2ef547c",
+        "operation": "original Cocos downloader prefers .cconb -> .bin, then .cconb fallback"
+      },
+      "method": "original config UUID/revision, extensionMap/default JSON and source-proven Cocos download path",
+      "status": "unresolved",
+      "error": "inconsistent CCON header"
+    },
+    {
+      "target": "fg5jp/assets/gameLite/import/7f/7f95cae5-d6d0-4099-8aa4-cfc828c7a387.d014a.bin",
+      "config": "fg5jp/assets/gameLite/config.c150c.json",
+      "uuid": "7f95cae5-d6d0-4099-8aa4-cfc828c7a387",
+      "version": "d014a",
+      "extension": ".bin",
+      "original_extension": ".cconb",
+      "downloader_rewrite_evidence": {
+        "engine": "fg5jp/cocos-js/_virtual_cc-CHL0DISL.js",
+        "sha256": "e4ed7cfe21b1a889f2960414073c31a4585a24461ac4f02d6d182453e2ef547c",
+        "operation": "original Cocos downloader prefers .cconb -> .bin, then .cconb fallback"
+      },
+      "method": "original config UUID/revision, extensionMap/default JSON and source-proven Cocos download path",
+      "status": "unresolved",
+      "error": "inconsistent CCON header"
+    },
+    {
+      "target": "fg5jp/assets/gameLite/import/81/81057bb2-6e5a-41aa-8f51-0200cbccb4f5.e86ff.bin",
+      "config": "fg5jp/assets/gameLite/config.c150c.json",
+      "uuid": "81057bb2-6e5a-41aa-8f51-0200cbccb4f5",
+      "version": "e86ff",
+      "extension": ".bin",
+      "original_extension": ".cconb",
+      "downloader_rewrite_evidence": {
+        "engine": "fg5jp/cocos-js/_virtual_cc-CHL0DISL.js",
+        "sha256": "e4ed7cfe21b1a889f2960414073c31a4585a24461ac4f02d6d182453e2ef547c",
+        "operation": "original Cocos downloader prefers .cconb -> .bin, then .cconb fallback"
+      },
+      "method": "original config UUID/revision, extensionMap/default JSON and source-proven Cocos download path",
+      "status": "unresolved",
+      "error": "inconsistent CCON header"
+    },
+    {
+      "target": "fg5jp/assets/gameLite/import/84/84527e5c-c45f-48d2-a40a-ceef3ef363a3.0d358.bin",
+      "config": "fg5jp/assets/gameLite/config.c150c.json",
+      "uuid": "84527e5c-c45f-48d2-a40a-ceef3ef363a3",
+      "version": "0d358",
+      "extension": ".bin",
+      "original_extension": ".cconb",
+      "downloader_rewrite_evidence": {
+        "engine": "fg5jp/cocos-js/_virtual_cc-CHL0DISL.js",
+        "sha256": "e4ed7cfe21b1a889f2960414073c31a4585a24461ac4f02d6d182453e2ef547c",
+        "operation": "original Cocos downloader prefers .cconb -> .bin, then .cconb fallback"
+      },
+      "method": "original config UUID/revision, extensionMap/default JSON and source-proven Cocos download path",
+      "status": "unresolved",
+      "error": "inconsistent CCON header"
+    },
+    {
+      "target": "fg5jp/assets/gameLite/import/88/88f10db3-0fc8-4a4d-86c7-dc426c2e3af3.cf722.bin",
+      "config": "fg5jp/assets/gameLite/config.c150c.json",
+      "uuid": "88f10db3-0fc8-4a4d-86c7-dc426c2e3af3",
+      "version": "cf722",
+      "extension": ".bin",
+      "original_extension": ".cconb",
+      "downloader_rewrite_evidence": {
+        "engine": "fg5jp/cocos-js/_virtual_cc-CHL0DISL.js",
+        "sha256": "e4ed7cfe21b1a889f2960414073c31a4585a24461ac4f02d6d182453e2ef547c",
+        "operation": "original Cocos downloader prefers .cconb -> .bin, then .cconb fallback"
+      },
+      "method": "original config UUID/revision, extensionMap/default JSON and source-proven Cocos download path",
+      "status": "unresolved",
+      "error": "inconsistent CCON header"
+    },
+    {
+      "target": "fg5jp/assets/gameLite/import/8a/8a764431-9b71-4711-a6e6-50ea9b299e60.f71b4.bin",
+      "config": "fg5jp/assets/gameLite/config.c150c.json",
+      "uuid": "8a764431-9b71-4711-a6e6-50ea9b299e60",
+      "version": "f71b4",
+      "extension": ".bin",
+      "original_extension": ".cconb",
+      "downloader_rewrite_evidence": {
+        "engine": "fg5jp/cocos-js/_virtual_cc-CHL0DISL.js",
+        "sha256": "e4ed7cfe21b1a889f2960414073c31a4585a24461ac4f02d6d182453e2ef547c",
+        "operation": "original Cocos downloader prefers .cconb -> .bin, then .cconb fallback"
+      },
+      "method": "original config UUID/revision, extensionMap/default JSON and source-proven Cocos download path",
+      "status": "unresolved",
+      "error": "inconsistent CCON header"
+    },
+    {
+      "target": "fg5jp/assets/gameLite/import/90/907df542-b38b-4ce2-8a01-d7087acd92b6.2c527.bin",
+      "config": "fg5jp/assets/gameLite/config.c150c.json",
+      "uuid": "907df542-b38b-4ce2-8a01-d7087acd92b6",
+      "version": "2c527",
+      "extension": ".bin",
+      "original_extension": ".cconb",
+      "downloader_rewrite_evidence": {
+        "engine": "fg5jp/cocos-js/_virtual_cc-CHL0DISL.js",
+        "sha256": "e4ed7cfe21b1a889f2960414073c31a4585a24461ac4f02d6d182453e2ef547c",
+        "operation": "original Cocos downloader prefers .cconb -> .bin, then .cconb fallback"
+      },
+      "method": "original config UUID/revision, extensionMap/default JSON and source-proven Cocos download path",
+      "status": "unresolved",
+      "error": "inconsistent CCON header"
+    },
+    {
+      "target": "fg5jp/assets/gameLite/import/95/95546c20-2f02-4859-8b75-932b998695c8.9e0f1.bin",
+      "config": "fg5jp/assets/gameLite/config.c150c.json",
+      "uuid": "95546c20-2f02-4859-8b75-932b998695c8",
+      "version": "9e0f1",
+      "extension": ".bin",
+      "original_extension": ".cconb",
+      "downloader_rewrite_evidence": {
+        "engine": "fg5jp/cocos-js/_virtual_cc-CHL0DISL.js",
+        "sha256": "e4ed7cfe21b1a889f2960414073c31a4585a24461ac4f02d6d182453e2ef547c",
+        "operation": "original Cocos downloader prefers .cconb -> .bin, then .cconb fallback"
+      },
+      "method": "original config UUID/revision, extensionMap/default JSON and source-proven Cocos download path",
+      "status": "unresolved",
+      "error": "inconsistent CCON header"
+    },
+    {
+      "target": "fg5jp/assets/gameLite/import/99/9939a8d8-b9dc-46c0-9c8c-292b756ff41a.7d189.bin",
+      "config": "fg5jp/assets/gameLite/config.c150c.json",
+      "uuid": "9939a8d8-b9dc-46c0-9c8c-292b756ff41a",
+      "version": "7d189",
+      "extension": ".bin",
+      "original_extension": ".cconb",
+      "downloader_rewrite_evidence": {
+        "engine": "fg5jp/cocos-js/_virtual_cc-CHL0DISL.js",
+        "sha256": "e4ed7cfe21b1a889f2960414073c31a4585a24461ac4f02d6d182453e2ef547c",
+        "operation": "original Cocos downloader prefers .cconb -> .bin, then .cconb fallback"
+      },
+      "method": "original config UUID/revision, extensionMap/default JSON and source-proven Cocos download path",
+      "status": "unresolved",
+      "error": "inconsistent CCON header"
+    },
+    {
+      "target": "fg5jp/assets/gameLite/import/99/995b81a4-8d0c-4656-a7e1-70da82cbe173.59e89.bin",
+      "config": "fg5jp/assets/gameLite/config.c150c.json",
+      "uuid": "995b81a4-8d0c-4656-a7e1-70da82cbe173",
+      "version": "59e89",
+      "extension": ".bin",
+      "original_extension": ".cconb",
+      "downloader_rewrite_evidence": {
+        "engine": "fg5jp/cocos-js/_virtual_cc-CHL0DISL.js",
+        "sha256": "e4ed7cfe21b1a889f2960414073c31a4585a24461ac4f02d6d182453e2ef547c",
+        "operation": "original Cocos downloader prefers .cconb -> .bin, then .cconb fallback"
+      },
+      "method": "original config UUID/revision, extensionMap/default JSON and source-proven Cocos download path",
+      "status": "unresolved",
+      "error": "inconsistent CCON header"
+    },
+    {
+      "target": "fg5jp/assets/gameLite/import/9b/9b9b20eb-8321-45c3-8f57-d8a9b8640eef.6e990.bin",
+      "config": "fg5jp/assets/gameLite/config.c150c.json",
+      "uuid": "9b9b20eb-8321-45c3-8f57-d8a9b8640eef",
+      "version": "6e990",
+      "extension": ".bin",
+      "original_extension": ".cconb",
+      "downloader_rewrite_evidence": {
+        "engine": "fg5jp/cocos-js/_virtual_cc-CHL0DISL.js",
+        "sha256": "e4ed7cfe21b1a889f2960414073c31a4585a24461ac4f02d6d182453e2ef547c",
+        "operation": "original Cocos downloader prefers .cconb -> .bin, then .cconb fallback"
+      },
+      "method": "original config UUID/revision, extensionMap/default JSON and source-proven Cocos download path",
+      "status": "unresolved",
+      "error": "inconsistent CCON header"
+    },
+    {
+      "target": "fg5jp/assets/gameLite/import/a1/a1265434-e87d-4390-8203-ea2ee97adb6c.e3208.bin",
+      "config": "fg5jp/assets/gameLite/config.c150c.json",
+      "uuid": "a1265434-e87d-4390-8203-ea2ee97adb6c",
+      "version": "e3208",
+      "extension": ".bin",
+      "original_extension": ".cconb",
+      "downloader_rewrite_evidence": {
+        "engine": "fg5jp/cocos-js/_virtual_cc-CHL0DISL.js",
+        "sha256": "e4ed7cfe21b1a889f2960414073c31a4585a24461ac4f02d6d182453e2ef547c",
+        "operation": "original Cocos downloader prefers .cconb -> .bin, then .cconb fallback"
+      },
+      "method": "original config UUID/revision, extensionMap/default JSON and source-proven Cocos download path",
+      "status": "unresolved",
+      "error": "inconsistent CCON header"
+    },
+    {
+      "target": "fg5jp/assets/gameLite/import/ab/ab52387f-5a51-4a8d-a191-51054329584a.6e7bf.bin",
+      "config": "fg5jp/assets/gameLite/config.c150c.json",
+      "uuid": "ab52387f-5a51-4a8d-a191-51054329584a",
+      "version": "6e7bf",
+      "extension": ".bin",
+      "original_extension": ".cconb",
+      "downloader_rewrite_evidence": {
+        "engine": "fg5jp/cocos-js/_virtual_cc-CHL0DISL.js",
+        "sha256": "e4ed7cfe21b1a889f2960414073c31a4585a24461ac4f02d6d182453e2ef547c",
+        "operation": "original Cocos downloader prefers .cconb -> .bin, then .cconb fallback"
+      },
+      "method": "original config UUID/revision, extensionMap/default JSON and source-proven Cocos download path",
+      "status": "unresolved",
+      "error": "inconsistent CCON header"
+    },
+    {
+      "target": "fg5jp/assets/gameLite/import/ad/ade9470c-108b-4f63-936d-2c225921f557.222ff.bin",
+      "config": "fg5jp/assets/gameLite/config.c150c.json",
+      "uuid": "ade9470c-108b-4f63-936d-2c225921f557",
+      "version": "222ff",
+      "extension": ".bin",
+      "original_extension": ".cconb",
+      "downloader_rewrite_evidence": {
+        "engine": "fg5jp/cocos-js/_virtual_cc-CHL0DISL.js",
+        "sha256": "e4ed7cfe21b1a889f2960414073c31a4585a24461ac4f02d6d182453e2ef547c",
+        "operation": "original Cocos downloader prefers .cconb -> .bin, then .cconb fallback"
+      },
+      "method": "original config UUID/revision, extensionMap/default JSON and source-proven Cocos download path",
+      "status": "unresolved",
+      "error": "inconsistent CCON header"
+    },
+    {
+      "target": "fg5jp/assets/gameLite/import/b1/b18f7db7-cd38-40e4-8605-3e03b74e3ae8.e7bf5.bin",
+      "config": "fg5jp/assets/gameLite/config.c150c.json",
+      "uuid": "b18f7db7-cd38-40e4-8605-3e03b74e3ae8",
+      "version": "e7bf5",
+      "extension": ".bin",
+      "original_extension": ".cconb",
+      "downloader_rewrite_evidence": {
+        "engine": "fg5jp/cocos-js/_virtual_cc-CHL0DISL.js",
+        "sha256": "e4ed7cfe21b1a889f2960414073c31a4585a24461ac4f02d6d182453e2ef547c",
+        "operation": "original Cocos downloader prefers .cconb -> .bin, then .cconb fallback"
+      },
+      "method": "original config UUID/revision, extensionMap/default JSON and source-proven Cocos download path",
+      "status": "unresolved",
+      "error": "inconsistent CCON header"
+    },
+    {
+      "target": "fg5jp/assets/gameLite/import/b6/b68e1503-68b0-402a-b2b1-5712b3f04823.b27ba.bin",
+      "config": "fg5jp/assets/gameLite/config.c150c.json",
+      "uuid": "b68e1503-68b0-402a-b2b1-5712b3f04823",
+      "version": "b27ba",
+      "extension": ".bin",
+      "original_extension": ".cconb",
+      "downloader_rewrite_evidence": {
+        "engine": "fg5jp/cocos-js/_virtual_cc-CHL0DISL.js",
+        "sha256": "e4ed7cfe21b1a889f2960414073c31a4585a24461ac4f02d6d182453e2ef547c",
+        "operation": "original Cocos downloader prefers .cconb -> .bin, then .cconb fallback"
+      },
+      "method": "original config UUID/revision, extensionMap/default JSON and source-proven Cocos download path",
+      "status": "unresolved",
+      "error": "inconsistent CCON header"
+    },
+    {
+      "target": "fg5jp/assets/gameLite/import/b7/b7ce4256-7857-4003-862f-b7224fad84ed.9df93.bin",
+      "config": "fg5jp/assets/gameLite/config.c150c.json",
+      "uuid": "b7ce4256-7857-4003-862f-b7224fad84ed",
+      "version": "9df93",
+      "extension": ".bin",
+      "original_extension": ".cconb",
+      "downloader_rewrite_evidence": {
+        "engine": "fg5jp/cocos-js/_virtual_cc-CHL0DISL.js",
+        "sha256": "e4ed7cfe21b1a889f2960414073c31a4585a24461ac4f02d6d182453e2ef547c",
+        "operation": "original Cocos downloader prefers .cconb -> .bin, then .cconb fallback"
+      },
+      "method": "original config UUID/revision, extensionMap/default JSON and source-proven Cocos download path",
+      "status": "unresolved",
+      "error": "inconsistent CCON header"
+    },
+    {
+      "target": "fg5jp/assets/gameLite/import/c3/c32771a4-4117-44b8-9db8-33825272217e.a3590.bin",
+      "config": "fg5jp/assets/gameLite/config.c150c.json",
+      "uuid": "c32771a4-4117-44b8-9db8-33825272217e",
+      "version": "a3590",
+      "extension": ".bin",
+      "original_extension": ".cconb",
+      "downloader_rewrite_evidence": {
+        "engine": "fg5jp/cocos-js/_virtual_cc-CHL0DISL.js",
+        "sha256": "e4ed7cfe21b1a889f2960414073c31a4585a24461ac4f02d6d182453e2ef547c",
+        "operation": "original Cocos downloader prefers .cconb -> .bin, then .cconb fallback"
+      },
+      "method": "original config UUID/revision, extensionMap/default JSON and source-proven Cocos download path",
+      "status": "unresolved",
+      "error": "inconsistent CCON header"
+    },
+    {
+      "target": "fg5jp/assets/gameLite/import/c7/c738ec98-bc6d-47b5-b989-6d2fe9e20135.0ce69.bin",
+      "config": "fg5jp/assets/gameLite/config.c150c.json",
+      "uuid": "c738ec98-bc6d-47b5-b989-6d2fe9e20135",
+      "version": "0ce69",
+      "extension": ".bin",
+      "original_extension": ".cconb",
+      "downloader_rewrite_evidence": {
+        "engine": "fg5jp/cocos-js/_virtual_cc-CHL0DISL.js",
+        "sha256": "e4ed7cfe21b1a889f2960414073c31a4585a24461ac4f02d6d182453e2ef547c",
+        "operation": "original Cocos downloader prefers .cconb -> .bin, then .cconb fallback"
+      },
+      "method": "original config UUID/revision, extensionMap/default JSON and source-proven Cocos download path",
+      "status": "unresolved",
+      "error": "inconsistent CCON header"
+    },
+    {
+      "target": "fg5jp/assets/gameLite/import/c8/c8badf1d-f172-4137-9da9-6d12123d9f16.74d71.bin",
+      "config": "fg5jp/assets/gameLite/config.c150c.json",
+      "uuid": "c8badf1d-f172-4137-9da9-6d12123d9f16",
+      "version": "74d71",
+      "extension": ".bin",
+      "original_extension": ".cconb",
+      "downloader_rewrite_evidence": {
+        "engine": "fg5jp/cocos-js/_virtual_cc-CHL0DISL.js",
+        "sha256": "e4ed7cfe21b1a889f2960414073c31a4585a24461ac4f02d6d182453e2ef547c",
+        "operation": "original Cocos downloader prefers .cconb -> .bin, then .cconb fallback"
+      },
+      "method": "original config UUID/revision, extensionMap/default JSON and source-proven Cocos download path",
+      "status": "unresolved",
+      "error": "inconsistent CCON header"
+    },
+    {
+      "target": "fg5jp/assets/gameLite/import/c9/c90d0858-c43f-4985-8c49-86ca98f99084.7d219.bin",
+      "config": "fg5jp/assets/gameLite/config.c150c.json",
+      "uuid": "c90d0858-c43f-4985-8c49-86ca98f99084",
+      "version": "7d219",
+      "extension": ".bin",
+      "original_extension": ".cconb",
+      "downloader_rewrite_evidence": {
+        "engine": "fg5jp/cocos-js/_virtual_cc-CHL0DISL.js",
+        "sha256": "e4ed7cfe21b1a889f2960414073c31a4585a24461ac4f02d6d182453e2ef547c",
+        "operation": "original Cocos downloader prefers .cconb -> .bin, then .cconb fallback"
+      },
+      "method": "original config UUID/revision, extensionMap/default JSON and source-proven Cocos download path",
+      "status": "unresolved",
+      "error": "inconsistent CCON header"
+    },
+    {
+      "target": "fg5jp/assets/gameLite/import/cb/cb0a05bb-9b13-4b9a-af63-ec102a6137b7.40668.bin",
+      "config": "fg5jp/assets/gameLite/config.c150c.json",
+      "uuid": "cb0a05bb-9b13-4b9a-af63-ec102a6137b7",
+      "version": "40668",
+      "extension": ".bin",
+      "original_extension": ".cconb",
+      "downloader_rewrite_evidence": {
+        "engine": "fg5jp/cocos-js/_virtual_cc-CHL0DISL.js",
+        "sha256": "e4ed7cfe21b1a889f2960414073c31a4585a24461ac4f02d6d182453e2ef547c",
+        "operation": "original Cocos downloader prefers .cconb -> .bin, then .cconb fallback"
+      },
+      "method": "original config UUID/revision, extensionMap/default JSON and source-proven Cocos download path",
+      "status": "unresolved",
+      "error": "inconsistent CCON header"
+    },
+    {
+      "target": "fg5jp/assets/gameLite/import/cc/ccb25405-24c5-4965-93de-ff716dc1346c.4d876.bin",
+      "config": "fg5jp/assets/gameLite/config.c150c.json",
+      "uuid": "ccb25405-24c5-4965-93de-ff716dc1346c",
+      "version": "4d876",
+      "extension": ".bin",
+      "original_extension": ".cconb",
+      "downloader_rewrite_evidence": {
+        "engine": "fg5jp/cocos-js/_virtual_cc-CHL0DISL.js",
+        "sha256": "e4ed7cfe21b1a889f2960414073c31a4585a24461ac4f02d6d182453e2ef547c",
+        "operation": "original Cocos downloader prefers .cconb -> .bin, then .cconb fallback"
+      },
+      "method": "original config UUID/revision, extensionMap/default JSON and source-proven Cocos download path",
+      "status": "unresolved",
+      "error": "inconsistent CCON header"
+    },
+    {
+      "target": "fg5jp/assets/gameLite/import/d0/d03a5ab4-0f95-43c8-9bc3-f23c071a581a.2bf5c.bin",
+      "config": "fg5jp/assets/gameLite/config.c150c.json",
+      "uuid": "d03a5ab4-0f95-43c8-9bc3-f23c071a581a",
+      "version": "2bf5c",
+      "extension": ".bin",
+      "original_extension": ".cconb",
+      "downloader_rewrite_evidence": {
+        "engine": "fg5jp/cocos-js/_virtual_cc-CHL0DISL.js",
+        "sha256": "e4ed7cfe21b1a889f2960414073c31a4585a24461ac4f02d6d182453e2ef547c",
+        "operation": "original Cocos downloader prefers .cconb -> .bin, then .cconb fallback"
+      },
+      "method": "original config UUID/revision, extensionMap/default JSON and source-proven Cocos download path",
+      "status": "unresolved",
+      "error": "inconsistent CCON header"
+    },
+    {
+      "target": "fg5jp/assets/gameLite/import/d7/d7761e24-c4c2-44e6-bdbc-551e093e509a.c32d5.bin",
+      "config": "fg5jp/assets/gameLite/config.c150c.json",
+      "uuid": "d7761e24-c4c2-44e6-bdbc-551e093e509a",
+      "version": "c32d5",
+      "extension": ".bin",
+      "original_extension": ".cconb",
+      "downloader_rewrite_evidence": {
+        "engine": "fg5jp/cocos-js/_virtual_cc-CHL0DISL.js",
+        "sha256": "e4ed7cfe21b1a889f2960414073c31a4585a24461ac4f02d6d182453e2ef547c",
+        "operation": "original Cocos downloader prefers .cconb -> .bin, then .cconb fallback"
+      },
+      "method": "original config UUID/revision, extensionMap/default JSON and source-proven Cocos download path",
+      "status": "unresolved",
+      "error": "inconsistent CCON header"
+    },
+    {
+      "target": "fg5jp/assets/gameLite/import/dc/dca445e1-6818-4e59-a31b-9cc203f65281.b2a0f.bin",
+      "config": "fg5jp/assets/gameLite/config.c150c.json",
+      "uuid": "dca445e1-6818-4e59-a31b-9cc203f65281",
+      "version": "b2a0f",
+      "extension": ".bin",
+      "original_extension": ".cconb",
+      "downloader_rewrite_evidence": {
+        "engine": "fg5jp/cocos-js/_virtual_cc-CHL0DISL.js",
+        "sha256": "e4ed7cfe21b1a889f2960414073c31a4585a24461ac4f02d6d182453e2ef547c",
+        "operation": "original Cocos downloader prefers .cconb -> .bin, then .cconb fallback"
+      },
+      "method": "original config UUID/revision, extensionMap/default JSON and source-proven Cocos download path",
+      "status": "unresolved",
+      "error": "inconsistent CCON header"
+    },
+    {
+      "target": "fg5jp/assets/gameLite/import/de/de2c4796-a8a1-46b1-823c-78a5176ce488.5e7bc.bin",
+      "config": "fg5jp/assets/gameLite/config.c150c.json",
+      "uuid": "de2c4796-a8a1-46b1-823c-78a5176ce488",
+      "version": "5e7bc",
+      "extension": ".bin",
+      "original_extension": ".cconb",
+      "downloader_rewrite_evidence": {
+        "engine": "fg5jp/cocos-js/_virtual_cc-CHL0DISL.js",
+        "sha256": "e4ed7cfe21b1a889f2960414073c31a4585a24461ac4f02d6d182453e2ef547c",
+        "operation": "original Cocos downloader prefers .cconb -> .bin, then .cconb fallback"
+      },
+      "method": "original config UUID/revision, extensionMap/default JSON and source-proven Cocos download path",
+      "status": "unresolved",
+      "error": "inconsistent CCON header"
+    },
+    {
+      "target": "fg5jp/assets/gameLite/import/de/dec2fd72-b9fd-4482-acad-768dd6c27086.8a2b2.bin",
+      "config": "fg5jp/assets/gameLite/config.c150c.json",
+      "uuid": "dec2fd72-b9fd-4482-acad-768dd6c27086",
+      "version": "8a2b2",
+      "extension": ".bin",
+      "original_extension": ".cconb",
+      "downloader_rewrite_evidence": {
+        "engine": "fg5jp/cocos-js/_virtual_cc-CHL0DISL.js",
+        "sha256": "e4ed7cfe21b1a889f2960414073c31a4585a24461ac4f02d6d182453e2ef547c",
+        "operation": "original Cocos downloader prefers .cconb -> .bin, then .cconb fallback"
+      },
+      "method": "original config UUID/revision, extensionMap/default JSON and source-proven Cocos download path",
+      "status": "unresolved",
+      "error": "inconsistent CCON header"
+    },
+    {
+      "target": "fg5jp/assets/gameLite/import/e0/e0b53b05-1f79-4cef-9600-6449aa27eaef.0c7b6.bin",
+      "config": "fg5jp/assets/gameLite/config.c150c.json",
+      "uuid": "e0b53b05-1f79-4cef-9600-6449aa27eaef",
+      "version": "0c7b6",
+      "extension": ".bin",
+      "original_extension": ".cconb",
+      "downloader_rewrite_evidence": {
+        "engine": "fg5jp/cocos-js/_virtual_cc-CHL0DISL.js",
+        "sha256": "e4ed7cfe21b1a889f2960414073c31a4585a24461ac4f02d6d182453e2ef547c",
+        "operation": "original Cocos downloader prefers .cconb -> .bin, then .cconb fallback"
+      },
+      "method": "original config UUID/revision, extensionMap/default JSON and source-proven Cocos download path",
+      "status": "unresolved",
+      "error": "inconsistent CCON header"
+    },
+    {
+      "target": "fg5jp/assets/gameLite/import/e1/e15b15c4-c9f9-4837-8e0b-feb6d148a6ef.063a2.bin",
+      "config": "fg5jp/assets/gameLite/config.c150c.json",
+      "uuid": "e15b15c4-c9f9-4837-8e0b-feb6d148a6ef",
+      "version": "063a2",
+      "extension": ".bin",
+      "original_extension": ".cconb",
+      "downloader_rewrite_evidence": {
+        "engine": "fg5jp/cocos-js/_virtual_cc-CHL0DISL.js",
+        "sha256": "e4ed7cfe21b1a889f2960414073c31a4585a24461ac4f02d6d182453e2ef547c",
+        "operation": "original Cocos downloader prefers .cconb -> .bin, then .cconb fallback"
+      },
+      "method": "original config UUID/revision, extensionMap/default JSON and source-proven Cocos download path",
+      "status": "unresolved",
+      "error": "inconsistent CCON header"
+    },
+    {
+      "target": "fg5jp/assets/gameLite/import/e2/e2d49355-fabc-4087-bda0-15684356ae79.353c2.bin",
+      "config": "fg5jp/assets/gameLite/config.c150c.json",
+      "uuid": "e2d49355-fabc-4087-bda0-15684356ae79",
+      "version": "353c2",
+      "extension": ".bin",
+      "original_extension": ".cconb",
+      "downloader_rewrite_evidence": {
+        "engine": "fg5jp/cocos-js/_virtual_cc-CHL0DISL.js",
+        "sha256": "e4ed7cfe21b1a889f2960414073c31a4585a24461ac4f02d6d182453e2ef547c",
+        "operation": "original Cocos downloader prefers .cconb -> .bin, then .cconb fallback"
+      },
+      "method": "original config UUID/revision, extensionMap/default JSON and source-proven Cocos download path",
+      "status": "unresolved",
+      "error": "inconsistent CCON header"
+    },
+    {
+      "target": "fg5jp/assets/gameLite/import/e2/e2d6bf90-ab6f-4000-ac5c-90e601da5aa9.cb969.bin",
+      "config": "fg5jp/assets/gameLite/config.c150c.json",
+      "uuid": "e2d6bf90-ab6f-4000-ac5c-90e601da5aa9",
+      "version": "cb969",
+      "extension": ".bin",
+      "original_extension": ".cconb",
+      "downloader_rewrite_evidence": {
+        "engine": "fg5jp/cocos-js/_virtual_cc-CHL0DISL.js",
+        "sha256": "e4ed7cfe21b1a889f2960414073c31a4585a24461ac4f02d6d182453e2ef547c",
+        "operation": "original Cocos downloader prefers .cconb -> .bin, then .cconb fallback"
+      },
+      "method": "original config UUID/revision, extensionMap/default JSON and source-proven Cocos download path",
+      "status": "unresolved",
+      "error": "inconsistent CCON header"
+    },
+    {
+      "target": "fg5jp/assets/gameLite/import/e2/e2ee902e-e010-44c9-9025-1c2730f784c7.ef5f1.bin",
+      "config": "fg5jp/assets/gameLite/config.c150c.json",
+      "uuid": "e2ee902e-e010-44c9-9025-1c2730f784c7",
+      "version": "ef5f1",
+      "extension": ".bin",
+      "original_extension": ".cconb",
+      "downloader_rewrite_evidence": {
+        "engine": "fg5jp/cocos-js/_virtual_cc-CHL0DISL.js",
+        "sha256": "e4ed7cfe21b1a889f2960414073c31a4585a24461ac4f02d6d182453e2ef547c",
+        "operation": "original Cocos downloader prefers .cconb -> .bin, then .cconb fallback"
+      },
+      "method": "original config UUID/revision, extensionMap/default JSON and source-proven Cocos download path",
+      "status": "unresolved",
+      "error": "inconsistent CCON header"
+    },
+    {
+      "target": "fg5jp/assets/gameLite/import/e4/e4819aa3-15a6-44fe-8258-f4a29d1719ae.fe571.bin",
+      "config": "fg5jp/assets/gameLite/config.c150c.json",
+      "uuid": "e4819aa3-15a6-44fe-8258-f4a29d1719ae",
+      "version": "fe571",
+      "extension": ".bin",
+      "original_extension": ".cconb",
+      "downloader_rewrite_evidence": {
+        "engine": "fg5jp/cocos-js/_virtual_cc-CHL0DISL.js",
+        "sha256": "e4ed7cfe21b1a889f2960414073c31a4585a24461ac4f02d6d182453e2ef547c",
+        "operation": "original Cocos downloader prefers .cconb -> .bin, then .cconb fallback"
+      },
+      "method": "original config UUID/revision, extensionMap/default JSON and source-proven Cocos download path",
+      "status": "unresolved",
+      "error": "inconsistent CCON header"
+    },
+    {
+      "target": "fg5jp/assets/gameLite/import/e8/e89b6081-8ecd-4c8e-93b7-9fc90892187f.1dfb6.bin",
+      "config": "fg5jp/assets/gameLite/config.c150c.json",
+      "uuid": "e89b6081-8ecd-4c8e-93b7-9fc90892187f",
+      "version": "1dfb6",
+      "extension": ".bin",
+      "original_extension": ".cconb",
+      "downloader_rewrite_evidence": {
+        "engine": "fg5jp/cocos-js/_virtual_cc-CHL0DISL.js",
+        "sha256": "e4ed7cfe21b1a889f2960414073c31a4585a24461ac4f02d6d182453e2ef547c",
+        "operation": "original Cocos downloader prefers .cconb -> .bin, then .cconb fallback"
+      },
+      "method": "original config UUID/revision, extensionMap/default JSON and source-proven Cocos download path",
+      "status": "unresolved",
+      "error": "inconsistent CCON header"
+    },
+    {
+      "target": "fg5jp/assets/gameLite/import/e9/e9c8cf20-a7af-4d68-b020-35ad3c3c79d8.0899d.bin",
+      "config": "fg5jp/assets/gameLite/config.c150c.json",
+      "uuid": "e9c8cf20-a7af-4d68-b020-35ad3c3c79d8",
+      "version": "0899d",
+      "extension": ".bin",
+      "original_extension": ".cconb",
+      "downloader_rewrite_evidence": {
+        "engine": "fg5jp/cocos-js/_virtual_cc-CHL0DISL.js",
+        "sha256": "e4ed7cfe21b1a889f2960414073c31a4585a24461ac4f02d6d182453e2ef547c",
+        "operation": "original Cocos downloader prefers .cconb -> .bin, then .cconb fallback"
+      },
+      "method": "original config UUID/revision, extensionMap/default JSON and source-proven Cocos download path",
+      "status": "unresolved",
+      "error": "inconsistent CCON header"
+    },
+    {
+      "target": "fg5jp/assets/gameLite/import/ea/eacda15a-bd63-4d0b-8c2b-42eba57bf398.408e3.bin",
+      "config": "fg5jp/assets/gameLite/config.c150c.json",
+      "uuid": "eacda15a-bd63-4d0b-8c2b-42eba57bf398",
+      "version": "408e3",
+      "extension": ".bin",
+      "original_extension": ".cconb",
+      "downloader_rewrite_evidence": {
+        "engine": "fg5jp/cocos-js/_virtual_cc-CHL0DISL.js",
+        "sha256": "e4ed7cfe21b1a889f2960414073c31a4585a24461ac4f02d6d182453e2ef547c",
+        "operation": "original Cocos downloader prefers .cconb -> .bin, then .cconb fallback"
+      },
+      "method": "original config UUID/revision, extensionMap/default JSON and source-proven Cocos download path",
+      "status": "unresolved",
+      "error": "inconsistent CCON header"
+    },
+    {
+      "target": "fg5jp/assets/gameLite/import/ed/ed61a626-da21-44ca-802a-393df95435cb.76205.bin",
+      "config": "fg5jp/assets/gameLite/config.c150c.json",
+      "uuid": "ed61a626-da21-44ca-802a-393df95435cb",
+      "version": "76205",
+      "extension": ".bin",
+      "original_extension": ".cconb",
+      "downloader_rewrite_evidence": {
+        "engine": "fg5jp/cocos-js/_virtual_cc-CHL0DISL.js",
+        "sha256": "e4ed7cfe21b1a889f2960414073c31a4585a24461ac4f02d6d182453e2ef547c",
+        "operation": "original Cocos downloader prefers .cconb -> .bin, then .cconb fallback"
+      },
+      "method": "original config UUID/revision, extensionMap/default JSON and source-proven Cocos download path",
+      "status": "unresolved",
+      "error": "inconsistent CCON header"
+    },
+    {
+      "target": "fg5jp/assets/gameLite/import/f3/f377971f-1499-4777-94a9-659bc0aa04db.fe939.bin",
+      "config": "fg5jp/assets/gameLite/config.c150c.json",
+      "uuid": "f377971f-1499-4777-94a9-659bc0aa04db",
+      "version": "fe939",
+      "extension": ".bin",
+      "original_extension": ".cconb",
+      "downloader_rewrite_evidence": {
+        "engine": "fg5jp/cocos-js/_virtual_cc-CHL0DISL.js",
+        "sha256": "e4ed7cfe21b1a889f2960414073c31a4585a24461ac4f02d6d182453e2ef547c",
+        "operation": "original Cocos downloader prefers .cconb -> .bin, then .cconb fallback"
+      },
+      "method": "original config UUID/revision, extensionMap/default JSON and source-proven Cocos download path",
+      "status": "unresolved",
+      "error": "inconsistent CCON header"
+    },
+    {
+      "target": "fg5jp/assets/gameLite/import/f8/f822f57b-96a8-442f-ad63-07d490b34289.cb244.bin",
+      "config": "fg5jp/assets/gameLite/config.c150c.json",
+      "uuid": "f822f57b-96a8-442f-ad63-07d490b34289",
+      "version": "cb244",
+      "extension": ".bin",
+      "original_extension": ".cconb",
+      "downloader_rewrite_evidence": {
+        "engine": "fg5jp/cocos-js/_virtual_cc-CHL0DISL.js",
+        "sha256": "e4ed7cfe21b1a889f2960414073c31a4585a24461ac4f02d6d182453e2ef547c",
+        "operation": "original Cocos downloader prefers .cconb -> .bin, then .cconb fallback"
+      },
+      "method": "original config UUID/revision, extensionMap/default JSON and source-proven Cocos download path",
+      "status": "unresolved",
+      "error": "inconsistent CCON header"
+    },
+    {
+      "target": "fg5jp/assets/gameLite/import/fa/fa789d07-a857-4862-a6f0-4467997b57c2.42ca2.bin",
+      "config": "fg5jp/assets/gameLite/config.c150c.json",
+      "uuid": "fa789d07-a857-4862-a6f0-4467997b57c2",
+      "version": "42ca2",
+      "extension": ".bin",
+      "original_extension": ".cconb",
+      "downloader_rewrite_evidence": {
+        "engine": "fg5jp/cocos-js/_virtual_cc-CHL0DISL.js",
+        "sha256": "e4ed7cfe21b1a889f2960414073c31a4585a24461ac4f02d6d182453e2ef547c",
+        "operation": "original Cocos downloader prefers .cconb -> .bin, then .cconb fallback"
+      },
+      "method": "original config UUID/revision, extensionMap/default JSON and source-proven Cocos download path",
+      "status": "unresolved",
+      "error": "inconsistent CCON header"
+    },
+    {
+      "target": "fg5jp/assets/gameLite/import/fd/fd0eb848-a9bc-49bd-afbd-8d359002c3ca.968bf.bin",
+      "config": "fg5jp/assets/gameLite/config.c150c.json",
+      "uuid": "fd0eb848-a9bc-49bd-afbd-8d359002c3ca",
+      "version": "968bf",
+      "extension": ".bin",
+      "original_extension": ".cconb",
+      "downloader_rewrite_evidence": {
+        "engine": "fg5jp/cocos-js/_virtual_cc-CHL0DISL.js",
+        "sha256": "e4ed7cfe21b1a889f2960414073c31a4585a24461ac4f02d6d182453e2ef547c",
+        "operation": "original Cocos downloader prefers .cconb -> .bin, then .cconb fallback"
+      },
+      "method": "original config UUID/revision, extensionMap/default JSON and source-proven Cocos download path",
+      "status": "unresolved",
+      "error": "inconsistent CCON header"
+    },
+    {
+      "target": "fg5jp/assets/gameLite/import/ff/ff5e98dc-d14d-4076-9be6-58c61320d381.bde59.bin",
+      "config": "fg5jp/assets/gameLite/config.c150c.json",
+      "uuid": "ff5e98dc-d14d-4076-9be6-58c61320d381",
+      "version": "bde59",
+      "extension": ".bin",
+      "original_extension": ".cconb",
+      "downloader_rewrite_evidence": {
+        "engine": "fg5jp/cocos-js/_virtual_cc-CHL0DISL.js",
+        "sha256": "e4ed7cfe21b1a889f2960414073c31a4585a24461ac4f02d6d182453e2ef547c",
+        "operation": "original Cocos downloader prefers .cconb -> .bin, then .cconb fallback"
+      },
+      "method": "original config UUID/revision, extensionMap/default JSON and source-proven Cocos download path",
+      "status": "unresolved",
+      "error": "inconsistent CCON header"
+    }
+  ],
+  "complete_asset_audit": false,
+  "updated_at": "2026-12-04T10:00:12.529566+08:00",
+  "finished_at": "2026-12-04T10:00:12.530655+08:00",
+  "planned_targets": 83,
+  "pending_targets": 0,
+  "all_targets_attempted": true
+}

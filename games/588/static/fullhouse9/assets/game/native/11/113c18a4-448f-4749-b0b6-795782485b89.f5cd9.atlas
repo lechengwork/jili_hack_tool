@@ -1,0 +1,146 @@
+
+Omenn.png
+size: 1016,1016
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+1f_star_7
+  rotate: false
+  xy: 350, 687
+  size: 62, 62
+  orig: 100, 100
+  offset: 18, 20
+  index: -1
+FX_2
+  rotate: false
+  xy: 562, 241
+  size: 168, 166
+  orig: 169, 166
+  offset: 1, 0
+  index: -1
+LV1_Poker_B
+  rotate: true
+  xy: 418, 711
+  size: 300, 346
+  orig: 302, 378
+  offset: 1, 24
+  index: -1
+LV1_Poker_G
+  rotate: true
+  xy: 2, 449
+  size: 300, 346
+  orig: 302, 378
+  offset: 1, 24
+  index: -1
+LV1_Poker_R
+  rotate: true
+  xy: 414, 409
+  size: 300, 346
+  orig: 302, 378
+  offset: 1, 24
+  index: -1
+Light_02
+  rotate: false
+  xy: 147, 12
+  size: 128, 128
+  orig: 128, 128
+  offset: 0, 0
+  index: -1
+SmallSpots_03
+  rotate: true
+  xy: 766, 770
+  size: 241, 245
+  orig: 256, 256
+  offset: 0, 11
+  index: -1
+SmallSpots_03_move
+  rotate: true
+  xy: 766, 529
+  size: 239, 244
+  orig: 244, 261
+  offset: 0, 12
+  index: -1
+b
+  rotate: true
+  xy: 155, 142
+  size: 305, 241
+  orig: 360, 275
+  offset: 27, 16
+  index: -1
+dot
+  rotate: false
+  xy: 1005, 524
+  size: 4, 3
+  orig: 4, 3
+  offset: 0, 0
+  index: -1
+guang0
+  rotate: false
+  xy: 277, 25
+  size: 115, 115
+  orig: 130, 139
+  offset: 6, 12
+  index: -1
+mini_ef_02
+  rotate: false
+  xy: 2, 751
+  size: 414, 260
+  orig: 414, 261
+  offset: 0, 1
+  index: -1
+poker1
+  rotate: false
+  xy: 762, 219
+  size: 241, 308
+  orig: 243, 311
+  offset: 1, 0
+  index: -1
+poker_light
+  rotate: false
+  xy: 2, 225
+  size: 151, 182
+  orig: 151, 189
+  offset: 0, 4
+  index: -1
+scatter_B
+  rotate: false
+  xy: 562, 96
+  size: 143, 143
+  orig: 143, 143
+  offset: 0, 0
+  index: -1
+scatter_B_blur
+  rotate: false
+  xy: 398, 233
+  size: 162, 174
+  orig: 165, 178
+  offset: 1, 2
+  index: -1
+scatter_G
+  rotate: false
+  xy: 707, 74
+  size: 143, 143
+  orig: 143, 143
+  offset: 0, 0
+  index: -1
+scatter_G_blur
+  rotate: true
+  xy: 398, 41
+  size: 176, 158
+  orig: 182, 160
+  offset: 3, 1
+  index: -1
+scatter_R
+  rotate: false
+  xy: 852, 74
+  size: 143, 143
+  orig: 143, 143
+  offset: 0, 0
+  index: -1
+scatter_R_blur
+  rotate: false
+  xy: 2, 29
+  size: 143, 188
+  orig: 143, 192
+  offset: 0, 3
+  index: -1

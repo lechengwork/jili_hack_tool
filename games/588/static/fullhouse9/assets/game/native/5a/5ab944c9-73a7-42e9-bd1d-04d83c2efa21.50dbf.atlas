@@ -1,0 +1,118 @@
+
+FG_Compliment.png
+size: 1314,1314
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+1f_star_7
+  rotate: false
+  xy: 835, 296
+  size: 128, 126
+  orig: 200, 200
+  offset: 35, 38
+  index: -1
+BG
+  rotate: true
+  xy: 2, 266
+  size: 322, 831
+  orig: 322, 831
+  offset: 0, 0
+  index: -1
+Light_02
+  rotate: false
+  xy: 1073, 500
+  size: 128, 128
+  orig: 128, 128
+  offset: 0, 0
+  index: -1
+SmallSpots_02
+  rotate: true
+  xy: 835, 424
+  size: 234, 236
+  orig: 256, 256
+  offset: 9, 11
+  index: -1
+SmallSpots_03
+  rotate: false
+  xy: 644, 660
+  size: 241, 245
+  orig: 256, 256
+  offset: 0, 11
+  index: -1
+coin-1
+  rotate: true
+  xy: 1042, 754
+  size: 151, 132
+  orig: 151, 132
+  offset: 0, 0
+  index: -1
+coin-2
+  rotate: true
+  xy: 1073, 374
+  size: 124, 131
+  orig: 124, 131
+  offset: 0, 0
+  index: -1
+coin-3
+  rotate: true
+  xy: 1203, 507
+  size: 121, 107
+  orig: 121, 107
+  offset: 0, 0
+  index: -1
+coin-4
+  rotate: false
+  xy: 1176, 770
+  size: 136, 135
+  orig: 136, 135
+  offset: 0, 0
+  index: -1
+coin-5
+  rotate: false
+  xy: 1211, 1036
+  size: 90, 121
+  orig: 90, 121
+  offset: 0, 0
+  index: -1
+coin_stack_a
+  rotate: false
+  xy: 887, 681
+  size: 153, 224
+  orig: 155, 226
+  offset: 1, 1
+  index: -1
+coin_stack_s
+  rotate: true
+  xy: 1211, 1159
+  size: 153, 73
+  orig: 155, 75
+  offset: 1, 1
+  index: -1
+fx2
+  rotate: false
+  xy: 2, 590
+  size: 640, 722
+  orig: 642, 1026
+  offset: 1, 219
+  index: -1
+guang0
+  rotate: false
+  xy: 965, 257
+  size: 115, 115
+  orig: 130, 139
+  offset: 6, 12
+  index: -1
+light_s1_o
+  rotate: true
+  xy: 644, 907
+  size: 405, 565
+  orig: 576, 799
+  offset: 86, 117
+  index: -1
+shine1
+  rotate: true
+  xy: 1176, 630
+  size: 138, 129
+  orig: 142, 136
+  offset: 2, 6
+  index: -1

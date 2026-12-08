@@ -112,6 +112,29 @@ def native_metadata(folder, config, root):
     if not format_evidence:
         return result
     imports = dict(zip(config.get('versions', {}).get('import', [])[::2], config.get('versions', {}).get('import', [])[1::2]))
+    # Standalone imports have their own exact revision, outside config.packs.
+    # Read only that revision; never choose a historical neighbour by glob order.
+    for raw_index, revision in imports.items():
+        try:
+            index = int(raw_index)
+            uuid = expand_uuid(config['uuids'][index])
+            file = folder / config.get('importBase', 'import') / uuid[:2] / (uuid + '.' + revision + '.json')
+            if not file.is_file():
+                continue
+            document = json.loads(file.read_text())
+            for name in sorted(set(literal_native_names(document))):
+                result[uuid].append({'native_name': name, 'metadata': file.relative_to(root).as_posix()})
+            for image in image_records(document):
+                for fmt in str(image['fmt']).split('_'):
+                    number = fmt.split('@')[0]
+                    if number.isdigit() and int(number) < len(IMAGE_EXTENSIONS):
+                        ext = IMAGE_EXTENSIONS[int(number)]
+                        if ext in SUPPORTED_IMAGES:
+                            result[uuid].append({'extension': ext, 'metadata': file.relative_to(root).as_posix(),
+                                                 'width': image['w'], 'height': image['h'],
+                                                 'format_evidence': format_evidence})
+        except (ValueError, KeyError, IndexError, TypeError, UnicodeError):
+            continue
     for pack, ids in config.get('packs', {}).items():
         i = config['uuids'].index(pack) if pack in config['uuids'] else None
         version = imports.get(i)

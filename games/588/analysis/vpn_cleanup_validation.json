@@ -1,0 +1,25 @@
+{
+  "network_or_process_mutations": false,
+  "cases": [
+    {
+      "case": "active capture",
+      "vpn_stopped": false,
+      "pass": true
+    },
+    {
+      "case": "idle",
+      "vpn_stopped": true,
+      "pass": true
+    },
+    {
+      "case": "process inspection failure",
+      "vpn_stopped": false,
+      "pass": true
+    },
+    {
+      "case": "preexisting VPN",
+      "vpn_stopped": false,
+      "pass": true
+    }
+  ]
+}

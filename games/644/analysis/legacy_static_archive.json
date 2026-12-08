@@ -1,0 +1,82 @@
+{
+  "scope": "historical source-only prepared static, separated before current THB promotion",
+  "archive": "source_static_legacy_20261203",
+  "copied": false,
+  "files": [
+    {
+      "path": "gme/index.html",
+      "sha256": "99372cebf0a8d48427d43ec7d16a16f821dd15c4cf649377c2fb051f947a9aae",
+      "bytes": 46678
+    },
+    {
+      "path": "gme/index.80295.js",
+      "sha256": "5fd01d0c02017fd37913fdc2625c9366b48c80fbcc5e64ff5a232a324bcc5593",
+      "bytes": 836
+    },
+    {
+      "path": "gme/application.7739c.js",
+      "sha256": "3476053c2c562caa33f480fd7e99d3cec87af0943c6b0df51e190b619e9fd50c",
+      "bytes": 5267
+    },
+    {
+      "path": "gme/assets/gameLite/config.021fc.json",
+      "sha256": "6d0e198b6f76aba79a897af7b3a14cf386573deecbeecb840da36150750e83a4",
+      "bytes": 217100
+    },
+    {
+      "path": "gme/assets/gameLite/index.021fc.js",
+      "sha256": "0a15e5d9dc66b3c12964b54140127d4709e229f7ee101a36660e205b99f44f78",
+      "bytes": 603
+    },
+    {
+      "path": "gme/assets/internal/index.41b5e.js",
+      "sha256": "3d55f338580aae8f67ca7d0f71dfa8d1460696b7f7a3a93266fc539cda98ea26",
+      "bytes": 603
+    },
+    {
+      "path": "gme/assets/internal/config.41b5e.json",
+      "sha256": "d8b9a4d55d37040d39e69bf5ed84ab9080e0ff4c137a1b3907741dbe9eb4fb7a",
+      "bytes": 2740
+    },
+    {
+      "path": "gme/assets/game/config.bde34.json",
+      "sha256": "aebe8aadf9f912faf46fca8ba60df3d42b07f3d0a533a87f6d7e1c00a3beb56a",
+      "bytes": 217063
+    },
+    {
+      "path": "gme/assets/game/index.bde34.js",
+      "sha256": "d1576b1ada1236200f6eebf9b201b26c192638f998a404a5747295d2d298dc80",
+      "bytes": 591
+    },
+    {
+      "path": "gme/assets/main/config.b5191.json",
+      "sha256": "de8c5ff8910d3a201cae2f355152cc0480100892a04319e6673b6ad1c7b20de4",
+      "bytes": 823
+    },
+    {
+      "path": "gme/assets/main/index.b5191.js",
+      "sha256": "024af9ef3e354c43a78f5c53d8025586aa4eeb7367081e3ef6bb91d17a619436",
+      "bytes": 1430270
+    },
+    {
+      "path": "gme/src/polyfills.bundle.5adbf.js",
+      "sha256": "f1e4ced3322168d6b9915e782e4c1cf1055d75f66f2b38e7fcd60f48cf89082b",
+      "bytes": 14750
+    },
+    {
+      "path": "gme/src/import-map.f66ce.json",
+      "sha256": "9b9e06d799450e96c0ab197eefbb28d8f116074a7676332f7bfad7fde51ef22e",
+      "bytes": 46
+    },
+    {
+      "path": "gme/src/settings.cfa27.json",
+      "sha256": "88b77b32debb09b4aedcabbf058ee13824ed13892ac219ad7bdc6ad20ba469e5",
+      "bytes": 33033
+    },
+    {
+      "path": "gme/src/system.bundle.692e9.js",
+      "sha256": "f2c184ae5bfab28d52006d71c514f194360c18f51f32de916818973f7e680b07",
+      "bytes": 12028
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "origin": "https://uat-wbgame.jlfafafa3.com",
+  "files": {
+    "fg5jp": {
+      "sha256": "1da30704517cc873793e60c25a3de4d2d2dccd9b9960044f92ea4f848c82aba1",
+      "bytes": 46091,
+      "url": "https://uat-wbgame.jlfafafa3.com/fg5jp/"
+    }
+  },
+  "reference_only": true,
+  "interchangeability_verified": false,
+  "status": "blocked",
+  "error": "FileExistsError: [Errno 17] File exists: '/Users/dyson/Downloads/jili_hack_tool/games/859/analysis/jili_reference/fg5jp'"
+}

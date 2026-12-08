@@ -1,0 +1,81 @@
+syntax = "proto3";
+package math_644;
+// Original gmeProto plus observed outer fields; SDK wire-type1 kept as raw bits.
+
+message Column {
+  repeated int32 Column = 1;
+}
+
+message ColumnFloat {
+  repeated double Column = 1;
+}
+
+message AwardData {
+  int32 Symbol = 1;
+  int32 Count = 2;
+  int32 Line = 3;
+  double Win = 4;
+}
+
+message SpinAck {
+  repeated RoundInfo RoundQueue = 1;
+  double FreeTotalWin = 2;
+  double TotalWin = 3;
+  double RTP = 4;
+  int32 RID = 5;
+  int32 LID = 6;
+}
+
+message RoundInfo {
+  repeated Column PlateSymbol = 1;
+  repeated Column PlateSymbolLog = 2;
+  repeated ColumnFloat PlateNum = 3;
+  repeated ColumnFloat PlateNumLog = 4;
+  repeated AwardData AwardDataVec = 5;
+  int32 AwardTypeFlag = 6;
+  repeated PotData Pots = 7;
+  repeated TrainData Trains = 8;
+  CollectData Collects = 9;
+  int32 FreeRemainRound = 10;
+  int32 FreeNowRound = 11;
+  int32 FreeTotalRound = 12;
+  double LineWin = 13;
+  double CollectWin = 14;
+  double RoundWin = 15;
+  bool MaxFlag = 16;
+}
+
+message PotData {
+  int32 Pos = 1;
+  int32 Symbol = 2;
+  double Number = 3;
+}
+
+message CollectData {
+  int32 Pos = 1;
+  int32 Symbol = 2;
+  repeated int32 CollectPos = 3;
+  double Amount = 4;
+  double Total = 5;
+}
+
+message TrainData {
+  int32 Pos = 1;
+  int32 Symbol = 2;
+  repeated double MoneyTrain = 3;
+  int32 LastState = 4;
+  double Total = 5;
+}
+
+message SpinRequest {
+  fixed64 f1_bits = 1;
+  bytes f25 = 25;
+}
+
+message SpinResult {
+  SpinAck data = 1;
+  bytes f2 = 2;
+  fixed64 f6_bits = 6;
+  uint64 roundIndexV2 = 20;
+  SpinRequest spinReq = 23;
+}

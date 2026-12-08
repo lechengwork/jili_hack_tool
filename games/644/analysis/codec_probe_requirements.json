@@ -1,0 +1,22 @@
+{
+  "source_relative": "gme/assets/main/index.13619.js",
+  "sha256": "c1f5b9727db4a61d6d68362fae47986cbcb0e7ce56b2571eced86fdfd62f7404",
+  "guard_methods": [
+    "G5O",
+    "J6M",
+    "c3t",
+    "q2w"
+  ],
+  "factory_sha256": "73721e108a41dba0b77a1e3c6820747dc1c22cb0e59d0e40e9777eecacf631b9",
+  "outer_constants_sha256": "1b31900641dbaf05527706d40922101eae22a1dd9f02b2966a06ef47b6e4f710",
+  "helper_contracts": {
+    "w5Fnr1": "Array",
+    "c5SGNP": "TypeError",
+    "n7pPgk": "Object",
+    "W7tOWj": "Number",
+    "h1XE_F": "isFinite",
+    "c0udC1": "String",
+    "k3BOhO": "Boolean"
+  },
+  "helper_contract_scope": "Isolated protobuf harness standard builtins from original function operations; not measured browser alias identities. Original wire encoder/decoder bodies unchanged; independent schema and actual samples required."
+}

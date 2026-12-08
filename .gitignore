@@ -106,3 +106,18 @@ games/*/analysis/original_guards.html
 /providers/**/sessions/
 /providers/**/*.private*
 /providers/**/mock_runtime.jsonl
+
+# 1841/1842/1843 local capture caches and bounded replay runtime.
+games/588/replay/
+games/644/replay/
+games/859/replay/
+games/588/capture_static*/
+games/644/capture_static*/
+games/859/capture_static*/
+games/588/source_static_legacy_*/
+games/644/source_static_legacy_*/
+games/859/source_static_legacy_*/
+games/588/analysis/runs/
+games/644/analysis/runs/
+games/859/analysis/runs/
+games/588/analysis/bounded_lifecycle/

@@ -1,0 +1,146 @@
+{
+  "task": "new-game source preparation",
+  "started_at": "2026-12-03T13:32:19+0800",
+  "pid": 3093,
+  "cwd": "/Users/dyson/Downloads/jili_hack_tool",
+  "timeout_seconds": 150,
+  "memory_limit_bytes": 536870912,
+  "concurrency": 1,
+  "platform_id": 1841,
+  "provider_game_id": 859,
+  "name": "Fortune Garuda 500 JACKPOT",
+  "capture_started": false,
+  "math_ready": false,
+  "complete_asset_audit": false,
+  "files": {
+    "fg5jp/index.html": {
+      "url": "https://uat-wbgame.jlfafafa3.com/fg5jp/",
+      "bytes": 46091,
+      "sha256": "1da30704517cc873793e60c25a3de4d2d2dccd9b9960044f92ea4f848c82aba1",
+      "mime": "text/html; charset=utf-8"
+    },
+    "fg5jp/src/polyfills.bundle.5adbf.js": {
+      "url": "https://uat-wbgame.jlfafafa3.com/fg5jp/src/polyfills.bundle.5adbf.js",
+      "bytes": 14750,
+      "sha256": "f1e4ced3322168d6b9915e782e4c1cf1055d75f66f2b38e7fcd60f48cf89082b",
+      "mime": "text/javascript"
+    },
+    "fg5jp/src/system.bundle.543e6.js": {
+      "url": "https://uat-wbgame.jlfafafa3.com/fg5jp/src/system.bundle.543e6.js",
+      "bytes": 12259,
+      "sha256": "90f192f3b04f7fcb5bba9c15745cdd1a798d9b855f752c5ee7e48bb526dd543d",
+      "mime": "text/javascript"
+    },
+    "fg5jp/src/import-map.03acf.json": {
+      "url": "https://uat-wbgame.jlfafafa3.com/fg5jp/src/import-map.03acf.json",
+      "bytes": 46,
+      "sha256": "30aa4e57773393fa31d14a02f4bcbb1458ac874cf3149895bbb4868afb1db315",
+      "mime": "application/json; charset=utf-8"
+    },
+    "fg5jp/index.f5130.js": {
+      "url": "https://uat-wbgame.jlfafafa3.com/fg5jp/index.f5130.js",
+      "bytes": 824,
+      "sha256": "2b606fdfed339b6eeae35802a47e4e7bb43dd20b4375783a4063fd386eb640f4",
+      "mime": "text/javascript; charset=utf-8"
+    },
+    "fg5jp/application.34439.js": {
+      "url": "https://uat-wbgame.jlfafafa3.com/fg5jp/application.34439.js",
+      "bytes": 3308,
+      "sha256": "73f7bb17bcdb34d26046ac2db2c9f3903280edc7307ac2b33297056167ac0d7f",
+      "mime": "text/javascript; charset=utf-8"
+    },
+    "fg5jp/src/settings.bd366.json": {
+      "url": "https://uat-wbgame.jlfafafa3.com/fg5jp/src/settings.bd366.json",
+      "bytes": 21664,
+      "sha256": "a942a3d4363c9849ebf0ada7449f1aa2b868544fb801e31b633b22db276ed9a5",
+      "mime": "application/json; charset=utf-8"
+    },
+    "fg5jp/assets/game/config.c5f89.json": {
+      "url": "https://uat-wbgame.jlfafafa3.com/fg5jp/assets/game/config.c5f89.json",
+      "bytes": 129112,
+      "sha256": "d886d769e6bcd174b2e4be415c3a83d0a7ac3a90656f9d70b3f6ae80f512340b",
+      "mime": "application/json; charset=utf-8"
+    },
+    "fg5jp/assets/game/index.c5f89.js": {
+      "url": "https://uat-wbgame.jlfafafa3.com/fg5jp/assets/game/index.c5f89.js",
+      "bytes": 153023,
+      "sha256": "f8ccf15ddd10de4c63a3090c30e7dd87e0339a9973b6b527dbceafa0267b7d61",
+      "mime": "text/javascript; charset=utf-8"
+    },
+    "fg5jp/assets/gameLite/config.c150c.json": {
+      "url": "https://uat-wbgame.jlfafafa3.com/fg5jp/assets/gameLite/config.c150c.json",
+      "bytes": 129025,
+      "sha256": "dc4af6dd9ccba26a1c516eb0724d6ecabf8589b17f48ae894959f2aa7fc8d18f",
+      "mime": "application/json; charset=utf-8"
+    },
+    "fg5jp/assets/gameLite/index.c150c.js": {
+      "url": "https://uat-wbgame.jlfafafa3.com/fg5jp/assets/gameLite/index.c150c.js",
+      "bytes": 590,
+      "sha256": "453e86c48e77873dafef71b0fe6a882c48f012ad29fd34cbb121520919ee84ff",
+      "mime": "text/javascript; charset=utf-8"
+    },
+    "fg5jp/assets/internal/config.a34bb.json": {
+      "url": "https://uat-wbgame.jlfafafa3.com/fg5jp/assets/internal/config.a34bb.json",
+      "bytes": 2693,
+      "sha256": "d4282827360445cc9eaeb75e508c9650ee7b21f663f4c569d1c11f02f65c4c8d",
+      "mime": "application/json"
+    },
+    "fg5jp/assets/internal/index.a34bb.js": {
+      "url": "https://uat-wbgame.jlfafafa3.com/fg5jp/assets/internal/index.a34bb.js",
+      "bytes": 8006,
+      "sha256": "41f8a6eca785bc1f21a5909f51644591f421cf83eefc9a685a2a4a52af90311b",
+      "mime": "text/javascript"
+    },
+    "fg5jp/assets/main/config.60c60.json": {
+      "url": "https://uat-wbgame.jlfafafa3.com/fg5jp/assets/main/config.60c60.json",
+      "bytes": 1921,
+      "sha256": "105b0b82b72d9de1813526ca19b3ac4d201ad7ed22feb87972a98f31fb5b6e46",
+      "mime": "application/json; charset=utf-8"
+    },
+    "fg5jp/assets/main/index.60c60.js": {
+      "url": "https://uat-wbgame.jlfafafa3.com/fg5jp/assets/main/index.60c60.js",
+      "bytes": 1609990,
+      "sha256": "a6968d7c60842a158892327100fe5e5e20c53adb35a818d3bb488496cda3d625",
+      "mime": "text/javascript; charset=utf-8"
+    },
+    "fg5jp/assets/main/import/06/06b4fe761.9e39c.json": {
+      "url": "https://uat-wbgame.jlfafafa3.com/fg5jp/assets/main/import/06/06b4fe761.9e39c.json",
+      "bytes": 13028,
+      "sha256": "a1e6359405a8c29823c67ca7296096eeae4db6263a404b51bd061334d3c6c8e6",
+      "mime": "application/json"
+    }
+  },
+  "login_http_status": 200,
+  "login_code": 0,
+  "login_url_present": true,
+  "returned_host": "uat-wbgame.jlfafafa3.com",
+  "returned_path": "/fg5jp/",
+  "returned_gameID": [
+    "859"
+  ],
+  "origin": "https://uat-wbgame.jlfafafa3.com",
+  "entry_path": "/fg5jp/",
+  "launch_game_id": "859",
+  "currency_configured": "THB",
+  "actual_currency": null,
+  "entry_scripts": [
+    "https://www.googletagmanager.com/gtag/js?id=G-MTXM3DWCZJ",
+    "src/polyfills.bundle.5adbf.js",
+    "src/system.bundle.543e6.js",
+    "src/import-map.03acf.json"
+  ],
+  "entry_imports": [
+    "./index.f5130.js"
+  ],
+  "status": "entry_sources_saved",
+  "finished_at": "2026-12-03T13:32:21+0800",
+  "bundle_versions": {
+    "game": "c5f89",
+    "gameLite": "c150c",
+    "internal": "a34bb",
+    "main": "60c60"
+  },
+  "codec_source_status": "game bundles saved; schema and extraction pending",
+  "source_preparation_pid": 3156,
+  "source_preparation_finished_at": "2026-12-03T13:33:19+0800"
+}

@@ -1,0 +1,134 @@
+{
+  "task": "new-game source preparation",
+  "started_at": "2026-12-03T13:21:25+0800",
+  "pid": 2468,
+  "cwd": "/Users/dyson/Downloads/jili_hack_tool",
+  "timeout_seconds": 150,
+  "memory_limit_bytes": 536870912,
+  "concurrency": 1,
+  "platform_id": 1842,
+  "provider_game_id": 644,
+  "name": "Gold Mine Express",
+  "capture_started": false,
+  "math_ready": false,
+  "complete_asset_audit": false,
+  "files": {
+    "gme/index.html": {
+      "url": "https://uat-wbgame.tadagaming.com/gme/",
+      "bytes": 46678,
+      "sha256": "99372cebf0a8d48427d43ec7d16a16f821dd15c4cf649377c2fb051f947a9aae",
+      "mime": "text/html"
+    },
+    "gme/src/polyfills.bundle.5adbf.js": {
+      "url": "https://uat-wbgame.tadagaming.com/gme/src/polyfills.bundle.5adbf.js",
+      "bytes": 14750,
+      "sha256": "f1e4ced3322168d6b9915e782e4c1cf1055d75f66f2b38e7fcd60f48cf89082b",
+      "mime": "application/javascript"
+    },
+    "gme/src/system.bundle.692e9.js": {
+      "url": "https://uat-wbgame.tadagaming.com/gme/src/system.bundle.692e9.js",
+      "bytes": 12028,
+      "sha256": "f2c184ae5bfab28d52006d71c514f194360c18f51f32de916818973f7e680b07",
+      "mime": "application/javascript"
+    },
+    "gme/src/import-map.f66ce.json": {
+      "url": "https://uat-wbgame.tadagaming.com/gme/src/import-map.f66ce.json",
+      "bytes": 46,
+      "sha256": "9b9e06d799450e96c0ab197eefbb28d8f116074a7676332f7bfad7fde51ef22e",
+      "mime": "application/json"
+    },
+    "gme/index.80295.js": {
+      "url": "https://uat-wbgame.tadagaming.com/gme/index.80295.js",
+      "bytes": 836,
+      "sha256": "5fd01d0c02017fd37913fdc2625c9366b48c80fbcc5e64ff5a232a324bcc5593",
+      "mime": "application/javascript"
+    },
+    "gme/application.7739c.js": {
+      "url": "https://uat-wbgame.tadagaming.com/gme/application.7739c.js",
+      "bytes": 5267,
+      "sha256": "3476053c2c562caa33f480fd7e99d3cec87af0943c6b0df51e190b619e9fd50c",
+      "mime": "application/javascript"
+    },
+    "gme/src/settings.cfa27.json": {
+      "url": "https://uat-wbgame.tadagaming.com/gme/src/settings.cfa27.json",
+      "bytes": 33033,
+      "sha256": "88b77b32debb09b4aedcabbf058ee13824ed13892ac219ad7bdc6ad20ba469e5",
+      "mime": "application/json"
+    },
+    "gme/assets/game/config.bde34.json": {
+      "url": "https://uat-wbgame.tadagaming.com/gme/assets/game/config.bde34.json",
+      "bytes": 217063,
+      "sha256": "aebe8aadf9f912faf46fca8ba60df3d42b07f3d0a533a87f6d7e1c00a3beb56a",
+      "mime": "application/json"
+    },
+    "gme/assets/game/index.bde34.js": {
+      "url": "https://uat-wbgame.tadagaming.com/gme/assets/game/index.bde34.js",
+      "bytes": 591,
+      "sha256": "d1576b1ada1236200f6eebf9b201b26c192638f998a404a5747295d2d298dc80",
+      "mime": "application/javascript"
+    },
+    "gme/assets/gameLite/config.021fc.json": {
+      "url": "https://uat-wbgame.tadagaming.com/gme/assets/gameLite/config.021fc.json",
+      "bytes": 217100,
+      "sha256": "6d0e198b6f76aba79a897af7b3a14cf386573deecbeecb840da36150750e83a4",
+      "mime": "application/json"
+    },
+    "gme/assets/gameLite/index.021fc.js": {
+      "url": "https://uat-wbgame.tadagaming.com/gme/assets/gameLite/index.021fc.js",
+      "bytes": 603,
+      "sha256": "0a15e5d9dc66b3c12964b54140127d4709e229f7ee101a36660e205b99f44f78",
+      "mime": "application/javascript"
+    },
+    "gme/assets/internal/config.41b5e.json": {
+      "url": "https://uat-wbgame.tadagaming.com/gme/assets/internal/config.41b5e.json",
+      "bytes": 2740,
+      "sha256": "d8b9a4d55d37040d39e69bf5ed84ab9080e0ff4c137a1b3907741dbe9eb4fb7a",
+      "mime": "application/json"
+    },
+    "gme/assets/internal/index.41b5e.js": {
+      "url": "https://uat-wbgame.tadagaming.com/gme/assets/internal/index.41b5e.js",
+      "bytes": 603,
+      "sha256": "3d55f338580aae8f67ca7d0f71dfa8d1460696b7f7a3a93266fc539cda98ea26",
+      "mime": "application/javascript"
+    },
+    "gme/assets/main/config.b5191.json": {
+      "url": "https://uat-wbgame.tadagaming.com/gme/assets/main/config.b5191.json",
+      "bytes": 823,
+      "sha256": "de8c5ff8910d3a201cae2f355152cc0480100892a04319e6673b6ad1c7b20de4",
+      "mime": "application/json"
+    },
+    "gme/assets/main/index.b5191.js": {
+      "url": "https://uat-wbgame.tadagaming.com/gme/assets/main/index.b5191.js",
+      "bytes": 1430270,
+      "sha256": "024af9ef3e354c43a78f5c53d8025586aa4eeb7367081e3ef6bb91d17a619436",
+      "mime": "application/javascript"
+    }
+  },
+  "login_http_status": 200,
+  "login_code": 0,
+  "origin": "https://uat-wbgame.tadagaming.com",
+  "entry_path": "/gme/",
+  "launch_game_id": "644",
+  "currency_configured": "BRL",
+  "actual_currency": null,
+  "entry_scripts": [
+    "https://www.googletagmanager.com/gtag/js?id=G-MTXM3DWCZJ",
+    "src/polyfills.bundle.5adbf.js",
+    "src/system.bundle.692e9.js",
+    "src/import-map.f66ce.json"
+  ],
+  "entry_imports": [
+    "./index.80295.js"
+  ],
+  "status": "entry_sources_saved",
+  "finished_at": "2026-12-03T13:21:27+0800",
+  "bundle_versions": {
+    "game": "bde34",
+    "gameLite": "021fc",
+    "internal": "41b5e",
+    "main": "b5191"
+  },
+  "codec_source_status": "game bundles saved; schema and extraction pending",
+  "source_preparation_pid": 2589,
+  "source_preparation_finished_at": "2026-12-03T13:22:34+0800"
+}

@@ -1,0 +1,24 @@
+{
+  "task": "859 import restoration",
+  "started_at": "2026-12-04T10:00:08.254880+08:00",
+  "cwd": "/Users/dyson/Downloads/jili_hack_tool/games/859",
+  "timeout_seconds": 300,
+  "memory_limit_bytes": 536870912,
+  "concurrency": 1,
+  "log": "/Users/dyson/Downloads/jili_hack_tool/games/859/import_repairs.log",
+  "resources_before": {
+    "vm_stat": "Mach Virtual Memory Statistics: (page size of 16384 bytes)\nPages free:                                   134541.\nPages active:                                 538594.\nPages inactive:                               523529.\nPages speculative:                             13526.\nPages throttled:                                   0.\nPages wired down:                             175011.\nPages purgeable:                               19700.\n\"Translation faults\":                      886005409.\nPages copy-on-write:                        22449531.\nPages zero filled:                         985117191.\nPages reactivated:                          63687832.\nPages purged:                                1788277.\nFile-backed pages:                            407975.\nAnonymous pages:                              667674.\nPages stored in compressor:                   278749.\nPages occupied by compressor:                 154204.\nDecompressions:                            216794713.\nCompressions:                              220078250.\nPageins:                                    16976138.\nPageouts:                                       3485.\nSwapins:                                      151675.\nSwapouts:                                     221784.\n",
+    "swap": "vm.swapusage: total = 2048.00M  used = 363.88M  free = 1684.12M  (encrypted)\n"
+  },
+  "pid": 18059,
+  "pgid": 18059,
+  "peak_resident_bytes": 80084992,
+  "stopped_at": "2026-12-04T10:00:13.472822+08:00",
+  "exit_code": 0,
+  "remaining_process_group": false,
+  "removed_owned_temporary_files": [],
+  "resources_after": {
+    "vm_stat": "Mach Virtual Memory Statistics: (page size of 16384 bytes)\nPages free:                                   111584.\nPages active:                                 548331.\nPages inactive:                               536162.\nPages speculative:                             13535.\nPages throttled:                                   0.\nPages wired down:                             175591.\nPages purgeable:                               18093.\n\"Translation faults\":                      886217686.\nPages copy-on-write:                        22454932.\nPages zero filled:                         985436125.\nPages reactivated:                          63687847.\nPages purged:                                1788541.\nFile-backed pages:                            411503.\nAnonymous pages:                              686525.\nPages stored in compressor:                   278747.\nPages occupied by compressor:                 154202.\nDecompressions:                            216794715.\nCompressions:                              220078250.\nPageins:                                    16976421.\nPageouts:                                       3485.\nSwapins:                                      151675.\nSwapouts:                                     221784.\n",
+    "swap": "vm.swapusage: total = 2048.00M  used = 363.88M  free = 1684.12M  (encrypted)\n"
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "network_or_browser_use": false,
+  "fixtures": "bounded Python worker and inherited child process",
+  "cases": [
+    {
+      "case": "hard_timeout",
+      "passed": true,
+      "receipt": "games/588/analysis/bounded_lifecycle/hard_timeout-4780f13f/receipt.json"
+    },
+    {
+      "case": "owner_loss",
+      "passed": true,
+      "receipt": "games/588/analysis/bounded_lifecycle/owner_loss-5df35da6/receipt.json"
+    }
+  ]
+}

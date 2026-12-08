@@ -1,0 +1,24 @@
+{
+  "task": "859 native restoration",
+  "started_at": "2026-12-04T10:15:29.336223+08:00",
+  "cwd": "/Users/dyson/Downloads/jili_hack_tool/games/859",
+  "timeout_seconds": 300,
+  "memory_limit_bytes": 536870912,
+  "concurrency": 1,
+  "log": "/Users/dyson/Downloads/jili_hack_tool/games/859/native_repairs.log",
+  "resources_before": {
+    "vm_stat": "Mach Virtual Memory Statistics: (page size of 16384 bytes)\nPages free:                                    68443.\nPages active:                                 576052.\nPages inactive:                               561586.\nPages speculative:                             14316.\nPages throttled:                                   0.\nPages wired down:                             169370.\nPages purgeable:                               18331.\n\"Translation faults\":                      896527299.\nPages copy-on-write:                        22750866.\nPages zero filled:                        1019056246.\nPages reactivated:                          63693390.\nPages purged:                                1801501.\nFile-backed pages:                            432002.\nAnonymous pages:                              719952.\nPages stored in compressor:                   272273.\nPages occupied by compressor:                 149638.\nDecompressions:                            216801755.\nCompressions:                              220078250.\nPageins:                                    17182961.\nPageouts:                                       3485.\nSwapins:                                      152258.\nSwapouts:                                     221784.\n",
+    "swap": "vm.swapusage: total = 2048.00M  used = 355.88M  free = 1692.12M  (encrypted)\n"
+  },
+  "pid": 21005,
+  "pgid": 21005,
+  "peak_resident_bytes": 112492544,
+  "stopped_at": "2026-12-04T10:15:32.468731+08:00",
+  "exit_code": 0,
+  "remaining_process_group": false,
+  "removed_owned_temporary_files": [],
+  "resources_after": {
+    "vm_stat": "Mach Virtual Memory Statistics: (page size of 16384 bytes)\nPages free:                                    66339.\nPages active:                                 567560.\nPages inactive:                               561947.\nPages speculative:                             14317.\nPages throttled:                                   0.\nPages wired down:                             179612.\nPages purgeable:                               12545.\n\"Translation faults\":                      896601230.\nPages copy-on-write:                        22756306.\nPages zero filled:                        1019192310.\nPages reactivated:                          63693390.\nPages purged:                                1801501.\nFile-backed pages:                            432048.\nAnonymous pages:                              711776.\nPages stored in compressor:                   272265.\nPages occupied by compressor:                 149630.\nDecompressions:                            216801763.\nCompressions:                              220078250.\nPageins:                                    17183161.\nPageouts:                                       3485.\nSwapins:                                      152258.\nSwapouts:                                     221784.\n",
+    "swap": "vm.swapusage: total = 2048.00M  used = 355.88M  free = 1692.12M  (encrypted)\n"
+  }
+}

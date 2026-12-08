@@ -1,0 +1,60 @@
+syntax = "proto3";
+package math_588;
+// Extracted from the original frontend codec. No enum meanings inferred.
+
+message AwardReel {
+  int32 symbol = 1;
+  uint32 totalCount = 2;
+  uint32 maxColumn = 3;
+  double win = 4;
+}
+
+message Combo {
+  repeated Cell change = 1;
+  repeated Cell ghostChange = 2;
+  repeated AwardReel award = 3;
+  double win = 4;
+}
+
+message Plate {
+  repeated ColumnData column = 1;
+  repeated Combo combo = 2;
+  double win = 3;
+}
+
+message AllPlate {
+  repeated Plate plate = 1;
+  double win = 2;
+  BonusInfo bonusInfo = 3;
+}
+
+message ColumnData {
+  repeated Cell row = 1;
+}
+
+message Cell {
+  int32 symbol = 1;
+  bool isGold = 2;
+  int32 row = 3;
+  int32 column = 4;
+}
+
+message BonusInfo {
+  repeated int32 type = 1;
+  int32 freeCount = 2;
+  double comboOdds = 3;
+}
+
+// Outer SDK fields retain neutral names until their semantics are confirmed.
+message SpinRequest {
+  double f1 = 1;
+  bytes f25 = 25;
+}
+
+message SpinResult {
+  AllPlate data = 1;
+  bytes f2 = 2;
+  double f6 = 6;
+  uint64 roundIndexV2 = 20;
+  SpinRequest spinReq = 23;
+}

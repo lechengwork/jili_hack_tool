@@ -1,0 +1,23 @@
+{
+  "task": "588 import restoration",
+  "started_at": "2026-12-03T18:15:15.680735+08:00",
+  "cwd": "/Users/dyson/Downloads/jili_hack_tool/games/588",
+  "timeout_seconds": 300,
+  "memory_limit_bytes": 536870912,
+  "concurrency": 1,
+  "log": "/Users/dyson/Downloads/jili_hack_tool/games/588/import_repairs.log",
+  "resources_before": {
+    "vm_stat": "Mach Virtual Memory Statistics: (page size of 16384 bytes)\nPages free:                                    54335.\nPages active:                                 611376.\nPages inactive:                               604266.\nPages speculative:                              6540.\nPages throttled:                                   0.\nPages wired down:                             145888.\nPages purgeable:                               12735.\n\"Translation faults\":                      167250140.\nPages copy-on-write:                         9741371.\nPages zero filled:                         636076763.\nPages reactivated:                           1453119.\nPages purged:                                 380934.\nFile-backed pages:                            406353.\nAnonymous pages:                              815829.\nPages stored in compressor:                   232865.\nPages occupied by compressor:                 117000.\nDecompressions:                               201884.\nCompressions:                                 550197.\nPageins:                                     5775352.\nPageouts:                                       1505.\nSwapins:                                           0.\nSwapouts:                                          0.\n",
+    "swap": "vm.swapusage: total = 0.00M  used = 0.00M  free = 0.00M  (encrypted)\n"
+  },
+  "pid": 84432,
+  "pgid": 84432,
+  "peak_resident_bytes": 77922304,
+  "stopped_at": "2026-12-03T18:19:24.194535+08:00",
+  "exit_code": 0,
+  "remaining_process_group": false,
+  "resources_after": {
+    "vm_stat": "Mach Virtual Memory Statistics: (page size of 16384 bytes)\nPages free:                                   102766.\nPages active:                                 598921.\nPages inactive:                               590392.\nPages speculative:                              8078.\nPages throttled:                                   0.\nPages wired down:                             122546.\nPages purgeable:                               14806.\n\"Translation faults\":                      171614355.\nPages copy-on-write:                        10261100.\nPages zero filled:                         638340751.\nPages reactivated:                           1454312.\nPages purged:                                 383694.\nFile-backed pages:                            425495.\nAnonymous pages:                              771896.\nPages stored in compressor:                   231791.\nPages occupied by compressor:                 116702.\nDecompressions:                               202979.\nCompressions:                                 550197.\nPageins:                                     5798111.\nPageouts:                                       1505.\nSwapins:                                           0.\nSwapouts:                                          0.\n",
+    "swap": "vm.swapusage: total = 0.00M  used = 0.00M  free = 0.00M  (encrypted)\n"
+  }
+}

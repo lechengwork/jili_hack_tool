@@ -1,0 +1,16 @@
+{
+  "game_id": 588,
+  "browser_visual_validation": false,
+  "browser_provider": "in-app browser",
+  "created_tab_id": "1",
+  "local_replay_started": true,
+  "signed_application_init_observed": false,
+  "spins_observed": 0,
+  "blocker": "Browser focus/read commands repeatedly timed out before obtaining a visible frame; renderer failure versus control transport failure unresolved",
+  "upstream_used": false,
+  "live_wagers": false,
+  "temporary_error_tab_marked_for_retention": false,
+  "temporary_tab_cleanup": "provider automatic turn-end cleanup; not kept as deliverable",
+  "known_nonasset_missing_endpoint": "/v2/notifications",
+  "next_step": "Resume UI inspection after browser control is available; validate wallet SDK and captured special performances separately"
+}

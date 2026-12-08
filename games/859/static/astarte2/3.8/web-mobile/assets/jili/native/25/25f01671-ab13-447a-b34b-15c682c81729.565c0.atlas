@@ -1,0 +1,76 @@
+
+Coin_Xmas.png
+size: 512,1024
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+giftbox/glow
+  rotate: false
+  xy: 2, 2
+  size: 200, 200
+  orig: 200, 200
+  offset: 0, 0
+  index: -1
+giftbox/prize_grand
+  rotate: false
+  xy: 204, 2
+  size: 185, 161
+  orig: 185, 161
+  offset: 0, 0
+  index: -1
+giftbox/prize_major
+  rotate: false
+  xy: 2, 204
+  size: 185, 161
+  orig: 185, 161
+  offset: 0, 0
+  index: -1
+giftbox/prize_minor
+  rotate: false
+  xy: 189, 204
+  size: 185, 159
+  orig: 185, 159
+  offset: 0, 0
+  index: -1
+giftbox/prize_mini
+  rotate: false
+  xy: 2, 367
+  size: 185, 159
+  orig: 185, 159
+  offset: 0, 0
+  index: -1
+giftbox/body
+  rotate: false
+  xy: 189, 367
+  size: 146, 132
+  orig: 146, 132
+  offset: 0, 0
+  index: -1
+giftbox/lid
+  rotate: false
+  xy: 337, 367
+  size: 150, 92
+  orig: 150, 92
+  offset: 0, 0
+  index: -1
+giftbox/spark
+  rotate: false
+  xy: 2, 528
+  size: 90, 90
+  orig: 90, 90
+  offset: 0, 0
+  index: -1
+giftbox/mouth
+  rotate: false
+  xy: 94, 528
+  size: 140, 49
+  orig: 140, 49
+  offset: 0, 0
+  index: -1
+giftbox/shadow
+  rotate: false
+  xy: 236, 528
+  size: 150, 34
+  orig: 150, 34
+  offset: 0, 0
+  index: -1

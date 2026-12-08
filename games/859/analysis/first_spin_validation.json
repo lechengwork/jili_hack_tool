@@ -1,0 +1,10 @@
+{
+  "provider_game_id": 859,
+  "currency": "THB",
+  "ok": true,
+  "verified_rounds": 22,
+  "source_session": "20261204-091728-c299b40b",
+  "full_request_and_application_roundtrip": true,
+  "original_SpinAck_codec_verified": true,
+  "sdk_fixed64_semantics": "raw bit strings, interpretation unconfirmed"
+}

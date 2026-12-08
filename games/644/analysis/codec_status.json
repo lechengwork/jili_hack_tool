@@ -1,0 +1,10 @@
+{
+  "provider_game_id": 644,
+  "configured_currency": "THB",
+  "status": "not_yet_extracted",
+  "current_source_report": "bootstrap_thb_validation.json",
+  "original_current_sources_preserved": true,
+  "full_application_schema_verified": false,
+  "real_payloads_verified": 0,
+  "note": "Do not use the 696 schema or earlier unverified analysis transforms."
+}

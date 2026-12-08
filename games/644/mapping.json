@@ -1,0 +1,46 @@
+{
+  "platform_id": 1842,
+  "platform_id_source": "user supplied PM batch screenshot 2026-12-03",
+  "jili_game_id": 644,
+  "aggregate_game_id": "111000644",
+  "name": "Gold Mine Express",
+  "verified_at": "2026-12-03",
+  "capture_currency": "THB",
+  "capture_account": {
+    "sub_agent": "try2",
+    "player_id": "player001",
+    "source": "user specified 2026-12-03"
+  },
+  "evidence": [
+    {
+      "source": "authenticated THB GetGameList",
+      "record": {
+        "id": "111000644",
+        "game_platform": "JILI",
+        "game_name_mm": "Gold Mine Express",
+        "game_name_en": "Gold Mine Express",
+        "game_name_ch": "淘金快車",
+        "game_name_th": "Gold Mine Express",
+        "game_name_vn": "Gold Mine Express",
+        "game_type": 4,
+        "game_no": "644",
+        "popular_game": false,
+        "enable_column": true,
+        "new_game": false,
+        "recommend_game": false,
+        "icon": "https://storage.googleapis.com/assets_jf/icons/en-us/111000644.png",
+        "create_datetime": "2026-02-11T13:44:14+08:00",
+        "update_datetime": "2026-09-17T10:02:29+08:00"
+      }
+    },
+    {
+      "source": "fresh THB LoginGame",
+      "origin": "https://uat-wbgame.jlfafafa3.com",
+      "path": "/gme/",
+      "query_gameID": "644"
+    }
+  ],
+  "capture_status": "not started",
+  "math_status": "codec extraction pending",
+  "asset_status": "entry and bundle config only; full metadata audit pending"
+}

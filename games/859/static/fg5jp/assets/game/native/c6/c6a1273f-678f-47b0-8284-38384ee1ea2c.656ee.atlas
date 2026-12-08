@@ -1,0 +1,167 @@
+
+FX_Throw.png
+size: 776,776
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+FX/Add_Noise_Light
+  rotate: false
+  xy: 1, 37
+  size: 235, 233
+  orig: 300, 300
+  offset: 34, 34
+  index: -1
+FX/Add_Particles0
+  rotate: false
+  xy: 251, 173
+  size: 129, 120
+  orig: 133, 124
+  offset: 1, 3
+  index: -1
+FX/Circle_04
+  rotate: true
+  xy: 251, 294
+  size: 226, 225
+  orig: 256, 256
+  offset: 15, 16
+  index: -1
+FX/Fx
+  rotate: false
+  xy: 523, 545
+  size: 232, 230
+  orig: 232, 230
+  offset: 0, 0
+  index: -1
+FX/Fx_Swirl2
+  rotate: false
+  xy: 285, 531
+  size: 237, 244
+  orig: 256, 256
+  offset: 8, 8
+  index: -1
+FX/Luminous
+  rotate: false
+  xy: 1, 521
+  size: 283, 254
+  orig: 300, 262
+  offset: 12, 7
+  index: -1
+FX/Star_08
+  rotate: false
+  xy: 1, 271
+  size: 249, 249
+  orig: 256, 256
+  offset: 3, 4
+  index: -1
+FX/Y
+  rotate: true
+  xy: 1, 5
+  size: 31, 101
+  orig: 31, 101
+  offset: 0, 0
+  index: -1
+FX/dd
+  rotate: false
+  xy: 237, 58
+  size: 111, 114
+  orig: 128, 128
+  offset: 7, 8
+  index: -1
+FX_Mss
+  rotate: true
+  xy: 477, 311
+  size: 219, 213
+  orig: 226, 218
+  offset: 6, 2
+  index: -1
+Gold/Rock1
+  rotate: false
+  xy: 737, 153
+  size: 38, 64
+  orig: 80, 80
+  offset: 19, 7
+  index: -1
+Symbol/Symbol_09
+  rotate: false
+  xy: 691, 300
+  size: 80, 80
+  orig: 84, 84
+  offset: 2, 1
+  index: -1
+Symbol/Symbol_10
+  rotate: true
+  xy: 691, 463
+  size: 81, 80
+  orig: 84, 84
+  offset: 1, 1
+  index: -1
+Symbol/Symbol_11
+  rotate: true
+  xy: 691, 381
+  size: 81, 80
+  orig: 84, 84
+  offset: 1, 1
+  index: -1
+Symbol/Symbol_12
+  rotate: false
+  xy: 573, 135
+  size: 81, 80
+  orig: 84, 84
+  offset: 1, 1
+  index: -1
+Symbol/Symbol_13
+  rotate: false
+  xy: 655, 135
+  size: 81, 80
+  orig: 84, 84
+  offset: 1, 1
+  index: -1
+Symbol/Symbol_14
+  rotate: true
+  xy: 349, 91
+  size: 81, 80
+  orig: 84, 84
+  offset: 1, 1
+  index: -1
+Symbol/Symbol_15
+  rotate: false
+  xy: 690, 218
+  size: 81, 81
+  orig: 84, 84
+  offset: 2, 0
+  index: -1
+Symbol/Symbol_16
+  rotate: false
+  xy: 349, 10
+  size: 81, 80
+  orig: 84, 84
+  offset: 1, 1
+  index: -1
+Symbol/Symbol_17
+  rotate: true
+  xy: 481, 134
+  size: 89, 91
+  orig: 104, 104
+  offset: 8, 6
+  index: -1
+Symbol/Symbol_18
+  rotate: false
+  xy: 590, 216
+  size: 99, 94
+  orig: 104, 104
+  offset: 2, 4
+  index: -1
+Symbol/Symbol_19
+  rotate: true
+  xy: 381, 190
+  size: 103, 99
+  orig: 104, 104
+  offset: 0, 1
+  index: -1
+Symbol/Symbol_20
+  rotate: false
+  xy: 481, 224
+  size: 108, 86
+  orig: 110, 110
+  offset: 1, 10
+  index: -1
