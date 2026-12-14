@@ -11,17 +11,21 @@ from live_math_644 import export_spin
 def scan(session):
     session=session.resolve()
     if session.parent!=HERE/'webcap':raise ValueError('Unexpected session directory')
-    source=json.loads((session/'source.json').read_text());proof=json.loads((HERE/'analysis/codec_schema_validation.json').read_text())
-    carrier=session/'static/gme/assets/main/index.13619.js'
-    if hashlib.sha256(carrier.read_bytes()).hexdigest()!=proof['carrier_sha256']:raise ValueError('Current original codec carrier differs')
+    source=json.loads((session/'source.json').read_text())
+    from capture_codec import configure_codec
+    proof=configure_codec(session)
     lines=(session/'exchanges.jsonl').read_bytes().splitlines(keepends=True)
     complete=[json.loads(line) for line in lines if line.endswith(b'\n')]
-    key=bytes.fromhex(json.loads((session/'key.json').read_text())['key'])
     pubs={fg5.parse_fields(bytes.fromhex(r['req_body_hex'])).get(4,b'') for r in complete}
     pubs.discard(b'')
     if len(pubs)!=1:raise ValueError('Mixed/missing client key identities; separate sessions required')
     private=dc.find_priv(dc.load_grv_outputs(session/'grv.jsonl'),next(iter(pubs)))
-    if private is None or dc.shared_key(private)!=key:raise ValueError('Independent session key rederivation failed')
+    if private is None:raise ValueError('Independent session key rederivation failed')
+    key=dc.shared_key(private)
+    # Historical game-specific collectors kept the key only in memory. A
+    # missing sidecar is recoverable from this session's own captured GRV.
+    if (session/'key.json').exists() and bytes.fromhex(json.loads((session/'key.json').read_text())['key'])!=key:
+        raise ValueError('Saved session key differs from independent rederivation')
     currency=None;types=Counter();rounds={};errors=[];published=set();conflicts=[]
     for rec in complete:
       try:

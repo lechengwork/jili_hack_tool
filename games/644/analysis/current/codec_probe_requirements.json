@@ -1,0 +1,30 @@
+{
+  "source_relative": "gme/assets/main/index.21c8e.js",
+  "sha256": "0f2dc767cb9d6d57cb36ee6ce6e5bc1217302bfdee3bda0731636ef77dc9ef6d",
+  "guard_methods": [
+    "J3J",
+    "j26",
+    "K3p",
+    "u9P"
+  ],
+  "helper_contracts": {
+    "B2cD0W": "Array",
+    "R8cE11": "TypeError",
+    "G98_Sy": "Object",
+    "N6fsBh": "Number",
+    "F6JV1K": "isFinite",
+    "v0s1Y5": "String",
+    "M9xKCa": "Boolean"
+  },
+  "helper_contract_scope": "Standard protobuf utility contracts in isolated harness; original encoder/decoder bodies unchanged; observed guards required.",
+  "factory_sha256": "35eddfa5dd119e6d4843e8a9401f563c5e18fe059de27340db198770f413d346",
+  "outer_constants_sha256": "2e9644498128bda217b6e2078cc1c3d5f4d82f3cbed0328992217c59c8446b1f",
+  "outer_guard_constants": {
+    "K6X": "J3J"
+  },
+  "outer_guard_constants_evidence": {
+    "source_sha256": "0f2dc767cb9d6d57cb36ee6ce6e5bc1217302bfdee3bda0731636ef77dc9ef6d",
+    "original_assignment": "K6X=\"J3J\";",
+    "source": "main original enclosing scope, statically observed; guard value measured separately"
+  }
+}

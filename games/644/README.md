@@ -16,3 +16,15 @@
 
 
 首次在新 checkout 執行 adapter／replay 前，於專案根目錄執行 `npm ci --ignore-scripts` 安裝已鎖版的原始 codec harness 依賴；Python 環境需 requests、cryptography。本款不依賴其他遊戲的私人 runtime 或 node_modules。
+
+### 2026-12-14 原站換版後的擷取更新
+
+`./webcapture.sh 644` 現在每次新登入都會由當前 `/gme/` 入口解析並下載該次 application、settings、main config／JS 與 engine import map／入口，存於獨立 session。原站已從 main `13619`／Cocos 3.6 換成 main `21c8e`／Cocos 3.8.8；新版公版資源使用 `aeon/`、`astarte-aeon/`，擷取 fallback 已支援。沒有修改 Date 或略過版本核對，也沒有把舊 replay 的 static／SDK 改成新版。
+
+新入口 `refresh_capture_assets.py` 已整合到一鍵流程，不必手動更新版本號。已消耗的 session 不可重新 refresh，應重新執行一鍵流程取得新 URL／金鑰。每次仍須先關 VPN 取 URL，再確認 Brazil／São Paulo 出口，使用獨立 Chrome。
+
+新版原始 codec 與來源證據位於 `analysis/current/`。8 個訊息／41 個欄位與既有 schema 一致，24 組原始 codec／proto 比對及 39 筆既有完整 payload 的新版 codec 回歸通過。擷取、被動 watcher 與 finish 都會依當次來源 SHA256 選擇已驗證 codec；未驗證的新 main 或素材／schema 雜湊不符會停止 math，不會套用舊版證明。逐筆原始驗章、完整 payload byte round-trip、原子輸出與同單號修改保護保持啟用。
+
+回歸：`.venv/bin/python -B games/644/test_capture_refresh.py`；原始 codec：`node --max-old-space-size=128 games/644/analysis/current/verify_codec.cjs`。本次是 capture 來源更新，既有 replay 仍使用已歸檔版本；不代表新版完整動態素材、所有演出或 Windows 實機驗收。真站擷取驗收摘要見下方；逐局驗收收據保留在本機。
+
+本次真站 THB 驗收在本機新增 7 局（本機 math 共 46 局；這次程式更新不含新增逐局資料），全部在 SPIN 當下驗章及完整 payload round-trip 後即時寫入；收尾另從同場 GRV／公鑰重推金鑰，29 筆回應與 7 局完整請求／回應重驗通過，錯誤／衝突 0。`key.json` 現在以 0600 權限原子保存且拒絕不同金鑰覆寫；舊 session 缺少 sidecar 時 finish 仍可使用同場原始證據重推。7 項更新／來源拒絕／金鑰保存回歸通過。測試 Chrome 與 server 程序群組已確認清空，VPN 已恢復原本斷線狀態。

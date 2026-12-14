@@ -29,6 +29,18 @@ def prepare(gid):
     launch=jili_login.login(str(gid),verbose=False);launch['capture_currency']='THB'
     pending=here/('pending_launch.'+uuid.uuid4().hex+'.local.json');private_json(pending,launch)
     profile=launch_profile(launch,gid)
+    if gid==644:
+        # 644 moved to a new Cocos/SDK build. Resolve each fresh entry rather
+        # than copying the archived December 3 bootstrap into a new login.
+        session=here/'webcap'/(datetime.now().strftime('%Y%m%d-%H%M%S')+'-'+uuid.uuid4().hex[:8]);session.mkdir(parents=True,mode=0o700)
+        launch['capture_session']=str(session)
+        private_json(session/'launch.local.json',launch);private_json(session/'source.json',profile)
+        sys.path.insert(0,str(here))
+        from refresh_capture_assets import refresh
+        report=refresh(launch)
+        target=here/('login_session.'+uuid.uuid4().hex+'.local.json');private_json(target,launch);target.replace(here/'login_session.local.json');pending.unlink()
+        print('644 fresh THB source prepared; main='+report['main_version']+'; '+str(session),flush=True)
+        return
     cache=json.loads((here/'analysis/bootstrap_thb_validation.json').read_text());static=here/'capture_static_thb'
     if not static.is_dir():static=here/'static'
     if cache.get('origin')!=profile['origin'] or cache.get('entry_path')!=profile['entry_path']:raise ValueError('Prepared sources differ from fresh launch')

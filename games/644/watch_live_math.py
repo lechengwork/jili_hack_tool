@@ -18,9 +18,8 @@ def run(session,manager):
     if len(pubs)!=1:raise ValueError('Mixed/missing client key identities')
     private=dc.find_priv(dc.load_grv_outputs(session/'grv.jsonl'),next(iter(pubs)))
     if private is None or dc.shared_key(private)!=key:raise ValueError('Independent session key proof failed')
-    proof=json.loads((HERE/'analysis/codec_schema_validation.json').read_text())
-    carrier=session/'static/gme/assets/main/index.13619.js'
-    if hashlib.sha256(carrier.read_bytes()).hexdigest()!=proof['carrier_sha256']:raise ValueError('Current codec carrier mismatch')
+    from capture_codec import configure_codec
+    proof=configure_codec(session)
     currency=None;rids=set();errors=0;verified=0;responses=0
     status={'provider_game_id':644,'session':session.name,'currency':None,'published_unique_rounds':0,'errors':0,'mode':'passive verified live math'}
     def save():

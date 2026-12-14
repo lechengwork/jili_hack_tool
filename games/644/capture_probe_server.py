@@ -195,7 +195,7 @@ class CaptureHandler(server.Handler):
         return super().do_POST()
 
 from runtime_string_probe import wrap as wrap_runtime_probe
-CaptureHandler=wrap_runtime_probe(CaptureHandler,SESSION,STATIC)
+CaptureHandler=wrap_runtime_probe(CaptureHandler,SESSION,STATIC,HERE/'analysis/current/codec_probe_requirements.json')
 
 if __name__ == '__main__':
     from http.server import ThreadingHTTPServer

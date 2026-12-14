@@ -5,7 +5,7 @@ from urllib.parse import urlsplit,unquote
 ROOT=Path(__file__).resolve().parent.parent
 TARGET=re.compile(r'^(?:[A-Za-z0-9_-]+/assets/(?:main|game)/index\.[0-9a-f]+\.js|(?:astarte[0-9]*|astarte-aeon|aeon|annin)/[A-Za-z0-9_./-]+/src/chunks/bundle\.[0-9a-f]+\.js)$')
 
-def wrap(base,session,static):
+def wrap(base,session,static,requirements_path=None):
     session=Path(session).resolve();static=Path(static).resolve();cache={};configs={};lock=threading.Lock()
     template=(ROOT/'routex/runtime_string_probe.js').read_text()
     def config_for(relative):
@@ -18,7 +18,7 @@ def wrap(base,session,static):
                 with (session/'runtime_probe_errors.jsonl').open('a') as log:log.write(json.dumps({'path':relative,'error':result.stderr[:200]})+'\n')
                 cache[relative]=None;return None
             config=json.loads(result.stdout)
-            requirements=session.parent.parent/'analysis/codec_probe_requirements.json'
+            requirements=Path(requirements_path) if requirements_path else session.parent.parent/'analysis/codec_probe_requirements.json'
             if config and requirements.is_file():
                 required=json.loads(requirements.read_text())
                 if required.get('sha256')==config['sha256'] and required.get('source_relative')==relative:
