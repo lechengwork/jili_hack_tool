@@ -1,0 +1,19 @@
+{
+  "game_id": 644,
+  "declared_image_variants": 4861,
+  "present": 4860,
+  "conditional_missing": [
+    {
+      "path": "astarte-aeon/3.8/web-mobile/assets/jiliMain/native/12/125a5161d.bbb77.png",
+      "config": "astarte-aeon/3.8/web-mobile/assets/jiliMain/config.734f9.json",
+      "metadata": "astarte-aeon/3.8/web-mobile/assets/jiliMain/import/09/095b4faf8.c10d6.json",
+      "format_evidence": {
+        "fmt": "7@93_0_4",
+        "w": 548,
+        "h": 1020
+      },
+      "exists": false
+    }
+  ],
+  "scope": "Every decoded current ImageAsset format including optional GPU/PNG fallbacks; not a device acceptance"
+}

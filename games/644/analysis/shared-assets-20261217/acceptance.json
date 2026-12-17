@@ -1,0 +1,31 @@
+{
+  "game_id": 644,
+  "platform_game_id": 1842,
+  "frontend_main": "21c8e",
+  "restored_original_files": 2089,
+  "prior_known_missing": 394,
+  "known_manifest_items": 5234,
+  "known_manifest_missing": 0,
+  "known_manifest_uncovered": 0,
+  "verified_binary_metadata": 250,
+  "all_static_http_files": 6364,
+  "all_static_http_errors": 0,
+  "webp_valid_http": 703,
+  "metadata_png_fallback_valid_http": 1,
+  "current_math_browser_modes": [
+    "generalTHB3",
+    "buy40xTHB1purchaseCount1free10settled20.70"
+  ],
+  "captured_pools_wire_math_twice": "PASS184encryptedresponses",
+  "working_math_unchanged": true,
+  "natural_bonus_sample": "BLOCKED unavailable; purchase excluded",
+  "unobserved_modes_exhausted": false,
+  "windows_device": "NOT_RUN",
+  "original_source_limitations": "asset_unresolved.json",
+  "complete_acceptance_passed": false,
+  "declared_image_variants": 4861,
+  "present_image_variants": 4860,
+  "conditional_original_format_missing": 1,
+  "complete_original_asset_formats": false,
+  "texture_regression_tests": 6
+}

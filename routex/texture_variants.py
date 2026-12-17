@@ -37,8 +37,9 @@ def image_records(value):
             yield from image_records(item)
 
 
-def declared_webps(root, decoded_packs=None):
+def declared_webps(root, decoded_packs=None, non_webp_fallbacks=None):
     targets = {}
+    png_fallbacks = {}
     missing_packs = []
     binary_packs = []
     for config_path in sorted(root.rglob('config.*.json')):
@@ -96,7 +97,7 @@ def declared_webps(root, decoded_packs=None):
                 uid_index = int(uid_index)
                 for image in image_records(record):
                     formats = [part.split('@')[0] for part in str(image['fmt']).split('_')]
-                    if '7' not in formats or '4' not in formats:
+                    if '7' not in formats:
                         continue
                     version = versions.get(uid_index)
                     if version is None:
@@ -106,11 +107,21 @@ def declared_webps(root, decoded_packs=None):
                     expected = {'width': image['w'], 'height': image['h'], 'metadata': str(files[0].relative_to(root)),
                                 'config': str(config_path.relative_to(root)), 'manifest_selected': selected,
                                 'active_bundle_version': active_version}
+                    if '4' not in formats:
+                        if '0' in formats:
+                            png_fallbacks[target.with_suffix('.astc')] = (target.with_suffix('.png'),
+                                dict(expected, original_formats=str(image['fmt']),
+                                     reason='Original metadata declares PNG fallback and no WebP'))
+                        continue
                     if target not in targets or targets[target].get('manifest_selected') is not True:
                         targets[target] = expected
     # Also cover captured ASTC with metadata in standalone or unavailable packs.
     for astc in root.rglob('*.astc'):
-        targets.setdefault(astc.with_suffix('.webp'), {'width': None, 'height': None, 'metadata': 'captured ASTC counterpart'})
+        if astc in png_fallbacks:
+            if non_webp_fallbacks is not None:
+                non_webp_fallbacks.append(png_fallbacks[astc])
+        else:
+            targets.setdefault(astc.with_suffix('.webp'), {'width': None, 'height': None, 'metadata': 'captured ASTC counterpart'})
     for webp in root.rglob('*.webp'):
         targets.setdefault(webp, {'width': None, 'height': None, 'metadata': 'existing WebP; metadata not resolved'})
     return targets, missing_packs, binary_packs
@@ -138,7 +149,8 @@ def audit(root, fetch=False, host='uat-wbgame.jlfafafa3.com', base_url=None):
                 or endpoint.username or endpoint.password or endpoint.query or endpoint.fragment or endpoint.path not in ('', '/')):
             raise ValueError('--base-url must be a loopback HTTP origin')
     decoded_packs = []
-    targets, missing_packs, binary_packs = declared_webps(root, decoded_packs)
+    fallback_targets = []
+    targets, missing_packs, binary_packs = declared_webps(root, decoded_packs, fallback_targets)
     def check(pair):
         path, expected = pair
         relative = path.relative_to(root).as_posix()
@@ -183,17 +195,60 @@ def audit(root, fetch=False, host='uat-wbgame.jlfafafa3.com', base_url=None):
         return row
     with ThreadPoolExecutor(max_workers=6) as pool:
         rows = list(pool.map(check, sorted(targets.items())))
+    fallback_rows = []
+    for path, expected in sorted(fallback_targets):
+        row = dict(path=path.relative_to(root).as_posix(), **expected)
+        try:
+            # This is an original declared PNG, never a converted or renamed WebP.
+            if not path.exists() and fetch:
+                with urllib.request.urlopen('https://' + host + '/' + row['path'], timeout=35) as response:
+                    data = response.read()
+                if len(data) < 24 or data[:8] != b'\x89PNG\r\n\x1a\n' or data[12:16] != b'IHDR':
+                    raise ValueError('Invalid original PNG fallback')
+            else:
+                data = path.read_bytes()
+            if len(data) < 24 or data[:8] != b'\x89PNG\r\n\x1a\n' or data[12:16] != b'IHDR':
+                raise ValueError('Invalid original PNG fallback')
+            dimensions = struct.unpack('>II', data[16:24])
+            header = path.with_suffix('.astc').read_bytes()[:16]
+            if len(header) != 16 or header[:4] != b'\x13\xab\xa1\x5c' or not all(dimensions):
+                raise ValueError('Invalid ASTC/PNG fallback dimensions')
+            if dimensions != (int.from_bytes(header[7:10], 'little'), int.from_bytes(header[10:13], 'little')):
+                raise ValueError('Original PNG fallback differs from ASTC dimensions')
+            if expected['width'] and dimensions != (expected['width'], expected['height']):
+                raise ValueError('Original PNG fallback differs from metadata dimensions')
+            if not path.exists():
+                path.parent.mkdir(parents=True, exist_ok=True)
+                temporary = path.with_suffix('.png.tmp')
+                temporary.write_bytes(data)
+                try:
+                    os.link(temporary, path)
+                finally:
+                    temporary.unlink(missing_ok=True)
+            if base_url:
+                with urllib.request.urlopen(base_url.rstrip('/') + '/' + urllib.parse.quote(row['path'], safe='/'), timeout=10) as response:
+                    if response.status != 200 or response.headers.get_content_type() != 'image/png' or response.read() != data:
+                        raise ValueError('Local PNG fallback HTTP status, MIME or bytes mismatch')
+                row['http_verified'] = True
+            row.update(status='ok', dimensions=dimensions, sha256=hashlib.sha256(data).hexdigest(), size=len(data))
+        except Exception as exc:
+            row.update(status='error', error=str(exc))
+        fallback_rows.append(row)
     errors = [row for row in rows if row['status'] != 'ok']
+    fallback_errors = [row for row in fallback_rows if row['status'] != 'ok']
     active = [row for row in rows if row.get('manifest_selected') is not False]
-    historical_errors = [row for row in errors if row.get('manifest_selected') is False]
-    return {'passed': not errors and bool(rows), 'required_webp': len(rows), 'valid_webp': len(rows)-len(errors),
-            'active_passed': bool(active) and all(row['status'] == 'ok' for row in active),
+    active_fallbacks = [row for row in fallback_rows if row.get('manifest_selected') is not False]
+    historical_errors = [row for row in errors + fallback_errors if row.get('manifest_selected') is False]
+    return {'passed': not errors and not fallback_errors and bool(rows or fallback_rows), 'required_webp': len(rows), 'valid_webp': len(rows)-len(errors),
+            'active_passed': bool(active or active_fallbacks) and all(row['status'] == 'ok' for row in active + active_fallbacks),
             'active_required_webp': len(active), 'active_valid_webp': sum(row['status'] == 'ok' for row in active),
             'historical_asset_errors': historical_errors,
             'local_http_origin': base_url, 'http_verified': sum(row.get('http_verified', False) for row in rows),
-            'scope': 'ASTC/WebP variants in available Cocos packs and captured ASTC; not a complete Windows visual test',
+            'scope': 'Metadata-declared ASTC/WebP and PNG fallbacks, plus captured ASTC; not a complete Windows visual test',
             'unavailable_import_packs': missing_packs, 'binary_import_packs': binary_packs,
-            'decoded_binary_packs': decoded_packs, 'assets': rows}
+            'decoded_binary_packs': decoded_packs, 'assets': rows,
+            'non_webp_fallbacks': fallback_rows,
+            'non_webp_fallbacks_http_verified': sum(row.get('http_verified', False) for row in fallback_rows)}
 
 
 def main():
@@ -207,7 +262,10 @@ def main():
     if args.report:
         args.report.write_text(json.dumps(report, ensure_ascii=False, indent=2) + '\n')
     print('WebP variants: %d/%d valid' % (report['valid_webp'], report['required_webp']))
-    errors = [row for row in report['assets'] if row['status'] != 'ok']
+    fallbacks = report.get('non_webp_fallbacks', [])
+    if fallbacks:
+        print('Declared PNG fallbacks: %d/%d valid' % (sum(row['status'] == 'ok' for row in fallbacks), len(fallbacks)))
+    errors = [row for row in report['assets'] + fallbacks if row['status'] != 'ok']
     for row in errors[:10]:
         print(row['path'] + ': ' + row['error'])
     if len(errors) > 10:

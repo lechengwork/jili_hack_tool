@@ -1,0 +1,120 @@
+{
+  "game_id": 644,
+  "frontend_main": "21c8e",
+  "currency": "THB",
+  "exact_request_pools": [
+    {
+      "request_sha256": "1b482e356073ef4c539742f01c6758571d81c5b5ebd4e43fb7fabbbfbad7c7c9",
+      "action_hex": "090000000000000840ca0106080010002000",
+      "captured_rounds": 38,
+      "source_rounds": [
+        "2528508420000100644",
+        "2528508564000120644",
+        "2528508660000010644",
+        "2528509028000120644",
+        "2528512468000030644",
+        "2528514228000010644",
+        "2528514468000120644",
+        "2528514548000000644",
+        "2528514644000070644",
+        "2528514692000010644",
+        "2528514772000070644",
+        "2528514900000050644",
+        "2528515060000080644",
+        "2528515124000120644",
+        "2528515236000040644",
+        "2528515300000070644",
+        "2528515332000210644",
+        "2528515396000040644",
+        "2528515428000080644",
+        "2528515492000130644",
+        "2528515556000030644",
+        "2528515588000120644",
+        "2528515636000040644",
+        "2528515668000130644",
+        "2528515732000110644",
+        "2528515876000100644",
+        "2528515924000110644",
+        "2528515972000090644",
+        "2528516036000030644",
+        "2528516100000020644",
+        "2528516180000000644",
+        "2528516244000160644",
+        "2528516292000090644",
+        "2528516484000090644",
+        "2528516548000070644",
+        "2528516724000160644",
+        "2528517028000140644",
+        "2528517140000110644"
+      ],
+      "observed_purchase_field23": false,
+      "wire_two_cycles": "PASS",
+      "math_two_cycles": "PASS",
+      "browser_visual": "PASS current: THB3 normal",
+      "not_inferred": "No normalization or unobserved enum semantics applied"
+    },
+    {
+      "request_sha256": "db91101c78805abbc2ed9f3057231a3ccc8216f60b1a5383c21cd2709fb39318",
+      "action_hex": "09000000000000f03fba010d08001000190000000000004440ca0106080010002000",
+      "captured_rounds": 1,
+      "source_rounds": [
+        "2528512596000050644"
+      ],
+      "observed_purchase_field23": true,
+      "wire_two_cycles": "PASS",
+      "math_two_cycles": "PASS",
+      "browser_visual": "PASS current: THB1 buy40x / free10 / total20.70",
+      "not_inferred": "No normalization or unobserved enum semantics applied"
+    },
+    {
+      "request_sha256": "faf32520982b021f5ece6e3c0c8c39d8888e8dadab233c4883cbb2278fe0ad47",
+      "action_hex": "09000000000000f03fca0106080010002000",
+      "captured_rounds": 7,
+      "source_rounds": [
+        "2542404275000010644",
+        "2542404323000010644",
+        "2542404371000000644",
+        "2542404419000030644",
+        "2542404467000010644",
+        "2542404595000020644",
+        "2542404675000030644"
+      ],
+      "observed_purchase_field23": false,
+      "wire_two_cycles": "PASS",
+      "math_two_cycles": "PASS",
+      "browser_visual": "PASS prior current-version normal; all7 rounds HTTP reverified this pass",
+      "not_inferred": "No normalization or unobserved enum semantics applied"
+    }
+  ],
+  "current_operator_confirmations": [
+    {
+      "mode": "general bet3",
+      "status": "PASS",
+      "source_round": "2528508420000100644",
+      "served_round": "2528512596000051644",
+      "confirmation": "฿3一般轉局正常"
+    },
+    {
+      "mode": "buy40x, bet1, purchase_count1; ten free rounds",
+      "status": "PASS",
+      "source_round": "2528512596000050644",
+      "free_rounds": 10,
+      "total_win": 20.7,
+      "confirmation": "是，10局都播完並正常結算"
+    }
+  ],
+  "natural_bonus": {
+    "status": "BLOCKED",
+    "reason": "No original successful normal request produced a Bonus; f23 purchase sample is not a natural Bonus"
+  },
+  "extra_bet": {
+    "status": "NOT_OBSERVED",
+    "reason": "No extra toggle in supplied current main/purchase UI and no original f26 sample; existence/coverage not asserted"
+  },
+  "multiple_purchase_counts": {
+    "status": "NOT_RUN",
+    "reason": "Only purchase_count1 captured; uncollected complete requests remain rejected"
+  },
+  "windows_device": "NOT_RUN",
+  "rare_modes_exhausted": false
+}

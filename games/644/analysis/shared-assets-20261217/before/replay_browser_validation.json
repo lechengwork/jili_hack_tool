@@ -1,0 +1,39 @@
+{
+  "game_id": 644,
+  "platform_game_id": 1842,
+  "validated_at": "2026-12-17",
+  "frontend_main": "21c8e",
+  "engine_version": "3.8.8",
+  "entry_visible": true,
+  "manual_mock_spin_visible": true,
+  "operator_confirmation": "已進場並正常轉完",
+  "requested_operator_settings": "底注3000、extra OFF; operator confirmation; no automated spin",
+  "spins_observed": 1,
+  "recent_spins": [
+    {
+      "source_round": "2542404275000010644",
+      "served_round": "2542404275000010644"
+    }
+  ],
+  "method": "operator confirmation plus local encrypted mock and crypto source receipt",
+  "original_main_game_bytes": true,
+  "sdk_compatibility": "source-pinned reversible aeon-script native descriptor inspection; original static unchanged",
+  "crypto_source_sha256": "a37c84be893732e865f0c891f4f17aa8192bf8ff679a932b395b0d7c77771a06",
+  "signature_verification_preserved": true,
+  "sdk_tamper_events_after_fix": [],
+  "non_asset_endpoints_not_implemented": [
+    "/rankingservice/user/GetMailList",
+    "/longhu/GetLonghuListV4",
+    "/rankingservice/user/GetRankingListV2",
+    "/favoriteservice/OnLogin",
+    "/zh-CN/landingpage"
+  ],
+  "browser_console_warnings": "Cocos 16334 duplicate class registration warnings were present; no complete SDK acceptance inferred",
+  "current_version_other_modes_visual": "NOT_RUN",
+  "rare_modes_exhausted": false,
+  "windows_actual_device": false,
+  "real_upstream_access": false,
+  "complete_acceptance_passed": false,
+  "evidence_run": "replay/runs/view-20261217-162731-ad0a6102",
+  "previous_version_evidence": "analysis/replay-13619-before-21c8e/replay_browser_validation.json"
+}

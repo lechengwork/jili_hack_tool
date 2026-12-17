@@ -6,13 +6,17 @@
   "engine_version": "3.8.8",
   "entry_visible": true,
   "manual_mock_spin_visible": true,
-  "operator_confirmation": "已進場並正常轉完",
-  "requested_operator_settings": "底注3000、extra OFF; operator confirmation; no automated spin",
-  "spins_observed": 1,
+  "operator_confirmation": "是，10局都播完並正常結算；฿3一般轉局正常",
+  "requested_operator_settings": "Manual local browser: THB3 normal; THB1 buy40x purchase_count1",
+  "spins_observed": 2,
   "recent_spins": [
     {
-      "source_round": "2542404275000010644",
-      "served_round": "2542404275000010644"
+      "source_round": "2528512596000050644",
+      "served_round": "2528512596000050644"
+    },
+    {
+      "source_round": "2528508420000100644",
+      "served_round": "2528512596000051644"
     }
   ],
   "method": "operator confirmation plus local encrypted mock and crypto source receipt",
@@ -29,11 +33,22 @@
     "/zh-CN/landingpage"
   ],
   "browser_console_warnings": "Cocos 16334 duplicate class registration warnings were present; no complete SDK acceptance inferred",
-  "current_version_other_modes_visual": "NOT_RUN",
+  "current_version_other_modes_visual": "PASS: normal bet3 and buy40x/free10; other unobserved modes not implied",
   "rare_modes_exhausted": false,
   "windows_actual_device": false,
   "real_upstream_access": false,
   "complete_acceptance_passed": false,
-  "evidence_run": "replay/runs/view-20261217-162731-ad0a6102",
-  "previous_version_evidence": "analysis/replay-13619-before-21c8e/replay_browser_validation.json"
+  "evidence_run": "replay/runs/view-20261217-171106-1af57f85",
+  "previous_version_evidence": "analysis/replay-13619-before-21c8e/replay_browser_validation.json",
+  "previous_current_version_checks": {
+    "entry_and_normal_bet1": {
+      "status": "PASS",
+      "source_round": "2542404275000010644",
+      "validated_at": "2026-12-17",
+      "evidence": "analysis/shared-assets-20261217/before/replay_browser_validation.json"
+    }
+  },
+  "observed_asset_missing": [],
+  "unsupported_requests": 0,
+  "natural_bonus_visual": "BLOCKED: no natural Bonus sample; purchase Bonus excluded"
 }

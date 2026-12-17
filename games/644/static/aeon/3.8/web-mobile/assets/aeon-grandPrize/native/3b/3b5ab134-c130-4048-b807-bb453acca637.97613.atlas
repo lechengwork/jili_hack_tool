@@ -1,0 +1,272 @@
+
+Coin.png
+size: 901,901
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+Add/Circle_A_1
+  rotate: false
+  xy: 219, 93
+  size: 205, 205
+  orig: 205, 205
+  offset: 0, 0
+  index: -1
+Add/FX_PotBg_LT
+  rotate: true
+  xy: 2, 59
+  size: 231, 215
+  orig: 239, 225
+  offset: 5, 4
+  index: -1
+Add/Flash_A_1
+  rotate: false
+  xy: 426, 137
+  size: 174, 182
+  orig: 174, 182
+  offset: 0, 0
+  index: -1
+Add/JP_Bg_FX1
+  rotate: true
+  xy: 642, 723
+  size: 176, 178
+  orig: 176, 178
+  offset: 0, 0
+  index: -1
+Add/bjg_00000
+  rotate: false
+  xy: 218, 321
+  size: 216, 216
+  orig: 216, 216
+  offset: 0, 0
+  index: -1
+Character/BC_coin/coin_side
+  rotate: false
+  xy: 331, 307
+  size: 62, 12
+  orig: 106, 12
+  offset: 22, 0
+  index: -1
+Character/BC_coin/coin_side_add
+  rotate: false
+  xy: 218, 300
+  size: 111, 19
+  orig: 190, 21
+  offset: 39, 1
+  index: -1
+Coins/Dark/coin0_dark
+  rotate: false
+  xy: 652, 615
+  size: 106, 106
+  orig: 106, 106
+  offset: 0, 0
+  index: -1
+Coins/Dark/coin1_base_grey
+  rotate: false
+  xy: 533, 793
+  size: 106, 106
+  orig: 106, 106
+  offset: 0, 0
+  index: -1
+Coins/Dark/coin1_txt_grey
+  rotate: false
+  xy: 85, 15
+  size: 130, 42
+  orig: 130, 42
+  offset: 0, 0
+  index: -1
+Coins/Dark/coin2_base_grey
+  rotate: true
+  xy: 642, 109
+  size: 105, 106
+  orig: 105, 106
+  offset: 0, 0
+  index: -1
+Coins/Dark/coin2_txt_grey
+  rotate: false
+  xy: 426, 93
+  size: 126, 42
+  orig: 126, 42
+  offset: 0, 0
+  index: -1
+Coins/Dark/coin3_base_grey
+  rotate: false
+  xy: 533, 685
+  size: 106, 106
+  orig: 106, 106
+  offset: 0, 0
+  index: -1
+Coins/Dark/coin3_txt_grey
+  rotate: true
+  xy: 598, 13
+  size: 122, 42
+  orig: 122, 42
+  offset: 0, 0
+  index: -1
+Coins/Dark/coin4_base_grey
+  rotate: false
+  xy: 774, 615
+  size: 106, 106
+  orig: 106, 106
+  offset: 0, 0
+  index: -1
+Coins/Dark/coin_txt4_grey
+  rotate: true
+  xy: 349, 5
+  size: 86, 41
+  orig: 86, 41
+  offset: 0, 0
+  index: -1
+Coins/Match3/coin1_base_01
+  rotate: false
+  xy: 774, 507
+  size: 106, 106
+  orig: 106, 106
+  offset: 0, 0
+  index: -1
+Coins/Match3/coin1_glow_01
+  rotate: false
+  xy: 364, 554
+  size: 167, 167
+  orig: 179, 179
+  offset: 6, 6
+  index: -1
+Coins/Match3/coin1_txt_01
+  rotate: false
+  xy: 217, 15
+  size: 130, 42
+  orig: 130, 42
+  offset: 0, 0
+  index: -1
+Coins/Match3/coin2_base_01
+  rotate: true
+  xy: 642, 2
+  size: 105, 106
+  orig: 105, 106
+  offset: 0, 0
+  index: -1
+Coins/Match3/coin2_glow_01
+  rotate: false
+  xy: 364, 732
+  size: 167, 167
+  orig: 179, 179
+  offset: 6, 6
+  index: -1
+Coins/Match3/coin2_txt_01
+  rotate: true
+  xy: 554, 9
+  size: 126, 42
+  orig: 126, 42
+  offset: 0, 0
+  index: -1
+Coins/Match3/coin3_base_01
+  rotate: false
+  xy: 774, 399
+  size: 106, 106
+  orig: 106, 106
+  offset: 0, 0
+  index: -1
+Coins/Match3/coin3_glow_01
+  rotate: false
+  xy: 436, 385
+  size: 167, 167
+  orig: 179, 179
+  offset: 6, 6
+  index: -1
+Coins/Match3/coin3_txt_01
+  rotate: true
+  xy: 822, 777
+  size: 122, 42
+  orig: 122, 42
+  offset: 0, 0
+  index: -1
+Coins/Match3/coin4_base_01
+  rotate: false
+  xy: 774, 291
+  size: 106, 106
+  orig: 106, 106
+  offset: 0, 0
+  index: -1
+Coins/Match3/coin4_glow_01
+  rotate: false
+  xy: 602, 216
+  size: 167, 167
+  orig: 179, 179
+  offset: 6, 6
+  index: -1
+Coins/Match3/coin4_txt_01
+  rotate: true
+  xy: 392, 5
+  size: 86, 41
+  orig: 86, 41
+  offset: 0, 0
+  index: -1
+Coins/coin0
+  rotate: false
+  xy: 771, 183
+  size: 106, 106
+  orig: 106, 106
+  offset: 0, 0
+  index: -1
+FX/Add_Flare_2
+  rotate: true
+  xy: 2, 14
+  size: 43, 40
+  orig: 64, 64
+  offset: 13, 12
+  index: -1
+FX/Add_Flare_5
+  rotate: true
+  xy: 44, 14
+  size: 43, 39
+  orig: 64, 64
+  offset: 13, 12
+  index: -1
+FX/CircleLight8_2
+  rotate: false
+  xy: 533, 563
+  size: 117, 120
+  orig: 120, 120
+  offset: 3, 0
+  index: -1
+FX/DotsLight_13_add
+  rotate: false
+  xy: 2, 539
+  size: 360, 360
+  orig: 360, 360
+  offset: 0, 0
+  index: -1
+FX/FX_FlyingStar
+  rotate: false
+  xy: 219, 59
+  size: 39, 32
+  orig: 48, 48
+  offset: 3, 6
+  index: -1
+FX/Light_07
+  rotate: false
+  xy: 750, 88
+  size: 93, 93
+  orig: 102, 102
+  offset: 5, 4
+  index: -1
+FX/Ringglow_01
+  rotate: false
+  xy: 605, 394
+  size: 167, 167
+  orig: 179, 179
+  offset: 6, 6
+  index: -1
+FX/StarLight_08
+  rotate: false
+  xy: 435, 49
+  size: 42, 42
+  orig: 44, 45
+  offset: 1, 2
+  index: -1
+FX/effect_54132_3
+  rotate: false
+  xy: 2, 292
+  size: 214, 245
+  orig: 256, 256
+  offset: 23, 5
+  index: -1

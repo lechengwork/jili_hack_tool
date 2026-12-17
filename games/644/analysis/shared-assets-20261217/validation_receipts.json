@@ -1,0 +1,86 @@
+{
+  "runs": [
+    {
+      "task": "644-restore-frozen-common-assets",
+      "started_at": "2026-12-17T17:07:13.435368+08:00",
+      "stopped_at": "2026-12-17T17:07:16.279925+08:00",
+      "timeout_seconds": 180,
+      "memory_limit_bytes": 536870912,
+      "peak_resident_bytes": 70139904,
+      "exit_code": 0,
+      "remaining_process_group": false
+    },
+    {
+      "task": "644-complete-shared-http-validation",
+      "started_at": "2026-12-17T17:14:09.730353+08:00",
+      "stopped_at": "2026-12-17T17:14:25.568620+08:00",
+      "timeout_seconds": 300,
+      "memory_limit_bytes": 536870912,
+      "peak_resident_bytes": 398344192,
+      "exit_code": 0,
+      "remaining_process_group": false
+    },
+    {
+      "task": "644-texture-metadata-regression",
+      "started_at": "2026-12-17T17:13:51.271892+08:00",
+      "stopped_at": "2026-12-17T17:13:51.735654+08:00",
+      "timeout_seconds": 60,
+      "memory_limit_bytes": 268435456,
+      "peak_resident_bytes": 262144,
+      "exit_code": 0,
+      "remaining_process_group": false
+    },
+    {
+      "task": "644-all-captured-replay-modes",
+      "started_at": "2026-12-17T17:18:15.017048+08:00",
+      "stopped_at": "2026-12-17T17:18:24.116405+08:00",
+      "timeout_seconds": 300,
+      "memory_limit_bytes": 536870912,
+      "peak_resident_bytes": 117817344,
+      "exit_code": 0,
+      "remaining_process_group": false
+    },
+    {
+      "task": "644-probe-original-png-fallback",
+      "started_at": "2026-12-17T17:25:14.709445+08:00",
+      "stopped_at": "2026-12-17T17:25:15.410622+08:00",
+      "timeout_seconds": 45,
+      "memory_limit_bytes": 134217728,
+      "peak_resident_bytes": 31637504,
+      "exit_code": 0,
+      "remaining_process_group": false
+    },
+    {
+      "task": "644-probe-original-sdk-metadata",
+      "started_at": "2026-12-17T17:10:15.473599+08:00",
+      "stopped_at": "2026-12-17T17:10:16.182535+08:00",
+      "timeout_seconds": 45,
+      "memory_limit_bytes": 134217728,
+      "peak_resident_bytes": 32194560,
+      "exit_code": 0,
+      "remaining_process_group": false
+    },
+    {
+      "task": "644-final-texture-regression",
+      "started_at": "2026-12-17T17:27:48.821648+08:00",
+      "stopped_at": "2026-12-17T17:27:49.234121+08:00",
+      "timeout_seconds": 60,
+      "memory_limit_bytes": 268435456,
+      "peak_resident_bytes": 2588672,
+      "exit_code": 0,
+      "remaining_process_group": false
+    },
+    {
+      "task": "644-full-format-aware-http-validation",
+      "started_at": "2026-12-17T17:33:29.657143+08:00",
+      "stopped_at": "2026-12-17T17:33:45.128193+08:00",
+      "timeout_seconds": 300,
+      "memory_limit_bytes": 536870912,
+      "peak_resident_bytes": 386072576,
+      "exit_code": 1,
+      "remaining_process_group": false
+    }
+  ],
+  "png_and_metadata_probe_exit0_means_probe_completed_not_source_available": true,
+  "format_audit_exit1_reason": "Every mirrored byte and WebP passes; one additional declared PNG variant is source404"
+}

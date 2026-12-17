@@ -1,20 +1,15 @@
 {
   "passed": true,
-  "required_webp": 513,
-  "valid_webp": 513,
+  "required_webp": 703,
+  "valid_webp": 703,
   "active_passed": true,
-  "active_required_webp": 513,
-  "active_valid_webp": 513,
+  "active_required_webp": 703,
+  "active_valid_webp": 703,
   "historical_asset_errors": [],
-  "local_http_origin": "http://127.0.0.1:61440",
-  "http_verified": 513,
-  "scope": "ASTC/WebP variants in available Cocos packs and captured ASTC; not a complete Windows visual test",
-  "unavailable_import_packs": [
-    "aeon/3.8/web-mobile/assets/aeon-jackPot/import/0f9af75a6",
-    "aeon/3.8/web-mobile/assets/aeon-mustHitBy/import/0bc071a24",
-    "aeon/3.8/web-mobile/assets/aeon-notification/import/02091b5f1",
-    "aeon/3.8/web-mobile/assets/aeon-script/import/086642f7d"
-  ],
+  "local_http_origin": "http://127.0.0.1:65430",
+  "http_verified": 703,
+  "scope": "Metadata-declared ASTC/WebP and PNG fallbacks, plus captured ASTC; not a complete Windows visual test",
+  "unavailable_import_packs": [],
   "binary_import_packs": [],
   "decoded_binary_packs": [
     {
@@ -32,6 +27,34 @@
       "image_records": 0
     },
     {
+      "path": "aeon/3.8/web-mobile/assets/aeon-bell/import/03/039e44200.15ab6.bin",
+      "sha256": "ade6129de53901d469f9ee9d137cafb4dd1be93ac0a0004b00b78e668490631d",
+      "version": 2,
+      "members": 12,
+      "image_records": 0
+    },
+    {
+      "path": "aeon/3.8/web-mobile/assets/aeon-booster/import/05/0506a20ba.cbcf7.bin",
+      "sha256": "176e9e134f9ee5c0bd47378f43c90a1db4e2ba1bbc8b42dc235a5d71eb5e4ef4",
+      "version": 2,
+      "members": 13,
+      "image_records": 0
+    },
+    {
+      "path": "aeon/3.8/web-mobile/assets/aeon-buyChip/import/07/0794bbc71.48827.bin",
+      "sha256": "b56a2ceb48b155373275705855f3842ea715a6a05f1bbf9c99da2605a67b14c9",
+      "version": 2,
+      "members": 3,
+      "image_records": 0
+    },
+    {
+      "path": "aeon/3.8/web-mobile/assets/aeon-grandPrize/import/07/07c53e61e.d0029.bin",
+      "sha256": "66e72cbbc6e89252275cbc428696332e8ef7c22bb18f72d0a8a564f2693dcf25",
+      "version": 2,
+      "members": 52,
+      "image_records": 0
+    },
+    {
       "path": "aeon/3.8/web-mobile/assets/aeon-highlight/import/06/0678c4f1c.54e5d.bin",
       "sha256": "76a22752b8fd89b0646d3436f843925282db8245f39a09c0382a7c8a34f2c6ca",
       "version": 2,
@@ -46,10 +69,24 @@
       "image_records": 0
     },
     {
+      "path": "aeon/3.8/web-mobile/assets/aeon-livebet/import/06/0631a609d.5a9d9.bin",
+      "sha256": "b28aba20027a16d633302d05e01fcefd31d47209d59c81c867ad786baaeffb39",
+      "version": 2,
+      "members": 6,
+      "image_records": 0
+    },
+    {
       "path": "aeon/3.8/web-mobile/assets/aeon-loading/import/04/04ee47af0.5b5da.bin",
       "sha256": "535df847566dff77f2cd7b57b771fe6fbfdd939dc99af1426a131f69b6f5f117",
       "version": 2,
       "members": 4,
+      "image_records": 0
+    },
+    {
+      "path": "aeon/3.8/web-mobile/assets/aeon-mission/import/0b/0b9d480bc.55f4a.bin",
+      "sha256": "19f75f42f2da2a1d1a754eaa1c08fff9bb702461a755b6b0e9a4ab6dff4f6185",
+      "version": 2,
+      "members": 32,
       "image_records": 0
     },
     {
@@ -64,6 +101,27 @@
       "sha256": "b17b4585114f4bf82228d151cfcd937454ca7e6ef46b32a091d3bf7c88af77e5",
       "version": 2,
       "members": 8,
+      "image_records": 0
+    },
+    {
+      "path": "aeon/3.8/web-mobile/assets/aeon-popup/import/0c/0c405baf6.851a0.bin",
+      "sha256": "dfd791ef3930f2b2bbdd8921a97427b0c23ba4327d91e5795d597c72ae2cc3c7",
+      "version": 2,
+      "members": 16,
+      "image_records": 0
+    },
+    {
+      "path": "aeon/3.8/web-mobile/assets/aeon-puzzleParcel/import/07/0704693d5.c9e18.bin",
+      "sha256": "10f089758c21a9c9b926a28abe3768c52276d8db7e397070aebc3a7d8f39dfc4",
+      "version": 2,
+      "members": 15,
+      "image_records": 0
+    },
+    {
+      "path": "aeon/3.8/web-mobile/assets/aeon-rankboard/import/08/08529dc01.20f20.bin",
+      "sha256": "44ed8bac0932a72561a73c6083aac2c0900eff572669245a9f135783ebd6b1f1",
+      "version": 2,
+      "members": 24,
       "image_records": 0
     },
     {
@@ -565,6 +623,996 @@
       "http_verified": true
     },
     {
+      "path": "aeon/3.8/web-mobile/assets/aeon-bell/native/18/186aaf770.10010.webp",
+      "width": 127,
+      "height": 561,
+      "metadata": "aeon/3.8/web-mobile/assets/aeon-bell/import/06/060f0daa9.abe67.json",
+      "config": "aeon/3.8/web-mobile/assets/aeon-bell/config.111a4.json",
+      "manifest_selected": true,
+      "active_bundle_version": "111a4",
+      "status": "ok",
+      "size": 10302,
+      "sha256": "7deb7afbbb46d54e5b81aecc07507c3029cb39ef2b770572de235cd182cac99f",
+      "dimensions": [
+        127,
+        561
+      ],
+      "original_url": "https://uat-wbgame.jlfafafa3.com/aeon/3.8/web-mobile/assets/aeon-bell/native/18/186aaf770.10010.webp",
+      "http_verified": true
+    },
+    {
+      "path": "aeon/3.8/web-mobile/assets/aeon-bell/native/1c/1caef161a.69856.webp",
+      "width": 128,
+      "height": 682,
+      "metadata": "aeon/3.8/web-mobile/assets/aeon-bell/import/06/060f0daa9.abe67.json",
+      "config": "aeon/3.8/web-mobile/assets/aeon-bell/config.111a4.json",
+      "manifest_selected": true,
+      "active_bundle_version": "111a4",
+      "status": "ok",
+      "size": 11864,
+      "sha256": "26b670a78d603a91cda59f1b280fd62e6fed86de98d6ab8746e621728ac6ef9c",
+      "dimensions": [
+        128,
+        682
+      ],
+      "original_url": "https://uat-wbgame.jlfafafa3.com/aeon/3.8/web-mobile/assets/aeon-bell/native/1c/1caef161a.69856.webp",
+      "http_verified": true
+    },
+    {
+      "path": "aeon/3.8/web-mobile/assets/aeon-bell/native/1d/1d662ab09.10010.webp",
+      "width": 127,
+      "height": 561,
+      "metadata": "aeon/3.8/web-mobile/assets/aeon-bell/import/06/060f0daa9.abe67.json",
+      "config": "aeon/3.8/web-mobile/assets/aeon-bell/config.111a4.json",
+      "manifest_selected": true,
+      "active_bundle_version": "111a4",
+      "status": "ok",
+      "size": 10302,
+      "sha256": "7deb7afbbb46d54e5b81aecc07507c3029cb39ef2b770572de235cd182cac99f",
+      "dimensions": [
+        127,
+        561
+      ],
+      "original_url": "https://uat-wbgame.jlfafafa3.com/aeon/3.8/web-mobile/assets/aeon-bell/native/1d/1d662ab09.10010.webp",
+      "http_verified": true
+    },
+    {
+      "path": "aeon/3.8/web-mobile/assets/aeon-booster/native/11/11334d06f.b05ac.webp",
+      "width": 258,
+      "height": 1010,
+      "metadata": "aeon/3.8/web-mobile/assets/aeon-booster/import/06/06d332a40.63eff.json",
+      "config": "aeon/3.8/web-mobile/assets/aeon-booster/config.0b69e.json",
+      "manifest_selected": true,
+      "active_bundle_version": "0b69e",
+      "status": "ok",
+      "size": 78088,
+      "sha256": "847037422f4be7b262ad7e6592afd0c34f28e0ac083012f853895e3b398fe7d0",
+      "dimensions": [
+        258,
+        1010
+      ],
+      "original_url": "https://uat-wbgame.jlfafafa3.com/aeon/3.8/web-mobile/assets/aeon-booster/native/11/11334d06f.b05ac.webp",
+      "http_verified": true
+    },
+    {
+      "path": "aeon/3.8/web-mobile/assets/aeon-booster/native/11/11a84f178.4d368.webp",
+      "width": 364,
+      "height": 946,
+      "metadata": "aeon/3.8/web-mobile/assets/aeon-booster/import/06/06d332a40.63eff.json",
+      "config": "aeon/3.8/web-mobile/assets/aeon-booster/config.0b69e.json",
+      "manifest_selected": true,
+      "active_bundle_version": "0b69e",
+      "status": "ok",
+      "size": 92170,
+      "sha256": "00151c6e18112421dc7a92eac0bf18eb112be282e0f42bc4d29bd4fae7c40c9a",
+      "dimensions": [
+        364,
+        946
+      ],
+      "original_url": "https://uat-wbgame.jlfafafa3.com/aeon/3.8/web-mobile/assets/aeon-booster/native/11/11a84f178.4d368.webp",
+      "http_verified": true
+    },
+    {
+      "path": "aeon/3.8/web-mobile/assets/aeon-booster/native/11/11acb8b3d.ed35a.webp",
+      "width": 359,
+      "height": 915,
+      "metadata": "aeon/3.8/web-mobile/assets/aeon-booster/import/06/06d332a40.63eff.json",
+      "config": "aeon/3.8/web-mobile/assets/aeon-booster/config.0b69e.json",
+      "manifest_selected": true,
+      "active_bundle_version": "0b69e",
+      "status": "ok",
+      "size": 92710,
+      "sha256": "9008645d1c9d25cba5ca95eb09b4854ac93d0d64ff1c3cbb4b21aff760d1b76f",
+      "dimensions": [
+        359,
+        915
+      ],
+      "original_url": "https://uat-wbgame.jlfafafa3.com/aeon/3.8/web-mobile/assets/aeon-booster/native/11/11acb8b3d.ed35a.webp",
+      "http_verified": true
+    },
+    {
+      "path": "aeon/3.8/web-mobile/assets/aeon-booster/native/13/137cf65ee.313c1.webp",
+      "width": 1024,
+      "height": 1024,
+      "metadata": "aeon/3.8/web-mobile/assets/aeon-booster/import/06/06d332a40.63eff.json",
+      "config": "aeon/3.8/web-mobile/assets/aeon-booster/config.0b69e.json",
+      "manifest_selected": true,
+      "active_bundle_version": "0b69e",
+      "status": "ok",
+      "size": 90730,
+      "sha256": "890d096a279c96eb528460241c2188a45cc341ef25d5120f1657b080b574c2fd",
+      "dimensions": [
+        1024,
+        1024
+      ],
+      "original_url": "https://uat-wbgame.jlfafafa3.com/aeon/3.8/web-mobile/assets/aeon-booster/native/13/137cf65ee.313c1.webp",
+      "http_verified": true
+    },
+    {
+      "path": "aeon/3.8/web-mobile/assets/aeon-booster/native/13/13aecdcf5.c704c.webp",
+      "width": 434,
+      "height": 661,
+      "metadata": "aeon/3.8/web-mobile/assets/aeon-booster/import/06/06d332a40.63eff.json",
+      "config": "aeon/3.8/web-mobile/assets/aeon-booster/config.0b69e.json",
+      "manifest_selected": true,
+      "active_bundle_version": "0b69e",
+      "status": "ok",
+      "size": 80022,
+      "sha256": "75cab3c96cf5c09db3ac3e1e44328b6a077895a999073ff63f56383612b7c257",
+      "dimensions": [
+        434,
+        661
+      ],
+      "original_url": "https://uat-wbgame.jlfafafa3.com/aeon/3.8/web-mobile/assets/aeon-booster/native/13/13aecdcf5.c704c.webp",
+      "http_verified": true
+    },
+    {
+      "path": "aeon/3.8/web-mobile/assets/aeon-booster/native/14/14178328f.9df47.webp",
+      "width": 221,
+      "height": 1000,
+      "metadata": "aeon/3.8/web-mobile/assets/aeon-booster/import/06/06d332a40.63eff.json",
+      "config": "aeon/3.8/web-mobile/assets/aeon-booster/config.0b69e.json",
+      "manifest_selected": true,
+      "active_bundle_version": "0b69e",
+      "status": "ok",
+      "size": 69306,
+      "sha256": "a478695306e4a39def7ef4dfdf09f665351233b502625ed90025afc59962996b",
+      "dimensions": [
+        221,
+        1000
+      ],
+      "original_url": "https://uat-wbgame.jlfafafa3.com/aeon/3.8/web-mobile/assets/aeon-booster/native/14/14178328f.9df47.webp",
+      "http_verified": true
+    },
+    {
+      "path": "aeon/3.8/web-mobile/assets/aeon-booster/native/14/146494369.6131f.webp",
+      "width": 1024,
+      "height": 1024,
+      "metadata": "aeon/3.8/web-mobile/assets/aeon-booster/import/06/06d332a40.63eff.json",
+      "config": "aeon/3.8/web-mobile/assets/aeon-booster/config.0b69e.json",
+      "manifest_selected": true,
+      "active_bundle_version": "0b69e",
+      "status": "ok",
+      "size": 258130,
+      "sha256": "58382c3754b0190a739f4fc769c1a91982ed3a244f84d95cc4a14b4692c15360",
+      "dimensions": [
+        1024,
+        1024
+      ],
+      "original_url": "https://uat-wbgame.jlfafafa3.com/aeon/3.8/web-mobile/assets/aeon-booster/native/14/146494369.6131f.webp",
+      "http_verified": true
+    },
+    {
+      "path": "aeon/3.8/web-mobile/assets/aeon-booster/native/14/146ea9baa.ea2b1.webp",
+      "width": 502,
+      "height": 647,
+      "metadata": "aeon/3.8/web-mobile/assets/aeon-booster/import/06/06d332a40.63eff.json",
+      "config": "aeon/3.8/web-mobile/assets/aeon-booster/config.0b69e.json",
+      "manifest_selected": true,
+      "active_bundle_version": "0b69e",
+      "status": "ok",
+      "size": 108346,
+      "sha256": "faf51c3b787a52539e254ebec3192b48a16a1ebf5dc66e486641f5d05576df99",
+      "dimensions": [
+        502,
+        647
+      ],
+      "original_url": "https://uat-wbgame.jlfafafa3.com/aeon/3.8/web-mobile/assets/aeon-booster/native/14/146ea9baa.ea2b1.webp",
+      "http_verified": true
+    },
+    {
+      "path": "aeon/3.8/web-mobile/assets/aeon-booster/native/14/1489a157f.a5202.webp",
+      "width": 456,
+      "height": 558,
+      "metadata": "aeon/3.8/web-mobile/assets/aeon-booster/import/06/06d332a40.63eff.json",
+      "config": "aeon/3.8/web-mobile/assets/aeon-booster/config.0b69e.json",
+      "manifest_selected": true,
+      "active_bundle_version": "0b69e",
+      "status": "ok",
+      "size": 74100,
+      "sha256": "f480231d165fb1a9f201d6054bbf66e3d34dc6e8233c19c0a3d4f140f599e0ec",
+      "dimensions": [
+        456,
+        558
+      ],
+      "original_url": "https://uat-wbgame.jlfafafa3.com/aeon/3.8/web-mobile/assets/aeon-booster/native/14/1489a157f.a5202.webp",
+      "http_verified": true
+    },
+    {
+      "path": "aeon/3.8/web-mobile/assets/aeon-booster/native/14/14ab42e8c.e5e64.webp",
+      "width": 511,
+      "height": 601,
+      "metadata": "aeon/3.8/web-mobile/assets/aeon-booster/import/06/06d332a40.63eff.json",
+      "config": "aeon/3.8/web-mobile/assets/aeon-booster/config.0b69e.json",
+      "manifest_selected": true,
+      "active_bundle_version": "0b69e",
+      "status": "ok",
+      "size": 81056,
+      "sha256": "aad57179bc105948a4f88f0853f5718ae722ba0ea30852fe9c2aafce1e9b2548",
+      "dimensions": [
+        511,
+        601
+      ],
+      "original_url": "https://uat-wbgame.jlfafafa3.com/aeon/3.8/web-mobile/assets/aeon-booster/native/14/14ab42e8c.e5e64.webp",
+      "http_verified": true
+    },
+    {
+      "path": "aeon/3.8/web-mobile/assets/aeon-booster/native/15/154f30a7-66d2-417c-aa11-83ac91ce0aaf.31e61.webp",
+      "width": 0,
+      "height": 0,
+      "metadata": "aeon/3.8/web-mobile/assets/aeon-booster/import/06/06d332a40.63eff.json",
+      "config": "aeon/3.8/web-mobile/assets/aeon-booster/config.0b69e.json",
+      "manifest_selected": true,
+      "active_bundle_version": "0b69e",
+      "status": "ok",
+      "size": 113350,
+      "sha256": "2a60b3487c6b234dcee7b0cfadace5aae30bdba112cd4f319131fe8f3677f842",
+      "dimensions": [
+        988,
+        652
+      ],
+      "original_url": "https://uat-wbgame.jlfafafa3.com/aeon/3.8/web-mobile/assets/aeon-booster/native/15/154f30a7-66d2-417c-aa11-83ac91ce0aaf.31e61.webp",
+      "http_verified": true
+    },
+    {
+      "path": "aeon/3.8/web-mobile/assets/aeon-booster/native/15/159b65abf.20f27.webp",
+      "width": 310,
+      "height": 976,
+      "metadata": "aeon/3.8/web-mobile/assets/aeon-booster/import/06/06d332a40.63eff.json",
+      "config": "aeon/3.8/web-mobile/assets/aeon-booster/config.0b69e.json",
+      "manifest_selected": true,
+      "active_bundle_version": "0b69e",
+      "status": "ok",
+      "size": 78122,
+      "sha256": "fcd8ce06ed751a244edc3b49ef538c1c47335737981af00510f3b494abdba2eb",
+      "dimensions": [
+        310,
+        976
+      ],
+      "original_url": "https://uat-wbgame.jlfafafa3.com/aeon/3.8/web-mobile/assets/aeon-booster/native/15/159b65abf.20f27.webp",
+      "http_verified": true
+    },
+    {
+      "path": "aeon/3.8/web-mobile/assets/aeon-booster/native/15/15a48e6a6.bde6c.webp",
+      "width": 310,
+      "height": 1003,
+      "metadata": "aeon/3.8/web-mobile/assets/aeon-booster/import/06/06d332a40.63eff.json",
+      "config": "aeon/3.8/web-mobile/assets/aeon-booster/config.0b69e.json",
+      "manifest_selected": true,
+      "active_bundle_version": "0b69e",
+      "status": "ok",
+      "size": 80020,
+      "sha256": "dd925c7c0342682ee86bc07f68168e4cf41d956c6fd09d2b01a1b3941bd6a8a6",
+      "dimensions": [
+        310,
+        1003
+      ],
+      "original_url": "https://uat-wbgame.jlfafafa3.com/aeon/3.8/web-mobile/assets/aeon-booster/native/15/15a48e6a6.bde6c.webp",
+      "http_verified": true
+    },
+    {
+      "path": "aeon/3.8/web-mobile/assets/aeon-booster/native/16/16578f3a8.ed35a.webp",
+      "width": 359,
+      "height": 915,
+      "metadata": "aeon/3.8/web-mobile/assets/aeon-booster/import/06/06d332a40.63eff.json",
+      "config": "aeon/3.8/web-mobile/assets/aeon-booster/config.0b69e.json",
+      "manifest_selected": true,
+      "active_bundle_version": "0b69e",
+      "status": "ok",
+      "size": 92710,
+      "sha256": "9008645d1c9d25cba5ca95eb09b4854ac93d0d64ff1c3cbb4b21aff760d1b76f",
+      "dimensions": [
+        359,
+        915
+      ],
+      "original_url": "https://uat-wbgame.jlfafafa3.com/aeon/3.8/web-mobile/assets/aeon-booster/native/16/16578f3a8.ed35a.webp",
+      "http_verified": true
+    },
+    {
+      "path": "aeon/3.8/web-mobile/assets/aeon-booster/native/16/166282049.11654.webp",
+      "width": 1023,
+      "height": 657,
+      "metadata": "aeon/3.8/web-mobile/assets/aeon-booster/import/06/06d332a40.63eff.json",
+      "config": "aeon/3.8/web-mobile/assets/aeon-booster/config.0b69e.json",
+      "manifest_selected": true,
+      "active_bundle_version": "0b69e",
+      "status": "ok",
+      "size": 120910,
+      "sha256": "9c79596e3d69d874a895387d7de17e025aee76c6a2dc83a8526e15672be079aa",
+      "dimensions": [
+        1023,
+        657
+      ],
+      "original_url": "https://uat-wbgame.jlfafafa3.com/aeon/3.8/web-mobile/assets/aeon-booster/native/16/166282049.11654.webp",
+      "http_verified": true
+    },
+    {
+      "path": "aeon/3.8/web-mobile/assets/aeon-booster/native/16/16cc69a02.baac6.webp",
+      "width": 371,
+      "height": 871,
+      "metadata": "aeon/3.8/web-mobile/assets/aeon-booster/import/06/06d332a40.63eff.json",
+      "config": "aeon/3.8/web-mobile/assets/aeon-booster/config.0b69e.json",
+      "manifest_selected": true,
+      "active_bundle_version": "0b69e",
+      "status": "ok",
+      "size": 92554,
+      "sha256": "162319d340a3b5701f3424708a1155ebb1d71062da63db111cfd46bc0c316312",
+      "dimensions": [
+        371,
+        871
+      ],
+      "original_url": "https://uat-wbgame.jlfafafa3.com/aeon/3.8/web-mobile/assets/aeon-booster/native/16/16cc69a02.baac6.webp",
+      "http_verified": true
+    },
+    {
+      "path": "aeon/3.8/web-mobile/assets/aeon-booster/native/16/16dd7f68f.53cf1.webp",
+      "width": 1024,
+      "height": 1023,
+      "metadata": "aeon/3.8/web-mobile/assets/aeon-booster/import/06/06d332a40.63eff.json",
+      "config": "aeon/3.8/web-mobile/assets/aeon-booster/config.0b69e.json",
+      "manifest_selected": true,
+      "active_bundle_version": "0b69e",
+      "status": "ok",
+      "size": 231938,
+      "sha256": "c1a1df412b40101ff56c0eede6ce3e2ba3a34952e6e24d221a4f7114d7b4da82",
+      "dimensions": [
+        1024,
+        1023
+      ],
+      "original_url": "https://uat-wbgame.jlfafafa3.com/aeon/3.8/web-mobile/assets/aeon-booster/native/16/16dd7f68f.53cf1.webp",
+      "http_verified": true
+    },
+    {
+      "path": "aeon/3.8/web-mobile/assets/aeon-booster/native/17/17f37c363.c679e.webp",
+      "width": 457,
+      "height": 652,
+      "metadata": "aeon/3.8/web-mobile/assets/aeon-booster/import/06/06d332a40.63eff.json",
+      "config": "aeon/3.8/web-mobile/assets/aeon-booster/config.0b69e.json",
+      "manifest_selected": true,
+      "active_bundle_version": "0b69e",
+      "status": "ok",
+      "size": 84190,
+      "sha256": "4fa081d679a9f933a97eefeb3bea75f94be79641ddcd5ef10a44f929165058e6",
+      "dimensions": [
+        457,
+        652
+      ],
+      "original_url": "https://uat-wbgame.jlfafafa3.com/aeon/3.8/web-mobile/assets/aeon-booster/native/17/17f37c363.c679e.webp",
+      "http_verified": true
+    },
+    {
+      "path": "aeon/3.8/web-mobile/assets/aeon-booster/native/18/1817478eb.100ea.webp",
+      "width": 560,
+      "height": 990,
+      "metadata": "aeon/3.8/web-mobile/assets/aeon-booster/import/06/06d332a40.63eff.json",
+      "config": "aeon/3.8/web-mobile/assets/aeon-booster/config.0b69e.json",
+      "manifest_selected": true,
+      "active_bundle_version": "0b69e",
+      "status": "ok",
+      "size": 140102,
+      "sha256": "bcd84223701550f0ced01ede276fe364bb4bf3208a069892f3b138d048d34d75",
+      "dimensions": [
+        560,
+        990
+      ],
+      "original_url": "https://uat-wbgame.jlfafafa3.com/aeon/3.8/web-mobile/assets/aeon-booster/native/18/1817478eb.100ea.webp",
+      "http_verified": true
+    },
+    {
+      "path": "aeon/3.8/web-mobile/assets/aeon-booster/native/18/181dd9983.601ca.webp",
+      "width": 499,
+      "height": 527,
+      "metadata": "aeon/3.8/web-mobile/assets/aeon-booster/import/06/06d332a40.63eff.json",
+      "config": "aeon/3.8/web-mobile/assets/aeon-booster/config.0b69e.json",
+      "manifest_selected": true,
+      "active_bundle_version": "0b69e",
+      "status": "ok",
+      "size": 81960,
+      "sha256": "520443df89b706863834ac3e52127ad7eea4267a421a8795b2e0a5c5a2932159",
+      "dimensions": [
+        499,
+        527
+      ],
+      "original_url": "https://uat-wbgame.jlfafafa3.com/aeon/3.8/web-mobile/assets/aeon-booster/native/18/181dd9983.601ca.webp",
+      "http_verified": true
+    },
+    {
+      "path": "aeon/3.8/web-mobile/assets/aeon-booster/native/18/1827e798b.4a178.webp",
+      "width": 339,
+      "height": 947,
+      "metadata": "aeon/3.8/web-mobile/assets/aeon-booster/import/06/06d332a40.63eff.json",
+      "config": "aeon/3.8/web-mobile/assets/aeon-booster/config.0b69e.json",
+      "manifest_selected": true,
+      "active_bundle_version": "0b69e",
+      "status": "ok",
+      "size": 87122,
+      "sha256": "e4083fe70d076c5c4e23c74b44311772faa78bbe86db83ed1740bdf9082b924e",
+      "dimensions": [
+        339,
+        947
+      ],
+      "original_url": "https://uat-wbgame.jlfafafa3.com/aeon/3.8/web-mobile/assets/aeon-booster/native/18/1827e798b.4a178.webp",
+      "http_verified": true
+    },
+    {
+      "path": "aeon/3.8/web-mobile/assets/aeon-booster/native/18/18b36a43f.3c970.webp",
+      "width": 230,
+      "height": 994,
+      "metadata": "aeon/3.8/web-mobile/assets/aeon-booster/import/06/06d332a40.63eff.json",
+      "config": "aeon/3.8/web-mobile/assets/aeon-booster/config.0b69e.json",
+      "manifest_selected": true,
+      "active_bundle_version": "0b69e",
+      "status": "ok",
+      "size": 65922,
+      "sha256": "8ca03e08d7b567e4e205189933b4d6870ce8c10bfb8a94c10cbcca86ab607495",
+      "dimensions": [
+        230,
+        994
+      ],
+      "original_url": "https://uat-wbgame.jlfafafa3.com/aeon/3.8/web-mobile/assets/aeon-booster/native/18/18b36a43f.3c970.webp",
+      "http_verified": true
+    },
+    {
+      "path": "aeon/3.8/web-mobile/assets/aeon-booster/native/19/193c88570.f6d13.webp",
+      "width": 946,
+      "height": 1024,
+      "metadata": "aeon/3.8/web-mobile/assets/aeon-booster/import/06/06d332a40.63eff.json",
+      "config": "aeon/3.8/web-mobile/assets/aeon-booster/config.0b69e.json",
+      "manifest_selected": true,
+      "active_bundle_version": "0b69e",
+      "status": "ok",
+      "size": 157532,
+      "sha256": "00defb2e56004dbe7c583e8ec6a4d318b27727f835edc8396dedaac622b9a6a5",
+      "dimensions": [
+        946,
+        1024
+      ],
+      "original_url": "https://uat-wbgame.jlfafafa3.com/aeon/3.8/web-mobile/assets/aeon-booster/native/19/193c88570.f6d13.webp",
+      "http_verified": true
+    },
+    {
+      "path": "aeon/3.8/web-mobile/assets/aeon-booster/native/1a/1a0cea7be.cc1fc.webp",
+      "width": 342,
+      "height": 897,
+      "metadata": "aeon/3.8/web-mobile/assets/aeon-booster/import/06/06d332a40.63eff.json",
+      "config": "aeon/3.8/web-mobile/assets/aeon-booster/config.0b69e.json",
+      "manifest_selected": true,
+      "active_bundle_version": "0b69e",
+      "status": "ok",
+      "size": 85478,
+      "sha256": "65844fb46ecee0616277ba7cf6a9f035b182cb3be33002483920bce617668518",
+      "dimensions": [
+        342,
+        897
+      ],
+      "original_url": "https://uat-wbgame.jlfafafa3.com/aeon/3.8/web-mobile/assets/aeon-booster/native/1a/1a0cea7be.cc1fc.webp",
+      "http_verified": true
+    },
+    {
+      "path": "aeon/3.8/web-mobile/assets/aeon-booster/native/1b/1b5fda4a2.1c859.webp",
+      "width": 507,
+      "height": 600,
+      "metadata": "aeon/3.8/web-mobile/assets/aeon-booster/import/06/06d332a40.63eff.json",
+      "config": "aeon/3.8/web-mobile/assets/aeon-booster/config.0b69e.json",
+      "manifest_selected": true,
+      "active_bundle_version": "0b69e",
+      "status": "ok",
+      "size": 102678,
+      "sha256": "4d36df0b7353f8700e214d8682417e09c20f63771308eb49d2d96388b4aac500",
+      "dimensions": [
+        507,
+        600
+      ],
+      "original_url": "https://uat-wbgame.jlfafafa3.com/aeon/3.8/web-mobile/assets/aeon-booster/native/1b/1b5fda4a2.1c859.webp",
+      "http_verified": true
+    },
+    {
+      "path": "aeon/3.8/web-mobile/assets/aeon-booster/native/1b/1b698240d.2b215.webp",
+      "width": 256,
+      "height": 980,
+      "metadata": "aeon/3.8/web-mobile/assets/aeon-booster/import/06/06d332a40.63eff.json",
+      "config": "aeon/3.8/web-mobile/assets/aeon-booster/config.0b69e.json",
+      "manifest_selected": true,
+      "active_bundle_version": "0b69e",
+      "status": "ok",
+      "size": 66118,
+      "sha256": "fe90ae67c8583776955b25d09079a30e80014077575aadd719b92fbdcd4f267d",
+      "dimensions": [
+        256,
+        980
+      ],
+      "original_url": "https://uat-wbgame.jlfafafa3.com/aeon/3.8/web-mobile/assets/aeon-booster/native/1b/1b698240d.2b215.webp",
+      "http_verified": true
+    },
+    {
+      "path": "aeon/3.8/web-mobile/assets/aeon-booster/native/1b/1bcec5506.d7ba9.webp",
+      "width": 458,
+      "height": 638,
+      "metadata": "aeon/3.8/web-mobile/assets/aeon-booster/import/06/06d332a40.63eff.json",
+      "config": "aeon/3.8/web-mobile/assets/aeon-booster/config.0b69e.json",
+      "manifest_selected": true,
+      "active_bundle_version": "0b69e",
+      "status": "ok",
+      "size": 78828,
+      "sha256": "657f8447f7dc35e3e84d8fc41f4b55f9d6735e22a621cc61b1995d47d78f86a9",
+      "dimensions": [
+        458,
+        638
+      ],
+      "original_url": "https://uat-wbgame.jlfafafa3.com/aeon/3.8/web-mobile/assets/aeon-booster/native/1b/1bcec5506.d7ba9.webp",
+      "http_verified": true
+    },
+    {
+      "path": "aeon/3.8/web-mobile/assets/aeon-booster/native/1d/1d356b4aa.ed89a.webp",
+      "width": 951,
+      "height": 1024,
+      "metadata": "aeon/3.8/web-mobile/assets/aeon-booster/import/06/06d332a40.63eff.json",
+      "config": "aeon/3.8/web-mobile/assets/aeon-booster/config.0b69e.json",
+      "manifest_selected": true,
+      "active_bundle_version": "0b69e",
+      "status": "ok",
+      "size": 161160,
+      "sha256": "593d6f7d01b0b81ada4df17861a48b529a80fec8ed45f51c1f378a6dd3a473e8",
+      "dimensions": [
+        951,
+        1024
+      ],
+      "original_url": "https://uat-wbgame.jlfafafa3.com/aeon/3.8/web-mobile/assets/aeon-booster/native/1d/1d356b4aa.ed89a.webp",
+      "http_verified": true
+    },
+    {
+      "path": "aeon/3.8/web-mobile/assets/aeon-booster/native/1d/1d49bbf0b.43ac8.webp",
+      "width": 453,
+      "height": 638,
+      "metadata": "aeon/3.8/web-mobile/assets/aeon-booster/import/06/06d332a40.63eff.json",
+      "config": "aeon/3.8/web-mobile/assets/aeon-booster/config.0b69e.json",
+      "manifest_selected": true,
+      "active_bundle_version": "0b69e",
+      "status": "ok",
+      "size": 81804,
+      "sha256": "771511787bef3c4ef3b918b2763a6d6cd059af73b4a81a7c08f1582904554e16",
+      "dimensions": [
+        453,
+        638
+      ],
+      "original_url": "https://uat-wbgame.jlfafafa3.com/aeon/3.8/web-mobile/assets/aeon-booster/native/1d/1d49bbf0b.43ac8.webp",
+      "http_verified": true
+    },
+    {
+      "path": "aeon/3.8/web-mobile/assets/aeon-booster/native/1d/1d5b76891.3bf76.webp",
+      "width": 492,
+      "height": 693,
+      "metadata": "aeon/3.8/web-mobile/assets/aeon-booster/import/06/06d332a40.63eff.json",
+      "config": "aeon/3.8/web-mobile/assets/aeon-booster/config.0b69e.json",
+      "manifest_selected": true,
+      "active_bundle_version": "0b69e",
+      "status": "ok",
+      "size": 92644,
+      "sha256": "bd165df113963fa9b065d31ba65081a46dfbbda017b746f72fe138ede444a170",
+      "dimensions": [
+        492,
+        693
+      ],
+      "original_url": "https://uat-wbgame.jlfafafa3.com/aeon/3.8/web-mobile/assets/aeon-booster/native/1d/1d5b76891.3bf76.webp",
+      "http_verified": true
+    },
+    {
+      "path": "aeon/3.8/web-mobile/assets/aeon-booster/native/1d/1df946c1f.be38b.webp",
+      "width": 281,
+      "height": 994,
+      "metadata": "aeon/3.8/web-mobile/assets/aeon-booster/import/06/06d332a40.63eff.json",
+      "config": "aeon/3.8/web-mobile/assets/aeon-booster/config.0b69e.json",
+      "manifest_selected": true,
+      "active_bundle_version": "0b69e",
+      "status": "ok",
+      "size": 74790,
+      "sha256": "db6f7da7db2ecbc11b533d27c227d3a962c7c5f7a6ad3a6e7843244db0ff8b2d",
+      "dimensions": [
+        281,
+        994
+      ],
+      "original_url": "https://uat-wbgame.jlfafafa3.com/aeon/3.8/web-mobile/assets/aeon-booster/native/1d/1df946c1f.be38b.webp",
+      "http_verified": true
+    },
+    {
+      "path": "aeon/3.8/web-mobile/assets/aeon-booster/native/1e/1e1133a10.5a671.webp",
+      "width": 303,
+      "height": 1016,
+      "metadata": "aeon/3.8/web-mobile/assets/aeon-booster/import/06/06d332a40.63eff.json",
+      "config": "aeon/3.8/web-mobile/assets/aeon-booster/config.0b69e.json",
+      "manifest_selected": true,
+      "active_bundle_version": "0b69e",
+      "status": "ok",
+      "size": 86760,
+      "sha256": "f00157f7d60dfa7ad03e63e1b54c1c22137ec42979b0de2c48cee90081b535d0",
+      "dimensions": [
+        303,
+        1016
+      ],
+      "original_url": "https://uat-wbgame.jlfafafa3.com/aeon/3.8/web-mobile/assets/aeon-booster/native/1e/1e1133a10.5a671.webp",
+      "http_verified": true
+    },
+    {
+      "path": "aeon/3.8/web-mobile/assets/aeon-booster/native/1e/1e344603d.33955.webp",
+      "width": 262,
+      "height": 976,
+      "metadata": "aeon/3.8/web-mobile/assets/aeon-booster/import/06/06d332a40.63eff.json",
+      "config": "aeon/3.8/web-mobile/assets/aeon-booster/config.0b69e.json",
+      "manifest_selected": true,
+      "active_bundle_version": "0b69e",
+      "status": "ok",
+      "size": 70880,
+      "sha256": "946e2d6bfda4bcf6f8cfd9bcd2702413b4f67e2818d8117cc50e520680d85d67",
+      "dimensions": [
+        262,
+        976
+      ],
+      "original_url": "https://uat-wbgame.jlfafafa3.com/aeon/3.8/web-mobile/assets/aeon-booster/native/1e/1e344603d.33955.webp",
+      "http_verified": true
+    },
+    {
+      "path": "aeon/3.8/web-mobile/assets/aeon-booster/native/1f/1f04f2cad.a14d8.webp",
+      "width": 351,
+      "height": 904,
+      "metadata": "aeon/3.8/web-mobile/assets/aeon-booster/import/06/06d332a40.63eff.json",
+      "config": "aeon/3.8/web-mobile/assets/aeon-booster/config.0b69e.json",
+      "manifest_selected": true,
+      "active_bundle_version": "0b69e",
+      "status": "ok",
+      "size": 80224,
+      "sha256": "edbe2b3728845551d988ccabda5d4d82bca44956aa3a1afcf557bf73b5f8cf86",
+      "dimensions": [
+        351,
+        904
+      ],
+      "original_url": "https://uat-wbgame.jlfafafa3.com/aeon/3.8/web-mobile/assets/aeon-booster/native/1f/1f04f2cad.a14d8.webp",
+      "http_verified": true
+    },
+    {
+      "path": "aeon/3.8/web-mobile/assets/aeon-booster/native/1f/1fcd53d47.e907e.webp",
+      "width": 277,
+      "height": 992,
+      "metadata": "aeon/3.8/web-mobile/assets/aeon-booster/import/06/06d332a40.63eff.json",
+      "config": "aeon/3.8/web-mobile/assets/aeon-booster/config.0b69e.json",
+      "manifest_selected": true,
+      "active_bundle_version": "0b69e",
+      "status": "ok",
+      "size": 70456,
+      "sha256": "a8de8ba0ca64ad72bd5a253e06c11cfce0f25335d29b3fff6324c9a7b36026e3",
+      "dimensions": [
+        277,
+        992
+      ],
+      "original_url": "https://uat-wbgame.jlfafafa3.com/aeon/3.8/web-mobile/assets/aeon-booster/native/1f/1fcd53d47.e907e.webp",
+      "http_verified": true
+    },
+    {
+      "path": "aeon/3.8/web-mobile/assets/aeon-booster/native/bb/bb13371d-d639-4124-8829-06ad4ea0a34d.5acd4.webp",
+      "width": 0,
+      "height": 0,
+      "metadata": "aeon/3.8/web-mobile/assets/aeon-booster/import/06/06d332a40.63eff.json",
+      "config": "aeon/3.8/web-mobile/assets/aeon-booster/config.0b69e.json",
+      "manifest_selected": true,
+      "active_bundle_version": "0b69e",
+      "status": "ok",
+      "size": 140,
+      "sha256": "fd90028d48376d946ee148ac8a6aa74a468ce899a727fc2f186b865dcc8c8157",
+      "dimensions": [
+        54,
+        54
+      ],
+      "original_url": "https://uat-wbgame.jlfafafa3.com/aeon/3.8/web-mobile/assets/aeon-booster/native/bb/bb13371d-d639-4124-8829-06ad4ea0a34d.5acd4.webp",
+      "http_verified": true
+    },
+    {
+      "path": "aeon/3.8/web-mobile/assets/aeon-booster/native/bd/bd5b1333-dafb-49f1-b275-9390b9054bc0.5acd4.webp",
+      "width": 0,
+      "height": 0,
+      "metadata": "aeon/3.8/web-mobile/assets/aeon-booster/import/06/06d332a40.63eff.json",
+      "config": "aeon/3.8/web-mobile/assets/aeon-booster/config.0b69e.json",
+      "manifest_selected": true,
+      "active_bundle_version": "0b69e",
+      "status": "ok",
+      "size": 140,
+      "sha256": "fd90028d48376d946ee148ac8a6aa74a468ce899a727fc2f186b865dcc8c8157",
+      "dimensions": [
+        54,
+        54
+      ],
+      "original_url": "https://uat-wbgame.jlfafafa3.com/aeon/3.8/web-mobile/assets/aeon-booster/native/bd/bd5b1333-dafb-49f1-b275-9390b9054bc0.5acd4.webp",
+      "http_verified": true
+    },
+    {
+      "path": "aeon/3.8/web-mobile/assets/aeon-booster/native/ca/ca674554-c749-48b6-9d62-3e184bd67812.5acd4.webp",
+      "width": 0,
+      "height": 0,
+      "metadata": "aeon/3.8/web-mobile/assets/aeon-booster/import/06/06d332a40.63eff.json",
+      "config": "aeon/3.8/web-mobile/assets/aeon-booster/config.0b69e.json",
+      "manifest_selected": true,
+      "active_bundle_version": "0b69e",
+      "status": "ok",
+      "size": 140,
+      "sha256": "fd90028d48376d946ee148ac8a6aa74a468ce899a727fc2f186b865dcc8c8157",
+      "dimensions": [
+        54,
+        54
+      ],
+      "original_url": "https://uat-wbgame.jlfafafa3.com/aeon/3.8/web-mobile/assets/aeon-booster/native/ca/ca674554-c749-48b6-9d62-3e184bd67812.5acd4.webp",
+      "http_verified": true
+    },
+    {
+      "path": "aeon/3.8/web-mobile/assets/aeon-booster/native/e6/e67e69f6-d505-4c67-8251-d5dd7ed92a7e.5acd4.webp",
+      "width": 0,
+      "height": 0,
+      "metadata": "aeon/3.8/web-mobile/assets/aeon-booster/import/06/06d332a40.63eff.json",
+      "config": "aeon/3.8/web-mobile/assets/aeon-booster/config.0b69e.json",
+      "manifest_selected": true,
+      "active_bundle_version": "0b69e",
+      "status": "ok",
+      "size": 140,
+      "sha256": "fd90028d48376d946ee148ac8a6aa74a468ce899a727fc2f186b865dcc8c8157",
+      "dimensions": [
+        54,
+        54
+      ],
+      "original_url": "https://uat-wbgame.jlfafafa3.com/aeon/3.8/web-mobile/assets/aeon-booster/native/e6/e67e69f6-d505-4c67-8251-d5dd7ed92a7e.5acd4.webp",
+      "http_verified": true
+    },
+    {
+      "path": "aeon/3.8/web-mobile/assets/aeon-buyChip/native/19/199577c58.0b740.webp",
+      "width": 255,
+      "height": 457,
+      "metadata": "aeon/3.8/web-mobile/assets/aeon-buyChip/import/0a/0a894a2e1.63cbf.json",
+      "config": "aeon/3.8/web-mobile/assets/aeon-buyChip/config.f3c81.json",
+      "manifest_selected": true,
+      "active_bundle_version": "f3c81",
+      "status": "ok",
+      "size": 32056,
+      "sha256": "e297c0daa036169167324b9ac4ff2201a42aa433b27492d96731b988c32c0bed",
+      "dimensions": [
+        255,
+        457
+      ],
+      "original_url": "https://uat-wbgame.jlfafafa3.com/aeon/3.8/web-mobile/assets/aeon-buyChip/native/19/199577c58.0b740.webp",
+      "http_verified": true
+    },
+    {
+      "path": "aeon/3.8/web-mobile/assets/aeon-buyChip/native/52/52935853-84c5-4cc0-a515-3ffa89957a73.34802.webp",
+      "width": 0,
+      "height": 0,
+      "metadata": "aeon/3.8/web-mobile/assets/aeon-buyChip/import/0a/0a894a2e1.63cbf.json",
+      "config": "aeon/3.8/web-mobile/assets/aeon-buyChip/config.f3c81.json",
+      "manifest_selected": true,
+      "active_bundle_version": "f3c81",
+      "status": "ok",
+      "size": 792,
+      "sha256": "b592f82f2b4af89e892922dc471d51d2efb9b03f5a109e378f655d0028cfbd92",
+      "dimensions": [
+        40,
+        40
+      ],
+      "original_url": "https://uat-wbgame.jlfafafa3.com/aeon/3.8/web-mobile/assets/aeon-buyChip/native/52/52935853-84c5-4cc0-a515-3ffa89957a73.34802.webp",
+      "http_verified": true
+    },
+    {
+      "path": "aeon/3.8/web-mobile/assets/aeon-grandPrize/native/13/13156c9c7.fc2fe.webp",
+      "width": 483,
+      "height": 1019,
+      "metadata": "aeon/3.8/web-mobile/assets/aeon-grandPrize/import/04/04d9eebb7.f1069.json",
+      "config": "aeon/3.8/web-mobile/assets/aeon-grandPrize/config.8f262.json",
+      "manifest_selected": true,
+      "active_bundle_version": "8f262",
+      "status": "ok",
+      "size": 138226,
+      "sha256": "ffa5b5319e5213d2aefa7d80a0524aef57274f1255039f88e0c15cfa47d93fa7",
+      "dimensions": [
+        483,
+        1019
+      ],
+      "original_url": "https://uat-wbgame.jlfafafa3.com/aeon/3.8/web-mobile/assets/aeon-grandPrize/native/13/13156c9c7.fc2fe.webp",
+      "http_verified": true
+    },
+    {
+      "path": "aeon/3.8/web-mobile/assets/aeon-grandPrize/native/13/1373b8ca1.7eaad.webp",
+      "width": 837,
+      "height": 1023,
+      "metadata": "aeon/3.8/web-mobile/assets/aeon-grandPrize/import/04/04d9eebb7.f1069.json",
+      "config": "aeon/3.8/web-mobile/assets/aeon-grandPrize/config.8f262.json",
+      "manifest_selected": true,
+      "active_bundle_version": "8f262",
+      "status": "ok",
+      "size": 124040,
+      "sha256": "d354425aed055cb7aadc45499ab1c8f61da5a3267eaa063825932062440de08a",
+      "dimensions": [
+        837,
+        1023
+      ],
+      "original_url": "https://uat-wbgame.jlfafafa3.com/aeon/3.8/web-mobile/assets/aeon-grandPrize/native/13/1373b8ca1.7eaad.webp",
+      "http_verified": true
+    },
+    {
+      "path": "aeon/3.8/web-mobile/assets/aeon-grandPrize/native/16/1660af4aa.d3051.webp",
+      "width": 1024,
+      "height": 1024,
+      "metadata": "aeon/3.8/web-mobile/assets/aeon-grandPrize/import/04/04d9eebb7.f1069.json",
+      "config": "aeon/3.8/web-mobile/assets/aeon-grandPrize/config.8f262.json",
+      "manifest_selected": true,
+      "active_bundle_version": "8f262",
+      "status": "ok",
+      "size": 165596,
+      "sha256": "eed1b9765d873a0fe69834742535e168a73050be1c3278a8014c445db2917686",
+      "dimensions": [
+        1024,
+        1024
+      ],
+      "original_url": "https://uat-wbgame.jlfafafa3.com/aeon/3.8/web-mobile/assets/aeon-grandPrize/native/16/1660af4aa.d3051.webp",
+      "http_verified": true
+    },
+    {
+      "path": "aeon/3.8/web-mobile/assets/aeon-grandPrize/native/16/16e9c641d.3a188.webp",
+      "width": 1020,
+      "height": 1024,
+      "metadata": "aeon/3.8/web-mobile/assets/aeon-grandPrize/import/04/04d9eebb7.f1069.json",
+      "config": "aeon/3.8/web-mobile/assets/aeon-grandPrize/config.8f262.json",
+      "manifest_selected": true,
+      "active_bundle_version": "8f262",
+      "status": "ok",
+      "size": 157674,
+      "sha256": "b90e11f9d39acf83da7ab19db93da456673e3e0ae9defd0a678be81026ddc14b",
+      "dimensions": [
+        1020,
+        1024
+      ],
+      "original_url": "https://uat-wbgame.jlfafafa3.com/aeon/3.8/web-mobile/assets/aeon-grandPrize/native/16/16e9c641d.3a188.webp",
+      "http_verified": true
+    },
+    {
+      "path": "aeon/3.8/web-mobile/assets/aeon-grandPrize/native/19/19af9ea99.93edb.webp",
+      "width": 1021,
+      "height": 1010,
+      "metadata": "aeon/3.8/web-mobile/assets/aeon-grandPrize/import/04/04d9eebb7.f1069.json",
+      "config": "aeon/3.8/web-mobile/assets/aeon-grandPrize/config.8f262.json",
+      "manifest_selected": true,
+      "active_bundle_version": "8f262",
+      "status": "ok",
+      "size": 222454,
+      "sha256": "6fd07a656321517f3364bf516232998cfb8fee6b9e0d38895f3729b14b281bd2",
+      "dimensions": [
+        1021,
+        1010
+      ],
+      "original_url": "https://uat-wbgame.jlfafafa3.com/aeon/3.8/web-mobile/assets/aeon-grandPrize/native/19/19af9ea99.93edb.webp",
+      "http_verified": true
+    },
+    {
+      "path": "aeon/3.8/web-mobile/assets/aeon-grandPrize/native/1a/1a67f5a02.919e0.webp",
+      "width": 1022,
+      "height": 1024,
+      "metadata": "aeon/3.8/web-mobile/assets/aeon-grandPrize/import/04/04d9eebb7.f1069.json",
+      "config": "aeon/3.8/web-mobile/assets/aeon-grandPrize/config.8f262.json",
+      "manifest_selected": true,
+      "active_bundle_version": "8f262",
+      "status": "ok",
+      "size": 40960,
+      "sha256": "928d09d7d0b5b437ad122bd6f79c4aa03a0ca915abf6c98fec287e169c7196c5",
+      "dimensions": [
+        1022,
+        1024
+      ],
+      "original_url": "https://uat-wbgame.jlfafafa3.com/aeon/3.8/web-mobile/assets/aeon-grandPrize/native/1a/1a67f5a02.919e0.webp",
+      "http_verified": true
+    },
+    {
+      "path": "aeon/3.8/web-mobile/assets/aeon-grandPrize/native/1e/1eb122a65.7f537.webp",
+      "width": 384,
+      "height": 1022,
+      "metadata": "aeon/3.8/web-mobile/assets/aeon-grandPrize/import/04/04d9eebb7.f1069.json",
+      "config": "aeon/3.8/web-mobile/assets/aeon-grandPrize/config.8f262.json",
+      "manifest_selected": true,
+      "active_bundle_version": "8f262",
+      "status": "ok",
+      "size": 107114,
+      "sha256": "1c9fbfa0fcb63ee1764c159c5981870be75823fdd106ba44f9c07ec235184355",
+      "dimensions": [
+        384,
+        1022
+      ],
+      "original_url": "https://uat-wbgame.jlfafafa3.com/aeon/3.8/web-mobile/assets/aeon-grandPrize/native/1e/1eb122a65.7f537.webp",
+      "http_verified": true
+    },
+    {
+      "path": "aeon/3.8/web-mobile/assets/aeon-grandPrize/native/1f/1f7d4eb45.84dd2.webp",
+      "width": 1024,
+      "height": 1024,
+      "metadata": "aeon/3.8/web-mobile/assets/aeon-grandPrize/import/04/04d9eebb7.f1069.json",
+      "config": "aeon/3.8/web-mobile/assets/aeon-grandPrize/config.8f262.json",
+      "manifest_selected": true,
+      "active_bundle_version": "8f262",
+      "status": "ok",
+      "size": 204862,
+      "sha256": "599e3bcbc50fb2efdcc2bafbc32a863eb78e7cfdaee9b04aee5086aee9f9924f",
+      "dimensions": [
+        1024,
+        1024
+      ],
+      "original_url": "https://uat-wbgame.jlfafafa3.com/aeon/3.8/web-mobile/assets/aeon-grandPrize/native/1f/1f7d4eb45.84dd2.webp",
+      "http_verified": true
+    },
+    {
+      "path": "aeon/3.8/web-mobile/assets/aeon-grandPrize/native/1f/1fb44a6f2.db5e9.webp",
+      "width": 199,
+      "height": 1019,
+      "metadata": "aeon/3.8/web-mobile/assets/aeon-grandPrize/import/04/04d9eebb7.f1069.json",
+      "config": "aeon/3.8/web-mobile/assets/aeon-grandPrize/config.8f262.json",
+      "manifest_selected": true,
+      "active_bundle_version": "8f262",
+      "status": "ok",
+      "size": 39920,
+      "sha256": "ece7313122571855a39a05128a75cd948dc80b3bf130b991950f11c21da1ae8a",
+      "dimensions": [
+        199,
+        1019
+      ],
+      "original_url": "https://uat-wbgame.jlfafafa3.com/aeon/3.8/web-mobile/assets/aeon-grandPrize/native/1f/1fb44a6f2.db5e9.webp",
+      "http_verified": true
+    },
+    {
+      "path": "aeon/3.8/web-mobile/assets/aeon-grandPrize/native/b6/b60a694d-f2a8-4bbc-a345-c2e56b71f9df.0fb2e.webp",
+      "width": 0,
+      "height": 0,
+      "metadata": "aeon/3.8/web-mobile/assets/aeon-grandPrize/import/04/04d9eebb7.f1069.json",
+      "config": "aeon/3.8/web-mobile/assets/aeon-grandPrize/config.8f262.json",
+      "manifest_selected": true,
+      "active_bundle_version": "8f262",
+      "status": "ok",
+      "size": 569590,
+      "sha256": "7c7b2c444836e85dc4b7490aef434cf16e7b746dadd2cf31f41b6956b8d67bc4",
+      "dimensions": [
+        1508,
+        1508
+      ],
+      "original_url": "https://uat-wbgame.jlfafafa3.com/aeon/3.8/web-mobile/assets/aeon-grandPrize/native/b6/b60a694d-f2a8-4bbc-a345-c2e56b71f9df.0fb2e.webp",
+      "http_verified": true
+    },
+    {
+      "path": "aeon/3.8/web-mobile/assets/aeon-grandPrize/native/fd/fd30e95d-c116-4d92-bb75-fc4fdd3051b8.0fb2e.webp",
+      "width": 0,
+      "height": 0,
+      "metadata": "aeon/3.8/web-mobile/assets/aeon-grandPrize/import/04/04d9eebb7.f1069.json",
+      "config": "aeon/3.8/web-mobile/assets/aeon-grandPrize/config.8f262.json",
+      "manifest_selected": true,
+      "active_bundle_version": "8f262",
+      "status": "ok",
+      "size": 569590,
+      "sha256": "7c7b2c444836e85dc4b7490aef434cf16e7b746dadd2cf31f41b6956b8d67bc4",
+      "dimensions": [
+        1508,
+        1508
+      ],
+      "original_url": "https://uat-wbgame.jlfafafa3.com/aeon/3.8/web-mobile/assets/aeon-grandPrize/native/fd/fd30e95d-c116-4d92-bb75-fc4fdd3051b8.0fb2e.webp",
+      "http_verified": true
+    },
+    {
       "path": "aeon/3.8/web-mobile/assets/aeon-highlight/native/18/184155574.ea31b.webp",
       "width": 251,
       "height": 819,
@@ -652,6 +1700,1554 @@
         544
       ],
       "original_url": "https://uat-wbgame.jlfafafa3.com/aeon/3.8/web-mobile/assets/aeon-highlight/native/1e/1ecbc1250.8c0b8.webp",
+      "http_verified": true
+    },
+    {
+      "path": "aeon/3.8/web-mobile/assets/aeon-jackPot/native/11/116de69cf.ba051.webp",
+      "width": 256,
+      "height": 524,
+      "metadata": "aeon/3.8/web-mobile/assets/aeon-jackPot/import/0f/0f9af75a6.5d8a4.json",
+      "config": "aeon/3.8/web-mobile/assets/aeon-jackPot/config.1b78f.json",
+      "manifest_selected": true,
+      "active_bundle_version": "1b78f",
+      "status": "ok",
+      "size": 40976,
+      "sha256": "0795fd6e2dfe9c522d92233ff616b545a6ff13fec78ec2fda4c46ac88b54b3b5",
+      "dimensions": [
+        256,
+        524
+      ],
+      "original_url": "https://uat-wbgame.jlfafafa3.com/aeon/3.8/web-mobile/assets/aeon-jackPot/native/11/116de69cf.ba051.webp",
+      "http_verified": true
+    },
+    {
+      "path": "aeon/3.8/web-mobile/assets/aeon-jackPot/native/11/118d60d19.5d8cb.webp",
+      "width": 114,
+      "height": 997,
+      "metadata": "aeon/3.8/web-mobile/assets/aeon-jackPot/import/0f/0f9af75a6.5d8a4.json",
+      "config": "aeon/3.8/web-mobile/assets/aeon-jackPot/config.1b78f.json",
+      "manifest_selected": true,
+      "active_bundle_version": "1b78f",
+      "status": "ok",
+      "size": 44308,
+      "sha256": "0b01d456f2ee2f37791b3b360d16f83d6cfa55eb8376df4542981b4c21a8f276",
+      "dimensions": [
+        114,
+        997
+      ],
+      "original_url": "https://uat-wbgame.jlfafafa3.com/aeon/3.8/web-mobile/assets/aeon-jackPot/native/11/118d60d19.5d8cb.webp",
+      "http_verified": true
+    },
+    {
+      "path": "aeon/3.8/web-mobile/assets/aeon-jackPot/native/11/11951f20e.0a05e.webp",
+      "width": 98,
+      "height": 991,
+      "metadata": "aeon/3.8/web-mobile/assets/aeon-jackPot/import/0f/0f9af75a6.5d8a4.json",
+      "config": "aeon/3.8/web-mobile/assets/aeon-jackPot/config.1b78f.json",
+      "manifest_selected": true,
+      "active_bundle_version": "1b78f",
+      "status": "ok",
+      "size": 46366,
+      "sha256": "fa2e04bca7eb68bfe4e4db7e30aa3d5f0900f59468df506b9bc738e33ce0fccd",
+      "dimensions": [
+        98,
+        991
+      ],
+      "original_url": "https://uat-wbgame.jlfafafa3.com/aeon/3.8/web-mobile/assets/aeon-jackPot/native/11/11951f20e.0a05e.webp",
+      "http_verified": true
+    },
+    {
+      "path": "aeon/3.8/web-mobile/assets/aeon-jackPot/native/11/11ae4830b.23e46.webp",
+      "width": 128,
+      "height": 795,
+      "metadata": "aeon/3.8/web-mobile/assets/aeon-jackPot/import/0f/0f9af75a6.5d8a4.json",
+      "config": "aeon/3.8/web-mobile/assets/aeon-jackPot/config.1b78f.json",
+      "manifest_selected": true,
+      "active_bundle_version": "1b78f",
+      "status": "ok",
+      "size": 49712,
+      "sha256": "4ec23a49d3cb1b15471dbcf3dc810359443e794eb57edfcb289522bf7fb636db",
+      "dimensions": [
+        128,
+        795
+      ],
+      "original_url": "https://uat-wbgame.jlfafafa3.com/aeon/3.8/web-mobile/assets/aeon-jackPot/native/11/11ae4830b.23e46.webp",
+      "http_verified": true
+    },
+    {
+      "path": "aeon/3.8/web-mobile/assets/aeon-jackPot/native/11/11e0852b8.a3c96.webp",
+      "width": 246,
+      "height": 512,
+      "metadata": "aeon/3.8/web-mobile/assets/aeon-jackPot/import/0f/0f9af75a6.5d8a4.json",
+      "config": "aeon/3.8/web-mobile/assets/aeon-jackPot/config.1b78f.json",
+      "manifest_selected": true,
+      "active_bundle_version": "1b78f",
+      "status": "ok",
+      "size": 58064,
+      "sha256": "990f1f7dee2bf5abea369b2686a83d0beb10aa8d92f8225f36220ab9c4a35f61",
+      "dimensions": [
+        246,
+        512
+      ],
+      "original_url": "https://uat-wbgame.jlfafafa3.com/aeon/3.8/web-mobile/assets/aeon-jackPot/native/11/11e0852b8.a3c96.webp",
+      "http_verified": true
+    },
+    {
+      "path": "aeon/3.8/web-mobile/assets/aeon-jackPot/native/12/121395534.8a312.webp",
+      "width": 127,
+      "height": 840,
+      "metadata": "aeon/3.8/web-mobile/assets/aeon-jackPot/import/0f/0f9af75a6.5d8a4.json",
+      "config": "aeon/3.8/web-mobile/assets/aeon-jackPot/config.1b78f.json",
+      "manifest_selected": true,
+      "active_bundle_version": "1b78f",
+      "status": "ok",
+      "size": 54980,
+      "sha256": "e242360581a5fc1193d5debdf6a31e2c6639be2b73f4c8f785ace1348d50c855",
+      "dimensions": [
+        127,
+        840
+      ],
+      "original_url": "https://uat-wbgame.jlfafafa3.com/aeon/3.8/web-mobile/assets/aeon-jackPot/native/12/121395534.8a312.webp",
+      "http_verified": true
+    },
+    {
+      "path": "aeon/3.8/web-mobile/assets/aeon-jackPot/native/12/1277f7e69.92c2b.webp",
+      "width": 128,
+      "height": 753,
+      "metadata": "aeon/3.8/web-mobile/assets/aeon-jackPot/import/0f/0f9af75a6.5d8a4.json",
+      "config": "aeon/3.8/web-mobile/assets/aeon-jackPot/config.1b78f.json",
+      "manifest_selected": true,
+      "active_bundle_version": "1b78f",
+      "status": "ok",
+      "size": 45110,
+      "sha256": "f63ef09f3e703247e6496bd5a31630048687f8840e423380417cc5e8e51c5421",
+      "dimensions": [
+        128,
+        753
+      ],
+      "original_url": "https://uat-wbgame.jlfafafa3.com/aeon/3.8/web-mobile/assets/aeon-jackPot/native/12/1277f7e69.92c2b.webp",
+      "http_verified": true
+    },
+    {
+      "path": "aeon/3.8/web-mobile/assets/aeon-jackPot/native/12/12f732306.7920f.webp",
+      "width": 106,
+      "height": 980,
+      "metadata": "aeon/3.8/web-mobile/assets/aeon-jackPot/import/0f/0f9af75a6.5d8a4.json",
+      "config": "aeon/3.8/web-mobile/assets/aeon-jackPot/config.1b78f.json",
+      "manifest_selected": true,
+      "active_bundle_version": "1b78f",
+      "status": "ok",
+      "size": 48250,
+      "sha256": "119e4d22d5be6ce6039933f98b3dc8a7ca815a8964253054d30157121546c63e",
+      "dimensions": [
+        106,
+        980
+      ],
+      "original_url": "https://uat-wbgame.jlfafafa3.com/aeon/3.8/web-mobile/assets/aeon-jackPot/native/12/12f732306.7920f.webp",
+      "http_verified": true
+    },
+    {
+      "path": "aeon/3.8/web-mobile/assets/aeon-jackPot/native/13/131d951f1.2eccf.webp",
+      "width": 127,
+      "height": 887,
+      "metadata": "aeon/3.8/web-mobile/assets/aeon-jackPot/import/0f/0f9af75a6.5d8a4.json",
+      "config": "aeon/3.8/web-mobile/assets/aeon-jackPot/config.1b78f.json",
+      "manifest_selected": true,
+      "active_bundle_version": "1b78f",
+      "status": "ok",
+      "size": 45582,
+      "sha256": "0ba81b45dc5ce3c1c9563ced535cbe133bb6fc28f7c55b8e6ca28694c45f3a03",
+      "dimensions": [
+        127,
+        887
+      ],
+      "original_url": "https://uat-wbgame.jlfafafa3.com/aeon/3.8/web-mobile/assets/aeon-jackPot/native/13/131d951f1.2eccf.webp",
+      "http_verified": true
+    },
+    {
+      "path": "aeon/3.8/web-mobile/assets/aeon-jackPot/native/13/134b0d984.672a3.webp",
+      "width": 120,
+      "height": 698,
+      "metadata": "aeon/3.8/web-mobile/assets/aeon-jackPot/import/0f/0f9af75a6.5d8a4.json",
+      "config": "aeon/3.8/web-mobile/assets/aeon-jackPot/config.1b78f.json",
+      "manifest_selected": true,
+      "active_bundle_version": "1b78f",
+      "status": "ok",
+      "size": 39814,
+      "sha256": "1cbf6030af90a0faad54cf2fe36620ac0fef849d10cbd7faf04d48bfa59a0805",
+      "dimensions": [
+        120,
+        698
+      ],
+      "original_url": "https://uat-wbgame.jlfafafa3.com/aeon/3.8/web-mobile/assets/aeon-jackPot/native/13/134b0d984.672a3.webp",
+      "http_verified": true
+    },
+    {
+      "path": "aeon/3.8/web-mobile/assets/aeon-jackPot/native/13/134df2a86.181ff.webp",
+      "width": 100,
+      "height": 1020,
+      "metadata": "aeon/3.8/web-mobile/assets/aeon-jackPot/import/0f/0f9af75a6.5d8a4.json",
+      "config": "aeon/3.8/web-mobile/assets/aeon-jackPot/config.1b78f.json",
+      "manifest_selected": true,
+      "active_bundle_version": "1b78f",
+      "status": "ok",
+      "size": 46014,
+      "sha256": "99b709e43a9de94c7cd0e23b87526547e1f8ef9b485af6fe71d2fdd7f039e79a",
+      "dimensions": [
+        100,
+        1020
+      ],
+      "original_url": "https://uat-wbgame.jlfafafa3.com/aeon/3.8/web-mobile/assets/aeon-jackPot/native/13/134df2a86.181ff.webp",
+      "http_verified": true
+    },
+    {
+      "path": "aeon/3.8/web-mobile/assets/aeon-jackPot/native/13/1392ca542.df944.webp",
+      "width": 128,
+      "height": 672,
+      "metadata": "aeon/3.8/web-mobile/assets/aeon-jackPot/import/0f/0f9af75a6.5d8a4.json",
+      "config": "aeon/3.8/web-mobile/assets/aeon-jackPot/config.1b78f.json",
+      "manifest_selected": true,
+      "active_bundle_version": "1b78f",
+      "status": "ok",
+      "size": 39034,
+      "sha256": "d6815cd8902a6bde2ccbe928793c315c815d4f692eabfd9311ee08d403d4b228",
+      "dimensions": [
+        128,
+        672
+      ],
+      "original_url": "https://uat-wbgame.jlfafafa3.com/aeon/3.8/web-mobile/assets/aeon-jackPot/native/13/1392ca542.df944.webp",
+      "http_verified": true
+    },
+    {
+      "path": "aeon/3.8/web-mobile/assets/aeon-jackPot/native/13/1396baddd.9778d.webp",
+      "width": 128,
+      "height": 641,
+      "metadata": "aeon/3.8/web-mobile/assets/aeon-jackPot/import/0f/0f9af75a6.5d8a4.json",
+      "config": "aeon/3.8/web-mobile/assets/aeon-jackPot/config.1b78f.json",
+      "manifest_selected": true,
+      "active_bundle_version": "1b78f",
+      "status": "ok",
+      "size": 30762,
+      "sha256": "5765d2ec8abb1903793f2e30e1cd69b6651825b1811eab048490824a56b9fa72",
+      "dimensions": [
+        128,
+        641
+      ],
+      "original_url": "https://uat-wbgame.jlfafafa3.com/aeon/3.8/web-mobile/assets/aeon-jackPot/native/13/1396baddd.9778d.webp",
+      "http_verified": true
+    },
+    {
+      "path": "aeon/3.8/web-mobile/assets/aeon-jackPot/native/13/13dec737c.a8f75.webp",
+      "width": 128,
+      "height": 825,
+      "metadata": "aeon/3.8/web-mobile/assets/aeon-jackPot/import/0f/0f9af75a6.5d8a4.json",
+      "config": "aeon/3.8/web-mobile/assets/aeon-jackPot/config.1b78f.json",
+      "manifest_selected": true,
+      "active_bundle_version": "1b78f",
+      "status": "ok",
+      "size": 48062,
+      "sha256": "d921232ec7ca0bb532d9d97117a77f7085ba877bafa1d3b31aa45c5ab0918e1f",
+      "dimensions": [
+        128,
+        825
+      ],
+      "original_url": "https://uat-wbgame.jlfafafa3.com/aeon/3.8/web-mobile/assets/aeon-jackPot/native/13/13dec737c.a8f75.webp",
+      "http_verified": true
+    },
+    {
+      "path": "aeon/3.8/web-mobile/assets/aeon-jackPot/native/14/143a62b65.1d682.webp",
+      "width": 91,
+      "height": 1000,
+      "metadata": "aeon/3.8/web-mobile/assets/aeon-jackPot/import/0f/0f9af75a6.5d8a4.json",
+      "config": "aeon/3.8/web-mobile/assets/aeon-jackPot/config.1b78f.json",
+      "manifest_selected": true,
+      "active_bundle_version": "1b78f",
+      "status": "ok",
+      "size": 45146,
+      "sha256": "d1d4bead3d63bd4b533f272a091d96d70043dfa85b6572c4a8095200669c34f3",
+      "dimensions": [
+        91,
+        1000
+      ],
+      "original_url": "https://uat-wbgame.jlfafafa3.com/aeon/3.8/web-mobile/assets/aeon-jackPot/native/14/143a62b65.1d682.webp",
+      "http_verified": true
+    },
+    {
+      "path": "aeon/3.8/web-mobile/assets/aeon-jackPot/native/14/1445af628.49cb0.webp",
+      "width": 72,
+      "height": 1022,
+      "metadata": "aeon/3.8/web-mobile/assets/aeon-jackPot/import/0f/0f9af75a6.5d8a4.json",
+      "config": "aeon/3.8/web-mobile/assets/aeon-jackPot/config.1b78f.json",
+      "manifest_selected": true,
+      "active_bundle_version": "1b78f",
+      "status": "ok",
+      "size": 29254,
+      "sha256": "d7a03dfca4cb8b853da3d566de8e27002468f2b5433bad9d94fba48c51f0ca0a",
+      "dimensions": [
+        72,
+        1022
+      ],
+      "original_url": "https://uat-wbgame.jlfafafa3.com/aeon/3.8/web-mobile/assets/aeon-jackPot/native/14/1445af628.49cb0.webp",
+      "http_verified": true
+    },
+    {
+      "path": "aeon/3.8/web-mobile/assets/aeon-jackPot/native/14/147eff6a0.2201c.webp",
+      "width": 125,
+      "height": 593,
+      "metadata": "aeon/3.8/web-mobile/assets/aeon-jackPot/import/0f/0f9af75a6.5d8a4.json",
+      "config": "aeon/3.8/web-mobile/assets/aeon-jackPot/config.1b78f.json",
+      "manifest_selected": true,
+      "active_bundle_version": "1b78f",
+      "status": "ok",
+      "size": 35644,
+      "sha256": "dbe2dfbfc52bdf96bedf49bf74f3fff3f7536d5b7bd37864df9b7b11218ac708",
+      "dimensions": [
+        125,
+        593
+      ],
+      "original_url": "https://uat-wbgame.jlfafafa3.com/aeon/3.8/web-mobile/assets/aeon-jackPot/native/14/147eff6a0.2201c.webp",
+      "http_verified": true
+    },
+    {
+      "path": "aeon/3.8/web-mobile/assets/aeon-jackPot/native/14/14ac27f40.ab3fb.webp",
+      "width": 126,
+      "height": 925,
+      "metadata": "aeon/3.8/web-mobile/assets/aeon-jackPot/import/0f/0f9af75a6.5d8a4.json",
+      "config": "aeon/3.8/web-mobile/assets/aeon-jackPot/config.1b78f.json",
+      "manifest_selected": true,
+      "active_bundle_version": "1b78f",
+      "status": "ok",
+      "size": 44890,
+      "sha256": "a67fd0a1b6be6db9b31bb0769c4892b0f31dc718fe17b4cb1662edf94517d983",
+      "dimensions": [
+        126,
+        925
+      ],
+      "original_url": "https://uat-wbgame.jlfafafa3.com/aeon/3.8/web-mobile/assets/aeon-jackPot/native/14/14ac27f40.ab3fb.webp",
+      "http_verified": true
+    },
+    {
+      "path": "aeon/3.8/web-mobile/assets/aeon-jackPot/native/14/14c52017e.22f37.webp",
+      "width": 114,
+      "height": 602,
+      "metadata": "aeon/3.8/web-mobile/assets/aeon-jackPot/import/0f/0f9af75a6.5d8a4.json",
+      "config": "aeon/3.8/web-mobile/assets/aeon-jackPot/config.1b78f.json",
+      "manifest_selected": true,
+      "active_bundle_version": "1b78f",
+      "status": "ok",
+      "size": 33712,
+      "sha256": "7b481e5100d49f3514ee72e00c7cebec8e49aa53a4816b45ac9767f3f589162d",
+      "dimensions": [
+        114,
+        602
+      ],
+      "original_url": "https://uat-wbgame.jlfafafa3.com/aeon/3.8/web-mobile/assets/aeon-jackPot/native/14/14c52017e.22f37.webp",
+      "http_verified": true
+    },
+    {
+      "path": "aeon/3.8/web-mobile/assets/aeon-jackPot/native/14/14df577a3.6c76f.webp",
+      "width": 118,
+      "height": 625,
+      "metadata": "aeon/3.8/web-mobile/assets/aeon-jackPot/import/0f/0f9af75a6.5d8a4.json",
+      "config": "aeon/3.8/web-mobile/assets/aeon-jackPot/config.1b78f.json",
+      "manifest_selected": true,
+      "active_bundle_version": "1b78f",
+      "status": "ok",
+      "size": 29430,
+      "sha256": "0668e1b4b848391b930574b9a0fa0d83b033b2ff3a3c186f7a4c48c364c9521f",
+      "dimensions": [
+        118,
+        625
+      ],
+      "original_url": "https://uat-wbgame.jlfafafa3.com/aeon/3.8/web-mobile/assets/aeon-jackPot/native/14/14df577a3.6c76f.webp",
+      "http_verified": true
+    },
+    {
+      "path": "aeon/3.8/web-mobile/assets/aeon-jackPot/native/15/156759040.62d5e.webp",
+      "width": 58,
+      "height": 49,
+      "metadata": "aeon/3.8/web-mobile/assets/aeon-jackPot/import/0f/0f9af75a6.5d8a4.json",
+      "config": "aeon/3.8/web-mobile/assets/aeon-jackPot/config.1b78f.json",
+      "manifest_selected": true,
+      "active_bundle_version": "1b78f",
+      "status": "ok",
+      "size": 1054,
+      "sha256": "307dfa066cda898b96863e1636a932f512c3caeecca6fa2ef7e6d55e271e334d",
+      "dimensions": [
+        58,
+        49
+      ],
+      "original_url": "https://uat-wbgame.jlfafafa3.com/aeon/3.8/web-mobile/assets/aeon-jackPot/native/15/156759040.62d5e.webp",
+      "http_verified": true
+    },
+    {
+      "path": "aeon/3.8/web-mobile/assets/aeon-jackPot/native/15/15c485983.41366.webp",
+      "width": 128,
+      "height": 561,
+      "metadata": "aeon/3.8/web-mobile/assets/aeon-jackPot/import/0f/0f9af75a6.5d8a4.json",
+      "config": "aeon/3.8/web-mobile/assets/aeon-jackPot/config.1b78f.json",
+      "manifest_selected": true,
+      "active_bundle_version": "1b78f",
+      "status": "ok",
+      "size": 35320,
+      "sha256": "f9cce1f0a4bc97a44f73e6ff08c26ae183fa1a83d47e8d5a8e296f249952ffb4",
+      "dimensions": [
+        128,
+        561
+      ],
+      "original_url": "https://uat-wbgame.jlfafafa3.com/aeon/3.8/web-mobile/assets/aeon-jackPot/native/15/15c485983.41366.webp",
+      "http_verified": true
+    },
+    {
+      "path": "aeon/3.8/web-mobile/assets/aeon-jackPot/native/15/15d0ba614.820d3.webp",
+      "width": 520,
+      "height": 1023,
+      "metadata": "aeon/3.8/web-mobile/assets/aeon-jackPot/import/0f/0f9af75a6.5d8a4.json",
+      "config": "aeon/3.8/web-mobile/assets/aeon-jackPot/config.1b78f.json",
+      "manifest_selected": true,
+      "active_bundle_version": "1b78f",
+      "status": "ok",
+      "size": 122052,
+      "sha256": "3c94ef673da6b9704b7178229b89f5083cb047ed8437bb1eda96d2092e37f690",
+      "dimensions": [
+        520,
+        1023
+      ],
+      "original_url": "https://uat-wbgame.jlfafafa3.com/aeon/3.8/web-mobile/assets/aeon-jackPot/native/15/15d0ba614.820d3.webp",
+      "http_verified": true
+    },
+    {
+      "path": "aeon/3.8/web-mobile/assets/aeon-jackPot/native/16/1663566b1.c762f.webp",
+      "width": 56,
+      "height": 757,
+      "metadata": "aeon/3.8/web-mobile/assets/aeon-jackPot/import/0f/0f9af75a6.5d8a4.json",
+      "config": "aeon/3.8/web-mobile/assets/aeon-jackPot/config.1b78f.json",
+      "manifest_selected": true,
+      "active_bundle_version": "1b78f",
+      "status": "ok",
+      "size": 19778,
+      "sha256": "021590417f79cf75fd179b4bd6e1dd19b59219c5ce17989552300083e5453715",
+      "dimensions": [
+        56,
+        757
+      ],
+      "original_url": "https://uat-wbgame.jlfafafa3.com/aeon/3.8/web-mobile/assets/aeon-jackPot/native/16/1663566b1.c762f.webp",
+      "http_verified": true
+    },
+    {
+      "path": "aeon/3.8/web-mobile/assets/aeon-jackPot/native/17/170a524b5.d3868.webp",
+      "width": 122,
+      "height": 622,
+      "metadata": "aeon/3.8/web-mobile/assets/aeon-jackPot/import/0f/0f9af75a6.5d8a4.json",
+      "config": "aeon/3.8/web-mobile/assets/aeon-jackPot/config.1b78f.json",
+      "manifest_selected": true,
+      "active_bundle_version": "1b78f",
+      "status": "ok",
+      "size": 46970,
+      "sha256": "6c8f6fff6d4ddf2530a0b8d7b191b77fb7acf2b7e5979e6c86a1bc5765638c97",
+      "dimensions": [
+        122,
+        622
+      ],
+      "original_url": "https://uat-wbgame.jlfafafa3.com/aeon/3.8/web-mobile/assets/aeon-jackPot/native/17/170a524b5.d3868.webp",
+      "http_verified": true
+    },
+    {
+      "path": "aeon/3.8/web-mobile/assets/aeon-jackPot/native/17/170f46d0e.edca3.webp",
+      "width": 72,
+      "height": 850,
+      "metadata": "aeon/3.8/web-mobile/assets/aeon-jackPot/import/0f/0f9af75a6.5d8a4.json",
+      "config": "aeon/3.8/web-mobile/assets/aeon-jackPot/config.1b78f.json",
+      "manifest_selected": true,
+      "active_bundle_version": "1b78f",
+      "status": "ok",
+      "size": 18860,
+      "sha256": "883a378e78f1f36631da6d1fee7d5ae8707870b83e6c7ec0f360adf4107b3d71",
+      "dimensions": [
+        72,
+        850
+      ],
+      "original_url": "https://uat-wbgame.jlfafafa3.com/aeon/3.8/web-mobile/assets/aeon-jackPot/native/17/170f46d0e.edca3.webp",
+      "http_verified": true
+    },
+    {
+      "path": "aeon/3.8/web-mobile/assets/aeon-jackPot/native/17/172df1cf2.e786d.webp",
+      "width": 103,
+      "height": 1019,
+      "metadata": "aeon/3.8/web-mobile/assets/aeon-jackPot/import/0f/0f9af75a6.5d8a4.json",
+      "config": "aeon/3.8/web-mobile/assets/aeon-jackPot/config.1b78f.json",
+      "manifest_selected": true,
+      "active_bundle_version": "1b78f",
+      "status": "ok",
+      "size": 40192,
+      "sha256": "5c7cdaa13ce63e8158b7dc9b0f691f90fd3979f0e5cb7952c323e4424e35033f",
+      "dimensions": [
+        103,
+        1019
+      ],
+      "original_url": "https://uat-wbgame.jlfafafa3.com/aeon/3.8/web-mobile/assets/aeon-jackPot/native/17/172df1cf2.e786d.webp",
+      "http_verified": true
+    },
+    {
+      "path": "aeon/3.8/web-mobile/assets/aeon-jackPot/native/17/17313a011.c69cc.webp",
+      "width": 128,
+      "height": 847,
+      "metadata": "aeon/3.8/web-mobile/assets/aeon-jackPot/import/0f/0f9af75a6.5d8a4.json",
+      "config": "aeon/3.8/web-mobile/assets/aeon-jackPot/config.1b78f.json",
+      "manifest_selected": true,
+      "active_bundle_version": "1b78f",
+      "status": "ok",
+      "size": 42820,
+      "sha256": "070eb1f767f5f73f49f235a0b457e5464fe7c149ddcc493daf59fe69f4d0e6fb",
+      "dimensions": [
+        128,
+        847
+      ],
+      "original_url": "https://uat-wbgame.jlfafafa3.com/aeon/3.8/web-mobile/assets/aeon-jackPot/native/17/17313a011.c69cc.webp",
+      "http_verified": true
+    },
+    {
+      "path": "aeon/3.8/web-mobile/assets/aeon-jackPot/native/17/17371a6bc.b8911.webp",
+      "width": 128,
+      "height": 893,
+      "metadata": "aeon/3.8/web-mobile/assets/aeon-jackPot/import/0f/0f9af75a6.5d8a4.json",
+      "config": "aeon/3.8/web-mobile/assets/aeon-jackPot/config.1b78f.json",
+      "manifest_selected": true,
+      "active_bundle_version": "1b78f",
+      "status": "ok",
+      "size": 48748,
+      "sha256": "3d937bb459567951dfb5379df956b991d5f3eedf7f31422736f0e291a4c6a27e",
+      "dimensions": [
+        128,
+        893
+      ],
+      "original_url": "https://uat-wbgame.jlfafafa3.com/aeon/3.8/web-mobile/assets/aeon-jackPot/native/17/17371a6bc.b8911.webp",
+      "http_verified": true
+    },
+    {
+      "path": "aeon/3.8/web-mobile/assets/aeon-jackPot/native/17/174285ebb.fface.webp",
+      "width": 128,
+      "height": 704,
+      "metadata": "aeon/3.8/web-mobile/assets/aeon-jackPot/import/0f/0f9af75a6.5d8a4.json",
+      "config": "aeon/3.8/web-mobile/assets/aeon-jackPot/config.1b78f.json",
+      "manifest_selected": true,
+      "active_bundle_version": "1b78f",
+      "status": "ok",
+      "size": 36230,
+      "sha256": "e576ab3411f406c55bf223b65550a8578755fcd6413585f18b2bb8edce7330ba",
+      "dimensions": [
+        128,
+        704
+      ],
+      "original_url": "https://uat-wbgame.jlfafafa3.com/aeon/3.8/web-mobile/assets/aeon-jackPot/native/17/174285ebb.fface.webp",
+      "http_verified": true
+    },
+    {
+      "path": "aeon/3.8/web-mobile/assets/aeon-jackPot/native/17/175cc147b.2b236.webp",
+      "width": 127,
+      "height": 629,
+      "metadata": "aeon/3.8/web-mobile/assets/aeon-jackPot/import/0f/0f9af75a6.5d8a4.json",
+      "config": "aeon/3.8/web-mobile/assets/aeon-jackPot/config.1b78f.json",
+      "manifest_selected": true,
+      "active_bundle_version": "1b78f",
+      "status": "ok",
+      "size": 32806,
+      "sha256": "999d14ec2d1958129776f2028e296d46e5066bbfc3c5f13efa70d550605a41df",
+      "dimensions": [
+        127,
+        629
+      ],
+      "original_url": "https://uat-wbgame.jlfafafa3.com/aeon/3.8/web-mobile/assets/aeon-jackPot/native/17/175cc147b.2b236.webp",
+      "http_verified": true
+    },
+    {
+      "path": "aeon/3.8/web-mobile/assets/aeon-jackPot/native/17/177875750.bf767.webp",
+      "width": 251,
+      "height": 526,
+      "metadata": "aeon/3.8/web-mobile/assets/aeon-jackPot/import/0f/0f9af75a6.5d8a4.json",
+      "config": "aeon/3.8/web-mobile/assets/aeon-jackPot/config.1b78f.json",
+      "manifest_selected": true,
+      "active_bundle_version": "1b78f",
+      "status": "ok",
+      "size": 56780,
+      "sha256": "270a9415c0d9ee5109a049ae6ea1b630a9ef301f9967b8734bf20a1bfc5eb49a",
+      "dimensions": [
+        251,
+        526
+      ],
+      "original_url": "https://uat-wbgame.jlfafafa3.com/aeon/3.8/web-mobile/assets/aeon-jackPot/native/17/177875750.bf767.webp",
+      "http_verified": true
+    },
+    {
+      "path": "aeon/3.8/web-mobile/assets/aeon-jackPot/native/17/177f48388.a7df0.webp",
+      "width": 126,
+      "height": 552,
+      "metadata": "aeon/3.8/web-mobile/assets/aeon-jackPot/import/0f/0f9af75a6.5d8a4.json",
+      "config": "aeon/3.8/web-mobile/assets/aeon-jackPot/config.1b78f.json",
+      "manifest_selected": true,
+      "active_bundle_version": "1b78f",
+      "status": "ok",
+      "size": 27678,
+      "sha256": "bddd6c4f0a635d98de19dfd39c651917334c137f02ad0a576ca424d131f875ef",
+      "dimensions": [
+        126,
+        552
+      ],
+      "original_url": "https://uat-wbgame.jlfafafa3.com/aeon/3.8/web-mobile/assets/aeon-jackPot/native/17/177f48388.a7df0.webp",
+      "http_verified": true
+    },
+    {
+      "path": "aeon/3.8/web-mobile/assets/aeon-jackPot/native/17/179fd978c.2d965.webp",
+      "width": 256,
+      "height": 546,
+      "metadata": "aeon/3.8/web-mobile/assets/aeon-jackPot/import/0f/0f9af75a6.5d8a4.json",
+      "config": "aeon/3.8/web-mobile/assets/aeon-jackPot/config.1b78f.json",
+      "manifest_selected": true,
+      "active_bundle_version": "1b78f",
+      "status": "ok",
+      "size": 55834,
+      "sha256": "6c446838c6fda9f2937c4a720b9ca2eae2508ae8fed1f6d4c47ffd1098d53f40",
+      "dimensions": [
+        256,
+        546
+      ],
+      "original_url": "https://uat-wbgame.jlfafafa3.com/aeon/3.8/web-mobile/assets/aeon-jackPot/native/17/179fd978c.2d965.webp",
+      "http_verified": true
+    },
+    {
+      "path": "aeon/3.8/web-mobile/assets/aeon-jackPot/native/17/17b974760.debd5.webp",
+      "width": 120,
+      "height": 653,
+      "metadata": "aeon/3.8/web-mobile/assets/aeon-jackPot/import/0f/0f9af75a6.5d8a4.json",
+      "config": "aeon/3.8/web-mobile/assets/aeon-jackPot/config.1b78f.json",
+      "manifest_selected": true,
+      "active_bundle_version": "1b78f",
+      "status": "ok",
+      "size": 35562,
+      "sha256": "70cb7bae379dba2a3cb8746b16785a316b7c3a4e56456ee8d6e8b34921c04c78",
+      "dimensions": [
+        120,
+        653
+      ],
+      "original_url": "https://uat-wbgame.jlfafafa3.com/aeon/3.8/web-mobile/assets/aeon-jackPot/native/17/17b974760.debd5.webp",
+      "http_verified": true
+    },
+    {
+      "path": "aeon/3.8/web-mobile/assets/aeon-jackPot/native/17/17d106eed.05249.webp",
+      "width": 128,
+      "height": 877,
+      "metadata": "aeon/3.8/web-mobile/assets/aeon-jackPot/import/0f/0f9af75a6.5d8a4.json",
+      "config": "aeon/3.8/web-mobile/assets/aeon-jackPot/config.1b78f.json",
+      "manifest_selected": true,
+      "active_bundle_version": "1b78f",
+      "status": "ok",
+      "size": 49610,
+      "sha256": "3039f3574f6142c53b3e2d1d40c03f6af2de0f96fbd29066f624d9c02f6b4edc",
+      "dimensions": [
+        128,
+        877
+      ],
+      "original_url": "https://uat-wbgame.jlfafafa3.com/aeon/3.8/web-mobile/assets/aeon-jackPot/native/17/17d106eed.05249.webp",
+      "http_verified": true
+    },
+    {
+      "path": "aeon/3.8/web-mobile/assets/aeon-jackPot/native/17/17da9bbb4.efeab.webp",
+      "width": 104,
+      "height": 1015,
+      "metadata": "aeon/3.8/web-mobile/assets/aeon-jackPot/import/0f/0f9af75a6.5d8a4.json",
+      "config": "aeon/3.8/web-mobile/assets/aeon-jackPot/config.1b78f.json",
+      "manifest_selected": true,
+      "active_bundle_version": "1b78f",
+      "status": "ok",
+      "size": 45868,
+      "sha256": "6ae427176a907b8fe2b4b2cacd81373f091c9d312d3640b4eeb3f4079d4137ed",
+      "dimensions": [
+        104,
+        1015
+      ],
+      "original_url": "https://uat-wbgame.jlfafafa3.com/aeon/3.8/web-mobile/assets/aeon-jackPot/native/17/17da9bbb4.efeab.webp",
+      "http_verified": true
+    },
+    {
+      "path": "aeon/3.8/web-mobile/assets/aeon-jackPot/native/17/17f8f1bec.5a7f5.webp",
+      "width": 512,
+      "height": 936,
+      "metadata": "aeon/3.8/web-mobile/assets/aeon-jackPot/import/0f/0f9af75a6.5d8a4.json",
+      "config": "aeon/3.8/web-mobile/assets/aeon-jackPot/config.1b78f.json",
+      "manifest_selected": true,
+      "active_bundle_version": "1b78f",
+      "status": "ok",
+      "size": 46720,
+      "sha256": "a24da359672f25cd0dbd76e6e37d263dfa02a8d64ce1ffbe86a745c97984d21b",
+      "dimensions": [
+        512,
+        936
+      ],
+      "original_url": "https://uat-wbgame.jlfafafa3.com/aeon/3.8/web-mobile/assets/aeon-jackPot/native/17/17f8f1bec.5a7f5.webp",
+      "http_verified": true
+    },
+    {
+      "path": "aeon/3.8/web-mobile/assets/aeon-jackPot/native/17/17ff80a5c.a1f41.webp",
+      "width": 750,
+      "height": 750,
+      "metadata": "aeon/3.8/web-mobile/assets/aeon-jackPot/import/0f/0f9af75a6.5d8a4.json",
+      "config": "aeon/3.8/web-mobile/assets/aeon-jackPot/config.1b78f.json",
+      "manifest_selected": true,
+      "active_bundle_version": "1b78f",
+      "status": "ok",
+      "size": 94724,
+      "sha256": "6f3dc55c48e9273ec72b516ca6325aff82e5977b520bdfee27c98e1768ec23a8",
+      "dimensions": [
+        750,
+        750
+      ],
+      "original_url": "https://uat-wbgame.jlfafafa3.com/aeon/3.8/web-mobile/assets/aeon-jackPot/native/17/17ff80a5c.a1f41.webp",
+      "http_verified": true
+    },
+    {
+      "path": "aeon/3.8/web-mobile/assets/aeon-jackPot/native/18/1818df41e.641d7.webp",
+      "width": 128,
+      "height": 929,
+      "metadata": "aeon/3.8/web-mobile/assets/aeon-jackPot/import/0f/0f9af75a6.5d8a4.json",
+      "config": "aeon/3.8/web-mobile/assets/aeon-jackPot/config.1b78f.json",
+      "manifest_selected": true,
+      "active_bundle_version": "1b78f",
+      "status": "ok",
+      "size": 55396,
+      "sha256": "587cbb65b57276dfbd9841e1c68d3087a27700f4af21930703b8d4de3bc4f2ea",
+      "dimensions": [
+        128,
+        929
+      ],
+      "original_url": "https://uat-wbgame.jlfafafa3.com/aeon/3.8/web-mobile/assets/aeon-jackPot/native/18/1818df41e.641d7.webp",
+      "http_verified": true
+    },
+    {
+      "path": "aeon/3.8/web-mobile/assets/aeon-jackPot/native/18/185db5eaf.e8a1c.webp",
+      "width": 124,
+      "height": 639,
+      "metadata": "aeon/3.8/web-mobile/assets/aeon-jackPot/import/0f/0f9af75a6.5d8a4.json",
+      "config": "aeon/3.8/web-mobile/assets/aeon-jackPot/config.1b78f.json",
+      "manifest_selected": true,
+      "active_bundle_version": "1b78f",
+      "status": "ok",
+      "size": 34750,
+      "sha256": "75e92659517a4c4ff7a94114c48cf72988a17e13f282819cc9fe8dc0e94dcf45",
+      "dimensions": [
+        124,
+        639
+      ],
+      "original_url": "https://uat-wbgame.jlfafafa3.com/aeon/3.8/web-mobile/assets/aeon-jackPot/native/18/185db5eaf.e8a1c.webp",
+      "http_verified": true
+    },
+    {
+      "path": "aeon/3.8/web-mobile/assets/aeon-jackPot/native/18/186fc8f69.21201.webp",
+      "width": 97,
+      "height": 1016,
+      "metadata": "aeon/3.8/web-mobile/assets/aeon-jackPot/import/0f/0f9af75a6.5d8a4.json",
+      "config": "aeon/3.8/web-mobile/assets/aeon-jackPot/config.1b78f.json",
+      "manifest_selected": true,
+      "active_bundle_version": "1b78f",
+      "status": "ok",
+      "size": 44414,
+      "sha256": "5afd99711da3f328bdc4c2c167bf4bc38fac199acfa0ecb550e90d0d307de214",
+      "dimensions": [
+        97,
+        1016
+      ],
+      "original_url": "https://uat-wbgame.jlfafafa3.com/aeon/3.8/web-mobile/assets/aeon-jackPot/native/18/186fc8f69.21201.webp",
+      "http_verified": true
+    },
+    {
+      "path": "aeon/3.8/web-mobile/assets/aeon-jackPot/native/18/1896a1646.d1608.webp",
+      "width": 126,
+      "height": 806,
+      "metadata": "aeon/3.8/web-mobile/assets/aeon-jackPot/import/0f/0f9af75a6.5d8a4.json",
+      "config": "aeon/3.8/web-mobile/assets/aeon-jackPot/config.1b78f.json",
+      "manifest_selected": true,
+      "active_bundle_version": "1b78f",
+      "status": "ok",
+      "size": 47874,
+      "sha256": "a88689e41ab8b6216f8c94aedfb163ea49bdf5faede90245de2718d6d4ac078b",
+      "dimensions": [
+        126,
+        806
+      ],
+      "original_url": "https://uat-wbgame.jlfafafa3.com/aeon/3.8/web-mobile/assets/aeon-jackPot/native/18/1896a1646.d1608.webp",
+      "http_verified": true
+    },
+    {
+      "path": "aeon/3.8/web-mobile/assets/aeon-jackPot/native/18/1899286c2.2d71f.webp",
+      "width": 63,
+      "height": 842,
+      "metadata": "aeon/3.8/web-mobile/assets/aeon-jackPot/import/0f/0f9af75a6.5d8a4.json",
+      "config": "aeon/3.8/web-mobile/assets/aeon-jackPot/config.1b78f.json",
+      "manifest_selected": true,
+      "active_bundle_version": "1b78f",
+      "status": "ok",
+      "size": 25390,
+      "sha256": "1aaf5c8a403be30d1dc1218fc82a4cb5cd7026d8b7aeac4fc1514be9079acf8e",
+      "dimensions": [
+        63,
+        842
+      ],
+      "original_url": "https://uat-wbgame.jlfafafa3.com/aeon/3.8/web-mobile/assets/aeon-jackPot/native/18/1899286c2.2d71f.webp",
+      "http_verified": true
+    },
+    {
+      "path": "aeon/3.8/web-mobile/assets/aeon-jackPot/native/18/18b0f9b83.a2535.webp",
+      "width": 112,
+      "height": 480,
+      "metadata": "aeon/3.8/web-mobile/assets/aeon-jackPot/import/0f/0f9af75a6.5d8a4.json",
+      "config": "aeon/3.8/web-mobile/assets/aeon-jackPot/config.1b78f.json",
+      "manifest_selected": true,
+      "active_bundle_version": "1b78f",
+      "status": "ok",
+      "size": 20310,
+      "sha256": "b107de012d16f9a91553fe0922145e7f9e014d1bcaffdd3708e1ccc06df9aa0c",
+      "dimensions": [
+        112,
+        480
+      ],
+      "original_url": "https://uat-wbgame.jlfafafa3.com/aeon/3.8/web-mobile/assets/aeon-jackPot/native/18/18b0f9b83.a2535.webp",
+      "http_verified": true
+    },
+    {
+      "path": "aeon/3.8/web-mobile/assets/aeon-jackPot/native/18/18b2c4648.0d6b6.webp",
+      "width": 127,
+      "height": 717,
+      "metadata": "aeon/3.8/web-mobile/assets/aeon-jackPot/import/0f/0f9af75a6.5d8a4.json",
+      "config": "aeon/3.8/web-mobile/assets/aeon-jackPot/config.1b78f.json",
+      "manifest_selected": true,
+      "active_bundle_version": "1b78f",
+      "status": "ok",
+      "size": 35874,
+      "sha256": "0d379f0c5deeef1be78856a654cbcff0dd61cad1da313a732242309d3dc5dc5c",
+      "dimensions": [
+        127,
+        717
+      ],
+      "original_url": "https://uat-wbgame.jlfafafa3.com/aeon/3.8/web-mobile/assets/aeon-jackPot/native/18/18b2c4648.0d6b6.webp",
+      "http_verified": true
+    },
+    {
+      "path": "aeon/3.8/web-mobile/assets/aeon-jackPot/native/18/18fd431d2.8bc9f.webp",
+      "width": 127,
+      "height": 449,
+      "metadata": "aeon/3.8/web-mobile/assets/aeon-jackPot/import/0f/0f9af75a6.5d8a4.json",
+      "config": "aeon/3.8/web-mobile/assets/aeon-jackPot/config.1b78f.json",
+      "manifest_selected": true,
+      "active_bundle_version": "1b78f",
+      "status": "ok",
+      "size": 21444,
+      "sha256": "5ebfdc9977eb89ae94bea226115dba300c06967401769a1ef6763b7924634683",
+      "dimensions": [
+        127,
+        449
+      ],
+      "original_url": "https://uat-wbgame.jlfafafa3.com/aeon/3.8/web-mobile/assets/aeon-jackPot/native/18/18fd431d2.8bc9f.webp",
+      "http_verified": true
+    },
+    {
+      "path": "aeon/3.8/web-mobile/assets/aeon-jackPot/native/19/191c5a75a.dd4a2.webp",
+      "width": 106,
+      "height": 1016,
+      "metadata": "aeon/3.8/web-mobile/assets/aeon-jackPot/import/0f/0f9af75a6.5d8a4.json",
+      "config": "aeon/3.8/web-mobile/assets/aeon-jackPot/config.1b78f.json",
+      "manifest_selected": true,
+      "active_bundle_version": "1b78f",
+      "status": "ok",
+      "size": 48662,
+      "sha256": "ac9afeb544b0d3b24f4221a49e7f611ae33e2fca229b180d297c476bb62005f7",
+      "dimensions": [
+        106,
+        1016
+      ],
+      "original_url": "https://uat-wbgame.jlfafafa3.com/aeon/3.8/web-mobile/assets/aeon-jackPot/native/19/191c5a75a.dd4a2.webp",
+      "http_verified": true
+    },
+    {
+      "path": "aeon/3.8/web-mobile/assets/aeon-jackPot/native/19/191cb8515.8b314.webp",
+      "width": 64,
+      "height": 820,
+      "metadata": "aeon/3.8/web-mobile/assets/aeon-jackPot/import/0f/0f9af75a6.5d8a4.json",
+      "config": "aeon/3.8/web-mobile/assets/aeon-jackPot/config.1b78f.json",
+      "manifest_selected": true,
+      "active_bundle_version": "1b78f",
+      "status": "ok",
+      "size": 20100,
+      "sha256": "b033f80f36a445fe4dec8291c9358f8d0bc4f0b11e4650e191eb57dc8aded6b0",
+      "dimensions": [
+        64,
+        820
+      ],
+      "original_url": "https://uat-wbgame.jlfafafa3.com/aeon/3.8/web-mobile/assets/aeon-jackPot/native/19/191cb8515.8b314.webp",
+      "http_verified": true
+    },
+    {
+      "path": "aeon/3.8/web-mobile/assets/aeon-jackPot/native/19/192b7bf2d.bd603.webp",
+      "width": 64,
+      "height": 997,
+      "metadata": "aeon/3.8/web-mobile/assets/aeon-jackPot/import/0f/0f9af75a6.5d8a4.json",
+      "config": "aeon/3.8/web-mobile/assets/aeon-jackPot/config.1b78f.json",
+      "manifest_selected": true,
+      "active_bundle_version": "1b78f",
+      "status": "ok",
+      "size": 28194,
+      "sha256": "e8029dabd898b1e92be12dc0ae098591997cae17c5ddfb834a6217941d51cc83",
+      "dimensions": [
+        64,
+        997
+      ],
+      "original_url": "https://uat-wbgame.jlfafafa3.com/aeon/3.8/web-mobile/assets/aeon-jackPot/native/19/192b7bf2d.bd603.webp",
+      "http_verified": true
+    },
+    {
+      "path": "aeon/3.8/web-mobile/assets/aeon-jackPot/native/19/195ba6fc0.833f7.webp",
+      "width": 74,
+      "height": 990,
+      "metadata": "aeon/3.8/web-mobile/assets/aeon-jackPot/import/0f/0f9af75a6.5d8a4.json",
+      "config": "aeon/3.8/web-mobile/assets/aeon-jackPot/config.1b78f.json",
+      "manifest_selected": true,
+      "active_bundle_version": "1b78f",
+      "status": "ok",
+      "size": 29534,
+      "sha256": "c5eb727745e3f3b77a9dabfe12b49bc814eeaf17b0287427543f9ccdac9bb90d",
+      "dimensions": [
+        74,
+        990
+      ],
+      "original_url": "https://uat-wbgame.jlfafafa3.com/aeon/3.8/web-mobile/assets/aeon-jackPot/native/19/195ba6fc0.833f7.webp",
+      "http_verified": true
+    },
+    {
+      "path": "aeon/3.8/web-mobile/assets/aeon-jackPot/native/1a/1ace03d84.9217a.webp",
+      "width": 129,
+      "height": 1021,
+      "metadata": "aeon/3.8/web-mobile/assets/aeon-jackPot/import/0f/0f9af75a6.5d8a4.json",
+      "config": "aeon/3.8/web-mobile/assets/aeon-jackPot/config.1b78f.json",
+      "manifest_selected": true,
+      "active_bundle_version": "1b78f",
+      "status": "ok",
+      "size": 49246,
+      "sha256": "039e5c61aca1a6c89977e487aa20cdc14193ac5015516c9025aa3b0f4199f7de",
+      "dimensions": [
+        129,
+        1021
+      ],
+      "original_url": "https://uat-wbgame.jlfafafa3.com/aeon/3.8/web-mobile/assets/aeon-jackPot/native/1a/1ace03d84.9217a.webp",
+      "http_verified": true
+    },
+    {
+      "path": "aeon/3.8/web-mobile/assets/aeon-jackPot/native/1a/1afbc2cc1.1fa2c.webp",
+      "width": 123,
+      "height": 625,
+      "metadata": "aeon/3.8/web-mobile/assets/aeon-jackPot/import/0f/0f9af75a6.5d8a4.json",
+      "config": "aeon/3.8/web-mobile/assets/aeon-jackPot/config.1b78f.json",
+      "manifest_selected": true,
+      "active_bundle_version": "1b78f",
+      "status": "ok",
+      "size": 35690,
+      "sha256": "b5161eb90a81d5f841386e162710f6fcca419a177b12f05566620c1b4619ad68",
+      "dimensions": [
+        123,
+        625
+      ],
+      "original_url": "https://uat-wbgame.jlfafafa3.com/aeon/3.8/web-mobile/assets/aeon-jackPot/native/1a/1afbc2cc1.1fa2c.webp",
+      "http_verified": true
+    },
+    {
+      "path": "aeon/3.8/web-mobile/assets/aeon-jackPot/native/1b/1b10688f4.5d89f.webp",
+      "width": 64,
+      "height": 994,
+      "metadata": "aeon/3.8/web-mobile/assets/aeon-jackPot/import/0f/0f9af75a6.5d8a4.json",
+      "config": "aeon/3.8/web-mobile/assets/aeon-jackPot/config.1b78f.json",
+      "manifest_selected": true,
+      "active_bundle_version": "1b78f",
+      "status": "ok",
+      "size": 22226,
+      "sha256": "ac2a0e78d6a9e9bd335453bbdf18d9bb6466c68075980a4126a216d7b323cf8e",
+      "dimensions": [
+        64,
+        994
+      ],
+      "original_url": "https://uat-wbgame.jlfafafa3.com/aeon/3.8/web-mobile/assets/aeon-jackPot/native/1b/1b10688f4.5d89f.webp",
+      "http_verified": true
+    },
+    {
+      "path": "aeon/3.8/web-mobile/assets/aeon-jackPot/native/1b/1b47af9a8.f9cd8.webp",
+      "width": 38,
+      "height": 1018,
+      "metadata": "aeon/3.8/web-mobile/assets/aeon-jackPot/import/0f/0f9af75a6.5d8a4.json",
+      "config": "aeon/3.8/web-mobile/assets/aeon-jackPot/config.1b78f.json",
+      "manifest_selected": true,
+      "active_bundle_version": "1b78f",
+      "status": "ok",
+      "size": 10200,
+      "sha256": "cc7ca96867d14c1543dc28ee3696050e15f9197170932a84d94ec4d156c7bd4b",
+      "dimensions": [
+        38,
+        1018
+      ],
+      "original_url": "https://uat-wbgame.jlfafafa3.com/aeon/3.8/web-mobile/assets/aeon-jackPot/native/1b/1b47af9a8.f9cd8.webp",
+      "http_verified": true
+    },
+    {
+      "path": "aeon/3.8/web-mobile/assets/aeon-jackPot/native/1b/1bc0c328c.7b3af.webp",
+      "width": 62,
+      "height": 863,
+      "metadata": "aeon/3.8/web-mobile/assets/aeon-jackPot/import/0f/0f9af75a6.5d8a4.json",
+      "config": "aeon/3.8/web-mobile/assets/aeon-jackPot/config.1b78f.json",
+      "manifest_selected": true,
+      "active_bundle_version": "1b78f",
+      "status": "ok",
+      "size": 26686,
+      "sha256": "37705d4b0561b3b0078d8b970eb204df1bbb60bb90b0ec49eba95c3911d703d9",
+      "dimensions": [
+        62,
+        863
+      ],
+      "original_url": "https://uat-wbgame.jlfafafa3.com/aeon/3.8/web-mobile/assets/aeon-jackPot/native/1b/1bc0c328c.7b3af.webp",
+      "http_verified": true
+    },
+    {
+      "path": "aeon/3.8/web-mobile/assets/aeon-jackPot/native/1b/1bdb4fc73.f6bf9.webp",
+      "width": 114,
+      "height": 705,
+      "metadata": "aeon/3.8/web-mobile/assets/aeon-jackPot/import/0f/0f9af75a6.5d8a4.json",
+      "config": "aeon/3.8/web-mobile/assets/aeon-jackPot/config.1b78f.json",
+      "manifest_selected": true,
+      "active_bundle_version": "1b78f",
+      "status": "ok",
+      "size": 38088,
+      "sha256": "85f7710bc2ac32554d6abc5fd842771e957f0241964aeeb4c05f5b39cb94f44b",
+      "dimensions": [
+        114,
+        705
+      ],
+      "original_url": "https://uat-wbgame.jlfafafa3.com/aeon/3.8/web-mobile/assets/aeon-jackPot/native/1b/1bdb4fc73.f6bf9.webp",
+      "http_verified": true
+    },
+    {
+      "path": "aeon/3.8/web-mobile/assets/aeon-jackPot/native/1b/1bed01b4a.56139.webp",
+      "width": 91,
+      "height": 933,
+      "metadata": "aeon/3.8/web-mobile/assets/aeon-jackPot/import/0f/0f9af75a6.5d8a4.json",
+      "config": "aeon/3.8/web-mobile/assets/aeon-jackPot/config.1b78f.json",
+      "manifest_selected": true,
+      "active_bundle_version": "1b78f",
+      "status": "ok",
+      "size": 40960,
+      "sha256": "7cb831567ab7c436a09bcf5d429a00e3985010b67928424187f1d1dcca4e55e1",
+      "dimensions": [
+        91,
+        933
+      ],
+      "original_url": "https://uat-wbgame.jlfafafa3.com/aeon/3.8/web-mobile/assets/aeon-jackPot/native/1b/1bed01b4a.56139.webp",
+      "http_verified": true
+    },
+    {
+      "path": "aeon/3.8/web-mobile/assets/aeon-jackPot/native/1b/1bfc27a7e.6f6d9.webp",
+      "width": 92,
+      "height": 981,
+      "metadata": "aeon/3.8/web-mobile/assets/aeon-jackPot/import/0f/0f9af75a6.5d8a4.json",
+      "config": "aeon/3.8/web-mobile/assets/aeon-jackPot/config.1b78f.json",
+      "manifest_selected": true,
+      "active_bundle_version": "1b78f",
+      "status": "ok",
+      "size": 43712,
+      "sha256": "bb4347d00c20d1a967a88278d3be11e01f41ab405f5e10ed86e92cc5674cc3bc",
+      "dimensions": [
+        92,
+        981
+      ],
+      "original_url": "https://uat-wbgame.jlfafafa3.com/aeon/3.8/web-mobile/assets/aeon-jackPot/native/1b/1bfc27a7e.6f6d9.webp",
+      "http_verified": true
+    },
+    {
+      "path": "aeon/3.8/web-mobile/assets/aeon-jackPot/native/1c/1c04847d6.be833.webp",
+      "width": 125,
+      "height": 872,
+      "metadata": "aeon/3.8/web-mobile/assets/aeon-jackPot/import/0f/0f9af75a6.5d8a4.json",
+      "config": "aeon/3.8/web-mobile/assets/aeon-jackPot/config.1b78f.json",
+      "manifest_selected": true,
+      "active_bundle_version": "1b78f",
+      "status": "ok",
+      "size": 50130,
+      "sha256": "36f72cf4f487e77f6bf038bf8f06a36fe222242ce62de7faab1a2973dbd22be5",
+      "dimensions": [
+        125,
+        872
+      ],
+      "original_url": "https://uat-wbgame.jlfafafa3.com/aeon/3.8/web-mobile/assets/aeon-jackPot/native/1c/1c04847d6.be833.webp",
+      "http_verified": true
+    },
+    {
+      "path": "aeon/3.8/web-mobile/assets/aeon-jackPot/native/1c/1c13607dd.4cb5f.webp",
+      "width": 58,
+      "height": 984,
+      "metadata": "aeon/3.8/web-mobile/assets/aeon-jackPot/import/0f/0f9af75a6.5d8a4.json",
+      "config": "aeon/3.8/web-mobile/assets/aeon-jackPot/config.1b78f.json",
+      "manifest_selected": true,
+      "active_bundle_version": "1b78f",
+      "status": "ok",
+      "size": 24336,
+      "sha256": "88b0326f52c19e5803901f0963cd4aa1c683a4020d001579b104714ba65998e4",
+      "dimensions": [
+        58,
+        984
+      ],
+      "original_url": "https://uat-wbgame.jlfafafa3.com/aeon/3.8/web-mobile/assets/aeon-jackPot/native/1c/1c13607dd.4cb5f.webp",
+      "http_verified": true
+    },
+    {
+      "path": "aeon/3.8/web-mobile/assets/aeon-jackPot/native/1c/1c3a3b460.0a482.webp",
+      "width": 1023,
+      "height": 1013,
+      "metadata": "aeon/3.8/web-mobile/assets/aeon-jackPot/import/0f/0f9af75a6.5d8a4.json",
+      "config": "aeon/3.8/web-mobile/assets/aeon-jackPot/config.1b78f.json",
+      "manifest_selected": true,
+      "active_bundle_version": "1b78f",
+      "status": "ok",
+      "size": 263678,
+      "sha256": "6e48f9f311468f0d49c43d60632832ad045b1697f338f35800e8e1b93e83563c",
+      "dimensions": [
+        1023,
+        1013
+      ],
+      "original_url": "https://uat-wbgame.jlfafafa3.com/aeon/3.8/web-mobile/assets/aeon-jackPot/native/1c/1c3a3b460.0a482.webp",
+      "http_verified": true
+    },
+    {
+      "path": "aeon/3.8/web-mobile/assets/aeon-jackPot/native/1c/1c77e73b8.cc757.webp",
+      "width": 128,
+      "height": 560,
+      "metadata": "aeon/3.8/web-mobile/assets/aeon-jackPot/import/0f/0f9af75a6.5d8a4.json",
+      "config": "aeon/3.8/web-mobile/assets/aeon-jackPot/config.1b78f.json",
+      "manifest_selected": true,
+      "active_bundle_version": "1b78f",
+      "status": "ok",
+      "size": 24344,
+      "sha256": "a39aabfe34c3f8eb929f712f264ad6fb80f30fdd7caf52d96fda16e4601d8cf8",
+      "dimensions": [
+        128,
+        560
+      ],
+      "original_url": "https://uat-wbgame.jlfafafa3.com/aeon/3.8/web-mobile/assets/aeon-jackPot/native/1c/1c77e73b8.cc757.webp",
+      "http_verified": true
+    },
+    {
+      "path": "aeon/3.8/web-mobile/assets/aeon-jackPot/native/1c/1c83a240f.1d682.webp",
+      "width": 91,
+      "height": 1000,
+      "metadata": "aeon/3.8/web-mobile/assets/aeon-jackPot/import/0f/0f9af75a6.5d8a4.json",
+      "config": "aeon/3.8/web-mobile/assets/aeon-jackPot/config.1b78f.json",
+      "manifest_selected": true,
+      "active_bundle_version": "1b78f",
+      "status": "ok",
+      "size": 45146,
+      "sha256": "d1d4bead3d63bd4b533f272a091d96d70043dfa85b6572c4a8095200669c34f3",
+      "dimensions": [
+        91,
+        1000
+      ],
+      "original_url": "https://uat-wbgame.jlfafafa3.com/aeon/3.8/web-mobile/assets/aeon-jackPot/native/1c/1c83a240f.1d682.webp",
+      "http_verified": true
+    },
+    {
+      "path": "aeon/3.8/web-mobile/assets/aeon-jackPot/native/1c/1c9f90523.e911a.webp",
+      "width": 128,
+      "height": 941,
+      "metadata": "aeon/3.8/web-mobile/assets/aeon-jackPot/import/0f/0f9af75a6.5d8a4.json",
+      "config": "aeon/3.8/web-mobile/assets/aeon-jackPot/config.1b78f.json",
+      "manifest_selected": true,
+      "active_bundle_version": "1b78f",
+      "status": "ok",
+      "size": 51734,
+      "sha256": "305b40b816af143bc0a518cef92ab509ddfd07d138cc97cf203361d10293205e",
+      "dimensions": [
+        128,
+        941
+      ],
+      "original_url": "https://uat-wbgame.jlfafafa3.com/aeon/3.8/web-mobile/assets/aeon-jackPot/native/1c/1c9f90523.e911a.webp",
+      "http_verified": true
+    },
+    {
+      "path": "aeon/3.8/web-mobile/assets/aeon-jackPot/native/1c/1cc1b0df0.bb88d.webp",
+      "width": 103,
+      "height": 967,
+      "metadata": "aeon/3.8/web-mobile/assets/aeon-jackPot/import/0f/0f9af75a6.5d8a4.json",
+      "config": "aeon/3.8/web-mobile/assets/aeon-jackPot/config.1b78f.json",
+      "manifest_selected": true,
+      "active_bundle_version": "1b78f",
+      "status": "ok",
+      "size": 46784,
+      "sha256": "f0369bfe2c955613171ee3edb73881a23204a36c16c354c31256ef30e502f02d",
+      "dimensions": [
+        103,
+        967
+      ],
+      "original_url": "https://uat-wbgame.jlfafafa3.com/aeon/3.8/web-mobile/assets/aeon-jackPot/native/1c/1cc1b0df0.bb88d.webp",
+      "http_verified": true
+    },
+    {
+      "path": "aeon/3.8/web-mobile/assets/aeon-jackPot/native/1c/1ce496ba6.0983d.webp",
+      "width": 64,
+      "height": 898,
+      "metadata": "aeon/3.8/web-mobile/assets/aeon-jackPot/import/0f/0f9af75a6.5d8a4.json",
+      "config": "aeon/3.8/web-mobile/assets/aeon-jackPot/config.1b78f.json",
+      "manifest_selected": true,
+      "active_bundle_version": "1b78f",
+      "status": "ok",
+      "size": 17892,
+      "sha256": "946edc1818958d848d601b5f71c5d75d52dad88444b212e7a9a215e00a0c1209",
+      "dimensions": [
+        64,
+        898
+      ],
+      "original_url": "https://uat-wbgame.jlfafafa3.com/aeon/3.8/web-mobile/assets/aeon-jackPot/native/1c/1ce496ba6.0983d.webp",
+      "http_verified": true
+    },
+    {
+      "path": "aeon/3.8/web-mobile/assets/aeon-jackPot/native/1d/1d088bd6b.4d89a.webp",
+      "width": 128,
+      "height": 500,
+      "metadata": "aeon/3.8/web-mobile/assets/aeon-jackPot/import/0f/0f9af75a6.5d8a4.json",
+      "config": "aeon/3.8/web-mobile/assets/aeon-jackPot/config.1b78f.json",
+      "manifest_selected": true,
+      "active_bundle_version": "1b78f",
+      "status": "ok",
+      "size": 26744,
+      "sha256": "50ad68fb897e7911a55123fcff89c24870f1719564b975f04582a460a06f6610",
+      "dimensions": [
+        128,
+        500
+      ],
+      "original_url": "https://uat-wbgame.jlfafafa3.com/aeon/3.8/web-mobile/assets/aeon-jackPot/native/1d/1d088bd6b.4d89a.webp",
+      "http_verified": true
+    },
+    {
+      "path": "aeon/3.8/web-mobile/assets/aeon-jackPot/native/1d/1d957a810.ae01c.webp",
+      "width": 512,
+      "height": 931,
+      "metadata": "aeon/3.8/web-mobile/assets/aeon-jackPot/import/0f/0f9af75a6.5d8a4.json",
+      "config": "aeon/3.8/web-mobile/assets/aeon-jackPot/config.1b78f.json",
+      "manifest_selected": true,
+      "active_bundle_version": "1b78f",
+      "status": "ok",
+      "size": 53258,
+      "sha256": "621e79f475cd4921ad105cf85f1f6e81688fa4a7b992a855a7bc6bbbc6f4caba",
+      "dimensions": [
+        512,
+        931
+      ],
+      "original_url": "https://uat-wbgame.jlfafafa3.com/aeon/3.8/web-mobile/assets/aeon-jackPot/native/1d/1d957a810.ae01c.webp",
+      "http_verified": true
+    },
+    {
+      "path": "aeon/3.8/web-mobile/assets/aeon-jackPot/native/1d/1db6cf671.20a01.webp",
+      "width": 91,
+      "height": 938,
+      "metadata": "aeon/3.8/web-mobile/assets/aeon-jackPot/import/0f/0f9af75a6.5d8a4.json",
+      "config": "aeon/3.8/web-mobile/assets/aeon-jackPot/config.1b78f.json",
+      "manifest_selected": true,
+      "active_bundle_version": "1b78f",
+      "status": "ok",
+      "size": 38934,
+      "sha256": "e70af4a8eeadbe093edc5eec59a6036456283a683f426f70df049ba5d1055ec6",
+      "dimensions": [
+        91,
+        938
+      ],
+      "original_url": "https://uat-wbgame.jlfafafa3.com/aeon/3.8/web-mobile/assets/aeon-jackPot/native/1d/1db6cf671.20a01.webp",
+      "http_verified": true
+    },
+    {
+      "path": "aeon/3.8/web-mobile/assets/aeon-jackPot/native/1d/1ddda85c9.14b02.webp",
+      "width": 127,
+      "height": 641,
+      "metadata": "aeon/3.8/web-mobile/assets/aeon-jackPot/import/0f/0f9af75a6.5d8a4.json",
+      "config": "aeon/3.8/web-mobile/assets/aeon-jackPot/config.1b78f.json",
+      "manifest_selected": true,
+      "active_bundle_version": "1b78f",
+      "status": "ok",
+      "size": 33280,
+      "sha256": "01bc7ff78a7f52de94607ab7e97b6dfcc94b6edda512ce4c47d302a1015f13f1",
+      "dimensions": [
+        127,
+        641
+      ],
+      "original_url": "https://uat-wbgame.jlfafafa3.com/aeon/3.8/web-mobile/assets/aeon-jackPot/native/1d/1ddda85c9.14b02.webp",
+      "http_verified": true
+    },
+    {
+      "path": "aeon/3.8/web-mobile/assets/aeon-jackPot/native/1e/1e215ec07.5893f.webp",
+      "width": 128,
+      "height": 628,
+      "metadata": "aeon/3.8/web-mobile/assets/aeon-jackPot/import/0f/0f9af75a6.5d8a4.json",
+      "config": "aeon/3.8/web-mobile/assets/aeon-jackPot/config.1b78f.json",
+      "manifest_selected": true,
+      "active_bundle_version": "1b78f",
+      "status": "ok",
+      "size": 31342,
+      "sha256": "ca11a1b03033cc9a0aa947309db65d69a7b0c198fdb58bc2bb929276b523c43c",
+      "dimensions": [
+        128,
+        628
+      ],
+      "original_url": "https://uat-wbgame.jlfafafa3.com/aeon/3.8/web-mobile/assets/aeon-jackPot/native/1e/1e215ec07.5893f.webp",
+      "http_verified": true
+    },
+    {
+      "path": "aeon/3.8/web-mobile/assets/aeon-jackPot/native/1e/1e5c9ffa5.6f242.webp",
+      "width": 118,
+      "height": 624,
+      "metadata": "aeon/3.8/web-mobile/assets/aeon-jackPot/import/0f/0f9af75a6.5d8a4.json",
+      "config": "aeon/3.8/web-mobile/assets/aeon-jackPot/config.1b78f.json",
+      "manifest_selected": true,
+      "active_bundle_version": "1b78f",
+      "status": "ok",
+      "size": 31106,
+      "sha256": "192e87f537c797f38db7ae0083bcfa0293c95e2516d21b7d05c4dcf28e61d750",
+      "dimensions": [
+        118,
+        624
+      ],
+      "original_url": "https://uat-wbgame.jlfafafa3.com/aeon/3.8/web-mobile/assets/aeon-jackPot/native/1e/1e5c9ffa5.6f242.webp",
+      "http_verified": true
+    },
+    {
+      "path": "aeon/3.8/web-mobile/assets/aeon-jackPot/native/1e/1e6259bde.b79f4.webp",
+      "width": 81,
+      "height": 983,
+      "metadata": "aeon/3.8/web-mobile/assets/aeon-jackPot/import/0f/0f9af75a6.5d8a4.json",
+      "config": "aeon/3.8/web-mobile/assets/aeon-jackPot/config.1b78f.json",
+      "manifest_selected": true,
+      "active_bundle_version": "1b78f",
+      "status": "ok",
+      "size": 36188,
+      "sha256": "2f5ebf6399621cf3f98c35e456fb0b86290679ae1a4aead86c3e301a94f583f2",
+      "dimensions": [
+        81,
+        983
+      ],
+      "original_url": "https://uat-wbgame.jlfafafa3.com/aeon/3.8/web-mobile/assets/aeon-jackPot/native/1e/1e6259bde.b79f4.webp",
+      "http_verified": true
+    },
+    {
+      "path": "aeon/3.8/web-mobile/assets/aeon-jackPot/native/1e/1e93b92a6.2fedc.webp",
+      "width": 127,
+      "height": 570,
+      "metadata": "aeon/3.8/web-mobile/assets/aeon-jackPot/import/0f/0f9af75a6.5d8a4.json",
+      "config": "aeon/3.8/web-mobile/assets/aeon-jackPot/config.1b78f.json",
+      "manifest_selected": true,
+      "active_bundle_version": "1b78f",
+      "status": "ok",
+      "size": 26358,
+      "sha256": "29c22418246cf255cfa29a659d72a7bebf91bbf32b80edd89888fb41a8e92ed4",
+      "dimensions": [
+        127,
+        570
+      ],
+      "original_url": "https://uat-wbgame.jlfafafa3.com/aeon/3.8/web-mobile/assets/aeon-jackPot/native/1e/1e93b92a6.2fedc.webp",
+      "http_verified": true
+    },
+    {
+      "path": "aeon/3.8/web-mobile/assets/aeon-jackPot/native/1e/1e9878b38.7d8f4.webp",
+      "width": 124,
+      "height": 500,
+      "metadata": "aeon/3.8/web-mobile/assets/aeon-jackPot/import/0f/0f9af75a6.5d8a4.json",
+      "config": "aeon/3.8/web-mobile/assets/aeon-jackPot/config.1b78f.json",
+      "manifest_selected": true,
+      "active_bundle_version": "1b78f",
+      "status": "ok",
+      "size": 29210,
+      "sha256": "5ec7e97850562c9b0adbf60f40b7939645e722c0ed1fe9f0158364626a05003c",
+      "dimensions": [
+        124,
+        500
+      ],
+      "original_url": "https://uat-wbgame.jlfafafa3.com/aeon/3.8/web-mobile/assets/aeon-jackPot/native/1e/1e9878b38.7d8f4.webp",
+      "http_verified": true
+    },
+    {
+      "path": "aeon/3.8/web-mobile/assets/aeon-jackPot/native/1e/1ee188d77.41d38.webp",
+      "width": 128,
+      "height": 732,
+      "metadata": "aeon/3.8/web-mobile/assets/aeon-jackPot/import/0f/0f9af75a6.5d8a4.json",
+      "config": "aeon/3.8/web-mobile/assets/aeon-jackPot/config.1b78f.json",
+      "manifest_selected": true,
+      "active_bundle_version": "1b78f",
+      "status": "ok",
+      "size": 41810,
+      "sha256": "a6c036260bf0bb031d63dbf6a3efc789da074bee19d67ddfee7f297612179fed",
+      "dimensions": [
+        128,
+        732
+      ],
+      "original_url": "https://uat-wbgame.jlfafafa3.com/aeon/3.8/web-mobile/assets/aeon-jackPot/native/1e/1ee188d77.41d38.webp",
+      "http_verified": true
+    },
+    {
+      "path": "aeon/3.8/web-mobile/assets/aeon-jackPot/native/1f/1f22f5609.dd1b2.webp",
+      "width": 128,
+      "height": 560,
+      "metadata": "aeon/3.8/web-mobile/assets/aeon-jackPot/import/0f/0f9af75a6.5d8a4.json",
+      "config": "aeon/3.8/web-mobile/assets/aeon-jackPot/config.1b78f.json",
+      "manifest_selected": true,
+      "active_bundle_version": "1b78f",
+      "status": "ok",
+      "size": 40156,
+      "sha256": "f1e61bfe74e49a3e39f240f56b510355e60106e5590885fdfa79c21b9ce62aa3",
+      "dimensions": [
+        128,
+        560
+      ],
+      "original_url": "https://uat-wbgame.jlfafafa3.com/aeon/3.8/web-mobile/assets/aeon-jackPot/native/1f/1f22f5609.dd1b2.webp",
+      "http_verified": true
+    },
+    {
+      "path": "aeon/3.8/web-mobile/assets/aeon-jackPot/native/1f/1f6243843.393eb.webp",
+      "width": 126,
+      "height": 580,
+      "metadata": "aeon/3.8/web-mobile/assets/aeon-jackPot/import/0f/0f9af75a6.5d8a4.json",
+      "config": "aeon/3.8/web-mobile/assets/aeon-jackPot/config.1b78f.json",
+      "manifest_selected": true,
+      "active_bundle_version": "1b78f",
+      "status": "ok",
+      "size": 33000,
+      "sha256": "22cc2c10af468702b62159c5fd10507cc2ea8b4592c3a62c4f9bc1134876f1d9",
+      "dimensions": [
+        126,
+        580
+      ],
+      "original_url": "https://uat-wbgame.jlfafafa3.com/aeon/3.8/web-mobile/assets/aeon-jackPot/native/1f/1f6243843.393eb.webp",
+      "http_verified": true
+    },
+    {
+      "path": "aeon/3.8/web-mobile/assets/aeon-jackPot/native/1f/1fad720ab.df45d.webp",
+      "width": 121,
+      "height": 1023,
+      "metadata": "aeon/3.8/web-mobile/assets/aeon-jackPot/import/0f/0f9af75a6.5d8a4.json",
+      "config": "aeon/3.8/web-mobile/assets/aeon-jackPot/config.1b78f.json",
+      "manifest_selected": true,
+      "active_bundle_version": "1b78f",
+      "status": "ok",
+      "size": 54258,
+      "sha256": "6e8c32d293ea5816ac8cf1ad548fde9988c4035bfdae79580e7706c6b4c1db63",
+      "dimensions": [
+        121,
+        1023
+      ],
+      "original_url": "https://uat-wbgame.jlfafafa3.com/aeon/3.8/web-mobile/assets/aeon-jackPot/native/1f/1fad720ab.df45d.webp",
+      "http_verified": true
+    },
+    {
+      "path": "aeon/3.8/web-mobile/assets/aeon-jackPot/native/1f/1fc3d273c.ee005.webp",
+      "width": 65,
+      "height": 1016,
+      "metadata": "aeon/3.8/web-mobile/assets/aeon-jackPot/import/0f/0f9af75a6.5d8a4.json",
+      "config": "aeon/3.8/web-mobile/assets/aeon-jackPot/config.1b78f.json",
+      "manifest_selected": true,
+      "active_bundle_version": "1b78f",
+      "status": "ok",
+      "size": 28254,
+      "sha256": "7346ab58e4f1b08ac1f2c08821d4f70f585ef7fb239918328b1b7db15dd0ab01",
+      "dimensions": [
+        65,
+        1016
+      ],
+      "original_url": "https://uat-wbgame.jlfafafa3.com/aeon/3.8/web-mobile/assets/aeon-jackPot/native/1f/1fc3d273c.ee005.webp",
+      "http_verified": true
+    },
+    {
+      "path": "aeon/3.8/web-mobile/assets/aeon-jackPot/native/1f/1fcdfe372.4e4f3.webp",
+      "width": 122,
+      "height": 807,
+      "metadata": "aeon/3.8/web-mobile/assets/aeon-jackPot/import/0f/0f9af75a6.5d8a4.json",
+      "config": "aeon/3.8/web-mobile/assets/aeon-jackPot/config.1b78f.json",
+      "manifest_selected": true,
+      "active_bundle_version": "1b78f",
+      "status": "ok",
+      "size": 46018,
+      "sha256": "f7dc90e45da1978755935531ba53bef35a070f011d41d64a911bdb56341b50e5",
+      "dimensions": [
+        122,
+        807
+      ],
+      "original_url": "https://uat-wbgame.jlfafafa3.com/aeon/3.8/web-mobile/assets/aeon-jackPot/native/1f/1fcdfe372.4e4f3.webp",
+      "http_verified": true
+    },
+    {
+      "path": "aeon/3.8/web-mobile/assets/aeon-jackPot/native/1f/1fe53a9c6.c3518.webp",
+      "width": 128,
+      "height": 847,
+      "metadata": "aeon/3.8/web-mobile/assets/aeon-jackPot/import/0f/0f9af75a6.5d8a4.json",
+      "config": "aeon/3.8/web-mobile/assets/aeon-jackPot/config.1b78f.json",
+      "manifest_selected": true,
+      "active_bundle_version": "1b78f",
+      "status": "ok",
+      "size": 42912,
+      "sha256": "ac9d7924b2141fb1f4ef65cb3b0eccbc9d7b84dd6776627149caef3b0afc713b",
+      "dimensions": [
+        128,
+        847
+      ],
+      "original_url": "https://uat-wbgame.jlfafafa3.com/aeon/3.8/web-mobile/assets/aeon-jackPot/native/1f/1fe53a9c6.c3518.webp",
+      "http_verified": true
+    },
+    {
+      "path": "aeon/3.8/web-mobile/assets/aeon-jackPot/native/1f/1ff9cb468.eb98e.webp",
+      "width": 88,
+      "height": 970,
+      "metadata": "aeon/3.8/web-mobile/assets/aeon-jackPot/import/0f/0f9af75a6.5d8a4.json",
+      "config": "aeon/3.8/web-mobile/assets/aeon-jackPot/config.1b78f.json",
+      "manifest_selected": true,
+      "active_bundle_version": "1b78f",
+      "status": "ok",
+      "size": 42062,
+      "sha256": "6971d1255bb4dd8c852adec4019588bf877f4f416cd3a5fbab5fe2cfc2092d30",
+      "dimensions": [
+        88,
+        970
+      ],
+      "original_url": "https://uat-wbgame.jlfafafa3.com/aeon/3.8/web-mobile/assets/aeon-jackPot/native/1f/1ff9cb468.eb98e.webp",
+      "http_verified": true
+    },
+    {
+      "path": "aeon/3.8/web-mobile/assets/aeon-livebet/native/1a/1a3917ff8.f02b8.webp",
+      "width": 296,
+      "height": 1017,
+      "metadata": "aeon/3.8/web-mobile/assets/aeon-livebet/import/0b/0b5efeefb.774cb.json",
+      "config": "aeon/3.8/web-mobile/assets/aeon-livebet/config.30f34.json",
+      "manifest_selected": true,
+      "active_bundle_version": "30f34",
+      "status": "ok",
+      "size": 57198,
+      "sha256": "bc5af459331e49dd6a083a90ece8914dab10003d247e7140b55976f6cd2371dc",
+      "dimensions": [
+        296,
+        1017
+      ],
+      "original_url": "https://uat-wbgame.jlfafafa3.com/aeon/3.8/web-mobile/assets/aeon-livebet/native/1a/1a3917ff8.f02b8.webp",
+      "http_verified": true
+    },
+    {
+      "path": "aeon/3.8/web-mobile/assets/aeon-livebet/native/1e/1e40ce151.55ce9.webp",
+      "width": 29,
+      "height": 72,
+      "metadata": "aeon/3.8/web-mobile/assets/aeon-livebet/import/0b/0b5efeefb.774cb.json",
+      "config": "aeon/3.8/web-mobile/assets/aeon-livebet/config.30f34.json",
+      "manifest_selected": true,
+      "active_bundle_version": "30f34",
+      "status": "ok",
+      "size": 374,
+      "sha256": "82c607ac65e31180df5a07c932d201d46ee433beed9eedca011d182a7d52afc0",
+      "dimensions": [
+        29,
+        72
+      ],
+      "original_url": "https://uat-wbgame.jlfafafa3.com/aeon/3.8/web-mobile/assets/aeon-livebet/native/1e/1e40ce151.55ce9.webp",
       "http_verified": true
     },
     {
@@ -3157,6 +5753,852 @@
       "http_verified": true
     },
     {
+      "path": "aeon/3.8/web-mobile/assets/aeon-mission/native/13/1394eede5.12fb1.webp",
+      "width": 512,
+      "height": 675,
+      "metadata": "aeon/3.8/web-mobile/assets/aeon-mission/import/08/0832471f1.5c71f.json",
+      "config": "aeon/3.8/web-mobile/assets/aeon-mission/config.7c9a2.json",
+      "manifest_selected": true,
+      "active_bundle_version": "7c9a2",
+      "status": "ok",
+      "size": 55648,
+      "sha256": "eb22a1876bb285f3d53cd26bf6d016c20a7dadaababbb03c79139c73a3638646",
+      "dimensions": [
+        512,
+        675
+      ],
+      "original_url": "https://uat-wbgame.jlfafafa3.com/aeon/3.8/web-mobile/assets/aeon-mission/native/13/1394eede5.12fb1.webp",
+      "http_verified": true
+    },
+    {
+      "path": "aeon/3.8/web-mobile/assets/aeon-mission/native/15/15b9d8a6a.12754.webp",
+      "width": 509,
+      "height": 714,
+      "metadata": "aeon/3.8/web-mobile/assets/aeon-mission/import/08/0832471f1.5c71f.json",
+      "config": "aeon/3.8/web-mobile/assets/aeon-mission/config.7c9a2.json",
+      "manifest_selected": true,
+      "active_bundle_version": "7c9a2",
+      "status": "ok",
+      "size": 56256,
+      "sha256": "1d77234096e12f87a23d65ea157315add68c091bd351c57140122438a320f164",
+      "dimensions": [
+        509,
+        714
+      ],
+      "original_url": "https://uat-wbgame.jlfafafa3.com/aeon/3.8/web-mobile/assets/aeon-mission/native/15/15b9d8a6a.12754.webp",
+      "http_verified": true
+    },
+    {
+      "path": "aeon/3.8/web-mobile/assets/aeon-mission/native/18/18b859226.7c345.webp",
+      "width": 255,
+      "height": 318,
+      "metadata": "aeon/3.8/web-mobile/assets/aeon-mission/import/08/0832471f1.5c71f.json",
+      "config": "aeon/3.8/web-mobile/assets/aeon-mission/config.7c9a2.json",
+      "manifest_selected": true,
+      "active_bundle_version": "7c9a2",
+      "status": "ok",
+      "size": 17176,
+      "sha256": "06bcd8c8164450dffa5aec777daeb56598c12320f1089c0aed3ac72deb253bca",
+      "dimensions": [
+        255,
+        318
+      ],
+      "original_url": "https://uat-wbgame.jlfafafa3.com/aeon/3.8/web-mobile/assets/aeon-mission/native/18/18b859226.7c345.webp",
+      "http_verified": true
+    },
+    {
+      "path": "aeon/3.8/web-mobile/assets/aeon-mission/native/19/1908024a5.0120c.webp",
+      "width": 507,
+      "height": 663,
+      "metadata": "aeon/3.8/web-mobile/assets/aeon-mission/import/08/0832471f1.5c71f.json",
+      "config": "aeon/3.8/web-mobile/assets/aeon-mission/config.7c9a2.json",
+      "manifest_selected": true,
+      "active_bundle_version": "7c9a2",
+      "status": "ok",
+      "size": 48986,
+      "sha256": "7b723bdbe991528698a3a592fb45dfa539fc3c94632eb3e3e8938dc8dd6f6cca",
+      "dimensions": [
+        507,
+        663
+      ],
+      "original_url": "https://uat-wbgame.jlfafafa3.com/aeon/3.8/web-mobile/assets/aeon-mission/native/19/1908024a5.0120c.webp",
+      "http_verified": true
+    },
+    {
+      "path": "aeon/3.8/web-mobile/assets/aeon-mustHitBy/native/12/12289ecb2.2462a.webp",
+      "width": 39,
+      "height": 343,
+      "metadata": "aeon/3.8/web-mobile/assets/aeon-mustHitBy/import/0b/0bc071a24.1f627.json",
+      "config": "aeon/3.8/web-mobile/assets/aeon-mustHitBy/config.f08a5.json",
+      "manifest_selected": true,
+      "active_bundle_version": "f08a5",
+      "status": "ok",
+      "size": 5228,
+      "sha256": "d9b020eca63a9e9e524b5bd88625652e9911f3ae08dead7ed536a13fdaa15d2e",
+      "dimensions": [
+        39,
+        343
+      ],
+      "original_url": "https://uat-wbgame.jlfafafa3.com/aeon/3.8/web-mobile/assets/aeon-mustHitBy/native/12/12289ecb2.2462a.webp",
+      "http_verified": true
+    },
+    {
+      "path": "aeon/3.8/web-mobile/assets/aeon-mustHitBy/native/12/122f47e7d.a2491.webp",
+      "width": 35,
+      "height": 155,
+      "metadata": "aeon/3.8/web-mobile/assets/aeon-mustHitBy/import/0b/0bc071a24.1f627.json",
+      "config": "aeon/3.8/web-mobile/assets/aeon-mustHitBy/config.f08a5.json",
+      "manifest_selected": true,
+      "active_bundle_version": "f08a5",
+      "status": "ok",
+      "size": 2736,
+      "sha256": "15b2000efe6b74d5b330c2578d095b034fcb9a9e25f61e2388df732bcccfcbbd",
+      "dimensions": [
+        35,
+        155
+      ],
+      "original_url": "https://uat-wbgame.jlfafafa3.com/aeon/3.8/web-mobile/assets/aeon-mustHitBy/native/12/122f47e7d.a2491.webp",
+      "http_verified": true
+    },
+    {
+      "path": "aeon/3.8/web-mobile/assets/aeon-mustHitBy/native/12/124495a50.4a07d.webp",
+      "width": 35,
+      "height": 206,
+      "metadata": "aeon/3.8/web-mobile/assets/aeon-mustHitBy/import/0b/0bc071a24.1f627.json",
+      "config": "aeon/3.8/web-mobile/assets/aeon-mustHitBy/config.f08a5.json",
+      "manifest_selected": true,
+      "active_bundle_version": "f08a5",
+      "status": "ok",
+      "size": 2944,
+      "sha256": "f85860da9c580c5c90e3cad0218b860b706e723503de6c24cc15aecd830f59a5",
+      "dimensions": [
+        35,
+        206
+      ],
+      "original_url": "https://uat-wbgame.jlfafafa3.com/aeon/3.8/web-mobile/assets/aeon-mustHitBy/native/12/124495a50.4a07d.webp",
+      "http_verified": true
+    },
+    {
+      "path": "aeon/3.8/web-mobile/assets/aeon-mustHitBy/native/12/124822a48.09175.webp",
+      "width": 35,
+      "height": 182,
+      "metadata": "aeon/3.8/web-mobile/assets/aeon-mustHitBy/import/0b/0bc071a24.1f627.json",
+      "config": "aeon/3.8/web-mobile/assets/aeon-mustHitBy/config.f08a5.json",
+      "manifest_selected": true,
+      "active_bundle_version": "f08a5",
+      "status": "ok",
+      "size": 2992,
+      "sha256": "6ecbad4e3f52e7afb0d485294c3a59e13f282267e89ae2e173dfc562b6ddbdc0",
+      "dimensions": [
+        35,
+        182
+      ],
+      "original_url": "https://uat-wbgame.jlfafafa3.com/aeon/3.8/web-mobile/assets/aeon-mustHitBy/native/12/124822a48.09175.webp",
+      "http_verified": true
+    },
+    {
+      "path": "aeon/3.8/web-mobile/assets/aeon-mustHitBy/native/12/126d20ec2.c5d51.webp",
+      "width": 508,
+      "height": 775,
+      "metadata": "aeon/3.8/web-mobile/assets/aeon-mustHitBy/import/0b/0bc071a24.1f627.json",
+      "config": "aeon/3.8/web-mobile/assets/aeon-mustHitBy/config.f08a5.json",
+      "manifest_selected": true,
+      "active_bundle_version": "f08a5",
+      "status": "ok",
+      "size": 71262,
+      "sha256": "6ed3936f31bb952348ceed554a72eedfc8da5228a62665c0ca30b3d4d29b1183",
+      "dimensions": [
+        508,
+        775
+      ],
+      "original_url": "https://uat-wbgame.jlfafafa3.com/aeon/3.8/web-mobile/assets/aeon-mustHitBy/native/12/126d20ec2.c5d51.webp",
+      "http_verified": true
+    },
+    {
+      "path": "aeon/3.8/web-mobile/assets/aeon-mustHitBy/native/13/13ccaef40.c8891.webp",
+      "width": 40,
+      "height": 164,
+      "metadata": "aeon/3.8/web-mobile/assets/aeon-mustHitBy/import/0b/0bc071a24.1f627.json",
+      "config": "aeon/3.8/web-mobile/assets/aeon-mustHitBy/config.f08a5.json",
+      "manifest_selected": true,
+      "active_bundle_version": "f08a5",
+      "status": "ok",
+      "size": 3862,
+      "sha256": "03a80d20c80fad34bf499f5731284d1876f7b3c402e136bea211bbb593220e66",
+      "dimensions": [
+        40,
+        164
+      ],
+      "original_url": "https://uat-wbgame.jlfafafa3.com/aeon/3.8/web-mobile/assets/aeon-mustHitBy/native/13/13ccaef40.c8891.webp",
+      "http_verified": true
+    },
+    {
+      "path": "aeon/3.8/web-mobile/assets/aeon-mustHitBy/native/13/13da0e919.66e1e.webp",
+      "width": 36,
+      "height": 221,
+      "metadata": "aeon/3.8/web-mobile/assets/aeon-mustHitBy/import/0b/0bc071a24.1f627.json",
+      "config": "aeon/3.8/web-mobile/assets/aeon-mustHitBy/config.f08a5.json",
+      "manifest_selected": true,
+      "active_bundle_version": "f08a5",
+      "status": "ok",
+      "size": 4690,
+      "sha256": "ea04281319d6a31537b53e2746bba0f6b1c6ae92d3b8d90a95565eecb32e641a",
+      "dimensions": [
+        36,
+        221
+      ],
+      "original_url": "https://uat-wbgame.jlfafafa3.com/aeon/3.8/web-mobile/assets/aeon-mustHitBy/native/13/13da0e919.66e1e.webp",
+      "http_verified": true
+    },
+    {
+      "path": "aeon/3.8/web-mobile/assets/aeon-mustHitBy/native/14/144b8e8e1.e3f1f.webp",
+      "width": 37,
+      "height": 288,
+      "metadata": "aeon/3.8/web-mobile/assets/aeon-mustHitBy/import/0b/0bc071a24.1f627.json",
+      "config": "aeon/3.8/web-mobile/assets/aeon-mustHitBy/config.f08a5.json",
+      "manifest_selected": true,
+      "active_bundle_version": "f08a5",
+      "status": "ok",
+      "size": 4730,
+      "sha256": "db04830f5d7fd34d87d8472b56ae7ac4b26bd09be80eab770cd005e37f39c746",
+      "dimensions": [
+        37,
+        288
+      ],
+      "original_url": "https://uat-wbgame.jlfafafa3.com/aeon/3.8/web-mobile/assets/aeon-mustHitBy/native/14/144b8e8e1.e3f1f.webp",
+      "http_verified": true
+    },
+    {
+      "path": "aeon/3.8/web-mobile/assets/aeon-mustHitBy/native/15/156759040.62d5e.webp",
+      "width": 58,
+      "height": 49,
+      "metadata": "aeon/3.8/web-mobile/assets/aeon-mustHitBy/import/0b/0bc071a24.1f627.json",
+      "config": "aeon/3.8/web-mobile/assets/aeon-mustHitBy/config.f08a5.json",
+      "manifest_selected": true,
+      "active_bundle_version": "f08a5",
+      "status": "ok",
+      "size": 1054,
+      "sha256": "307dfa066cda898b96863e1636a932f512c3caeecca6fa2ef7e6d55e271e334d",
+      "dimensions": [
+        58,
+        49
+      ],
+      "original_url": "https://uat-wbgame.jlfafafa3.com/aeon/3.8/web-mobile/assets/aeon-mustHitBy/native/15/156759040.62d5e.webp",
+      "http_verified": true
+    },
+    {
+      "path": "aeon/3.8/web-mobile/assets/aeon-mustHitBy/native/15/157c3e6ea.6c085.webp",
+      "width": 32,
+      "height": 132,
+      "metadata": "aeon/3.8/web-mobile/assets/aeon-mustHitBy/import/0b/0bc071a24.1f627.json",
+      "config": "aeon/3.8/web-mobile/assets/aeon-mustHitBy/config.f08a5.json",
+      "manifest_selected": true,
+      "active_bundle_version": "f08a5",
+      "status": "ok",
+      "size": 2396,
+      "sha256": "f4a3caab3e18df41db451c955c6b57b88ef621bc7ff24a7ef2b968f0de05ef2a",
+      "dimensions": [
+        32,
+        132
+      ],
+      "original_url": "https://uat-wbgame.jlfafafa3.com/aeon/3.8/web-mobile/assets/aeon-mustHitBy/native/15/157c3e6ea.6c085.webp",
+      "http_verified": true
+    },
+    {
+      "path": "aeon/3.8/web-mobile/assets/aeon-mustHitBy/native/15/159c25500.0bccf.webp",
+      "width": 256,
+      "height": 656,
+      "metadata": "aeon/3.8/web-mobile/assets/aeon-mustHitBy/import/0b/0bc071a24.1f627.json",
+      "config": "aeon/3.8/web-mobile/assets/aeon-mustHitBy/config.f08a5.json",
+      "manifest_selected": true,
+      "active_bundle_version": "f08a5",
+      "status": "ok",
+      "size": 32770,
+      "sha256": "04582da7d725f98932ab12f0f599293d6d3d84521a3bd727ce25cd3c39018c7c",
+      "dimensions": [
+        256,
+        656
+      ],
+      "original_url": "https://uat-wbgame.jlfafafa3.com/aeon/3.8/web-mobile/assets/aeon-mustHitBy/native/15/159c25500.0bccf.webp",
+      "http_verified": true
+    },
+    {
+      "path": "aeon/3.8/web-mobile/assets/aeon-mustHitBy/native/15/15e1b899d.62d5e.webp",
+      "width": 58,
+      "height": 49,
+      "metadata": "aeon/3.8/web-mobile/assets/aeon-mustHitBy/import/0b/0bc071a24.1f627.json",
+      "config": "aeon/3.8/web-mobile/assets/aeon-mustHitBy/config.f08a5.json",
+      "manifest_selected": true,
+      "active_bundle_version": "f08a5",
+      "status": "ok",
+      "size": 1054,
+      "sha256": "307dfa066cda898b96863e1636a932f512c3caeecca6fa2ef7e6d55e271e334d",
+      "dimensions": [
+        58,
+        49
+      ],
+      "original_url": "https://uat-wbgame.jlfafafa3.com/aeon/3.8/web-mobile/assets/aeon-mustHitBy/native/15/15e1b899d.62d5e.webp",
+      "http_verified": true
+    },
+    {
+      "path": "aeon/3.8/web-mobile/assets/aeon-mustHitBy/native/16/162c238b0.2ba84.webp",
+      "width": 36,
+      "height": 130,
+      "metadata": "aeon/3.8/web-mobile/assets/aeon-mustHitBy/import/0b/0bc071a24.1f627.json",
+      "config": "aeon/3.8/web-mobile/assets/aeon-mustHitBy/config.f08a5.json",
+      "manifest_selected": true,
+      "active_bundle_version": "f08a5",
+      "status": "ok",
+      "size": 2028,
+      "sha256": "3aa6d10f742fdf4180f67b23fd035320307d86bc73ffb290a0ff0bb8709a089b",
+      "dimensions": [
+        36,
+        130
+      ],
+      "original_url": "https://uat-wbgame.jlfafafa3.com/aeon/3.8/web-mobile/assets/aeon-mustHitBy/native/16/162c238b0.2ba84.webp",
+      "http_verified": true
+    },
+    {
+      "path": "aeon/3.8/web-mobile/assets/aeon-mustHitBy/native/16/1651fb967.bf1fa.webp",
+      "width": 36,
+      "height": 190,
+      "metadata": "aeon/3.8/web-mobile/assets/aeon-mustHitBy/import/0b/0bc071a24.1f627.json",
+      "config": "aeon/3.8/web-mobile/assets/aeon-mustHitBy/config.f08a5.json",
+      "manifest_selected": true,
+      "active_bundle_version": "f08a5",
+      "status": "ok",
+      "size": 3834,
+      "sha256": "124b5df815307ce1198ffb21b131662be1a127bd62a87caaff247ec447bd1ce8",
+      "dimensions": [
+        36,
+        190
+      ],
+      "original_url": "https://uat-wbgame.jlfafafa3.com/aeon/3.8/web-mobile/assets/aeon-mustHitBy/native/16/1651fb967.bf1fa.webp",
+      "http_verified": true
+    },
+    {
+      "path": "aeon/3.8/web-mobile/assets/aeon-mustHitBy/native/16/16ad46a7f.6eb50.webp",
+      "width": 289,
+      "height": 1024,
+      "metadata": "aeon/3.8/web-mobile/assets/aeon-mustHitBy/import/0b/0bc071a24.1f627.json",
+      "config": "aeon/3.8/web-mobile/assets/aeon-mustHitBy/config.f08a5.json",
+      "manifest_selected": true,
+      "active_bundle_version": "f08a5",
+      "status": "ok",
+      "size": 38194,
+      "sha256": "b4bca30866faf0c0bdf6e7ca20af88a70b74c9326827b38bbc62b9177b2a3c81",
+      "dimensions": [
+        289,
+        1024
+      ],
+      "original_url": "https://uat-wbgame.jlfafafa3.com/aeon/3.8/web-mobile/assets/aeon-mustHitBy/native/16/16ad46a7f.6eb50.webp",
+      "http_verified": true
+    },
+    {
+      "path": "aeon/3.8/web-mobile/assets/aeon-mustHitBy/native/17/173a7e880.630bd.webp",
+      "width": 35,
+      "height": 310,
+      "metadata": "aeon/3.8/web-mobile/assets/aeon-mustHitBy/import/0b/0bc071a24.1f627.json",
+      "config": "aeon/3.8/web-mobile/assets/aeon-mustHitBy/config.f08a5.json",
+      "manifest_selected": true,
+      "active_bundle_version": "f08a5",
+      "status": "ok",
+      "size": 4932,
+      "sha256": "215aa6071ef0eb35b46dc0a4cdc703b295086ce49a5e6bd178cc261e6777d89d",
+      "dimensions": [
+        35,
+        310
+      ],
+      "original_url": "https://uat-wbgame.jlfafafa3.com/aeon/3.8/web-mobile/assets/aeon-mustHitBy/native/17/173a7e880.630bd.webp",
+      "http_verified": true
+    },
+    {
+      "path": "aeon/3.8/web-mobile/assets/aeon-mustHitBy/native/17/1796dfe7f.fff18.webp",
+      "width": 34,
+      "height": 186,
+      "metadata": "aeon/3.8/web-mobile/assets/aeon-mustHitBy/import/0b/0bc071a24.1f627.json",
+      "config": "aeon/3.8/web-mobile/assets/aeon-mustHitBy/config.f08a5.json",
+      "manifest_selected": true,
+      "active_bundle_version": "f08a5",
+      "status": "ok",
+      "size": 2730,
+      "sha256": "9c7b8b987c0abc5e990caec19a00091b3af4e507e2afa5ffffdf7fd3fe0bdbc1",
+      "dimensions": [
+        34,
+        186
+      ],
+      "original_url": "https://uat-wbgame.jlfafafa3.com/aeon/3.8/web-mobile/assets/aeon-mustHitBy/native/17/1796dfe7f.fff18.webp",
+      "http_verified": true
+    },
+    {
+      "path": "aeon/3.8/web-mobile/assets/aeon-mustHitBy/native/17/179bbe198.472d0.webp",
+      "width": 37,
+      "height": 153,
+      "metadata": "aeon/3.8/web-mobile/assets/aeon-mustHitBy/import/0b/0bc071a24.1f627.json",
+      "config": "aeon/3.8/web-mobile/assets/aeon-mustHitBy/config.f08a5.json",
+      "manifest_selected": true,
+      "active_bundle_version": "f08a5",
+      "status": "ok",
+      "size": 2726,
+      "sha256": "f8c6b32083b31bdc945d2bb8e8b234047652703c62e4bf17789331805ad590a4",
+      "dimensions": [
+        37,
+        153
+      ],
+      "original_url": "https://uat-wbgame.jlfafafa3.com/aeon/3.8/web-mobile/assets/aeon-mustHitBy/native/17/179bbe198.472d0.webp",
+      "http_verified": true
+    },
+    {
+      "path": "aeon/3.8/web-mobile/assets/aeon-mustHitBy/native/17/17aabd400.09175.webp",
+      "width": 35,
+      "height": 182,
+      "metadata": "aeon/3.8/web-mobile/assets/aeon-mustHitBy/import/0b/0bc071a24.1f627.json",
+      "config": "aeon/3.8/web-mobile/assets/aeon-mustHitBy/config.f08a5.json",
+      "manifest_selected": true,
+      "active_bundle_version": "f08a5",
+      "status": "ok",
+      "size": 2992,
+      "sha256": "6ecbad4e3f52e7afb0d485294c3a59e13f282267e89ae2e173dfc562b6ddbdc0",
+      "dimensions": [
+        35,
+        182
+      ],
+      "original_url": "https://uat-wbgame.jlfafafa3.com/aeon/3.8/web-mobile/assets/aeon-mustHitBy/native/17/17aabd400.09175.webp",
+      "http_verified": true
+    },
+    {
+      "path": "aeon/3.8/web-mobile/assets/aeon-mustHitBy/native/17/17b0c5322.809c7.webp",
+      "width": 34,
+      "height": 188,
+      "metadata": "aeon/3.8/web-mobile/assets/aeon-mustHitBy/import/0b/0bc071a24.1f627.json",
+      "config": "aeon/3.8/web-mobile/assets/aeon-mustHitBy/config.f08a5.json",
+      "manifest_selected": true,
+      "active_bundle_version": "f08a5",
+      "status": "ok",
+      "size": 3278,
+      "sha256": "99350ea9639d0fce513b2b42d0f742ee06feeae5ee3c81889cdc87762d059342",
+      "dimensions": [
+        34,
+        188
+      ],
+      "original_url": "https://uat-wbgame.jlfafafa3.com/aeon/3.8/web-mobile/assets/aeon-mustHitBy/native/17/17b0c5322.809c7.webp",
+      "http_verified": true
+    },
+    {
+      "path": "aeon/3.8/web-mobile/assets/aeon-mustHitBy/native/17/17c9c6d7f.4b0fb.webp",
+      "width": 40,
+      "height": 159,
+      "metadata": "aeon/3.8/web-mobile/assets/aeon-mustHitBy/import/0b/0bc071a24.1f627.json",
+      "config": "aeon/3.8/web-mobile/assets/aeon-mustHitBy/config.f08a5.json",
+      "manifest_selected": true,
+      "active_bundle_version": "f08a5",
+      "status": "ok",
+      "size": 3388,
+      "sha256": "67e9a0999df674f52a60c4d903b3201edd815d3c670f0f2515c3d46b534f03ab",
+      "dimensions": [
+        40,
+        159
+      ],
+      "original_url": "https://uat-wbgame.jlfafafa3.com/aeon/3.8/web-mobile/assets/aeon-mustHitBy/native/17/17c9c6d7f.4b0fb.webp",
+      "http_verified": true
+    },
+    {
+      "path": "aeon/3.8/web-mobile/assets/aeon-mustHitBy/native/17/17e427906.62d5e.webp",
+      "width": 58,
+      "height": 49,
+      "metadata": "aeon/3.8/web-mobile/assets/aeon-mustHitBy/import/0b/0bc071a24.1f627.json",
+      "config": "aeon/3.8/web-mobile/assets/aeon-mustHitBy/config.f08a5.json",
+      "manifest_selected": true,
+      "active_bundle_version": "f08a5",
+      "status": "ok",
+      "size": 1054,
+      "sha256": "307dfa066cda898b96863e1636a932f512c3caeecca6fa2ef7e6d55e271e334d",
+      "dimensions": [
+        58,
+        49
+      ],
+      "original_url": "https://uat-wbgame.jlfafafa3.com/aeon/3.8/web-mobile/assets/aeon-mustHitBy/native/17/17e427906.62d5e.webp",
+      "http_verified": true
+    },
+    {
+      "path": "aeon/3.8/web-mobile/assets/aeon-mustHitBy/native/18/18b52ebbc.d6044.webp",
+      "width": 32,
+      "height": 125,
+      "metadata": "aeon/3.8/web-mobile/assets/aeon-mustHitBy/import/0b/0bc071a24.1f627.json",
+      "config": "aeon/3.8/web-mobile/assets/aeon-mustHitBy/config.f08a5.json",
+      "manifest_selected": true,
+      "active_bundle_version": "f08a5",
+      "status": "ok",
+      "size": 2608,
+      "sha256": "f61ce97ec5c984f94112d3a3a2794e2b05b70dd7598e31013faaa9d48f383ecb",
+      "dimensions": [
+        32,
+        125
+      ],
+      "original_url": "https://uat-wbgame.jlfafafa3.com/aeon/3.8/web-mobile/assets/aeon-mustHitBy/native/18/18b52ebbc.d6044.webp",
+      "http_verified": true
+    },
+    {
+      "path": "aeon/3.8/web-mobile/assets/aeon-mustHitBy/native/18/18dbc729d.35b9a.webp",
+      "width": 32,
+      "height": 191,
+      "metadata": "aeon/3.8/web-mobile/assets/aeon-mustHitBy/import/0b/0bc071a24.1f627.json",
+      "config": "aeon/3.8/web-mobile/assets/aeon-mustHitBy/config.f08a5.json",
+      "manifest_selected": true,
+      "active_bundle_version": "f08a5",
+      "status": "ok",
+      "size": 3314,
+      "sha256": "de4b2e0fa24a54cb74409c3d1bca7ddc01fa5a6506f607b81158f5f9b3577717",
+      "dimensions": [
+        32,
+        191
+      ],
+      "original_url": "https://uat-wbgame.jlfafafa3.com/aeon/3.8/web-mobile/assets/aeon-mustHitBy/native/18/18dbc729d.35b9a.webp",
+      "http_verified": true
+    },
+    {
+      "path": "aeon/3.8/web-mobile/assets/aeon-mustHitBy/native/19/1933c7390.115db.webp",
+      "width": 40,
+      "height": 204,
+      "metadata": "aeon/3.8/web-mobile/assets/aeon-mustHitBy/import/0b/0bc071a24.1f627.json",
+      "config": "aeon/3.8/web-mobile/assets/aeon-mustHitBy/config.f08a5.json",
+      "manifest_selected": true,
+      "active_bundle_version": "f08a5",
+      "status": "ok",
+      "size": 4468,
+      "sha256": "7024d1a0aed28ece5772fc1aa9120d90d7cc58f8f65ef3961ff8159c4e70063a",
+      "dimensions": [
+        40,
+        204
+      ],
+      "original_url": "https://uat-wbgame.jlfafafa3.com/aeon/3.8/web-mobile/assets/aeon-mustHitBy/native/19/1933c7390.115db.webp",
+      "http_verified": true
+    },
+    {
+      "path": "aeon/3.8/web-mobile/assets/aeon-mustHitBy/native/19/1969a074d.86564.webp",
+      "width": 43,
+      "height": 338,
+      "metadata": "aeon/3.8/web-mobile/assets/aeon-mustHitBy/import/0b/0bc071a24.1f627.json",
+      "config": "aeon/3.8/web-mobile/assets/aeon-mustHitBy/config.f08a5.json",
+      "manifest_selected": true,
+      "active_bundle_version": "f08a5",
+      "status": "ok",
+      "size": 6542,
+      "sha256": "45801cd806a7acd74dca92444ac7ec9fd49565f6e4188a5e70616b18bf9bda1c",
+      "dimensions": [
+        43,
+        338
+      ],
+      "original_url": "https://uat-wbgame.jlfafafa3.com/aeon/3.8/web-mobile/assets/aeon-mustHitBy/native/19/1969a074d.86564.webp",
+      "http_verified": true
+    },
+    {
+      "path": "aeon/3.8/web-mobile/assets/aeon-mustHitBy/native/1a/1a0878831.3ab1c.webp",
+      "width": 43,
+      "height": 155,
+      "metadata": "aeon/3.8/web-mobile/assets/aeon-mustHitBy/import/0b/0bc071a24.1f627.json",
+      "config": "aeon/3.8/web-mobile/assets/aeon-mustHitBy/config.f08a5.json",
+      "manifest_selected": true,
+      "active_bundle_version": "f08a5",
+      "status": "ok",
+      "size": 2332,
+      "sha256": "73d02516e5282adabdcc4116824a735ff1a704cc01827d44a0af718c71bea7cf",
+      "dimensions": [
+        43,
+        155
+      ],
+      "original_url": "https://uat-wbgame.jlfafafa3.com/aeon/3.8/web-mobile/assets/aeon-mustHitBy/native/1a/1a0878831.3ab1c.webp",
+      "http_verified": true
+    },
+    {
+      "path": "aeon/3.8/web-mobile/assets/aeon-mustHitBy/native/1a/1a0c6e1c5.3ab1c.webp",
+      "width": 43,
+      "height": 155,
+      "metadata": "aeon/3.8/web-mobile/assets/aeon-mustHitBy/import/0b/0bc071a24.1f627.json",
+      "config": "aeon/3.8/web-mobile/assets/aeon-mustHitBy/config.f08a5.json",
+      "manifest_selected": true,
+      "active_bundle_version": "f08a5",
+      "status": "ok",
+      "size": 2332,
+      "sha256": "73d02516e5282adabdcc4116824a735ff1a704cc01827d44a0af718c71bea7cf",
+      "dimensions": [
+        43,
+        155
+      ],
+      "original_url": "https://uat-wbgame.jlfafafa3.com/aeon/3.8/web-mobile/assets/aeon-mustHitBy/native/1a/1a0c6e1c5.3ab1c.webp",
+      "http_verified": true
+    },
+    {
+      "path": "aeon/3.8/web-mobile/assets/aeon-mustHitBy/native/1a/1a332db44.f4627.webp",
+      "width": 35,
+      "height": 154,
+      "metadata": "aeon/3.8/web-mobile/assets/aeon-mustHitBy/import/0b/0bc071a24.1f627.json",
+      "config": "aeon/3.8/web-mobile/assets/aeon-mustHitBy/config.f08a5.json",
+      "manifest_selected": true,
+      "active_bundle_version": "f08a5",
+      "status": "ok",
+      "size": 2280,
+      "sha256": "0d21fa874458c04328232aa9d326dffe8ca41055ca10da54318ca4a0550beaef",
+      "dimensions": [
+        35,
+        154
+      ],
+      "original_url": "https://uat-wbgame.jlfafafa3.com/aeon/3.8/web-mobile/assets/aeon-mustHitBy/native/1a/1a332db44.f4627.webp",
+      "http_verified": true
+    },
+    {
+      "path": "aeon/3.8/web-mobile/assets/aeon-mustHitBy/native/1a/1a465de4f.81dca.webp",
+      "width": 32,
+      "height": 109,
+      "metadata": "aeon/3.8/web-mobile/assets/aeon-mustHitBy/import/0b/0bc071a24.1f627.json",
+      "config": "aeon/3.8/web-mobile/assets/aeon-mustHitBy/config.f08a5.json",
+      "manifest_selected": true,
+      "active_bundle_version": "f08a5",
+      "status": "ok",
+      "size": 2272,
+      "sha256": "5dc412166518e5b7e7aa6617fd1dd22ca85d7386b259c89f126ef020fae7be1f",
+      "dimensions": [
+        32,
+        109
+      ],
+      "original_url": "https://uat-wbgame.jlfafafa3.com/aeon/3.8/web-mobile/assets/aeon-mustHitBy/native/1a/1a465de4f.81dca.webp",
+      "http_verified": true
+    },
+    {
+      "path": "aeon/3.8/web-mobile/assets/aeon-mustHitBy/native/1c/1cb9c5d96.58fdf.webp",
+      "width": 37,
+      "height": 103,
+      "metadata": "aeon/3.8/web-mobile/assets/aeon-mustHitBy/import/0b/0bc071a24.1f627.json",
+      "config": "aeon/3.8/web-mobile/assets/aeon-mustHitBy/config.f08a5.json",
+      "manifest_selected": true,
+      "active_bundle_version": "f08a5",
+      "status": "ok",
+      "size": 2054,
+      "sha256": "e3883de2b67ca4fd29f13d51fe90a9b54abd7b2e344e1906389cad12cdf68d1b",
+      "dimensions": [
+        37,
+        103
+      ],
+      "original_url": "https://uat-wbgame.jlfafafa3.com/aeon/3.8/web-mobile/assets/aeon-mustHitBy/native/1c/1cb9c5d96.58fdf.webp",
+      "http_verified": true
+    },
+    {
+      "path": "aeon/3.8/web-mobile/assets/aeon-mustHitBy/native/1d/1d432e629.6c51c.webp",
+      "width": 35,
+      "height": 233,
+      "metadata": "aeon/3.8/web-mobile/assets/aeon-mustHitBy/import/0b/0bc071a24.1f627.json",
+      "config": "aeon/3.8/web-mobile/assets/aeon-mustHitBy/config.f08a5.json",
+      "manifest_selected": true,
+      "active_bundle_version": "f08a5",
+      "status": "ok",
+      "size": 3494,
+      "sha256": "955236bf8a35a8a6bc5c2f2a52cffdfb31a9285fc80c5f6820dc98bfd51a9457",
+      "dimensions": [
+        35,
+        233
+      ],
+      "original_url": "https://uat-wbgame.jlfafafa3.com/aeon/3.8/web-mobile/assets/aeon-mustHitBy/native/1d/1d432e629.6c51c.webp",
+      "http_verified": true
+    },
+    {
+      "path": "aeon/3.8/web-mobile/assets/aeon-mustHitBy/native/1e/1e661bd76.f3eb8.webp",
+      "width": 1023,
+      "height": 1023,
+      "metadata": "aeon/3.8/web-mobile/assets/aeon-mustHitBy/import/0b/0bc071a24.1f627.json",
+      "config": "aeon/3.8/web-mobile/assets/aeon-mustHitBy/config.f08a5.json",
+      "manifest_selected": true,
+      "active_bundle_version": "f08a5",
+      "status": "ok",
+      "size": 309592,
+      "sha256": "66e7628a878bdfd9e8604ce3a67ba804884665acf59c46fd1f8010adc0fcb4c1",
+      "dimensions": [
+        1023,
+        1023
+      ],
+      "original_url": "https://uat-wbgame.jlfafafa3.com/aeon/3.8/web-mobile/assets/aeon-mustHitBy/native/1e/1e661bd76.f3eb8.webp",
+      "http_verified": true
+    },
+    {
+      "path": "aeon/3.8/web-mobile/assets/aeon-mustHitBy/native/1f/1f0af3940.c46cf.webp",
+      "width": 32,
+      "height": 205,
+      "metadata": "aeon/3.8/web-mobile/assets/aeon-mustHitBy/import/0b/0bc071a24.1f627.json",
+      "config": "aeon/3.8/web-mobile/assets/aeon-mustHitBy/config.f08a5.json",
+      "manifest_selected": true,
+      "active_bundle_version": "f08a5",
+      "status": "ok",
+      "size": 3394,
+      "sha256": "0b5263c770ffd9df8dde2e4c4d9680524e96e2e400125961c049f712b3de6c4e",
+      "dimensions": [
+        32,
+        205
+      ],
+      "original_url": "https://uat-wbgame.jlfafafa3.com/aeon/3.8/web-mobile/assets/aeon-mustHitBy/native/1f/1f0af3940.c46cf.webp",
+      "http_verified": true
+    },
+    {
+      "path": "aeon/3.8/web-mobile/assets/aeon-notification/native/13/13e00d79a.52076.webp",
+      "width": 221,
+      "height": 264,
+      "metadata": "aeon/3.8/web-mobile/assets/aeon-notification/import/02/02091b5f1.521bc.json",
+      "config": "aeon/3.8/web-mobile/assets/aeon-notification/config.2dc32.json",
+      "manifest_selected": true,
+      "active_bundle_version": "2dc32",
+      "status": "ok",
+      "size": 23148,
+      "sha256": "0e7bd61afc6535e96299ae7a96b4270eb4f4cad2d51dc5a2cb0ce136f8e9af30",
+      "dimensions": [
+        221,
+        264
+      ],
+      "original_url": "https://uat-wbgame.jlfafafa3.com/aeon/3.8/web-mobile/assets/aeon-notification/native/13/13e00d79a.52076.webp",
+      "http_verified": true
+    },
+    {
+      "path": "aeon/3.8/web-mobile/assets/aeon-puzzleParcel/native/12/1227ea88e.37b5f.webp",
+      "width": 128,
+      "height": 448,
+      "metadata": "aeon/3.8/web-mobile/assets/aeon-puzzleParcel/import/03/0304c3181.5a89e.json",
+      "config": "aeon/3.8/web-mobile/assets/aeon-puzzleParcel/config.00ca3.json",
+      "manifest_selected": true,
+      "active_bundle_version": "00ca3",
+      "status": "ok",
+      "size": 8314,
+      "sha256": "916dd180178f517d22e401b7f20b53ef9a2eb6124dea7972c5ca6d909be6bd50",
+      "dimensions": [
+        128,
+        448
+      ],
+      "original_url": "https://uat-wbgame.jlfafafa3.com/aeon/3.8/web-mobile/assets/aeon-puzzleParcel/native/12/1227ea88e.37b5f.webp",
+      "http_verified": true
+    },
+    {
+      "path": "aeon/3.8/web-mobile/assets/aeon-puzzleParcel/native/17/17238fee6.40a46.webp",
+      "width": 128,
+      "height": 458,
+      "metadata": "aeon/3.8/web-mobile/assets/aeon-puzzleParcel/import/03/0304c3181.5a89e.json",
+      "config": "aeon/3.8/web-mobile/assets/aeon-puzzleParcel/config.00ca3.json",
+      "manifest_selected": true,
+      "active_bundle_version": "00ca3",
+      "status": "ok",
+      "size": 8254,
+      "sha256": "d02fbf481959014cd346388d799819a8f5a90e3252ca054117415664b0f9f4aa",
+      "dimensions": [
+        128,
+        458
+      ],
+      "original_url": "https://uat-wbgame.jlfafafa3.com/aeon/3.8/web-mobile/assets/aeon-puzzleParcel/native/17/17238fee6.40a46.webp",
+      "http_verified": true
+    },
+    {
+      "path": "aeon/3.8/web-mobile/assets/aeon-puzzleParcel/native/17/178b7ae11.37b5f.webp",
+      "width": 128,
+      "height": 448,
+      "metadata": "aeon/3.8/web-mobile/assets/aeon-puzzleParcel/import/03/0304c3181.5a89e.json",
+      "config": "aeon/3.8/web-mobile/assets/aeon-puzzleParcel/config.00ca3.json",
+      "manifest_selected": true,
+      "active_bundle_version": "00ca3",
+      "status": "ok",
+      "size": 8314,
+      "sha256": "916dd180178f517d22e401b7f20b53ef9a2eb6124dea7972c5ca6d909be6bd50",
+      "dimensions": [
+        128,
+        448
+      ],
+      "original_url": "https://uat-wbgame.jlfafafa3.com/aeon/3.8/web-mobile/assets/aeon-puzzleParcel/native/17/178b7ae11.37b5f.webp",
+      "http_verified": true
+    },
+    {
+      "path": "aeon/3.8/web-mobile/assets/aeon-rankboard/native/11/11e17b21d.cec81.webp",
+      "width": 933,
+      "height": 940,
+      "metadata": "aeon/3.8/web-mobile/assets/aeon-rankboard/import/08/089890d09.12ff9.json",
+      "config": "aeon/3.8/web-mobile/assets/aeon-rankboard/config.08bb8.json",
+      "manifest_selected": true,
+      "active_bundle_version": "08bb8",
+      "status": "ok",
+      "size": 132500,
+      "sha256": "a835359a673939b171fa1ff38f14c759afcf0cfd2597f5a015971976cc74b152",
+      "dimensions": [
+        933,
+        940
+      ],
+      "original_url": "https://uat-wbgame.jlfafafa3.com/aeon/3.8/web-mobile/assets/aeon-rankboard/native/11/11e17b21d.cec81.webp",
+      "http_verified": true
+    },
+    {
+      "path": "aeon/3.8/web-mobile/assets/aeon-rankboard/native/13/133258d99.b6a2b.webp",
+      "width": 1020,
+      "height": 1024,
+      "metadata": "aeon/3.8/web-mobile/assets/aeon-rankboard/import/08/089890d09.12ff9.json",
+      "config": "aeon/3.8/web-mobile/assets/aeon-rankboard/config.08bb8.json",
+      "manifest_selected": true,
+      "active_bundle_version": "08bb8",
+      "status": "ok",
+      "size": 92482,
+      "sha256": "a8d8635b07da47710cda9c2d3be5be0766b53ec42ce632c65eb30d418438c5b8",
+      "dimensions": [
+        1020,
+        1024
+      ],
+      "original_url": "https://uat-wbgame.jlfafafa3.com/aeon/3.8/web-mobile/assets/aeon-rankboard/native/13/133258d99.b6a2b.webp",
+      "http_verified": true
+    },
+    {
+      "path": "aeon/3.8/web-mobile/assets/aeon-rankboard/native/13/1365e45d3.2b0e6.webp",
+      "width": 892,
+      "height": 893,
+      "metadata": "aeon/3.8/web-mobile/assets/aeon-rankboard/import/08/089890d09.12ff9.json",
+      "config": "aeon/3.8/web-mobile/assets/aeon-rankboard/config.08bb8.json",
+      "manifest_selected": true,
+      "active_bundle_version": "08bb8",
+      "status": "ok",
+      "size": 160742,
+      "sha256": "8ead46a4181c3b3e054885438dd391ab18d964194824fa16bcc56020414f6277",
+      "dimensions": [
+        892,
+        893
+      ],
+      "original_url": "https://uat-wbgame.jlfafafa3.com/aeon/3.8/web-mobile/assets/aeon-rankboard/native/13/1365e45d3.2b0e6.webp",
+      "http_verified": true
+    },
+    {
+      "path": "aeon/3.8/web-mobile/assets/aeon-rankboard/native/18/187c0ea98.6d0e3.webp",
+      "width": 477,
+      "height": 477,
+      "metadata": "aeon/3.8/web-mobile/assets/aeon-rankboard/import/08/089890d09.12ff9.json",
+      "config": "aeon/3.8/web-mobile/assets/aeon-rankboard/config.08bb8.json",
+      "manifest_selected": true,
+      "active_bundle_version": "08bb8",
+      "status": "ok",
+      "size": 48076,
+      "sha256": "8e26caa8607a9f258c48a2d24aac6cfb82e1293620923566641dee810e610d23",
+      "dimensions": [
+        477,
+        477
+      ],
+      "original_url": "https://uat-wbgame.jlfafafa3.com/aeon/3.8/web-mobile/assets/aeon-rankboard/native/18/187c0ea98.6d0e3.webp",
+      "http_verified": true
+    },
+    {
+      "path": "aeon/3.8/web-mobile/assets/aeon-rankboard/native/1b/1bc0ccf8a.b1bfd.webp",
+      "width": 730,
+      "height": 1019,
+      "metadata": "aeon/3.8/web-mobile/assets/aeon-rankboard/import/08/089890d09.12ff9.json",
+      "config": "aeon/3.8/web-mobile/assets/aeon-rankboard/config.08bb8.json",
+      "manifest_selected": true,
+      "active_bundle_version": "08bb8",
+      "status": "ok",
+      "size": 131072,
+      "sha256": "8a5520dbfd29a397762da71243af1907bc00d016ec618335ffaacd8a88e7e573",
+      "dimensions": [
+        730,
+        1019
+      ],
+      "original_url": "https://uat-wbgame.jlfafafa3.com/aeon/3.8/web-mobile/assets/aeon-rankboard/native/1b/1bc0ccf8a.b1bfd.webp",
+      "http_verified": true
+    },
+    {
       "path": "aeon/3.8/web-mobile/assets/aeon-winmore/native/11/114c58977.66409.webp",
       "width": 56,
       "height": 458,
@@ -3226,6 +6668,42 @@
         1024
       ],
       "original_url": "https://uat-wbgame.jlfafafa3.com/aeon/3.8/web-mobile/assets/aeon-winmore/native/17/171151ddc.c205f.webp",
+      "http_verified": true
+    },
+    {
+      "path": "aeon/3.8/web-mobile/assets/main/native/b8/b8bdb155-8e33-4f7c-8c35-9bd97fd0515a.5405c.webp",
+      "width": 0,
+      "height": 0,
+      "metadata": "aeon/3.8/web-mobile/assets/main/import/08/088e03617.85b91.json",
+      "config": "aeon/3.8/web-mobile/assets/main/config.ec264.json",
+      "manifest_selected": true,
+      "active_bundle_version": "ec264",
+      "status": "ok",
+      "size": 25308,
+      "sha256": "bc04ddf741add32c78366847bbaa8bd336051b2493e4a0d0d9ad191478fbe5fb",
+      "dimensions": [
+        500,
+        800
+      ],
+      "original_url": "https://uat-wbgame.jlfafafa3.com/aeon/3.8/web-mobile/assets/main/native/b8/b8bdb155-8e33-4f7c-8c35-9bd97fd0515a.5405c.webp",
+      "http_verified": true
+    },
+    {
+      "path": "aeon/3.8/web-mobile/assets/main/native/f6/f682feac-5c28-477b-8a10-03cce06eebba.a7d02.webp",
+      "width": 0,
+      "height": 0,
+      "metadata": "aeon/3.8/web-mobile/assets/main/import/08/088e03617.85b91.json",
+      "config": "aeon/3.8/web-mobile/assets/main/config.ec264.json",
+      "manifest_selected": true,
+      "active_bundle_version": "ec264",
+      "status": "ok",
+      "size": 11304,
+      "sha256": "be63706e5fdaef1888b467d04c5c1a18d856f47722d0d2c29ca47d40a8c66ad1",
+      "dimensions": [
+        280,
+        130
+      ],
+      "original_url": "https://uat-wbgame.jlfafafa3.com/aeon/3.8/web-mobile/assets/main/native/f6/f682feac-5c28-477b-8a10-03cce06eebba.a7d02.webp",
       "http_verified": true
     },
     {
@@ -9330,5 +12808,27 @@
       "original_url": "https://uat-wbgame.jlfafafa3.com/gme/assets/main/native/d0/d05f311c-dbf4-4bc7-8c26-2705b04c10f7.ec961.webp",
       "http_verified": true
     }
-  ]
+  ],
+  "non_webp_fallbacks": [
+    {
+      "path": "aeon/3.8/web-mobile/assets/aeon-streaming/native/1c/1c6e4ea9a.37b48.png",
+      "width": 668,
+      "height": 777,
+      "metadata": "aeon/3.8/web-mobile/assets/aeon-streaming/import/09/0922d2ea8.48146.json",
+      "config": "aeon/3.8/web-mobile/assets/aeon-streaming/config.37df4.json",
+      "manifest_selected": true,
+      "active_bundle_version": "37df4",
+      "original_formats": "7@96_6@72_0_5@85",
+      "reason": "Original metadata declares PNG fallback and no WebP",
+      "http_verified": true,
+      "status": "ok",
+      "dimensions": [
+        668,
+        777
+      ],
+      "sha256": "ac473843e986a21886bc2611bc8938248e942dd73d19226c0024b5742c2ce160",
+      "size": 112767
+    }
+  ],
+  "non_webp_fallbacks_http_verified": 1
 }

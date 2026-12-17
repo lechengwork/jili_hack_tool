@@ -1,0 +1,22 @@
+{
+  "task": "644 local replay math",
+  "started_at": "2026-12-17T17:11:06.726681+08:00",
+  "stopped_at": "2026-12-17T17:18:10.730308+08:00",
+  "worker_pid": 91016,
+  "worker_pgid": 91016,
+  "timeout_seconds": 600,
+  "memory_limit_bytes": 3758096384,
+  "peak_resident_bytes": 1747812352,
+  "remaining_process_group": false,
+  "resources_before": {
+    "vm_stat": "Mach Virtual Memory Statistics: (page size of 16384 bytes)\nPages free:                                    90981.\nPages active:                                 461340.\nPages inactive:                               457951.\nPages speculative:                              6511.\nPages throttled:                                   0.\nPages wired down:                             202528.\nPages purgeable:                                2675.\n\"Translation faults\":                     9461093360.\nPages copy-on-write:                       269318811.\nPages zero filled:                        7963605324.\nPages reactivated:                        1536285589.\nPages purged:                               36230854.\nFile-backed pages:                            363715.\nAnonymous pages:                              562087.\nPages stored in compressor:                   559577.\nPages occupied by compressor:                 320094.\nDecompressions:                           3110056593.\nCompressions:                             3362166191.\nPageins:                                   176109053.\nPageouts:                                     160286.\nSwapins:                                    16414536.\nSwapouts:                                   19885724.\n",
+    "swap": "vm.swapusage: total = 3072.00M  used = 1644.25M  free = 1427.75M  (encrypted)\n",
+    "estimated_available_bytes": 9100378112
+  },
+  "resources_after": {
+    "vm_stat": "Mach Virtual Memory Statistics: (page size of 16384 bytes)\nPages free:                                    74681.\nPages active:                                 457256.\nPages inactive:                               470216.\nPages speculative:                               888.\nPages throttled:                                   0.\nPages wired down:                             197474.\nPages purgeable:                                5413.\n\"Translation faults\":                     9476242727.\nPages copy-on-write:                       271371426.\nPages zero filled:                        7972137659.\nPages reactivated:                        1536560130.\nPages purged:                               36255096.\nFile-backed pages:                            323336.\nAnonymous pages:                              605024.\nPages stored in compressor:                   606516.\nPages occupied by compressor:                 338884.\nDecompressions:                           3110146147.\nCompressions:                             3362320291.\nPageins:                                   176209010.\nPageouts:                                     160314.\nSwapins:                                    16414610.\nSwapouts:                                   19885724.\n",
+    "swap": "vm.swapusage: total = 3072.00M  used = 1644.25M  free = 1427.75M  (encrypted)\n",
+    "estimated_available_bytes": 8942141440
+  },
+  "rebuildable_profile_removed": true
+}

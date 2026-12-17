@@ -1,0 +1,122 @@
+{
+  "source_ledger": "games/686/packages/20261214-new/original_sources.json",
+  "verified_bundle_configs": [
+    {
+      "config": "aeon/3.8/web-mobile/assets/aeon/config.41473.json",
+      "sha256": "32232f54111aae7bea727c988791c09d828456c77c94516f7b0283925c8335ab",
+      "version": "41473"
+    },
+    {
+      "config": "aeon/3.8/web-mobile/assets/aeon-backpack/config.d7d10.json",
+      "sha256": "fbc3b88dbcdad2218652b06841965c8bfa2dbb55eb3ed891b1f6a42dc7205f59",
+      "version": "d7d10"
+    },
+    {
+      "config": "aeon/3.8/web-mobile/assets/aeon-bell/config.111a4.json",
+      "sha256": "3783626bfe9b71c139ca12d4ee87dcfb929bef45d93f0f39dcbb3e476ca0c1e5",
+      "version": "111a4"
+    },
+    {
+      "config": "aeon/3.8/web-mobile/assets/aeon-booster/config.0b69e.json",
+      "sha256": "e9d0c27045c338faad7d91fc009d055977c0ed5af7654612c7d9f93e729e33a9",
+      "version": "0b69e"
+    },
+    {
+      "config": "aeon/3.8/web-mobile/assets/aeon-buyChip/config.f3c81.json",
+      "sha256": "0eaff4e83ca9ae10935bd2ba0c2955ed6ce3b065e0f60e812614c46ca5343fdc",
+      "version": "f3c81"
+    },
+    {
+      "config": "aeon/3.8/web-mobile/assets/aeon-grandPrize/config.8f262.json",
+      "sha256": "b5430a1efc38f1e1ac1f2e514bfb209cd3a3d85a45ad08ad4d2ac63c71ac7957",
+      "version": "8f262"
+    },
+    {
+      "config": "aeon/3.8/web-mobile/assets/aeon-highlight/config.75960.json",
+      "sha256": "501927cf9041b3ff9fe8865f165db6bb9c8cadbfa3007bc065e8366427a7b618",
+      "version": "75960"
+    },
+    {
+      "config": "aeon/3.8/web-mobile/assets/aeon-jackPot/config.1b78f.json",
+      "sha256": "9bf35dc2a99ead277f8e895bb245d970c14cbbee06ed2034334d8733306dd4a9",
+      "version": "1b78f"
+    },
+    {
+      "config": "aeon/3.8/web-mobile/assets/aeon-livebet/config.30f34.json",
+      "sha256": "5350a5349ce19470db9564bcd04cecd7af1c3f897dae888bf804e775df6f0497",
+      "version": "30f34"
+    },
+    {
+      "config": "aeon/3.8/web-mobile/assets/aeon-loading/config.e7ade.json",
+      "sha256": "1da66e6be7dc11ef0caa2b138fdd3907892f0c6ba4517bbd0024c04e9d1645e1",
+      "version": "e7ade"
+    },
+    {
+      "config": "aeon/3.8/web-mobile/assets/aeon-mission/config.7c9a2.json",
+      "sha256": "24801e864b9e5fd2e62ae6ae8a4132f54dd2cbfed57196e19881f079d6b2d665",
+      "version": "7c9a2"
+    },
+    {
+      "config": "aeon/3.8/web-mobile/assets/aeon-mustHitBy/config.f08a5.json",
+      "sha256": "2e01055e24b2049a9c211f7b95c798d1b44b50fe1da76fdc20242098a437d798",
+      "version": "f08a5"
+    },
+    {
+      "config": "aeon/3.8/web-mobile/assets/aeon-notification/config.2dc32.json",
+      "sha256": "25d9daeaa3196d42a087e09224cc1c102bb3c560a79466f15028e3b8e9c2467f",
+      "version": "2dc32"
+    },
+    {
+      "config": "aeon/3.8/web-mobile/assets/aeon-popup/config.7a6a7.json",
+      "sha256": "bdaaa59af8e4c5bc56f74daa012855d38a8df5f270456bbab55703c466d18238",
+      "version": "7a6a7"
+    },
+    {
+      "config": "aeon/3.8/web-mobile/assets/aeon-puzzleParcel/config.00ca3.json",
+      "sha256": "84f68911572296d2a8b1a7bb4f27aca8e163deac887af4ea49e90ec15d820c1d",
+      "version": "00ca3"
+    },
+    {
+      "config": "aeon/3.8/web-mobile/assets/aeon-rankboard/config.08bb8.json",
+      "sha256": "7092762aa916bd7cafbb4c63bdd41b2ec65e31501b674a85917c4dda23fe534f",
+      "version": "08bb8"
+    },
+    {
+      "config": "aeon/3.8/web-mobile/assets/aeon-script/config.13bc5.json",
+      "sha256": "faecf755625c438085e7bad8283c2e586341e28914906a7311cf73c1ecfe95ba",
+      "version": "13bc5"
+    },
+    {
+      "config": "aeon/3.8/web-mobile/assets/aeon-simple/config.715d2.json",
+      "sha256": "d32c3a25d077fb1cc00c851d71d1d39890b08dbd5f5259a58c3761db0e74f40d",
+      "version": "715d2"
+    },
+    {
+      "config": "aeon/3.8/web-mobile/assets/aeon-streaming/config.37df4.json",
+      "sha256": "69330996ef57494e59edec659b25d4a131cf4bda166d38a1780fa521a3ae75df",
+      "version": "37df4"
+    },
+    {
+      "config": "aeon/3.8/web-mobile/assets/aeon-winmore/config.4b3de.json",
+      "sha256": "c2a58e70a825d67ab5c9fbe0a1d836e3f5f5c24c4826d0fd7c26323937b06745",
+      "version": "4b3de"
+    },
+    {
+      "config": "aeon/3.8/web-mobile/assets/game/config.b622e.json",
+      "sha256": "e1e83cf8c5da1039e3457418cea110d6f1e60e4fca46d3cda9c54ede690dc975",
+      "version": "b622e"
+    },
+    {
+      "config": "aeon/3.8/web-mobile/assets/internal/config.2b5ff.json",
+      "sha256": "6f0875e2de833ac99ee1dee5a1f315237ecf373c7588efe412f2689c9a671f34",
+      "version": "2b5ff"
+    },
+    {
+      "config": "aeon/3.8/web-mobile/assets/main/config.ec264.json",
+      "sha256": "46c7393dc28385a1c6978d4f5a99daee220d6ba5aa6eb34dc0ae0cc5cbaec27c",
+      "version": "ec264"
+    }
+  ],
+  "planned_files": 2087,
+  "conflicts": []
+}
