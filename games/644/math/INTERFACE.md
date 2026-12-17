@@ -14,9 +14,13 @@ SDK 外層 `f6_bits`、請求 `f1_bits` 保留 wire-type1 的64位原始位元�
 
 每筆成功 SPIN 驗章、原始 SpinAck codec／完整應用層及請求 byte round-trip 通過後即時原子寫入 math。不覆蓋機率團隊改過的同單號檔，衝突保留在私人 session。首場診斷由被動 watcher 補即時輸出；原始 capture_status 的 BLOCKED 診斷計數不等於實際 adapter 錯誤，以 live_math_status及正式重驗收據為準。下一場 `./webcapture.sh 644` 已內建即時匯出。
 
-每次登入使用新URL及獨立 session／隨機值／金鑰，私人URL、GRV、金鑰及原始封包不交付／提交。已知素材清單／HTTP 與離線 replay 已通過，最新畫面範圍見本款 replay_browser_validation.json。任意 computed/dynamic URL、全部隨機演出、SDK 財務語意與 Windows 實機仍未驗收；有限樣本不代表全模式、機率分布或 RTP 驗證。
+每次登入使用新URL及獨立 session／隨機值／金鑰，私人URL、GRV、金鑰及原始封包不交付／提交。目前 replay 為21c8e；素材與畫面範圍見本款README及replay_browser_validation.json，共用素材仍有明列缺口。任意 computed/dynamic URL、全部隨機演出、SDK 財務語意與 Windows 實機仍未驗收；有限樣本不代表全模式、機率分布或 RTP 驗證。
 
 
 ## 2026-12-04 擷取與回放狀態
 
-39 筆 THB math 已完成獨立金鑰重推、驗章及完整請求／應用層 byte round-trip。來源與回放命令見本款 README；math 每次請求熱讀，未知欄位保持唯讀。已知素材清單及全部 3499 個鏡像檔通過真正 replay HTTP，WebP 329/329。原始及即時工作檔未被驗收測試修改。Windows、任意動態 URL 及完整 SDK 財務語意仍未驗收，最新驗收範圍以本節、README 與正式報告為準。
+39 筆 THB math 已完成獨立金鑰重推、驗章及完整請求／應用層 byte round-trip。來源與回放命令見本款 README；math 每次請求熱讀，未知欄位保持唯讀。已知素材清單及全部 3499 個鏡像檔通過真正 replay HTTP，WebP 329/329。原始及即時工作檔未被驗收測試修改。Windows、任意動態 URL 及完整 SDK 財務語意仍未驗收，本節為13619歷史結果；最新範圍以下節及README為準。
+
+## 2026-12-17：21c8e replay 與46局THB
+
+39筆既有資料及12月14日新版7筆，三場獨立重推金鑰、174筆回應重新驗章、46個完整請求／回應byte round-trip通過。預設replay已更新21c8e／Cocos3.8.8；math／wire各92次加密回放、熱更新／非法math拒絕通過。操作者確認新版進場並正常轉完一局；其他模式本次未做新版畫面確認。資料及原廠codec契約保持，不從有限樣本推導RTP或全模式機率。共用素材394缺項／390未覆蓋，完整限制見README及asset_validation.json。

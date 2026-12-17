@@ -1,0 +1,144 @@
+{
+  "task": "644 21c8e replay acceptance",
+  "owned_browser_runs": [
+    {
+      "run": "view-20261217-160154-cbf21756",
+      "worker_pgid": 33798,
+      "remaining_process_group": false,
+      "close_reason": "owner stopped or lost"
+    },
+    {
+      "run": "view-20261217-160425-47ee78a9",
+      "worker_pgid": 37213,
+      "remaining_process_group": false,
+      "close_reason": "owner stopped or lost"
+    },
+    {
+      "run": "view-20261217-160556-239529f6",
+      "worker_pgid": 39400,
+      "remaining_process_group": false,
+      "close_reason": "owner stopped or lost"
+    },
+    {
+      "run": "view-20261217-160706-16074955",
+      "worker_pgid": 40964,
+      "remaining_process_group": false,
+      "close_reason": "owner stopped or lost"
+    },
+    {
+      "run": "view-20261217-160817-d9984844",
+      "worker_pgid": 42536,
+      "remaining_process_group": false,
+      "close_reason": "owner stopped or lost"
+    },
+    {
+      "run": "view-20261217-160842-b59106ec",
+      "worker_pgid": 43042,
+      "remaining_process_group": false,
+      "close_reason": "owner stopped or lost"
+    },
+    {
+      "run": "view-20261217-160906-eac51db7",
+      "worker_pgid": 43507,
+      "remaining_process_group": false,
+      "close_reason": "owner stopped or lost"
+    },
+    {
+      "run": "view-20261217-161132-796075fb",
+      "worker_pgid": 46669,
+      "remaining_process_group": false,
+      "close_reason": "owner stopped or lost"
+    },
+    {
+      "run": "view-20261217-161206-ab7b6470",
+      "worker_pgid": 47412,
+      "remaining_process_group": false,
+      "close_reason": "owner stopped or lost"
+    },
+    {
+      "run": "view-20261217-161328-504fa3e9",
+      "worker_pgid": 49282,
+      "remaining_process_group": false,
+      "close_reason": "owner stopped or lost"
+    },
+    {
+      "run": "view-20261217-161404-bef8cd2f",
+      "worker_pgid": 50056,
+      "remaining_process_group": false,
+      "close_reason": "owner stopped or lost"
+    },
+    {
+      "run": "view-20261217-161434-b52d8acf",
+      "worker_pgid": 50804,
+      "remaining_process_group": false,
+      "close_reason": "owner stopped or lost"
+    },
+    {
+      "run": "view-20261217-161656-c025ed98",
+      "worker_pgid": 53994,
+      "remaining_process_group": false,
+      "close_reason": "owner stopped or lost"
+    },
+    {
+      "run": "view-20261217-161929-60507175",
+      "worker_pgid": 57333,
+      "remaining_process_group": false,
+      "close_reason": "owner stopped or lost"
+    },
+    {
+      "run": "view-20261217-162120-c03974e1",
+      "worker_pgid": 59604,
+      "remaining_process_group": false,
+      "close_reason": "owner stopped or lost"
+    },
+    {
+      "run": "view-20261217-162206-119dfdc4",
+      "worker_pgid": 60555,
+      "remaining_process_group": false,
+      "close_reason": "owner stopped or lost"
+    },
+    {
+      "run": "view-20261217-162248-e7e9cc0e",
+      "worker_pgid": 61441,
+      "remaining_process_group": false,
+      "close_reason": "hard timeout"
+    },
+    {
+      "run": "view-20261217-162731-ad0a6102",
+      "worker_pgid": 66365,
+      "remaining_process_group": false,
+      "close_reason": "owner stopped or lost"
+    }
+  ],
+  "owned_browser_processes_remaining": 0,
+  "removed_rebuildable_test_profiles": [
+    "replay/runs/view-20261217-160154-cbf21756/chrome-profile",
+    "replay/runs/view-20261217-160425-47ee78a9/chrome-profile",
+    "replay/runs/view-20261217-160556-239529f6/chrome-profile",
+    "replay/runs/view-20261217-160706-16074955/chrome-profile",
+    "replay/runs/view-20261217-160817-d9984844/chrome-profile",
+    "replay/runs/view-20261217-160842-b59106ec/chrome-profile",
+    "replay/runs/view-20261217-160906-eac51db7/chrome-profile",
+    "replay/runs/view-20261217-161132-796075fb/chrome-profile",
+    "replay/runs/view-20261217-161206-ab7b6470/chrome-profile",
+    "replay/runs/view-20261217-161328-504fa3e9/chrome-profile",
+    "replay/runs/view-20261217-161404-bef8cd2f/chrome-profile",
+    "replay/runs/view-20261217-161434-b52d8acf/chrome-profile",
+    "replay/runs/view-20261217-161656-c025ed98/chrome-profile",
+    "replay/runs/view-20261217-161929-60507175/chrome-profile",
+    "replay/runs/view-20261217-162120-c03974e1/chrome-profile",
+    "replay/runs/view-20261217-162206-119dfdc4/chrome-profile",
+    "replay/runs/view-20261217-162248-e7e9cc0e/chrome-profile",
+    "replay/runs/view-20261217-162731-ad0a6102/chrome-profile"
+  ],
+  "resources_before": {
+    "estimated_available_bytes": 8562130944,
+    "swap": "vm.swapusage: total = 3072.00M  used = 1660.25M  free = 1411.75M  (encrypted)\n"
+  },
+  "resources_after": {
+    "estimated_available_bytes": 8633565184,
+    "swap": "vm.swapusage: total = 3072.00M  used = 1660.25M  free = 1411.75M  (encrypted)\n"
+  },
+  "estimated_available_bytes_delta": 71434240,
+  "evidence_logs_and_original_assets_preserved": true
+}
