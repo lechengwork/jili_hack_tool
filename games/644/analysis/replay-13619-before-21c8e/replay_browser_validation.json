@@ -1,0 +1,15 @@
+{
+  "game_id": 644,
+  "validated_at": "2026-12-04",
+  "entry_visible": true,
+  "manual_mock_spin_visible": true,
+  "operator_visible_modes_confirmed": true,
+  "operator_confirmation": "\u9032\u5834\u8207\u53ef\u898b\u6a21\u5f0f\u90fd\u6b63\u5e38",
+  "method": "operator confirmation plus local encrypted mock log",
+  "evidence_run": "replay/runs/view-20261204-105939-2f6eb3ff",
+  "hostname": "uat-wbgame.jlfafafa3.com mapped to 127.0.0.1 inside dedicated Chrome only",
+  "original_main_game_bytes": true,
+  "scope": "entry and operator-tested visible modes; not every random performance nor Windows",
+  "windows_actual_device": false,
+  "real_upstream_access": false
+}

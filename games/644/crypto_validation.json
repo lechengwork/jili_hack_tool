@@ -1,0 +1,29 @@
+{
+  "source_sha256": "a37c84be893732e865f0c891f4f17aa8192bf8ff679a932b395b0d7c77771a06",
+  "output_sha256": "8e0dd7c2f66999b620406ecbb0d08e6e3275d471f26d4024ee224e0ea36d8266",
+  "bytes": 92562,
+  "changed_bytes": 63,
+  "only_two_public_key_arrays_changed": true,
+  "signature_verification_preserved": true,
+  "decoder": "original WAT xorshift64 shifts13/7/17 high32 low8",
+  "keys": [
+    {
+      "role": "ed25519_pub",
+      "file_offset": 80542,
+      "seed": "436977538115750105",
+      "original_public_key": "81c785c85653e6a1e92c9359646e23f662f5615975ae7faa6a5721358018ff8c",
+      "local_mock_public_key": "4b6ca348a2c9e4a19dce599a6e0f931f8dbbbc4aa9c1b10a3048e6842958bfb4",
+      "original_encoded": "d5bf88e5bc7eb7b0b5a244de0e9ec58e450921cbd2e176c159bd1d3213ba23ca",
+      "replacement_encoded": "1f14ae6548e4b5b0c1408e1d04ff7567aa47fcd80e8eb86103a2da83bafa63f2"
+    },
+    {
+      "role": "x25519_pub",
+      "file_offset": 80637,
+      "seed": "-7969987528446339833",
+      "original_public_key": "26aa760e99da9a40f3ab907f0d7b07e17b36e6a199e8400abde61af01a08da17",
+      "local_mock_public_key": "105380ec971f146e6a7c62fe8eedec4b75010e44201de198d5e74818432ae912",
+      "original_encoded": "401dec4be693ced66f6925fcacd9a58826fa95bd819b4209b0c7b8f6ec91f73f",
+      "replacement_encoded": "76e41aa9e85640f8f6bed77d2f4f4e2228cd7d58386ee39bd8c6ea1eb5b3c43a"
+    }
+  ]
+}

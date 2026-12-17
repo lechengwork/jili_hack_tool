@@ -21,8 +21,8 @@
  var beacon=navigator.sendBeacon;
  if(beacon)navigator.sendBeacon=function(url,data){return beacon.call(this,local(url),data);};
  var WS=window.WebSocket;
- function LocalSocket(url,protocols){var u=new URL(url,location.href);var target='ws://'+location.host+u.pathname+u.search;return protocols===undefined?new WS(target):new WS(target,protocols);}
- LocalSocket.prototype=WS.prototype;['CONNECTING','OPEN','CLOSING','CLOSED'].forEach(function(k){LocalSocket[k]=WS[k];});window.WebSocket=LocalSocket;
+ var LocalSocket=new Proxy(WS,{construct:function(target,args){var u=new URL(args[0],location.href);var local='ws://'+location.host+u.pathname+u.search;return args.length<2?new target(local):new target(local,args[1]);}});
+ Object.defineProperty(WS.prototype,'constructor',Object.assign({},Object.getOwnPropertyDescriptor(WS.prototype,'constructor'),{value:LocalSocket}));window.WebSocket=LocalSocket;
 })();
 // Local diagnostics: keep queries and all token values out of reports.
 (function(){

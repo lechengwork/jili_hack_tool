@@ -1,0 +1,55 @@
+{
+  "runs": [
+    {
+      "task": "644 independently rederive all capture keys and verify 46 replay rounds",
+      "started_at": "2026-12-17T15:54:38.369450+08:00",
+      "stopped_at": "2026-12-17T15:54:44.124070+08:00",
+      "timeout_seconds": 180,
+      "memory_limit_bytes": 536870912,
+      "peak_resident_bytes": 82034688,
+      "exit_code": 0,
+      "remaining_process_group": false
+    },
+    {
+      "task": "644 current capture regression",
+      "started_at": "2026-12-17T15:56:52.127596+08:00",
+      "stopped_at": "2026-12-17T15:56:52.826917+08:00",
+      "timeout_seconds": 120,
+      "memory_limit_bytes": 536870912,
+      "peak_resident_bytes": 30834688,
+      "exit_code": 0,
+      "remaining_process_group": false
+    },
+    {
+      "task": "644-final-crypto-wire-math",
+      "started_at": "2026-12-17T16:30:18.506848+08:00",
+      "stopped_at": "2026-12-17T16:30:18.915404+08:00",
+      "timeout_seconds": 300,
+      "memory_limit_bytes": 536870912,
+      "peak_resident_bytes": 1671168,
+      "exit_code": 0,
+      "remaining_process_group": false
+    },
+    {
+      "task": "644-final-encrypted-replay",
+      "started_at": "2026-12-17T16:31:12.706105+08:00",
+      "stopped_at": "2026-12-17T16:31:20.243348+08:00",
+      "timeout_seconds": 300,
+      "memory_limit_bytes": 536870912,
+      "peak_resident_bytes": 117161984,
+      "exit_code": 0,
+      "remaining_process_group": false
+    },
+    {
+      "task": "644-final-http-assets",
+      "started_at": "2026-12-17T16:31:16.975115+08:00",
+      "stopped_at": "2026-12-17T16:31:23.929617+08:00",
+      "timeout_seconds": 300,
+      "memory_limit_bytes": 536870912,
+      "peak_resident_bytes": 348569600,
+      "exit_code": 1,
+      "remaining_process_group": false
+    }
+  ],
+  "asset_exit_1_explained": "Known manifest missing/uncovered items; all 4275 mirrored bytes and 513 WebP HTTP passed"
+}

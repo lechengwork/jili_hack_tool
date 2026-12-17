@@ -1,0 +1,3036 @@
+{
+  "files": [
+    {
+      "path": "aeon/3.8/web-mobile/assets/aeon/import/02/02c6ac14c.44c6c.bin",
+      "sha256": "aeb651e6f6ce4b1f7bff5aa0bcf12a7f2d915b1221d99132ec765fe1a38bf493",
+      "container": "BINP",
+      "version": 2
+    },
+    {
+      "path": "aeon/3.8/web-mobile/assets/aeon-backpack/import/0e/0e20bbabc.52d7d.bin",
+      "sha256": "fd523746b3df9f124999a2eed5eeae75c05c61034f42b00b9a207ae66ce05c2a",
+      "container": "BINP",
+      "version": 2
+    },
+    {
+      "path": "aeon/3.8/web-mobile/assets/aeon-backpack/import/0b/0bf623f2-4053-43ee-8617-d9adb5631d59.a8d97.bin",
+      "sha256": "34bf137edd76a4ef56264def639bc3212c0f1b589f1684e134181f48e55fde96",
+      "container": "CCON",
+      "version": 2
+    },
+    {
+      "path": "aeon/3.8/web-mobile/assets/aeon-backpack/import/26/262c303b-8756-4649-a7db-1aabae05c42c.43e92.bin",
+      "sha256": "ebb40a791797ace067d79ec0442916f7636ea18f91cefebae06e3bd0f30f2169",
+      "container": "CCON",
+      "version": 2
+    },
+    {
+      "path": "aeon/3.8/web-mobile/assets/aeon-backpack/import/33/3374c8cc-9559-4ca2-bcc5-454514eb7b7a.43e92.bin",
+      "sha256": "ebb40a791797ace067d79ec0442916f7636ea18f91cefebae06e3bd0f30f2169",
+      "container": "CCON",
+      "version": 2
+    },
+    {
+      "path": "aeon/3.8/web-mobile/assets/aeon-backpack/import/6d/6df57dcc-1b11-4105-abcd-db26f3c4dc8a.810cb.bin",
+      "sha256": "e80a8730fd2f7ce00f2766dff70eeb4dc89c416ea35632fd6482ffb63e61c4ee",
+      "container": "CCON",
+      "version": 2
+    },
+    {
+      "path": "aeon/3.8/web-mobile/assets/aeon-highlight/import/06/0678c4f1c.54e5d.bin",
+      "sha256": "76a22752b8fd89b0646d3436f843925282db8245f39a09c0382a7c8a34f2c6ca",
+      "container": "BINP",
+      "version": 2
+    },
+    {
+      "path": "aeon/3.8/web-mobile/assets/aeon-highlight/import/29/29b71747-eb14-48bd-b719-ee6f39dce67f.1a7f8.bin",
+      "sha256": "d8feedbf0d9c0366d37d6519cf6decad05c4a6b5c54e377b611a6b9aa81a0d2c",
+      "container": "CCON",
+      "version": 2
+    },
+    {
+      "path": "aeon/3.8/web-mobile/assets/aeon-highlight/import/2d/2d2ef771-8615-4a87-89bb-d764a134d76f.1a7f8.bin",
+      "sha256": "d8feedbf0d9c0366d37d6519cf6decad05c4a6b5c54e377b611a6b9aa81a0d2c",
+      "container": "CCON",
+      "version": 2
+    },
+    {
+      "path": "aeon/3.8/web-mobile/assets/aeon-highlight/import/6b/6bd235ac-dcd1-49fa-b3f9-fb70eb0cb826.8b1c3.bin",
+      "sha256": "62b1f84aa35c28eb3b593343e3d316e3c44ca6dd4bb77720ec96baeb7d2977b4",
+      "container": "CCON",
+      "version": 2
+    },
+    {
+      "path": "aeon/3.8/web-mobile/assets/aeon-highlight/import/81/813b7e3c-6fe8-466e-b09b-acb94e6ba725.1a7f8.bin",
+      "sha256": "d8feedbf0d9c0366d37d6519cf6decad05c4a6b5c54e377b611a6b9aa81a0d2c",
+      "container": "CCON",
+      "version": 2
+    },
+    {
+      "path": "aeon/3.8/web-mobile/assets/aeon-highlight/import/c1/c158a875-e4bc-4c45-9ac5-b2784bdb2b5d.8b1c3.bin",
+      "sha256": "62b1f84aa35c28eb3b593343e3d316e3c44ca6dd4bb77720ec96baeb7d2977b4",
+      "container": "CCON",
+      "version": 2
+    },
+    {
+      "path": "aeon/3.8/web-mobile/assets/aeon-highlight/import/cf/cf41443c-7d7c-442d-8f36-1859615e1aa5.8b1c3.bin",
+      "sha256": "62b1f84aa35c28eb3b593343e3d316e3c44ca6dd4bb77720ec96baeb7d2977b4",
+      "container": "CCON",
+      "version": 2
+    },
+    {
+      "path": "aeon/3.8/web-mobile/assets/aeon-jackPot/import/02/02c14e184.f5223.bin",
+      "sha256": "e6cbe982381cf131f44af187f83ed303e32046e6208cd9fb2d6f335172298f22",
+      "container": "BINP",
+      "version": 2
+    },
+    {
+      "path": "aeon/3.8/web-mobile/assets/aeon-jackPot/import/08/08a6fa22-6029-48b1-a9f9-7d2de39219a3.a1ab4.bin",
+      "sha256": "dd35239233316e5e90061be717291b55322c828ded0dea313deb95246380ee58",
+      "container": "CCON",
+      "version": 2
+    },
+    {
+      "path": "aeon/3.8/web-mobile/assets/aeon-jackPot/import/1b/1b4fa80b-c7da-433f-a6df-71cc21d50d74.59407.bin",
+      "sha256": "80c6b5640be16502a3f6fb1a172e7952251942d80903211b5c87788f6c725fce",
+      "container": "CCON",
+      "version": 2
+    },
+    {
+      "path": "aeon/3.8/web-mobile/assets/aeon-jackPot/import/3f/3f0236bb-b164-4966-b19d-8dbb2375d60c.e814f.bin",
+      "sha256": "bc0501f0e010c83dfdcbe9f46c204b81674f24c076d98d10082a6929f69b2a3a",
+      "container": "CCON",
+      "version": 2
+    },
+    {
+      "path": "aeon/3.8/web-mobile/assets/aeon-jackPot/import/40/4081e2c8-d2c0-4ece-b75e-ebfee9210db5.2257e.bin",
+      "sha256": "dde4ecd8d666ffbebf51ddda87e89d30b7cce411697a14abf00e7cd7f6428a87",
+      "container": "CCON",
+      "version": 2
+    },
+    {
+      "path": "aeon/3.8/web-mobile/assets/aeon-jackPot/import/4e/4e36f1a3-bf95-4176-a8f1-e86cce531865.e1bed.bin",
+      "sha256": "b774ba8cc36d059579d95f454aea5e4e00b09777ba50b2015f3a92a321d30d70",
+      "container": "CCON",
+      "version": 2
+    },
+    {
+      "path": "aeon/3.8/web-mobile/assets/aeon-jackPot/import/53/53a0cc7a-5b2d-4106-891f-e2a128399132.b2262.bin",
+      "sha256": "f367c6b589a11e90ce06864bd8ad1fac2a42d227c0d848f1bed6ea7d762d3a55",
+      "container": "CCON",
+      "version": 2
+    },
+    {
+      "path": "aeon/3.8/web-mobile/assets/aeon-jackPot/import/58/585696af-a847-4986-b656-6b4f0eb02c38.7820d.bin",
+      "sha256": "79fe134a1c8cf2fef24ea0f8cd28e498f095fbe928db2a7c525ba113cc9b5437",
+      "container": "CCON",
+      "version": 2
+    },
+    {
+      "path": "aeon/3.8/web-mobile/assets/aeon-jackPot/import/59/593b8a1c-aea9-4880-af51-17c38f4faeeb.2196f.bin",
+      "sha256": "59d2c073b5ac75906da020517f6214eb94d931996f8e82e4468b0897a3e8eeae",
+      "container": "CCON",
+      "version": 2
+    },
+    {
+      "path": "aeon/3.8/web-mobile/assets/aeon-jackPot/import/5a/5ac33d2e-eb88-4d62-a1a9-30073966856b.c1c4a.bin",
+      "sha256": "63c414269dbf0e1466f1e722aa21124158ec8f6c71d7f5d86bca7eb959755cbe",
+      "container": "CCON",
+      "version": 2
+    },
+    {
+      "path": "aeon/3.8/web-mobile/assets/aeon-jackPot/import/5a/5afbe40f-804a-483e-9bed-a9a6a57ef5b8.889a9.bin",
+      "sha256": "0c04b9dd97ebfe876f3126050e31d0fe6ec6d0ea79be182fcf1e9d8207e347d8",
+      "container": "CCON",
+      "version": 2
+    },
+    {
+      "path": "aeon/3.8/web-mobile/assets/aeon-jackPot/import/73/7310d04f-9282-41d1-b884-40310975daf9.89ce8.bin",
+      "sha256": "517b6a7c528cdc4fef4a9eb09509f90768c77957490ccad41dad1beed7954dba",
+      "container": "CCON",
+      "version": 2
+    },
+    {
+      "path": "aeon/3.8/web-mobile/assets/aeon-jackPot/import/75/75b03eda-ff57-400e-9489-7b6a58a85f49.889a9.bin",
+      "sha256": "0c04b9dd97ebfe876f3126050e31d0fe6ec6d0ea79be182fcf1e9d8207e347d8",
+      "container": "CCON",
+      "version": 2
+    },
+    {
+      "path": "aeon/3.8/web-mobile/assets/aeon-jackPot/import/7a/7a267828-f1f9-4bdc-969e-17a6eb7b7573.da774.bin",
+      "sha256": "b2f4d0f8b7aecb989351cf583fa48369e18efe6061222d54b2aaa8c3d14d4492",
+      "container": "CCON",
+      "version": 2
+    },
+    {
+      "path": "aeon/3.8/web-mobile/assets/aeon-jackPot/import/7f/7f50467e-dcbc-42ae-8e17-f7cee02a9097.b1680.bin",
+      "sha256": "ab4a91244cfb2fc4467a65814840ffec0fc5431c9e6d04cf3a6b91b60f9f0f93",
+      "container": "CCON",
+      "version": 2
+    },
+    {
+      "path": "aeon/3.8/web-mobile/assets/aeon-jackPot/import/89/89e0499e-e9c0-4fe3-b4a5-ccc7a1c7787d.59407.bin",
+      "sha256": "80c6b5640be16502a3f6fb1a172e7952251942d80903211b5c87788f6c725fce",
+      "container": "CCON",
+      "version": 2
+    },
+    {
+      "path": "aeon/3.8/web-mobile/assets/aeon-jackPot/import/97/976f67c7-5a47-41fd-a08a-9bdd791bfffa.01126.bin",
+      "sha256": "09e86cbccb889c6e137523a646f8f5a45547f874f67dfea423215f77e2b9e638",
+      "container": "CCON",
+      "version": 2
+    },
+    {
+      "path": "aeon/3.8/web-mobile/assets/aeon-jackPot/import/99/998e39f4-fb50-4ebc-ac3f-d61ed9b1ff80.bf80c.bin",
+      "sha256": "9d873f4388829148a9cf57249ff71babd56e620e7dce3d9a1ccacfc2b541a4d0",
+      "container": "CCON",
+      "version": 2
+    },
+    {
+      "path": "aeon/3.8/web-mobile/assets/aeon-jackPot/import/a2/a240bff6-cf7b-470c-bc07-4c9d2b5ffa0f.e1bed.bin",
+      "sha256": "b774ba8cc36d059579d95f454aea5e4e00b09777ba50b2015f3a92a321d30d70",
+      "container": "CCON",
+      "version": 2
+    },
+    {
+      "path": "aeon/3.8/web-mobile/assets/aeon-jackPot/import/a9/a9bf6a0d-ea52-4996-8729-e3e7e803aafb.0c108.bin",
+      "sha256": "1340e12073d2a140a0958342dae13a5093735d4ab537f334fae24d4d015b6b89",
+      "container": "CCON",
+      "version": 2
+    },
+    {
+      "path": "aeon/3.8/web-mobile/assets/aeon-jackPot/import/af/af692670-7eb1-40f9-86c5-f0f7c028f717.ff8df.bin",
+      "sha256": "0fb031a106f30dcb6eb123f60650daf342d272fda5c4f83c2590830d16e1b96f",
+      "container": "CCON",
+      "version": 2
+    },
+    {
+      "path": "aeon/3.8/web-mobile/assets/aeon-jackPot/import/af/af8b0249-08aa-4fca-aa34-263bfdf98c9c.ff8df.bin",
+      "sha256": "0fb031a106f30dcb6eb123f60650daf342d272fda5c4f83c2590830d16e1b96f",
+      "container": "CCON",
+      "version": 2
+    },
+    {
+      "path": "aeon/3.8/web-mobile/assets/aeon-jackPot/import/b3/b32ae09a-3741-48eb-b8e8-fd76dd1e2564.159b6.bin",
+      "sha256": "c0b54b4024b2d1e77f9e0cc684bc6045e29b6f591d40746d568790579b3d7c58",
+      "container": "CCON",
+      "version": 2
+    },
+    {
+      "path": "aeon/3.8/web-mobile/assets/aeon-jackPot/import/b8/b8cefd57-7ca1-47d6-afd4-a5bc378dab92.e1bed.bin",
+      "sha256": "b774ba8cc36d059579d95f454aea5e4e00b09777ba50b2015f3a92a321d30d70",
+      "container": "CCON",
+      "version": 2
+    },
+    {
+      "path": "aeon/3.8/web-mobile/assets/aeon-jackPot/import/c1/c199d1a8-24ab-4ada-93a2-40132455346f.7104a.bin",
+      "sha256": "b91922305be701eccf534b3548279f9a0785fc8730125404b1ac8ee6b1e70b48",
+      "container": "CCON",
+      "version": 2
+    },
+    {
+      "path": "aeon/3.8/web-mobile/assets/aeon-jackPot/import/c8/c8ae88db-86d8-40e3-97c3-e91144e933e8.9e43d.bin",
+      "sha256": "6e7bcef544303041d1773c802230a66f29e6528836e88d9eb4b7909612a82723",
+      "container": "CCON",
+      "version": 2
+    },
+    {
+      "path": "aeon/3.8/web-mobile/assets/aeon-jackPot/import/c9/c91ac658-c392-4485-8d49-b680a5c87064.ccb0b.bin",
+      "sha256": "b3776e5ab82c52b30a10518eedd7f9c505a06a513bdb45e9f205e488c072354f",
+      "container": "CCON",
+      "version": 2
+    },
+    {
+      "path": "aeon/3.8/web-mobile/assets/aeon-jackPot/import/cd/cd3fd336-0c57-4ea7-8267-c1bab670b510.889a9.bin",
+      "sha256": "0c04b9dd97ebfe876f3126050e31d0fe6ec6d0ea79be182fcf1e9d8207e347d8",
+      "container": "CCON",
+      "version": 2
+    },
+    {
+      "path": "aeon/3.8/web-mobile/assets/aeon-jackPot/import/e6/e62a54f5-b269-4dba-8bc8-ba744eb9306c.ff8df.bin",
+      "sha256": "0fb031a106f30dcb6eb123f60650daf342d272fda5c4f83c2590830d16e1b96f",
+      "container": "CCON",
+      "version": 2
+    },
+    {
+      "path": "aeon/3.8/web-mobile/assets/aeon-jackPot/import/f7/f704ff45-0130-47e3-9b45-096e224bac2e.3a34f.bin",
+      "sha256": "8dcf4beb0c6c32cca67d56dadd6d2ea81cf08565a62e247d8ae968cbe82e98fa",
+      "container": "CCON",
+      "version": 2
+    },
+    {
+      "path": "aeon/3.8/web-mobile/assets/aeon-jackPot/import/fa/fa397ba4-85ae-4081-9bcb-1385cff51033.ece80.bin",
+      "sha256": "cf7886b80f4cf50ad8646365f380e0b50194499348aabad812440afcace1cd83",
+      "container": "CCON",
+      "version": 2
+    },
+    {
+      "path": "aeon/3.8/web-mobile/assets/aeon-jackPot/import/fe/feb21cf8-c6e5-4502-9757-05cc493a46c2.51ea3.bin",
+      "sha256": "c38e6d873264c91fe461d6618d40df9dcae0eb190aff32d7af0ec3dd99bce1d7",
+      "container": "CCON",
+      "version": 2
+    },
+    {
+      "path": "aeon/3.8/web-mobile/assets/aeon-loading/import/04/04ee47af0.5b5da.bin",
+      "sha256": "535df847566dff77f2cd7b57b771fe6fbfdd939dc99af1426a131f69b6f5f117",
+      "container": "BINP",
+      "version": 2
+    },
+    {
+      "path": "aeon/3.8/web-mobile/assets/aeon-loading/import/40/40b55ef2-60c0-4d8d-bc5c-b147a31a9a03.9b223.bin",
+      "sha256": "9778b871803e4a54a57a4d3ce1412ef2c35facbc81773589f1895710ac0c333b",
+      "container": "CCON",
+      "version": 2
+    },
+    {
+      "path": "aeon/3.8/web-mobile/assets/aeon-loading/import/4c/4c40eb18-8829-422a-a3f5-ea10f5bc7f14.b58eb.bin",
+      "sha256": "2064606ffc0558f565ee547ed10137badf344bbb2a25b9964ca4c025c0e72348",
+      "container": "CCON",
+      "version": 2
+    },
+    {
+      "path": "aeon/3.8/web-mobile/assets/aeon-loading/import/5c/5c23e42d-a64c-4a58-8547-1b929a261f6a.53430.bin",
+      "sha256": "65c691e105d0bac62b50178590542d11e2f70df95444848f62c5271fd5b952ca",
+      "container": "CCON",
+      "version": 2
+    },
+    {
+      "path": "aeon/3.8/web-mobile/assets/aeon-loading/import/93/93c3326b-d299-4d2a-a1bb-ad63553b78d3.3df04.bin",
+      "sha256": "5d49c4b54e23f56bac1c5d243f09c5bf92a27feb2175134d44086de74311da35",
+      "container": "CCON",
+      "version": 2
+    },
+    {
+      "path": "aeon/3.8/web-mobile/assets/aeon-loading/import/a5/a5003730-1ed9-4404-8d86-ecc54af157df.60d08.bin",
+      "sha256": "b16742ee10045a0a4ee628df6708a21741521b9eb4dcfff0408b1c37513030bb",
+      "container": "CCON",
+      "version": 2
+    },
+    {
+      "path": "aeon/3.8/web-mobile/assets/aeon-loading/import/c4/c4d93644-8964-47d2-9a4e-ebf00985359e.d2f4c.bin",
+      "sha256": "5481ce234abb7ae69cbb0e55d0e5164fa2be6f63fcb577a46e034d2776836a31",
+      "container": "CCON",
+      "version": 2
+    },
+    {
+      "path": "aeon/3.8/web-mobile/assets/aeon-loading/import/eb/eb5ffa9a-ce9e-4bc1-be8f-db3c7aa8849a.9fb4b.bin",
+      "sha256": "65e2d2bc868986c7720d7cf42894ab3631cd96e64a1f416af57e6edfd8168b41",
+      "container": "CCON",
+      "version": 2
+    },
+    {
+      "path": "aeon/3.8/web-mobile/assets/aeon-loading/import/f3/f3c74f6d-ff31-483a-bfa2-f564be1e7fe1.afb22.bin",
+      "sha256": "12b648c5e278888d926cd7819dcd6f4ab6f488efc50d4321df244b628a0760be",
+      "container": "CCON",
+      "version": 2
+    },
+    {
+      "path": "aeon/3.8/web-mobile/assets/aeon-mustHitBy/import/05/057cec0d8.ee166.bin",
+      "sha256": "93bf18d417d56188a8ba63d68485cdb1f7d424ec4b9d8ac57697d8e066ce0b6c",
+      "container": "BINP",
+      "version": 2
+    },
+    {
+      "path": "aeon/3.8/web-mobile/assets/aeon-mustHitBy/import/02/02f0e989-b310-48cd-9103-f1db114d50cd.86be7.bin",
+      "sha256": "a295c4a517a4e9cb7b571d67a89d0c53f61bd1a4f4082f2136f7835dd243b3f7",
+      "container": "CCON",
+      "version": 2
+    },
+    {
+      "path": "aeon/3.8/web-mobile/assets/aeon-mustHitBy/import/07/07ddbb82-8039-48a1-9c5a-a9b96aa553f6.1904a.bin",
+      "sha256": "007d7ba50c961996cb38dd13f82135a401f4999a662b012b29c001eb26950e96",
+      "container": "CCON",
+      "version": 2
+    },
+    {
+      "path": "aeon/3.8/web-mobile/assets/aeon-mustHitBy/import/1c/1c981b7f-41f2-4d40-8491-bb43f053c16c.9d9cd.bin",
+      "sha256": "a19486fdfd01b8a8a0160049f395028041476557c2fba02c988d68845e74ff62",
+      "container": "CCON",
+      "version": 2
+    },
+    {
+      "path": "aeon/3.8/web-mobile/assets/aeon-mustHitBy/import/35/35087087-2c31-4e1f-8c6e-29072fff1429.0b722.bin",
+      "sha256": "0d4da4d202ad16b656bb3d85846b66a649c1745d4848173ad21311ff6358c23c",
+      "container": "CCON",
+      "version": 2
+    },
+    {
+      "path": "aeon/3.8/web-mobile/assets/aeon-mustHitBy/import/42/4295113f-ec69-47c2-9f27-810e3b1f511d.dd376.bin",
+      "sha256": "80843442dce705bd9ae0c4e0c5d3edb51da4768870ca8c806a80980a9438e69c",
+      "container": "CCON",
+      "version": 2
+    },
+    {
+      "path": "aeon/3.8/web-mobile/assets/aeon-mustHitBy/import/49/4971502b-844e-4cdc-99ad-46ccced64ca7.9b5fc.bin",
+      "sha256": "268c3dbde00e73c59215a4374d8369fcf5640424dd646f9063e5db0b713bdc82",
+      "container": "CCON",
+      "version": 2
+    },
+    {
+      "path": "aeon/3.8/web-mobile/assets/aeon-mustHitBy/import/4c/4c61fa41-db08-4358-91af-5a05290b64b6.ecb59.bin",
+      "sha256": "728b1d1617c3a5b024bf6d41c3f18ede7a87c10cd28b3943a9d45b3f2b8ea978",
+      "container": "CCON",
+      "version": 2
+    },
+    {
+      "path": "aeon/3.8/web-mobile/assets/aeon-mustHitBy/import/4f/4f5f12f9-882f-46bd-b534-4c21054b497b.1904a.bin",
+      "sha256": "007d7ba50c961996cb38dd13f82135a401f4999a662b012b29c001eb26950e96",
+      "container": "CCON",
+      "version": 2
+    },
+    {
+      "path": "aeon/3.8/web-mobile/assets/aeon-mustHitBy/import/4f/4f84bde3-d8a7-4503-b9dd-01020599df85.9c3ee.bin",
+      "sha256": "c1a43ae8e8dd9fa136eb7d19f7b2662b88285a3673f233b8811e1504a2688235",
+      "container": "CCON",
+      "version": 2
+    },
+    {
+      "path": "aeon/3.8/web-mobile/assets/aeon-mustHitBy/import/52/526bcf56-cd7a-4493-a867-889bcbc427ac.883fc.bin",
+      "sha256": "5d0d0110aa412077bd89563ffe64dc351af4f936c21b43b9886f88d6ca2749ed",
+      "container": "CCON",
+      "version": 2
+    },
+    {
+      "path": "aeon/3.8/web-mobile/assets/aeon-mustHitBy/import/52/5297e6db-8a8b-4564-8a62-213edca400e4.95128.bin",
+      "sha256": "ca8b91fcbe396206215846ad559ed516fea12b4beb45f0bf43e0771de2e5fbd7",
+      "container": "CCON",
+      "version": 2
+    },
+    {
+      "path": "aeon/3.8/web-mobile/assets/aeon-mustHitBy/import/70/70dc4bb4-9762-42b3-97bb-8702db351696.f6527.bin",
+      "sha256": "78f6ee0b3152974f114a02ca6a1fa6497eac0116fbb64e64c2354ad5250c5ad9",
+      "container": "CCON",
+      "version": 2
+    },
+    {
+      "path": "aeon/3.8/web-mobile/assets/aeon-mustHitBy/import/74/74278d2e-8972-48f0-ba82-cbeea9890615.97d6e.bin",
+      "sha256": "89de63f2457c45abf7f8510d9e1ad528e0dd0ce460d700c3b7fd3c5f0da6a87e",
+      "container": "CCON",
+      "version": 2
+    },
+    {
+      "path": "aeon/3.8/web-mobile/assets/aeon-mustHitBy/import/74/744ac971-e920-4b05-982d-0db076122071.d0198.bin",
+      "sha256": "415b45b671f7c744b3822ac1d4d94e8f6d7ea87f6ba0a3ff8bd398a341377af4",
+      "container": "CCON",
+      "version": 2
+    },
+    {
+      "path": "aeon/3.8/web-mobile/assets/aeon-mustHitBy/import/75/758a52b7-f127-4f60-b970-92c278028a87.95128.bin",
+      "sha256": "ca8b91fcbe396206215846ad559ed516fea12b4beb45f0bf43e0771de2e5fbd7",
+      "container": "CCON",
+      "version": 2
+    },
+    {
+      "path": "aeon/3.8/web-mobile/assets/aeon-mustHitBy/import/81/81599144-d2bb-48a4-be73-8478d9a369e3.f6527.bin",
+      "sha256": "78f6ee0b3152974f114a02ca6a1fa6497eac0116fbb64e64c2354ad5250c5ad9",
+      "container": "CCON",
+      "version": 2
+    },
+    {
+      "path": "aeon/3.8/web-mobile/assets/aeon-mustHitBy/import/83/837a03db-6c54-4798-b1fc-3dd6b8611365.66936.bin",
+      "sha256": "320dcec54743a41932162667a7b88f2c413cd08f7e8e488ade3ecabc80baa1c2",
+      "container": "CCON",
+      "version": 2
+    },
+    {
+      "path": "aeon/3.8/web-mobile/assets/aeon-mustHitBy/import/89/89db8790-d0e3-484a-90fa-8c9267efa6f1.83fd9.bin",
+      "sha256": "1c53aae69a79d2c2672d7f92e252e5cd7fbb90b83e56d8c6840b211dd8607c59",
+      "container": "CCON",
+      "version": 2
+    },
+    {
+      "path": "aeon/3.8/web-mobile/assets/aeon-mustHitBy/import/91/91cd6a22-95e0-4b63-b9ac-5eb3ecb5a8ad.35553.bin",
+      "sha256": "dd210e80b42e29aa180c5b650ae7a1583a6a42ca4dfe69e4d04e9052fd898f41",
+      "container": "CCON",
+      "version": 2
+    },
+    {
+      "path": "aeon/3.8/web-mobile/assets/aeon-mustHitBy/import/9a/9a75d29d-596f-4f23-be79-7072c2716031.0b722.bin",
+      "sha256": "0d4da4d202ad16b656bb3d85846b66a649c1745d4848173ad21311ff6358c23c",
+      "container": "CCON",
+      "version": 2
+    },
+    {
+      "path": "aeon/3.8/web-mobile/assets/aeon-mustHitBy/import/9e/9ec8a8b8-8707-4674-a3d4-a50ccdbb9f76.ba2c2.bin",
+      "sha256": "58e3a903985b5d258d624fcd61c9c42044b15d95227e5cbf14e3d706b86691e8",
+      "container": "CCON",
+      "version": 2
+    },
+    {
+      "path": "aeon/3.8/web-mobile/assets/aeon-mustHitBy/import/a7/a709c11b-72c2-4661-96de-a2b1a718e300.9d9cd.bin",
+      "sha256": "a19486fdfd01b8a8a0160049f395028041476557c2fba02c988d68845e74ff62",
+      "container": "CCON",
+      "version": 2
+    },
+    {
+      "path": "aeon/3.8/web-mobile/assets/aeon-mustHitBy/import/af/afed0472-229e-477f-8d70-8a857e3ef42a.35553.bin",
+      "sha256": "dd210e80b42e29aa180c5b650ae7a1583a6a42ca4dfe69e4d04e9052fd898f41",
+      "container": "CCON",
+      "version": 2
+    },
+    {
+      "path": "aeon/3.8/web-mobile/assets/aeon-mustHitBy/import/cd/cd4dd795-f5a0-4fe7-8352-c3e5b09aee3c.97d6e.bin",
+      "sha256": "89de63f2457c45abf7f8510d9e1ad528e0dd0ce460d700c3b7fd3c5f0da6a87e",
+      "container": "CCON",
+      "version": 2
+    },
+    {
+      "path": "aeon/3.8/web-mobile/assets/aeon-mustHitBy/import/d1/d1a1b249-2af6-4f9b-8acb-dd79dccefe84.1904a.bin",
+      "sha256": "007d7ba50c961996cb38dd13f82135a401f4999a662b012b29c001eb26950e96",
+      "container": "CCON",
+      "version": 2
+    },
+    {
+      "path": "aeon/3.8/web-mobile/assets/aeon-mustHitBy/import/d7/d7695ddf-7b72-4f78-9283-12c34705d2e8.9d9cd.bin",
+      "sha256": "a19486fdfd01b8a8a0160049f395028041476557c2fba02c988d68845e74ff62",
+      "container": "CCON",
+      "version": 2
+    },
+    {
+      "path": "aeon/3.8/web-mobile/assets/aeon-mustHitBy/import/d8/d85cc705-83f0-4fba-a5bf-4f7b5f4d7c79.ba2c2.bin",
+      "sha256": "58e3a903985b5d258d624fcd61c9c42044b15d95227e5cbf14e3d706b86691e8",
+      "container": "CCON",
+      "version": 2
+    },
+    {
+      "path": "aeon/3.8/web-mobile/assets/aeon-mustHitBy/import/fe/fe603362-2276-4515-881c-698629ba6e36.0b722.bin",
+      "sha256": "0d4da4d202ad16b656bb3d85846b66a649c1745d4848173ad21311ff6358c23c",
+      "container": "CCON",
+      "version": 2
+    },
+    {
+      "path": "aeon/3.8/web-mobile/assets/aeon-mustHitBy/import/ff/ffd5de0c-cf40-472f-91d1-1d9a620c1735.a3695.bin",
+      "sha256": "0fc61ba5aa2e5a6a683cc6aa85f75baa16593e2f382a2a24e938eb88799e9ad3",
+      "container": "CCON",
+      "version": 2
+    },
+    {
+      "path": "aeon/3.8/web-mobile/assets/aeon-notification/import/0e/0e467380a.cc064.bin",
+      "sha256": "b17b4585114f4bf82228d151cfcd937454ca7e6ef46b32a091d3bf7c88af77e5",
+      "container": "BINP",
+      "version": 2
+    },
+    {
+      "path": "aeon/3.8/web-mobile/assets/aeon-winmore/import/09/0935621a0.6b818.bin",
+      "sha256": "2c542d9393428091ca7ecb97cc170ba6693eaf33425a3fcd002314756bf09df5",
+      "container": "BINP",
+      "version": 2
+    },
+    {
+      "path": "aeon/3.8/web-mobile/assets/aeon-winmore/import/02/02bca651-fee0-4d81-bb0a-70f81067ad72.fe221.bin",
+      "sha256": "df915fc452503ff4b68430d6cdb81f0adb4230e8487ff509952213d68ea80665",
+      "container": "CCON",
+      "version": 2
+    },
+    {
+      "path": "aeon/3.8/web-mobile/assets/aeon-winmore/import/04/042fee29-de44-43c2-9bc1-b8df0df46811.a6968.bin",
+      "sha256": "df8ca1408c96f10fd06eced81a9289dd064d799e3bbe31809946a5fe01395667",
+      "container": "CCON",
+      "version": 2
+    },
+    {
+      "path": "aeon/3.8/web-mobile/assets/aeon-winmore/import/26/263112b5-a715-4b52-afe2-0b4e352d4cfc.997e5.bin",
+      "sha256": "f9760773ff1d781470bee2d17d0d6ecdf9028ad20781eaed67cfdc62dc76ff62",
+      "container": "CCON",
+      "version": 2
+    },
+    {
+      "path": "aeon/3.8/web-mobile/assets/aeon-winmore/import/3e/3e7bd263-4816-471f-ba0f-0e8967e8d1ee.fe221.bin",
+      "sha256": "df915fc452503ff4b68430d6cdb81f0adb4230e8487ff509952213d68ea80665",
+      "container": "CCON",
+      "version": 2
+    },
+    {
+      "path": "aeon/3.8/web-mobile/assets/aeon-winmore/import/4a/4a7abfae-47a9-476b-9498-fb18702120c6.a28d7.bin",
+      "sha256": "a2c53d52d6f598861121ffd1abd20b02b16080f65d2a35e1b1165edccc5ebabf",
+      "container": "CCON",
+      "version": 2
+    },
+    {
+      "path": "aeon/3.8/web-mobile/assets/aeon-winmore/import/4e/4ea7bb23-9258-42fb-9202-48060943d51e.a3494.bin",
+      "sha256": "96632cf9c87252d6dcd82807e181fa06344f768d95166b213b6a656da49d5e7c",
+      "container": "CCON",
+      "version": 2
+    },
+    {
+      "path": "aeon/3.8/web-mobile/assets/aeon-winmore/import/57/578a52a9-4342-4d7a-b187-f677881fd387.b2771.bin",
+      "sha256": "c1f88680bf47c5bda5ba5b69708fea54f882a647871d113258303d6efd98a1ff",
+      "container": "CCON",
+      "version": 2
+    },
+    {
+      "path": "aeon/3.8/web-mobile/assets/aeon-winmore/import/65/6520be4e-4466-4910-95e8-282d71ef4690.a3494.bin",
+      "sha256": "96632cf9c87252d6dcd82807e181fa06344f768d95166b213b6a656da49d5e7c",
+      "container": "CCON",
+      "version": 2
+    },
+    {
+      "path": "aeon/3.8/web-mobile/assets/aeon-winmore/import/6b/6bf9cb5e-9ebe-4cb7-998e-f007c78f7799.243ae.bin",
+      "sha256": "6ab482a57bac645aaee2c55aa0b5fd402f94648db80ac7f073b59eebd8ef2425",
+      "container": "CCON",
+      "version": 2
+    },
+    {
+      "path": "aeon/3.8/web-mobile/assets/aeon-winmore/import/6c/6c3fb30e-a859-4d5e-98b7-f4be450f5088.92457.bin",
+      "sha256": "6388e8c18806058d456ded23fbf8c52ee022cabec8da1f80d53db66defad8fce",
+      "container": "CCON",
+      "version": 2
+    },
+    {
+      "path": "aeon/3.8/web-mobile/assets/aeon-winmore/import/6f/6f63781c-9e52-43e5-a77d-e437d7a52804.6bb7e.bin",
+      "sha256": "ab60bf3d9c8e2c660d4092d54c48e9f52b0f00d473f915260c5a98e93549c98c",
+      "container": "CCON",
+      "version": 2
+    },
+    {
+      "path": "aeon/3.8/web-mobile/assets/aeon-winmore/import/9e/9ef460a1-8f76-4b2b-b4d5-cef23a189a74.a3494.bin",
+      "sha256": "96632cf9c87252d6dcd82807e181fa06344f768d95166b213b6a656da49d5e7c",
+      "container": "CCON",
+      "version": 2
+    },
+    {
+      "path": "aeon/3.8/web-mobile/assets/aeon-winmore/import/a8/a85a4329-db0c-41c4-8b90-f8db018388a9.fe221.bin",
+      "sha256": "df915fc452503ff4b68430d6cdb81f0adb4230e8487ff509952213d68ea80665",
+      "container": "CCON",
+      "version": 2
+    },
+    {
+      "path": "aeon/3.8/web-mobile/assets/aeon-winmore/import/b1/b17cdd69-5ce2-4deb-8c76-43509fb7759e.5c77e.bin",
+      "sha256": "954e5e1351c7b53e7eb4c12ae2f608d11332c5e187b71d6089cff7fdf9b9c294",
+      "container": "CCON",
+      "version": 2
+    },
+    {
+      "path": "aeon/3.8/web-mobile/assets/aeon-winmore/import/bd/bd98bfcd-a27b-4b10-9ddc-bc5293b430a8.044ec.bin",
+      "sha256": "dc23f87c62b05519ee2cc82c298bdeca22d3f7ab75e34d65d970bbe8de2ef712",
+      "container": "CCON",
+      "version": 2
+    },
+    {
+      "path": "aeon/3.8/web-mobile/assets/aeon-winmore/import/c9/c95dd1bf-2dfc-472b-98e7-d138ed48b015.4d645.bin",
+      "sha256": "cceb245eb2772457764692c68f22dba5776393e7f269578edb914309c6c081df",
+      "container": "CCON",
+      "version": 2
+    },
+    {
+      "path": "aeon/3.8/web-mobile/assets/aeon-winmore/import/d2/d22dfe6c-6f80-44f8-a496-4e76f3c4a0d7.a6968.bin",
+      "sha256": "df8ca1408c96f10fd06eced81a9289dd064d799e3bbe31809946a5fe01395667",
+      "container": "CCON",
+      "version": 2
+    },
+    {
+      "path": "aeon/3.8/web-mobile/assets/aeon-winmore/import/e7/e72b9132-76ed-4d2e-861b-ceaede35e045.243ae.bin",
+      "sha256": "6ab482a57bac645aaee2c55aa0b5fd402f94648db80ac7f073b59eebd8ef2425",
+      "container": "CCON",
+      "version": 2
+    },
+    {
+      "path": "aeon/3.8/web-mobile/assets/aeon-winmore/import/ec/ecab6fd5-d322-4028-8229-e99078e16f99.243ae.bin",
+      "sha256": "6ab482a57bac645aaee2c55aa0b5fd402f94648db80ac7f073b59eebd8ef2425",
+      "container": "CCON",
+      "version": 2
+    },
+    {
+      "path": "aeon/3.8/web-mobile/assets/aeon-winmore/import/fe/fed34a15-2abb-450e-9db9-43e54b02cbb1.9d9ff.bin",
+      "sha256": "f37bb6ef206e42737bddddb9b146077bb6c2b1c15170bdc318ceca23c98ae57b",
+      "container": "CCON",
+      "version": 2
+    },
+    {
+      "path": "astarte-aeon/3.8/web-mobile/assets/jiliMain/import/0a/0ad879de3.e0011.bin",
+      "sha256": "74011b555387636a4bdf254021de1fcc946619ccfec94afc7286bacb08dffabe",
+      "container": "BINP",
+      "version": 2
+    },
+    {
+      "path": "gme/assets/game/import/05/05779b146.44699.bin",
+      "sha256": "f509723d060e782cf6ca32d5afc3061ecd1d6acaf213112813e2d9323b9e28ea",
+      "container": "BINP",
+      "version": 2
+    },
+    {
+      "path": "gme/assets/game/import/2c/2ca1591f-3245-42be-a45f-a7ace36712e6.fb7c3.bin",
+      "sha256": "70e8d124f169e93ee389940301201e3d2be5c06db6f5acc07effd7b2301272c9",
+      "container": "CCON",
+      "version": 2
+    },
+    {
+      "path": "gme/assets/game/import/61/61f73e37-99f8-4bd4-a279-5ccf5baa31ef.08d0c.bin",
+      "sha256": "bb95054968f6c41d4afefe557815db6c9f0052c2470853611b0b67d903f00780",
+      "container": "CCON",
+      "version": 2
+    },
+    {
+      "path": "gme/assets/game/import/ad/ad61dc08-5203-4d58-af25-36bb9c6b736d.08d0c.bin",
+      "sha256": "bb95054968f6c41d4afefe557815db6c9f0052c2470853611b0b67d903f00780",
+      "container": "CCON",
+      "version": 2
+    },
+    {
+      "path": "gme/assets/game/import/b9/b9dc739f-bdd5-4bda-aac4-01ba64e2134e.fb7c3.bin",
+      "sha256": "70e8d124f169e93ee389940301201e3d2be5c06db6f5acc07effd7b2301272c9",
+      "container": "CCON",
+      "version": 2
+    },
+    {
+      "path": "gme/assets/game/import/c6/c6ac8607-82d3-4f2b-9947-5582c229968a.d32d0.bin",
+      "sha256": "38179858151f7ad9f84823e179eca52a0962bcc1d0f1a4edc88a30b426845cee",
+      "container": "CCON",
+      "version": 2
+    },
+    {
+      "path": "gme/assets/game/import/ed/edb9ca56-b0ad-49ea-b71f-7bb10dc3df84.39915.bin",
+      "sha256": "1a5dc8a48014416517e7395e06d5c5774c186481fdaf016c9082a2d2ca8446f7",
+      "container": "CCON",
+      "version": 2
+    },
+    {
+      "path": "gme/assets/gameLite/import/02/02e247383.71fdf.bin",
+      "sha256": "9a40ab05629a1943ffd672eccad186b8a8ae9f44e812d06d5e3c0c235c2a200c",
+      "container": "BINP",
+      "version": 2
+    },
+    {
+      "path": "gme/assets/gameLite/import/09/09df828d-d1ab-4529-8ca2-b6ab213196f1.08d0c.bin",
+      "sha256": "bb95054968f6c41d4afefe557815db6c9f0052c2470853611b0b67d903f00780",
+      "container": "CCON",
+      "version": 2
+    },
+    {
+      "path": "gme/assets/gameLite/import/0e/0e288e22-fbcf-4135-aaa5-a76654a7b880.fb7c3.bin",
+      "sha256": "70e8d124f169e93ee389940301201e3d2be5c06db6f5acc07effd7b2301272c9",
+      "container": "CCON",
+      "version": 2
+    },
+    {
+      "path": "gme/assets/gameLite/import/23/238d274d-05ce-4e51-82e6-f9d11f9969aa.39915.bin",
+      "sha256": "1a5dc8a48014416517e7395e06d5c5774c186481fdaf016c9082a2d2ca8446f7",
+      "container": "CCON",
+      "version": 2
+    },
+    {
+      "path": "gme/assets/gameLite/import/30/307d5151-55a2-451a-af17-bbc368d7b34d.fb7c3.bin",
+      "sha256": "70e8d124f169e93ee389940301201e3d2be5c06db6f5acc07effd7b2301272c9",
+      "container": "CCON",
+      "version": 2
+    },
+    {
+      "path": "gme/assets/gameLite/import/3e/3e05b07b-0a89-4201-aed1-128333c1b67e.d32d0.bin",
+      "sha256": "38179858151f7ad9f84823e179eca52a0962bcc1d0f1a4edc88a30b426845cee",
+      "container": "CCON",
+      "version": 2
+    },
+    {
+      "path": "gme/assets/gameLite/import/44/4457cb36-5dff-44a1-a436-4f4200ab32f5.226d4.bin",
+      "sha256": "1203620687762d5cde47fed0f993d3f5c465d11a26ce10d9653c3376c2f917e4",
+      "container": "CCON",
+      "version": 2
+    },
+    {
+      "path": "gme/assets/gameLite/import/99/996a77b0-5044-4c7b-8599-21f6381a829a.08d0c.bin",
+      "sha256": "bb95054968f6c41d4afefe557815db6c9f0052c2470853611b0b67d903f00780",
+      "container": "CCON",
+      "version": 2
+    },
+    {
+      "path": "gme/assets/gameLite/import/a4/a402664b-f1ac-43a1-a824-6256d7f2a42f.d32d0.bin",
+      "sha256": "38179858151f7ad9f84823e179eca52a0962bcc1d0f1a4edc88a30b426845cee",
+      "container": "CCON",
+      "version": 2
+    },
+    {
+      "path": "gme/assets/main/import/06/0629b9e6-43f1-4a25-a9e8-1457b9ee4dc5.226d4.bin",
+      "sha256": "1203620687762d5cde47fed0f993d3f5c465d11a26ce10d9653c3376c2f917e4",
+      "container": "CCON",
+      "version": 2
+    },
+    {
+      "path": "gme/assets/main/import/c2/c2f9f463-a98e-45df-b26c-a16c4b90d4b9.d32d0.bin",
+      "sha256": "38179858151f7ad9f84823e179eca52a0962bcc1d0f1a4edc88a30b426845cee",
+      "container": "CCON",
+      "version": 2
+    }
+  ],
+  "unresolved": [
+    {
+      "config": "aeon/3.8/web-mobile/assets/aeon-jackPot/config.1b78f.json",
+      "uuid": "0061cdcb-843a-4b10-a64b-fb875d5112c7",
+      "version": "d3c0b",
+      "reason": "original native extension unresolved"
+    },
+    {
+      "config": "aeon/3.8/web-mobile/assets/aeon-jackPot/config.1b78f.json",
+      "uuid": "00a089c1-ece2-410c-8358-0a5a2c265f4f",
+      "version": "7f334",
+      "reason": "original native extension unresolved"
+    },
+    {
+      "config": "aeon/3.8/web-mobile/assets/aeon-jackPot/config.1b78f.json",
+      "uuid": "0167fecd-f093-4da5-ad38-ab809baf6885",
+      "version": "c1572",
+      "reason": "original native extension unresolved"
+    },
+    {
+      "config": "aeon/3.8/web-mobile/assets/aeon-jackPot/config.1b78f.json",
+      "uuid": "028b24cd-9957-45a2-b9d0-a3eba401fc7e",
+      "version": "fc77c",
+      "reason": "original native extension unresolved"
+    },
+    {
+      "config": "aeon/3.8/web-mobile/assets/aeon-jackPot/config.1b78f.json",
+      "uuid": "0314bc40-af5c-4d40-9f72-dc9c99a6b65f",
+      "version": "1fa8d",
+      "reason": "original native extension unresolved"
+    },
+    {
+      "config": "aeon/3.8/web-mobile/assets/aeon-jackPot/config.1b78f.json",
+      "uuid": "044ed281-1974-406d-9197-8be3bd968c0e",
+      "version": "ef653",
+      "reason": "original native extension unresolved"
+    },
+    {
+      "config": "aeon/3.8/web-mobile/assets/aeon-jackPot/config.1b78f.json",
+      "uuid": "062c090a-3cba-4775-a5e0-5834140e9573",
+      "version": "2d505",
+      "reason": "original native extension unresolved"
+    },
+    {
+      "config": "aeon/3.8/web-mobile/assets/aeon-jackPot/config.1b78f.json",
+      "uuid": "067f06aa-a569-4ae4-a6c4-d0c93154c9f9",
+      "version": "40a1a",
+      "reason": "original native extension unresolved"
+    },
+    {
+      "config": "aeon/3.8/web-mobile/assets/aeon-jackPot/config.1b78f.json",
+      "uuid": "0c1aaf20-a38a-4b50-a217-4ff70c6bd794",
+      "version": "7f334",
+      "reason": "original native extension unresolved"
+    },
+    {
+      "config": "aeon/3.8/web-mobile/assets/aeon-jackPot/config.1b78f.json",
+      "uuid": "0e67de50-3b91-4450-ac4c-906c06a817db",
+      "version": "5ff1b",
+      "reason": "original native extension unresolved"
+    },
+    {
+      "config": "aeon/3.8/web-mobile/assets/aeon-jackPot/config.1b78f.json",
+      "uuid": "0ebddbc6-ff46-47de-a6f3-d7674c908639",
+      "version": "c1572",
+      "reason": "original native extension unresolved"
+    },
+    {
+      "config": "aeon/3.8/web-mobile/assets/aeon-jackPot/config.1b78f.json",
+      "uuid": "0ec0253a-0ebe-4ea0-bcff-d8c078fd687e",
+      "version": "21c7a",
+      "reason": "original native extension unresolved"
+    },
+    {
+      "config": "aeon/3.8/web-mobile/assets/aeon-jackPot/config.1b78f.json",
+      "uuid": "0f4867b9-0c27-4ced-9221-48e2503ab976",
+      "version": "ca1b1",
+      "reason": "original native extension unresolved"
+    },
+    {
+      "config": "aeon/3.8/web-mobile/assets/aeon-jackPot/config.1b78f.json",
+      "uuid": "105b3a82-aa08-4819-88bc-8caad8c7719a",
+      "version": "57350",
+      "reason": "original native extension unresolved"
+    },
+    {
+      "config": "aeon/3.8/web-mobile/assets/aeon-jackPot/config.1b78f.json",
+      "uuid": "1105b4b6-f334-43e1-99e3-c1d7f2df6c8f",
+      "version": "ef653",
+      "reason": "original native extension unresolved"
+    },
+    {
+      "config": "aeon/3.8/web-mobile/assets/aeon-jackPot/config.1b78f.json",
+      "uuid": "11150853-d659-406e-ab05-460c6debeef9",
+      "version": "372dd",
+      "reason": "original native extension unresolved"
+    },
+    {
+      "config": "aeon/3.8/web-mobile/assets/aeon-jackPot/config.1b78f.json",
+      "uuid": "116de69cf",
+      "version": "ba051",
+      "reason": "original native extension unresolved"
+    },
+    {
+      "config": "aeon/3.8/web-mobile/assets/aeon-jackPot/config.1b78f.json",
+      "uuid": "11789f0f-4611-44ee-89ea-126aadbdaa9b",
+      "version": "372dd",
+      "reason": "original native extension unresolved"
+    },
+    {
+      "config": "aeon/3.8/web-mobile/assets/aeon-jackPot/config.1b78f.json",
+      "uuid": "118d60d19",
+      "version": "5d8cb",
+      "reason": "original native extension unresolved"
+    },
+    {
+      "config": "aeon/3.8/web-mobile/assets/aeon-jackPot/config.1b78f.json",
+      "uuid": "11951f20e",
+      "version": "0a05e",
+      "reason": "original native extension unresolved"
+    },
+    {
+      "config": "aeon/3.8/web-mobile/assets/aeon-jackPot/config.1b78f.json",
+      "uuid": "11ae4830b",
+      "version": "23e46",
+      "reason": "original native extension unresolved"
+    },
+    {
+      "config": "aeon/3.8/web-mobile/assets/aeon-jackPot/config.1b78f.json",
+      "uuid": "11e0852b8",
+      "version": "a3c96",
+      "reason": "original native extension unresolved"
+    },
+    {
+      "config": "aeon/3.8/web-mobile/assets/aeon-jackPot/config.1b78f.json",
+      "uuid": "11f1541f-97ce-4b8b-93cd-865a3b0093d2",
+      "version": "ae895",
+      "reason": "original native extension unresolved"
+    },
+    {
+      "config": "aeon/3.8/web-mobile/assets/aeon-jackPot/config.1b78f.json",
+      "uuid": "121395534",
+      "version": "8a312",
+      "reason": "original native extension unresolved"
+    },
+    {
+      "config": "aeon/3.8/web-mobile/assets/aeon-jackPot/config.1b78f.json",
+      "uuid": "1277f7e69",
+      "version": "92c2b",
+      "reason": "original native extension unresolved"
+    },
+    {
+      "config": "aeon/3.8/web-mobile/assets/aeon-jackPot/config.1b78f.json",
+      "uuid": "12f732306",
+      "version": "7920f",
+      "reason": "original native extension unresolved"
+    },
+    {
+      "config": "aeon/3.8/web-mobile/assets/aeon-jackPot/config.1b78f.json",
+      "uuid": "131d951f1",
+      "version": "2eccf",
+      "reason": "original native extension unresolved"
+    },
+    {
+      "config": "aeon/3.8/web-mobile/assets/aeon-jackPot/config.1b78f.json",
+      "uuid": "133aea86-7900-469c-98cb-04b263da9a8a",
+      "version": "b32ba",
+      "reason": "original native extension unresolved"
+    },
+    {
+      "config": "aeon/3.8/web-mobile/assets/aeon-jackPot/config.1b78f.json",
+      "uuid": "134b0d984",
+      "version": "672a3",
+      "reason": "original native extension unresolved"
+    },
+    {
+      "config": "aeon/3.8/web-mobile/assets/aeon-jackPot/config.1b78f.json",
+      "uuid": "134df2a86",
+      "version": "181ff",
+      "reason": "original native extension unresolved"
+    },
+    {
+      "config": "aeon/3.8/web-mobile/assets/aeon-jackPot/config.1b78f.json",
+      "uuid": "1392ca542",
+      "version": "df944",
+      "reason": "original native extension unresolved"
+    },
+    {
+      "config": "aeon/3.8/web-mobile/assets/aeon-jackPot/config.1b78f.json",
+      "uuid": "1396baddd",
+      "version": "9778d",
+      "reason": "original native extension unresolved"
+    },
+    {
+      "config": "aeon/3.8/web-mobile/assets/aeon-jackPot/config.1b78f.json",
+      "uuid": "13dec737c",
+      "version": "a8f75",
+      "reason": "original native extension unresolved"
+    },
+    {
+      "config": "aeon/3.8/web-mobile/assets/aeon-jackPot/config.1b78f.json",
+      "uuid": "143a62b65",
+      "version": "1d682",
+      "reason": "original native extension unresolved"
+    },
+    {
+      "config": "aeon/3.8/web-mobile/assets/aeon-jackPot/config.1b78f.json",
+      "uuid": "1445af628",
+      "version": "49cb0",
+      "reason": "original native extension unresolved"
+    },
+    {
+      "config": "aeon/3.8/web-mobile/assets/aeon-jackPot/config.1b78f.json",
+      "uuid": "147eff6a0",
+      "version": "2201c",
+      "reason": "original native extension unresolved"
+    },
+    {
+      "config": "aeon/3.8/web-mobile/assets/aeon-jackPot/config.1b78f.json",
+      "uuid": "14ac27f40",
+      "version": "ab3fb",
+      "reason": "original native extension unresolved"
+    },
+    {
+      "config": "aeon/3.8/web-mobile/assets/aeon-jackPot/config.1b78f.json",
+      "uuid": "14c52017e",
+      "version": "22f37",
+      "reason": "original native extension unresolved"
+    },
+    {
+      "config": "aeon/3.8/web-mobile/assets/aeon-jackPot/config.1b78f.json",
+      "uuid": "14df577a3",
+      "version": "6c76f",
+      "reason": "original native extension unresolved"
+    },
+    {
+      "config": "aeon/3.8/web-mobile/assets/aeon-jackPot/config.1b78f.json",
+      "uuid": "156759040",
+      "version": "62d5e",
+      "reason": "original native extension unresolved"
+    },
+    {
+      "config": "aeon/3.8/web-mobile/assets/aeon-jackPot/config.1b78f.json",
+      "uuid": "15c485983",
+      "version": "41366",
+      "reason": "original native extension unresolved"
+    },
+    {
+      "config": "aeon/3.8/web-mobile/assets/aeon-jackPot/config.1b78f.json",
+      "uuid": "15d0ba614",
+      "version": "820d3",
+      "reason": "original native extension unresolved"
+    },
+    {
+      "config": "aeon/3.8/web-mobile/assets/aeon-jackPot/config.1b78f.json",
+      "uuid": "1663566b1",
+      "version": "c762f",
+      "reason": "original native extension unresolved"
+    },
+    {
+      "config": "aeon/3.8/web-mobile/assets/aeon-jackPot/config.1b78f.json",
+      "uuid": "170a524b5",
+      "version": "d3868",
+      "reason": "original native extension unresolved"
+    },
+    {
+      "config": "aeon/3.8/web-mobile/assets/aeon-jackPot/config.1b78f.json",
+      "uuid": "170f46d0e",
+      "version": "edca3",
+      "reason": "original native extension unresolved"
+    },
+    {
+      "config": "aeon/3.8/web-mobile/assets/aeon-jackPot/config.1b78f.json",
+      "uuid": "172df1cf2",
+      "version": "e786d",
+      "reason": "original native extension unresolved"
+    },
+    {
+      "config": "aeon/3.8/web-mobile/assets/aeon-jackPot/config.1b78f.json",
+      "uuid": "17313a011",
+      "version": "c69cc",
+      "reason": "original native extension unresolved"
+    },
+    {
+      "config": "aeon/3.8/web-mobile/assets/aeon-jackPot/config.1b78f.json",
+      "uuid": "17371a6bc",
+      "version": "b8911",
+      "reason": "original native extension unresolved"
+    },
+    {
+      "config": "aeon/3.8/web-mobile/assets/aeon-jackPot/config.1b78f.json",
+      "uuid": "174285ebb",
+      "version": "fface",
+      "reason": "original native extension unresolved"
+    },
+    {
+      "config": "aeon/3.8/web-mobile/assets/aeon-jackPot/config.1b78f.json",
+      "uuid": "175cc147b",
+      "version": "2b236",
+      "reason": "original native extension unresolved"
+    },
+    {
+      "config": "aeon/3.8/web-mobile/assets/aeon-jackPot/config.1b78f.json",
+      "uuid": "177875750",
+      "version": "bf767",
+      "reason": "original native extension unresolved"
+    },
+    {
+      "config": "aeon/3.8/web-mobile/assets/aeon-jackPot/config.1b78f.json",
+      "uuid": "177f48388",
+      "version": "a7df0",
+      "reason": "original native extension unresolved"
+    },
+    {
+      "config": "aeon/3.8/web-mobile/assets/aeon-jackPot/config.1b78f.json",
+      "uuid": "179fd978c",
+      "version": "2d965",
+      "reason": "original native extension unresolved"
+    },
+    {
+      "config": "aeon/3.8/web-mobile/assets/aeon-jackPot/config.1b78f.json",
+      "uuid": "17b974760",
+      "version": "debd5",
+      "reason": "original native extension unresolved"
+    },
+    {
+      "config": "aeon/3.8/web-mobile/assets/aeon-jackPot/config.1b78f.json",
+      "uuid": "17d106eed",
+      "version": "05249",
+      "reason": "original native extension unresolved"
+    },
+    {
+      "config": "aeon/3.8/web-mobile/assets/aeon-jackPot/config.1b78f.json",
+      "uuid": "17da9bbb4",
+      "version": "efeab",
+      "reason": "original native extension unresolved"
+    },
+    {
+      "config": "aeon/3.8/web-mobile/assets/aeon-jackPot/config.1b78f.json",
+      "uuid": "17f8f1bec",
+      "version": "5a7f5",
+      "reason": "original native extension unresolved"
+    },
+    {
+      "config": "aeon/3.8/web-mobile/assets/aeon-jackPot/config.1b78f.json",
+      "uuid": "17ff80a5c",
+      "version": "a1f41",
+      "reason": "original native extension unresolved"
+    },
+    {
+      "config": "aeon/3.8/web-mobile/assets/aeon-jackPot/config.1b78f.json",
+      "uuid": "1818df41e",
+      "version": "641d7",
+      "reason": "original native extension unresolved"
+    },
+    {
+      "config": "aeon/3.8/web-mobile/assets/aeon-jackPot/config.1b78f.json",
+      "uuid": "185db5eaf",
+      "version": "e8a1c",
+      "reason": "original native extension unresolved"
+    },
+    {
+      "config": "aeon/3.8/web-mobile/assets/aeon-jackPot/config.1b78f.json",
+      "uuid": "186fc8f69",
+      "version": "21201",
+      "reason": "original native extension unresolved"
+    },
+    {
+      "config": "aeon/3.8/web-mobile/assets/aeon-jackPot/config.1b78f.json",
+      "uuid": "1896a1646",
+      "version": "d1608",
+      "reason": "original native extension unresolved"
+    },
+    {
+      "config": "aeon/3.8/web-mobile/assets/aeon-jackPot/config.1b78f.json",
+      "uuid": "1899286c2",
+      "version": "2d71f",
+      "reason": "original native extension unresolved"
+    },
+    {
+      "config": "aeon/3.8/web-mobile/assets/aeon-jackPot/config.1b78f.json",
+      "uuid": "18a27b2d-4176-4ae1-87d9-fdc890c48371",
+      "version": "cdbc9",
+      "reason": "original native extension unresolved"
+    },
+    {
+      "config": "aeon/3.8/web-mobile/assets/aeon-jackPot/config.1b78f.json",
+      "uuid": "18b0f9b83",
+      "version": "a2535",
+      "reason": "original native extension unresolved"
+    },
+    {
+      "config": "aeon/3.8/web-mobile/assets/aeon-jackPot/config.1b78f.json",
+      "uuid": "18b2c4648",
+      "version": "0d6b6",
+      "reason": "original native extension unresolved"
+    },
+    {
+      "config": "aeon/3.8/web-mobile/assets/aeon-jackPot/config.1b78f.json",
+      "uuid": "18fd431d2",
+      "version": "8bc9f",
+      "reason": "original native extension unresolved"
+    },
+    {
+      "config": "aeon/3.8/web-mobile/assets/aeon-jackPot/config.1b78f.json",
+      "uuid": "191c5a75a",
+      "version": "dd4a2",
+      "reason": "original native extension unresolved"
+    },
+    {
+      "config": "aeon/3.8/web-mobile/assets/aeon-jackPot/config.1b78f.json",
+      "uuid": "191cb8515",
+      "version": "8b314",
+      "reason": "original native extension unresolved"
+    },
+    {
+      "config": "aeon/3.8/web-mobile/assets/aeon-jackPot/config.1b78f.json",
+      "uuid": "192b7bf2d",
+      "version": "bd603",
+      "reason": "original native extension unresolved"
+    },
+    {
+      "config": "aeon/3.8/web-mobile/assets/aeon-jackPot/config.1b78f.json",
+      "uuid": "195ba6fc0",
+      "version": "833f7",
+      "reason": "original native extension unresolved"
+    },
+    {
+      "config": "aeon/3.8/web-mobile/assets/aeon-jackPot/config.1b78f.json",
+      "uuid": "1ace03d84",
+      "version": "9217a",
+      "reason": "original native extension unresolved"
+    },
+    {
+      "config": "aeon/3.8/web-mobile/assets/aeon-jackPot/config.1b78f.json",
+      "uuid": "1afbc2cc1",
+      "version": "1fa2c",
+      "reason": "original native extension unresolved"
+    },
+    {
+      "config": "aeon/3.8/web-mobile/assets/aeon-jackPot/config.1b78f.json",
+      "uuid": "1b10688f4",
+      "version": "5d89f",
+      "reason": "original native extension unresolved"
+    },
+    {
+      "config": "aeon/3.8/web-mobile/assets/aeon-jackPot/config.1b78f.json",
+      "uuid": "1b47af9a8",
+      "version": "f9cd8",
+      "reason": "original native extension unresolved"
+    },
+    {
+      "config": "aeon/3.8/web-mobile/assets/aeon-jackPot/config.1b78f.json",
+      "uuid": "1b77f3ae-eba0-458d-8805-e6b71a523b9d",
+      "version": "cdbc9",
+      "reason": "original native extension unresolved"
+    },
+    {
+      "config": "aeon/3.8/web-mobile/assets/aeon-jackPot/config.1b78f.json",
+      "uuid": "1b781cb9-e54c-49b6-a813-ff977eac36ca",
+      "version": "8c23a",
+      "reason": "original native extension unresolved"
+    },
+    {
+      "config": "aeon/3.8/web-mobile/assets/aeon-jackPot/config.1b78f.json",
+      "uuid": "1bc0c328c",
+      "version": "7b3af",
+      "reason": "original native extension unresolved"
+    },
+    {
+      "config": "aeon/3.8/web-mobile/assets/aeon-jackPot/config.1b78f.json",
+      "uuid": "1bdb4fc73",
+      "version": "f6bf9",
+      "reason": "original native extension unresolved"
+    },
+    {
+      "config": "aeon/3.8/web-mobile/assets/aeon-jackPot/config.1b78f.json",
+      "uuid": "1bed01b4a",
+      "version": "56139",
+      "reason": "original native extension unresolved"
+    },
+    {
+      "config": "aeon/3.8/web-mobile/assets/aeon-jackPot/config.1b78f.json",
+      "uuid": "1bfc27a7e",
+      "version": "6f6d9",
+      "reason": "original native extension unresolved"
+    },
+    {
+      "config": "aeon/3.8/web-mobile/assets/aeon-jackPot/config.1b78f.json",
+      "uuid": "1c04847d6",
+      "version": "be833",
+      "reason": "original native extension unresolved"
+    },
+    {
+      "config": "aeon/3.8/web-mobile/assets/aeon-jackPot/config.1b78f.json",
+      "uuid": "1c13607dd",
+      "version": "4cb5f",
+      "reason": "original native extension unresolved"
+    },
+    {
+      "config": "aeon/3.8/web-mobile/assets/aeon-jackPot/config.1b78f.json",
+      "uuid": "1c3a3b460",
+      "version": "0a482",
+      "reason": "original native extension unresolved"
+    },
+    {
+      "config": "aeon/3.8/web-mobile/assets/aeon-jackPot/config.1b78f.json",
+      "uuid": "1c77e73b8",
+      "version": "cc757",
+      "reason": "original native extension unresolved"
+    },
+    {
+      "config": "aeon/3.8/web-mobile/assets/aeon-jackPot/config.1b78f.json",
+      "uuid": "1c83a240f",
+      "version": "1d682",
+      "reason": "original native extension unresolved"
+    },
+    {
+      "config": "aeon/3.8/web-mobile/assets/aeon-jackPot/config.1b78f.json",
+      "uuid": "1c9f90523",
+      "version": "e911a",
+      "reason": "original native extension unresolved"
+    },
+    {
+      "config": "aeon/3.8/web-mobile/assets/aeon-jackPot/config.1b78f.json",
+      "uuid": "1cc1b0df0",
+      "version": "bb88d",
+      "reason": "original native extension unresolved"
+    },
+    {
+      "config": "aeon/3.8/web-mobile/assets/aeon-jackPot/config.1b78f.json",
+      "uuid": "1ce496ba6",
+      "version": "0983d",
+      "reason": "original native extension unresolved"
+    },
+    {
+      "config": "aeon/3.8/web-mobile/assets/aeon-jackPot/config.1b78f.json",
+      "uuid": "1d088bd6b",
+      "version": "4d89a",
+      "reason": "original native extension unresolved"
+    },
+    {
+      "config": "aeon/3.8/web-mobile/assets/aeon-jackPot/config.1b78f.json",
+      "uuid": "1d49a771-d446-462b-883b-072828ce4f07",
+      "version": "18072",
+      "reason": "original native extension unresolved"
+    },
+    {
+      "config": "aeon/3.8/web-mobile/assets/aeon-jackPot/config.1b78f.json",
+      "uuid": "1d957a810",
+      "version": "ae01c",
+      "reason": "original native extension unresolved"
+    },
+    {
+      "config": "aeon/3.8/web-mobile/assets/aeon-jackPot/config.1b78f.json",
+      "uuid": "1db6cf671",
+      "version": "20a01",
+      "reason": "original native extension unresolved"
+    },
+    {
+      "config": "aeon/3.8/web-mobile/assets/aeon-jackPot/config.1b78f.json",
+      "uuid": "1ddda85c9",
+      "version": "14b02",
+      "reason": "original native extension unresolved"
+    },
+    {
+      "config": "aeon/3.8/web-mobile/assets/aeon-jackPot/config.1b78f.json",
+      "uuid": "1e215ec07",
+      "version": "5893f",
+      "reason": "original native extension unresolved"
+    },
+    {
+      "config": "aeon/3.8/web-mobile/assets/aeon-jackPot/config.1b78f.json",
+      "uuid": "1e5c9ffa5",
+      "version": "6f242",
+      "reason": "original native extension unresolved"
+    },
+    {
+      "config": "aeon/3.8/web-mobile/assets/aeon-jackPot/config.1b78f.json",
+      "uuid": "1e6259bde",
+      "version": "b79f4",
+      "reason": "original native extension unresolved"
+    },
+    {
+      "config": "aeon/3.8/web-mobile/assets/aeon-jackPot/config.1b78f.json",
+      "uuid": "1e93b92a6",
+      "version": "2fedc",
+      "reason": "original native extension unresolved"
+    },
+    {
+      "config": "aeon/3.8/web-mobile/assets/aeon-jackPot/config.1b78f.json",
+      "uuid": "1e9878b38",
+      "version": "7d8f4",
+      "reason": "original native extension unresolved"
+    },
+    {
+      "config": "aeon/3.8/web-mobile/assets/aeon-jackPot/config.1b78f.json",
+      "uuid": "1ea03646a",
+      "version": "045de",
+      "reason": "original native extension unresolved"
+    },
+    {
+      "config": "aeon/3.8/web-mobile/assets/aeon-jackPot/config.1b78f.json",
+      "uuid": "1ee188d77",
+      "version": "41d38",
+      "reason": "original native extension unresolved"
+    },
+    {
+      "config": "aeon/3.8/web-mobile/assets/aeon-jackPot/config.1b78f.json",
+      "uuid": "1f22f5609",
+      "version": "dd1b2",
+      "reason": "original native extension unresolved"
+    },
+    {
+      "config": "aeon/3.8/web-mobile/assets/aeon-jackPot/config.1b78f.json",
+      "uuid": "1f43aa665",
+      "version": "3ee53",
+      "reason": "original native extension unresolved"
+    },
+    {
+      "config": "aeon/3.8/web-mobile/assets/aeon-jackPot/config.1b78f.json",
+      "uuid": "1f6243843",
+      "version": "393eb",
+      "reason": "original native extension unresolved"
+    },
+    {
+      "config": "aeon/3.8/web-mobile/assets/aeon-jackPot/config.1b78f.json",
+      "uuid": "1fa17c2d-7dd2-475f-9fca-faceacc34fd2",
+      "version": "dc2b7",
+      "reason": "original native extension unresolved"
+    },
+    {
+      "config": "aeon/3.8/web-mobile/assets/aeon-jackPot/config.1b78f.json",
+      "uuid": "1fad720ab",
+      "version": "df45d",
+      "reason": "original native extension unresolved"
+    },
+    {
+      "config": "aeon/3.8/web-mobile/assets/aeon-jackPot/config.1b78f.json",
+      "uuid": "1fc3d273c",
+      "version": "ee005",
+      "reason": "original native extension unresolved"
+    },
+    {
+      "config": "aeon/3.8/web-mobile/assets/aeon-jackPot/config.1b78f.json",
+      "uuid": "1fcdfe372",
+      "version": "4e4f3",
+      "reason": "original native extension unresolved"
+    },
+    {
+      "config": "aeon/3.8/web-mobile/assets/aeon-jackPot/config.1b78f.json",
+      "uuid": "1fd01b6a-bc75-4a4a-a307-4cfb0f2fc2be",
+      "version": "4d362",
+      "reason": "original native extension unresolved"
+    },
+    {
+      "config": "aeon/3.8/web-mobile/assets/aeon-jackPot/config.1b78f.json",
+      "uuid": "1fe53a9c6",
+      "version": "c3518",
+      "reason": "original native extension unresolved"
+    },
+    {
+      "config": "aeon/3.8/web-mobile/assets/aeon-jackPot/config.1b78f.json",
+      "uuid": "1ff9cb468",
+      "version": "eb98e",
+      "reason": "original native extension unresolved"
+    },
+    {
+      "config": "aeon/3.8/web-mobile/assets/aeon-jackPot/config.1b78f.json",
+      "uuid": "2061dbfd-6faa-4067-8164-170fa7fe157e",
+      "version": "d35f4",
+      "reason": "original native extension unresolved"
+    },
+    {
+      "config": "aeon/3.8/web-mobile/assets/aeon-jackPot/config.1b78f.json",
+      "uuid": "29b098af-7284-496e-b203-c3565453db05",
+      "version": "ef434",
+      "reason": "original native extension unresolved"
+    },
+    {
+      "config": "aeon/3.8/web-mobile/assets/aeon-jackPot/config.1b78f.json",
+      "uuid": "29db3182-67c1-487b-87ab-8d1d6bf1f1bd",
+      "version": "cc130",
+      "reason": "original native extension unresolved"
+    },
+    {
+      "config": "aeon/3.8/web-mobile/assets/aeon-jackPot/config.1b78f.json",
+      "uuid": "2c86960a-297e-41c4-aec6-e89515b66388",
+      "version": "cdbc9",
+      "reason": "original native extension unresolved"
+    },
+    {
+      "config": "aeon/3.8/web-mobile/assets/aeon-jackPot/config.1b78f.json",
+      "uuid": "2f271e32-e7b5-4393-b240-8980302e51ce",
+      "version": "c750f",
+      "reason": "original native extension unresolved"
+    },
+    {
+      "config": "aeon/3.8/web-mobile/assets/aeon-jackPot/config.1b78f.json",
+      "uuid": "343460c2-b88e-4f1c-a9bd-e7fdd03b63fd",
+      "version": "5dbce",
+      "reason": "original native extension unresolved"
+    },
+    {
+      "config": "aeon/3.8/web-mobile/assets/aeon-jackPot/config.1b78f.json",
+      "uuid": "3a8df727-6c5d-4e80-880a-267aeb85d80b",
+      "version": "6cdf1",
+      "reason": "original native extension unresolved"
+    },
+    {
+      "config": "aeon/3.8/web-mobile/assets/aeon-jackPot/config.1b78f.json",
+      "uuid": "3bc3fa69-5d4c-4c15-a687-6e5823e5f684",
+      "version": "a4823",
+      "reason": "original native extension unresolved"
+    },
+    {
+      "config": "aeon/3.8/web-mobile/assets/aeon-jackPot/config.1b78f.json",
+      "uuid": "3bfd5636-c346-40cc-b98f-54d7c2246d75",
+      "version": "cea68",
+      "reason": "original native extension unresolved"
+    },
+    {
+      "config": "aeon/3.8/web-mobile/assets/aeon-jackPot/config.1b78f.json",
+      "uuid": "4096432c-8b64-4bb6-bb8c-16f16d11348a",
+      "version": "d35f4",
+      "reason": "original native extension unresolved"
+    },
+    {
+      "config": "aeon/3.8/web-mobile/assets/aeon-jackPot/config.1b78f.json",
+      "uuid": "426f314f-1125-4aa5-8e25-7dc63d1afc22",
+      "version": "7eaf5",
+      "reason": "original native extension unresolved"
+    },
+    {
+      "config": "aeon/3.8/web-mobile/assets/aeon-jackPot/config.1b78f.json",
+      "uuid": "44b39165-26bf-46b0-b185-a6de2e3aa86b",
+      "version": "36ad4",
+      "reason": "original native extension unresolved"
+    },
+    {
+      "config": "aeon/3.8/web-mobile/assets/aeon-jackPot/config.1b78f.json",
+      "uuid": "46bb45cb-576c-4435-a0f2-47768dcb4fbf",
+      "version": "cdbc9",
+      "reason": "original native extension unresolved"
+    },
+    {
+      "config": "aeon/3.8/web-mobile/assets/aeon-jackPot/config.1b78f.json",
+      "uuid": "47ea491b-f585-4fd5-a50f-58291ea380da",
+      "version": "87ae7",
+      "reason": "original native extension unresolved"
+    },
+    {
+      "config": "aeon/3.8/web-mobile/assets/aeon-jackPot/config.1b78f.json",
+      "uuid": "47f55e29-f440-499d-af86-0bdb1aff2836",
+      "version": "f1d07",
+      "reason": "original native extension unresolved"
+    },
+    {
+      "config": "aeon/3.8/web-mobile/assets/aeon-jackPot/config.1b78f.json",
+      "uuid": "4afb9a21-2ca2-4c6f-b57a-d3af5f160f61",
+      "version": "b78bb",
+      "reason": "original native extension unresolved"
+    },
+    {
+      "config": "aeon/3.8/web-mobile/assets/aeon-jackPot/config.1b78f.json",
+      "uuid": "4dd86a95-93e1-4a63-b55e-4841f1a39bb6",
+      "version": "13408",
+      "reason": "original native extension unresolved"
+    },
+    {
+      "config": "aeon/3.8/web-mobile/assets/aeon-jackPot/config.1b78f.json",
+      "uuid": "507779c9-0da5-4e32-a92d-4ea4dc1d2dc2",
+      "version": "4d3c2",
+      "reason": "original native extension unresolved"
+    },
+    {
+      "config": "aeon/3.8/web-mobile/assets/aeon-jackPot/config.1b78f.json",
+      "uuid": "50ee47b9-c5f7-46e8-898f-765611949276",
+      "version": "59de7",
+      "reason": "original native extension unresolved"
+    },
+    {
+      "config": "aeon/3.8/web-mobile/assets/aeon-jackPot/config.1b78f.json",
+      "uuid": "5287a241-334f-49f6-9154-ee46df8f1673",
+      "version": "6fbc9",
+      "reason": "original native extension unresolved"
+    },
+    {
+      "config": "aeon/3.8/web-mobile/assets/aeon-jackPot/config.1b78f.json",
+      "uuid": "52f75299-631b-4781-99aa-13fe86e491a5",
+      "version": "372dd",
+      "reason": "original native extension unresolved"
+    },
+    {
+      "config": "aeon/3.8/web-mobile/assets/aeon-jackPot/config.1b78f.json",
+      "uuid": "531f6d27-4277-4239-8246-de30f94734ae",
+      "version": "08fed",
+      "reason": "original native extension unresolved"
+    },
+    {
+      "config": "aeon/3.8/web-mobile/assets/aeon-jackPot/config.1b78f.json",
+      "uuid": "5375bf9a-3265-40ec-850f-7a889bc25beb",
+      "version": "2fb29",
+      "reason": "original native extension unresolved"
+    },
+    {
+      "config": "aeon/3.8/web-mobile/assets/aeon-jackPot/config.1b78f.json",
+      "uuid": "53cd037d-8e20-4e65-b0bd-f96e0755b387",
+      "version": "ca150",
+      "reason": "original native extension unresolved"
+    },
+    {
+      "config": "aeon/3.8/web-mobile/assets/aeon-jackPot/config.1b78f.json",
+      "uuid": "53cff816-7810-46e1-8ee4-a9b0b6193701",
+      "version": "8ddb1",
+      "reason": "original native extension unresolved"
+    },
+    {
+      "config": "aeon/3.8/web-mobile/assets/aeon-jackPot/config.1b78f.json",
+      "uuid": "5573b11e-8f83-455a-9f64-29b7d1005be1",
+      "version": "1fcc9",
+      "reason": "original native extension unresolved"
+    },
+    {
+      "config": "aeon/3.8/web-mobile/assets/aeon-jackPot/config.1b78f.json",
+      "uuid": "5683d270-486e-4bc0-859c-be3edf252b30",
+      "version": "2141d",
+      "reason": "original native extension unresolved"
+    },
+    {
+      "config": "aeon/3.8/web-mobile/assets/aeon-jackPot/config.1b78f.json",
+      "uuid": "579b7f1b-fae1-4aaa-8d15-988bae35d40f",
+      "version": "ccead",
+      "reason": "original native extension unresolved"
+    },
+    {
+      "config": "aeon/3.8/web-mobile/assets/aeon-jackPot/config.1b78f.json",
+      "uuid": "59553bc6-e480-49d5-86bc-994a9f7acab5",
+      "version": "21c7a",
+      "reason": "original native extension unresolved"
+    },
+    {
+      "config": "aeon/3.8/web-mobile/assets/aeon-jackPot/config.1b78f.json",
+      "uuid": "5a5f9d3d-83fc-44ba-ba04-75175d30bbc9",
+      "version": "e04b5",
+      "reason": "original native extension unresolved"
+    },
+    {
+      "config": "aeon/3.8/web-mobile/assets/aeon-jackPot/config.1b78f.json",
+      "uuid": "5a8083fa-4da5-4650-b70f-98a3e451db4e",
+      "version": "e777c",
+      "reason": "original native extension unresolved"
+    },
+    {
+      "config": "aeon/3.8/web-mobile/assets/aeon-jackPot/config.1b78f.json",
+      "uuid": "5b0908ce-dbf7-4bbb-943b-3aa48012bca2",
+      "version": "6cdf1",
+      "reason": "original native extension unresolved"
+    },
+    {
+      "config": "aeon/3.8/web-mobile/assets/aeon-jackPot/config.1b78f.json",
+      "uuid": "5c1b5c22-f9cb-4688-a9c4-7a68ee8643a2",
+      "version": "13408",
+      "reason": "original native extension unresolved"
+    },
+    {
+      "config": "aeon/3.8/web-mobile/assets/aeon-jackPot/config.1b78f.json",
+      "uuid": "5c527051-c1f3-4df0-ba82-f765e5168c38",
+      "version": "3e4fd",
+      "reason": "original native extension unresolved"
+    },
+    {
+      "config": "aeon/3.8/web-mobile/assets/aeon-jackPot/config.1b78f.json",
+      "uuid": "62bc4676-55dd-4e29-9ef8-fa8438b29e39",
+      "version": "17e14",
+      "reason": "original native extension unresolved"
+    },
+    {
+      "config": "aeon/3.8/web-mobile/assets/aeon-jackPot/config.1b78f.json",
+      "uuid": "63072553-eca3-47c9-afae-e01d71a0c3e1",
+      "version": "37a28",
+      "reason": "original native extension unresolved"
+    },
+    {
+      "config": "aeon/3.8/web-mobile/assets/aeon-jackPot/config.1b78f.json",
+      "uuid": "63a45b3e-4e39-4b4c-afd9-7c3add516612",
+      "version": "ae895",
+      "reason": "original native extension unresolved"
+    },
+    {
+      "config": "aeon/3.8/web-mobile/assets/aeon-jackPot/config.1b78f.json",
+      "uuid": "65442162-103f-40ee-b88a-b711ed3930c0",
+      "version": "500e7",
+      "reason": "original native extension unresolved"
+    },
+    {
+      "config": "aeon/3.8/web-mobile/assets/aeon-jackPot/config.1b78f.json",
+      "uuid": "66c7fe1d-90d5-4acc-9d0c-9267103b8c2b",
+      "version": "4c40e",
+      "reason": "original native extension unresolved"
+    },
+    {
+      "config": "aeon/3.8/web-mobile/assets/aeon-jackPot/config.1b78f.json",
+      "uuid": "67df13b1-a963-454b-b13d-e313c6455811",
+      "version": "a3f6b",
+      "reason": "original native extension unresolved"
+    },
+    {
+      "config": "aeon/3.8/web-mobile/assets/aeon-jackPot/config.1b78f.json",
+      "uuid": "6e978212-65ef-4b6e-896a-3c19ed837f32",
+      "version": "45619",
+      "reason": "original native extension unresolved"
+    },
+    {
+      "config": "aeon/3.8/web-mobile/assets/aeon-jackPot/config.1b78f.json",
+      "uuid": "6f21832a-1637-413e-afeb-ea3214d8722a",
+      "version": "bd8bb",
+      "reason": "original native extension unresolved"
+    },
+    {
+      "config": "aeon/3.8/web-mobile/assets/aeon-jackPot/config.1b78f.json",
+      "uuid": "708384aa-2ea2-4ea8-9745-571a2551d2f8",
+      "version": "7fe3b",
+      "reason": "original native extension unresolved"
+    },
+    {
+      "config": "aeon/3.8/web-mobile/assets/aeon-jackPot/config.1b78f.json",
+      "uuid": "739c9d77-533d-4df1-9b69-449f87e7fa9c",
+      "version": "310c2",
+      "reason": "original native extension unresolved"
+    },
+    {
+      "config": "aeon/3.8/web-mobile/assets/aeon-jackPot/config.1b78f.json",
+      "uuid": "74ac0eae-6b45-439b-95fb-951111f4f976",
+      "version": "c4bad",
+      "reason": "original native extension unresolved"
+    },
+    {
+      "config": "aeon/3.8/web-mobile/assets/aeon-jackPot/config.1b78f.json",
+      "uuid": "76abb915-2daa-409a-87a7-7b214f994a48",
+      "version": "498d7",
+      "reason": "original native extension unresolved"
+    },
+    {
+      "config": "aeon/3.8/web-mobile/assets/aeon-jackPot/config.1b78f.json",
+      "uuid": "7821d4eb-618f-48d1-b451-a44f12b5a6f2",
+      "version": "443cf",
+      "reason": "original native extension unresolved"
+    },
+    {
+      "config": "aeon/3.8/web-mobile/assets/aeon-jackPot/config.1b78f.json",
+      "uuid": "78c66a29-d349-4c00-aedd-44c1728537ad",
+      "version": "a7b4e",
+      "reason": "original native extension unresolved"
+    },
+    {
+      "config": "aeon/3.8/web-mobile/assets/aeon-jackPot/config.1b78f.json",
+      "uuid": "792067a3-20ff-44bd-81c9-45e75f66e9ae",
+      "version": "cea68",
+      "reason": "original native extension unresolved"
+    },
+    {
+      "config": "aeon/3.8/web-mobile/assets/aeon-jackPot/config.1b78f.json",
+      "uuid": "798275eb-c3f8-4001-8aba-4f48194368cf",
+      "version": "8ddb1",
+      "reason": "original native extension unresolved"
+    },
+    {
+      "config": "aeon/3.8/web-mobile/assets/aeon-jackPot/config.1b78f.json",
+      "uuid": "7aaf61a2-a29f-4c13-93a9-6c49286e12c5",
+      "version": "93f29",
+      "reason": "original native extension unresolved"
+    },
+    {
+      "config": "aeon/3.8/web-mobile/assets/aeon-jackPot/config.1b78f.json",
+      "uuid": "7d0b8d49-dda6-476c-819e-1ebd0d0bf54a",
+      "version": "7ccef",
+      "reason": "original native extension unresolved"
+    },
+    {
+      "config": "aeon/3.8/web-mobile/assets/aeon-jackPot/config.1b78f.json",
+      "uuid": "7d90c2b8-e7ff-4c24-b4da-6e78867c120e",
+      "version": "2141d",
+      "reason": "original native extension unresolved"
+    },
+    {
+      "config": "aeon/3.8/web-mobile/assets/aeon-jackPot/config.1b78f.json",
+      "uuid": "7f1d5f0d-99f1-460e-8bb3-667a24e6f060",
+      "version": "3fe52",
+      "reason": "original native extension unresolved"
+    },
+    {
+      "config": "aeon/3.8/web-mobile/assets/aeon-jackPot/config.1b78f.json",
+      "uuid": "805e761d-a47a-4a96-a17e-bf4fb1931735",
+      "version": "809d1",
+      "reason": "original native extension unresolved"
+    },
+    {
+      "config": "aeon/3.8/web-mobile/assets/aeon-jackPot/config.1b78f.json",
+      "uuid": "82544034-b0fa-4378-bb2b-ef6c22259b78",
+      "version": "a7b4e",
+      "reason": "original native extension unresolved"
+    },
+    {
+      "config": "aeon/3.8/web-mobile/assets/aeon-jackPot/config.1b78f.json",
+      "uuid": "8483622f-408b-405e-845c-14d612e048a8",
+      "version": "9fa3c",
+      "reason": "original native extension unresolved"
+    },
+    {
+      "config": "aeon/3.8/web-mobile/assets/aeon-jackPot/config.1b78f.json",
+      "uuid": "84b4c652-adea-4851-99c8-4e8e1ff23645",
+      "version": "9fa3c",
+      "reason": "original native extension unresolved"
+    },
+    {
+      "config": "aeon/3.8/web-mobile/assets/aeon-jackPot/config.1b78f.json",
+      "uuid": "89543347-a919-4fc8-9d63-b7d81170d34e",
+      "version": "500e7",
+      "reason": "original native extension unresolved"
+    },
+    {
+      "config": "aeon/3.8/web-mobile/assets/aeon-jackPot/config.1b78f.json",
+      "uuid": "8a9ac2a3-433f-4e1d-aeb4-15eec5bbe74e",
+      "version": "5af18",
+      "reason": "original native extension unresolved"
+    },
+    {
+      "config": "aeon/3.8/web-mobile/assets/aeon-jackPot/config.1b78f.json",
+      "uuid": "8b622a77-46dd-4f63-9e66-56a6c2f35b8d",
+      "version": "4852c",
+      "reason": "original native extension unresolved"
+    },
+    {
+      "config": "aeon/3.8/web-mobile/assets/aeon-jackPot/config.1b78f.json",
+      "uuid": "8c8f614f-5baa-4ac9-a0ae-303a4f603b4c",
+      "version": "4c40e",
+      "reason": "original native extension unresolved"
+    },
+    {
+      "config": "aeon/3.8/web-mobile/assets/aeon-jackPot/config.1b78f.json",
+      "uuid": "8f3b4ecc-032d-4407-b6f6-d8d1de38d56b",
+      "version": "ccede",
+      "reason": "original native extension unresolved"
+    },
+    {
+      "config": "aeon/3.8/web-mobile/assets/aeon-jackPot/config.1b78f.json",
+      "uuid": "901df0c7-55e1-4083-b5c3-552ecdde2afe",
+      "version": "4afcd",
+      "reason": "original native extension unresolved"
+    },
+    {
+      "config": "aeon/3.8/web-mobile/assets/aeon-jackPot/config.1b78f.json",
+      "uuid": "94fab104-5c29-4da7-b7cd-aca57a699828",
+      "version": "f84ad",
+      "reason": "original native extension unresolved"
+    },
+    {
+      "config": "aeon/3.8/web-mobile/assets/aeon-jackPot/config.1b78f.json",
+      "uuid": "96decda9-53ea-4059-bf6c-ca180918c3d3",
+      "version": "4d362",
+      "reason": "original native extension unresolved"
+    },
+    {
+      "config": "aeon/3.8/web-mobile/assets/aeon-jackPot/config.1b78f.json",
+      "uuid": "9767fba8-e18c-4bf2-b6e2-4152a90894fe",
+      "version": "13408",
+      "reason": "original native extension unresolved"
+    },
+    {
+      "config": "aeon/3.8/web-mobile/assets/aeon-jackPot/config.1b78f.json",
+      "uuid": "97bb1749-5539-4c10-9228-86ff5364e3c6",
+      "version": "1bf8e",
+      "reason": "original native extension unresolved"
+    },
+    {
+      "config": "aeon/3.8/web-mobile/assets/aeon-jackPot/config.1b78f.json",
+      "uuid": "9a633273-ceb3-410b-9a3a-5960b738561c",
+      "version": "6cdf1",
+      "reason": "original native extension unresolved"
+    },
+    {
+      "config": "aeon/3.8/web-mobile/assets/aeon-jackPot/config.1b78f.json",
+      "uuid": "9a843aba-d162-467e-8488-41e1ccac0ba2",
+      "version": "078aa",
+      "reason": "original native extension unresolved"
+    },
+    {
+      "config": "aeon/3.8/web-mobile/assets/aeon-jackPot/config.1b78f.json",
+      "uuid": "9bb7313b-06f4-4ca9-87ef-0594d292a202",
+      "version": "3fe52",
+      "reason": "original native extension unresolved"
+    },
+    {
+      "config": "aeon/3.8/web-mobile/assets/aeon-jackPot/config.1b78f.json",
+      "uuid": "9e736d15-86a2-40aa-828f-88d9981da369",
+      "version": "bc92e",
+      "reason": "original native extension unresolved"
+    },
+    {
+      "config": "aeon/3.8/web-mobile/assets/aeon-jackPot/config.1b78f.json",
+      "uuid": "9e7af547-8421-45fc-b865-2cc889814289",
+      "version": "bcd6f",
+      "reason": "original native extension unresolved"
+    },
+    {
+      "config": "aeon/3.8/web-mobile/assets/aeon-jackPot/config.1b78f.json",
+      "uuid": "a325513f-a2ae-4a76-bb17-bd31dbe08aca",
+      "version": "e68c5",
+      "reason": "original native extension unresolved"
+    },
+    {
+      "config": "aeon/3.8/web-mobile/assets/aeon-jackPot/config.1b78f.json",
+      "uuid": "a63ce672-aa64-44a1-8a89-c0935bbb10b8",
+      "version": "c4bad",
+      "reason": "original native extension unresolved"
+    },
+    {
+      "config": "aeon/3.8/web-mobile/assets/aeon-jackPot/config.1b78f.json",
+      "uuid": "a6c2147d-7207-4877-a46b-2b89bde51025",
+      "version": "d3c0b",
+      "reason": "original native extension unresolved"
+    },
+    {
+      "config": "aeon/3.8/web-mobile/assets/aeon-jackPot/config.1b78f.json",
+      "uuid": "a833db80-5b03-435f-8f65-bd9ced427ad7",
+      "version": "e2acc",
+      "reason": "original native extension unresolved"
+    },
+    {
+      "config": "aeon/3.8/web-mobile/assets/aeon-jackPot/config.1b78f.json",
+      "uuid": "aeb314ab-666a-490c-a0b8-f529e5adab13",
+      "version": "15e68",
+      "reason": "original native extension unresolved"
+    },
+    {
+      "config": "aeon/3.8/web-mobile/assets/aeon-jackPot/config.1b78f.json",
+      "uuid": "b04cc71c-0022-47fa-bf41-894d8c47ea1e",
+      "version": "85c55",
+      "reason": "original native extension unresolved"
+    },
+    {
+      "config": "aeon/3.8/web-mobile/assets/aeon-jackPot/config.1b78f.json",
+      "uuid": "b0a0556f-f338-4c44-a6f0-9734d154c616",
+      "version": "3fe52",
+      "reason": "original native extension unresolved"
+    },
+    {
+      "config": "aeon/3.8/web-mobile/assets/aeon-jackPot/config.1b78f.json",
+      "uuid": "b1094696-72c5-4abc-a5df-45bd2b2b0b5f",
+      "version": "ecdc9",
+      "reason": "original native extension unresolved"
+    },
+    {
+      "config": "aeon/3.8/web-mobile/assets/aeon-jackPot/config.1b78f.json",
+      "uuid": "b70a5efe-5ec9-448b-94f9-770cca456466",
+      "version": "ca150",
+      "reason": "original native extension unresolved"
+    },
+    {
+      "config": "aeon/3.8/web-mobile/assets/aeon-jackPot/config.1b78f.json",
+      "uuid": "bc4378d6-96b6-4697-bf63-1a91c68bd3ba",
+      "version": "8ab87",
+      "reason": "original native extension unresolved"
+    },
+    {
+      "config": "aeon/3.8/web-mobile/assets/aeon-jackPot/config.1b78f.json",
+      "uuid": "c0656718-d4ea-4977-b32b-4261015c5818",
+      "version": "e0fa9",
+      "reason": "original native extension unresolved"
+    },
+    {
+      "config": "aeon/3.8/web-mobile/assets/aeon-jackPot/config.1b78f.json",
+      "uuid": "c0a7ad8a-8e30-43b3-9d7a-4b8b74e8c211",
+      "version": "665ae",
+      "reason": "original native extension unresolved"
+    },
+    {
+      "config": "aeon/3.8/web-mobile/assets/aeon-jackPot/config.1b78f.json",
+      "uuid": "c18cc05b-a969-4601-8f84-b02343a8b944",
+      "version": "5f50c",
+      "reason": "original native extension unresolved"
+    },
+    {
+      "config": "aeon/3.8/web-mobile/assets/aeon-jackPot/config.1b78f.json",
+      "uuid": "c1b48243-72bd-485e-b595-f6eb0b22078f",
+      "version": "302e1",
+      "reason": "original native extension unresolved"
+    },
+    {
+      "config": "aeon/3.8/web-mobile/assets/aeon-jackPot/config.1b78f.json",
+      "uuid": "c4e8aa00-121f-40b7-b1b5-7e9d19e9459e",
+      "version": "76206",
+      "reason": "original native extension unresolved"
+    },
+    {
+      "config": "aeon/3.8/web-mobile/assets/aeon-jackPot/config.1b78f.json",
+      "uuid": "c97a44d3-3cc0-45ab-b421-ee71d1189d2f",
+      "version": "cea68",
+      "reason": "original native extension unresolved"
+    },
+    {
+      "config": "aeon/3.8/web-mobile/assets/aeon-jackPot/config.1b78f.json",
+      "uuid": "cb598d4f-f509-445b-aca2-6dd556ac09ff",
+      "version": "f0d02",
+      "reason": "original native extension unresolved"
+    },
+    {
+      "config": "aeon/3.8/web-mobile/assets/aeon-jackPot/config.1b78f.json",
+      "uuid": "cbec7cdf-5a99-4102-9452-1bff3dc0029f",
+      "version": "cea68",
+      "reason": "original native extension unresolved"
+    },
+    {
+      "config": "aeon/3.8/web-mobile/assets/aeon-jackPot/config.1b78f.json",
+      "uuid": "cc3ba728-3f58-4c5b-ae08-785cc47ad7d0",
+      "version": "3b11a",
+      "reason": "original native extension unresolved"
+    },
+    {
+      "config": "aeon/3.8/web-mobile/assets/aeon-jackPot/config.1b78f.json",
+      "uuid": "cdc3c49f-f295-4378-8ea2-330545baa867",
+      "version": "4d362",
+      "reason": "original native extension unresolved"
+    },
+    {
+      "config": "aeon/3.8/web-mobile/assets/aeon-jackPot/config.1b78f.json",
+      "uuid": "cf6058a3-f02b-4cc6-8c59-43ccd95ddcbc",
+      "version": "74995",
+      "reason": "original native extension unresolved"
+    },
+    {
+      "config": "aeon/3.8/web-mobile/assets/aeon-jackPot/config.1b78f.json",
+      "uuid": "d08737d3-6781-4730-a677-03db41cbac16",
+      "version": "5ba73",
+      "reason": "original native extension unresolved"
+    },
+    {
+      "config": "aeon/3.8/web-mobile/assets/aeon-jackPot/config.1b78f.json",
+      "uuid": "d558f3d6-53fb-41c6-b315-9e1be2706b9e",
+      "version": "36ad4",
+      "reason": "original native extension unresolved"
+    },
+    {
+      "config": "aeon/3.8/web-mobile/assets/aeon-jackPot/config.1b78f.json",
+      "uuid": "d671f945-8e8e-4371-9dc6-fe89dd02f210",
+      "version": "a54b1",
+      "reason": "original native extension unresolved"
+    },
+    {
+      "config": "aeon/3.8/web-mobile/assets/aeon-jackPot/config.1b78f.json",
+      "uuid": "db97054c-c90a-45ad-92d5-a387b6604f78",
+      "version": "da1a7",
+      "reason": "original native extension unresolved"
+    },
+    {
+      "config": "aeon/3.8/web-mobile/assets/aeon-jackPot/config.1b78f.json",
+      "uuid": "dc311009-b0bc-4dda-b517-e7f779d8b28a",
+      "version": "59de7",
+      "reason": "original native extension unresolved"
+    },
+    {
+      "config": "aeon/3.8/web-mobile/assets/aeon-jackPot/config.1b78f.json",
+      "uuid": "dc81010b-4ce6-498b-8da4-c3b9ccec2d82",
+      "version": "b32ba",
+      "reason": "original native extension unresolved"
+    },
+    {
+      "config": "aeon/3.8/web-mobile/assets/aeon-jackPot/config.1b78f.json",
+      "uuid": "df89ebff-03fe-4d7c-ab74-4f2a593922fb",
+      "version": "bcd6f",
+      "reason": "original native extension unresolved"
+    },
+    {
+      "config": "aeon/3.8/web-mobile/assets/aeon-jackPot/config.1b78f.json",
+      "uuid": "e16fe012-f5c5-4ef8-babf-510d2172a6f9",
+      "version": "9fa3c",
+      "reason": "original native extension unresolved"
+    },
+    {
+      "config": "aeon/3.8/web-mobile/assets/aeon-jackPot/config.1b78f.json",
+      "uuid": "e7cb1ae0-a7d7-41a2-999e-73e6062dff2b",
+      "version": "826a3",
+      "reason": "original native extension unresolved"
+    },
+    {
+      "config": "aeon/3.8/web-mobile/assets/aeon-jackPot/config.1b78f.json",
+      "uuid": "ea4642be-d4ee-40a1-8ad1-c24a343a96f8",
+      "version": "d25f0",
+      "reason": "original native extension unresolved"
+    },
+    {
+      "config": "aeon/3.8/web-mobile/assets/aeon-jackPot/config.1b78f.json",
+      "uuid": "ecec34fe-7567-46b8-85e8-086a8cc0ff7b",
+      "version": "1fcc9",
+      "reason": "original native extension unresolved"
+    },
+    {
+      "config": "aeon/3.8/web-mobile/assets/aeon-jackPot/config.1b78f.json",
+      "uuid": "ed35efc7-3bc3-4fc4-a64e-5ef05cc33d72",
+      "version": "27f7a",
+      "reason": "original native extension unresolved"
+    },
+    {
+      "config": "aeon/3.8/web-mobile/assets/aeon-jackPot/config.1b78f.json",
+      "uuid": "edb27b42-d9ec-4d6d-8979-25af7d4204cf",
+      "version": "346a6",
+      "reason": "original native extension unresolved"
+    },
+    {
+      "config": "aeon/3.8/web-mobile/assets/aeon-jackPot/config.1b78f.json",
+      "uuid": "ee7d5874-d39d-461c-8eff-b23545a70daa",
+      "version": "0fd7d",
+      "reason": "original native extension unresolved"
+    },
+    {
+      "config": "aeon/3.8/web-mobile/assets/aeon-jackPot/config.1b78f.json",
+      "uuid": "efad279f-1ec9-4489-8b8c-330a55e268f9",
+      "version": "f4636",
+      "reason": "original native extension unresolved"
+    },
+    {
+      "config": "aeon/3.8/web-mobile/assets/aeon-jackPot/config.1b78f.json",
+      "uuid": "efd2eac9-4eaf-4934-a121-2d689753b257",
+      "version": "4afcd",
+      "reason": "original native extension unresolved"
+    },
+    {
+      "config": "aeon/3.8/web-mobile/assets/aeon-jackPot/config.1b78f.json",
+      "uuid": "f3fa4b9e-a57e-404a-93bf-2e1d4b0cd3c5",
+      "version": "f9953",
+      "reason": "original native extension unresolved"
+    },
+    {
+      "config": "aeon/3.8/web-mobile/assets/aeon-jackPot/config.1b78f.json",
+      "uuid": "f4f6f053-8070-4df2-b4ba-2d5b4568e4c0",
+      "version": "e0fa9",
+      "reason": "original native extension unresolved"
+    },
+    {
+      "config": "aeon/3.8/web-mobile/assets/aeon-jackPot/config.1b78f.json",
+      "uuid": "f670abf0-23a1-412c-aa8e-aaa495bc6c02",
+      "version": "11e3a",
+      "reason": "original native extension unresolved"
+    },
+    {
+      "config": "aeon/3.8/web-mobile/assets/aeon-jackPot/config.1b78f.json",
+      "uuid": "f73d6084-f31f-4c76-a870-a908c92cd84e",
+      "version": "e2acc",
+      "reason": "original native extension unresolved"
+    },
+    {
+      "config": "aeon/3.8/web-mobile/assets/aeon-jackPot/config.1b78f.json",
+      "uuid": "fa16c379-a48c-4b6c-a93a-4e4969ee3d18",
+      "version": "9b361",
+      "reason": "original native extension unresolved"
+    },
+    {
+      "config": "aeon/3.8/web-mobile/assets/aeon-jackPot/config.1b78f.json",
+      "uuid": "fac10748-d3de-4a04-8c46-3e4edc724ad1",
+      "version": "ca150",
+      "reason": "original native extension unresolved"
+    },
+    {
+      "config": "aeon/3.8/web-mobile/assets/aeon-jackPot/config.1b78f.json",
+      "uuid": "fbba9f1f-7b56-4454-96b8-5dab5d5e2281",
+      "version": "6ceaa",
+      "reason": "original native extension unresolved"
+    },
+    {
+      "config": "aeon/3.8/web-mobile/assets/aeon-jackPot/config.1b78f.json",
+      "uuid": "fef37957-612a-4480-9b8f-b4070b7ad165",
+      "version": "21c7a",
+      "reason": "original native extension unresolved"
+    },
+    {
+      "config": "aeon/3.8/web-mobile/assets/aeon-mustHitBy/config.f08a5.json",
+      "uuid": "009053da-e0ca-4ff7-9fa2-a9be8d3c9ff2",
+      "version": "b32ba",
+      "reason": "original native extension unresolved"
+    },
+    {
+      "config": "aeon/3.8/web-mobile/assets/aeon-mustHitBy/config.f08a5.json",
+      "uuid": "0185d992-cc67-40cc-b54c-6f399f118204",
+      "version": "22def",
+      "reason": "original native extension unresolved"
+    },
+    {
+      "config": "aeon/3.8/web-mobile/assets/aeon-mustHitBy/config.f08a5.json",
+      "uuid": "02ccec23-010b-4332-8679-f88e181566d1",
+      "version": "15e68",
+      "reason": "original native extension unresolved"
+    },
+    {
+      "config": "aeon/3.8/web-mobile/assets/aeon-mustHitBy/config.f08a5.json",
+      "uuid": "038ee4af-84c4-4fbd-8431-5e8b045b0764",
+      "version": "e04b5",
+      "reason": "original native extension unresolved"
+    },
+    {
+      "config": "aeon/3.8/web-mobile/assets/aeon-mustHitBy/config.f08a5.json",
+      "uuid": "0b8d0b8b-fffa-49c1-ae4c-f032c324730e",
+      "version": "22b6f",
+      "reason": "original native extension unresolved"
+    },
+    {
+      "config": "aeon/3.8/web-mobile/assets/aeon-mustHitBy/config.f08a5.json",
+      "uuid": "0e4a94e5-2770-417b-ba90-158035e01311",
+      "version": "754fe",
+      "reason": "original native extension unresolved"
+    },
+    {
+      "config": "aeon/3.8/web-mobile/assets/aeon-mustHitBy/config.f08a5.json",
+      "uuid": "12289ecb2",
+      "version": "2462a",
+      "reason": "original native extension unresolved"
+    },
+    {
+      "config": "aeon/3.8/web-mobile/assets/aeon-mustHitBy/config.f08a5.json",
+      "uuid": "122f47e7d",
+      "version": "a2491",
+      "reason": "original native extension unresolved"
+    },
+    {
+      "config": "aeon/3.8/web-mobile/assets/aeon-mustHitBy/config.f08a5.json",
+      "uuid": "1244714e-806f-4bae-ba75-bd7b76a84280",
+      "version": "ba02e",
+      "reason": "original native extension unresolved"
+    },
+    {
+      "config": "aeon/3.8/web-mobile/assets/aeon-mustHitBy/config.f08a5.json",
+      "uuid": "124495a50",
+      "version": "4a07d",
+      "reason": "original native extension unresolved"
+    },
+    {
+      "config": "aeon/3.8/web-mobile/assets/aeon-mustHitBy/config.f08a5.json",
+      "uuid": "124822a48",
+      "version": "09175",
+      "reason": "original native extension unresolved"
+    },
+    {
+      "config": "aeon/3.8/web-mobile/assets/aeon-mustHitBy/config.f08a5.json",
+      "uuid": "1258b4c4-3bcf-4a75-ae94-3f4587320bd9",
+      "version": "665ae",
+      "reason": "original native extension unresolved"
+    },
+    {
+      "config": "aeon/3.8/web-mobile/assets/aeon-mustHitBy/config.f08a5.json",
+      "uuid": "126d20ec2",
+      "version": "c5d51",
+      "reason": "original native extension unresolved"
+    },
+    {
+      "config": "aeon/3.8/web-mobile/assets/aeon-mustHitBy/config.f08a5.json",
+      "uuid": "13ccaef40",
+      "version": "c8891",
+      "reason": "original native extension unresolved"
+    },
+    {
+      "config": "aeon/3.8/web-mobile/assets/aeon-mustHitBy/config.f08a5.json",
+      "uuid": "13da0e919",
+      "version": "66e1e",
+      "reason": "original native extension unresolved"
+    },
+    {
+      "config": "aeon/3.8/web-mobile/assets/aeon-mustHitBy/config.f08a5.json",
+      "uuid": "144b8e8e1",
+      "version": "e3f1f",
+      "reason": "original native extension unresolved"
+    },
+    {
+      "config": "aeon/3.8/web-mobile/assets/aeon-mustHitBy/config.f08a5.json",
+      "uuid": "14e32e00-5677-4a62-8b65-f127f7a9dbe1",
+      "version": "a5738",
+      "reason": "original native extension unresolved"
+    },
+    {
+      "config": "aeon/3.8/web-mobile/assets/aeon-mustHitBy/config.f08a5.json",
+      "uuid": "156759040",
+      "version": "62d5e",
+      "reason": "original native extension unresolved"
+    },
+    {
+      "config": "aeon/3.8/web-mobile/assets/aeon-mustHitBy/config.f08a5.json",
+      "uuid": "157c3e6ea",
+      "version": "6c085",
+      "reason": "original native extension unresolved"
+    },
+    {
+      "config": "aeon/3.8/web-mobile/assets/aeon-mustHitBy/config.f08a5.json",
+      "uuid": "159c25500",
+      "version": "0bccf",
+      "reason": "original native extension unresolved"
+    },
+    {
+      "config": "aeon/3.8/web-mobile/assets/aeon-mustHitBy/config.f08a5.json",
+      "uuid": "15e1b899d",
+      "version": "62d5e",
+      "reason": "original native extension unresolved"
+    },
+    {
+      "config": "aeon/3.8/web-mobile/assets/aeon-mustHitBy/config.f08a5.json",
+      "uuid": "162c238b0",
+      "version": "2ba84",
+      "reason": "original native extension unresolved"
+    },
+    {
+      "config": "aeon/3.8/web-mobile/assets/aeon-mustHitBy/config.f08a5.json",
+      "uuid": "1651fb967",
+      "version": "bf1fa",
+      "reason": "original native extension unresolved"
+    },
+    {
+      "config": "aeon/3.8/web-mobile/assets/aeon-mustHitBy/config.f08a5.json",
+      "uuid": "16ad46a7f",
+      "version": "6eb50",
+      "reason": "original native extension unresolved"
+    },
+    {
+      "config": "aeon/3.8/web-mobile/assets/aeon-mustHitBy/config.f08a5.json",
+      "uuid": "173a7e880",
+      "version": "630bd",
+      "reason": "original native extension unresolved"
+    },
+    {
+      "config": "aeon/3.8/web-mobile/assets/aeon-mustHitBy/config.f08a5.json",
+      "uuid": "1796dfe7f",
+      "version": "fff18",
+      "reason": "original native extension unresolved"
+    },
+    {
+      "config": "aeon/3.8/web-mobile/assets/aeon-mustHitBy/config.f08a5.json",
+      "uuid": "179bbe198",
+      "version": "472d0",
+      "reason": "original native extension unresolved"
+    },
+    {
+      "config": "aeon/3.8/web-mobile/assets/aeon-mustHitBy/config.f08a5.json",
+      "uuid": "17aabd400",
+      "version": "09175",
+      "reason": "original native extension unresolved"
+    },
+    {
+      "config": "aeon/3.8/web-mobile/assets/aeon-mustHitBy/config.f08a5.json",
+      "uuid": "17b0c5322",
+      "version": "809c7",
+      "reason": "original native extension unresolved"
+    },
+    {
+      "config": "aeon/3.8/web-mobile/assets/aeon-mustHitBy/config.f08a5.json",
+      "uuid": "17c9c6d7f",
+      "version": "4b0fb",
+      "reason": "original native extension unresolved"
+    },
+    {
+      "config": "aeon/3.8/web-mobile/assets/aeon-mustHitBy/config.f08a5.json",
+      "uuid": "17e427906",
+      "version": "62d5e",
+      "reason": "original native extension unresolved"
+    },
+    {
+      "config": "aeon/3.8/web-mobile/assets/aeon-mustHitBy/config.f08a5.json",
+      "uuid": "18b52ebbc",
+      "version": "d6044",
+      "reason": "original native extension unresolved"
+    },
+    {
+      "config": "aeon/3.8/web-mobile/assets/aeon-mustHitBy/config.f08a5.json",
+      "uuid": "18dbc729d",
+      "version": "35b9a",
+      "reason": "original native extension unresolved"
+    },
+    {
+      "config": "aeon/3.8/web-mobile/assets/aeon-mustHitBy/config.f08a5.json",
+      "uuid": "1933c7390",
+      "version": "115db",
+      "reason": "original native extension unresolved"
+    },
+    {
+      "config": "aeon/3.8/web-mobile/assets/aeon-mustHitBy/config.f08a5.json",
+      "uuid": "19657750-33fa-4b49-8036-77b8eb104727",
+      "version": "cb02b",
+      "reason": "original native extension unresolved"
+    },
+    {
+      "config": "aeon/3.8/web-mobile/assets/aeon-mustHitBy/config.f08a5.json",
+      "uuid": "1969a074d",
+      "version": "86564",
+      "reason": "original native extension unresolved"
+    },
+    {
+      "config": "aeon/3.8/web-mobile/assets/aeon-mustHitBy/config.f08a5.json",
+      "uuid": "1a0878831",
+      "version": "3ab1c",
+      "reason": "original native extension unresolved"
+    },
+    {
+      "config": "aeon/3.8/web-mobile/assets/aeon-mustHitBy/config.f08a5.json",
+      "uuid": "1a0c6e1c5",
+      "version": "3ab1c",
+      "reason": "original native extension unresolved"
+    },
+    {
+      "config": "aeon/3.8/web-mobile/assets/aeon-mustHitBy/config.f08a5.json",
+      "uuid": "1a332db44",
+      "version": "f4627",
+      "reason": "original native extension unresolved"
+    },
+    {
+      "config": "aeon/3.8/web-mobile/assets/aeon-mustHitBy/config.f08a5.json",
+      "uuid": "1a465de4f",
+      "version": "81dca",
+      "reason": "original native extension unresolved"
+    },
+    {
+      "config": "aeon/3.8/web-mobile/assets/aeon-mustHitBy/config.f08a5.json",
+      "uuid": "1c2e7f3f-fa88-40ca-b8fb-54dd0ac3e02a",
+      "version": "08b51",
+      "reason": "original native extension unresolved"
+    },
+    {
+      "config": "aeon/3.8/web-mobile/assets/aeon-mustHitBy/config.f08a5.json",
+      "uuid": "1ca004d5-2c2c-4d66-8b2a-bce3a97ccb3d",
+      "version": "c1fe8",
+      "reason": "original native extension unresolved"
+    },
+    {
+      "config": "aeon/3.8/web-mobile/assets/aeon-mustHitBy/config.f08a5.json",
+      "uuid": "1cb9c5d96",
+      "version": "58fdf",
+      "reason": "original native extension unresolved"
+    },
+    {
+      "config": "aeon/3.8/web-mobile/assets/aeon-mustHitBy/config.f08a5.json",
+      "uuid": "1d432e629",
+      "version": "6c51c",
+      "reason": "original native extension unresolved"
+    },
+    {
+      "config": "aeon/3.8/web-mobile/assets/aeon-mustHitBy/config.f08a5.json",
+      "uuid": "1e2cf81c-9a5a-443f-a1b9-42ddaff043f8",
+      "version": "875b6",
+      "reason": "original native extension unresolved"
+    },
+    {
+      "config": "aeon/3.8/web-mobile/assets/aeon-mustHitBy/config.f08a5.json",
+      "uuid": "1e661bd76",
+      "version": "f3eb8",
+      "reason": "original native extension unresolved"
+    },
+    {
+      "config": "aeon/3.8/web-mobile/assets/aeon-mustHitBy/config.f08a5.json",
+      "uuid": "1f0af3940",
+      "version": "c46cf",
+      "reason": "original native extension unresolved"
+    },
+    {
+      "config": "aeon/3.8/web-mobile/assets/aeon-mustHitBy/config.f08a5.json",
+      "uuid": "21adfebf-806a-4c96-86c0-79d3c6b6f03f",
+      "version": "553ba",
+      "reason": "original native extension unresolved"
+    },
+    {
+      "config": "aeon/3.8/web-mobile/assets/aeon-mustHitBy/config.f08a5.json",
+      "uuid": "246e7bac-9724-413b-b716-81fe7014dc2d",
+      "version": "85c55",
+      "reason": "original native extension unresolved"
+    },
+    {
+      "config": "aeon/3.8/web-mobile/assets/aeon-mustHitBy/config.f08a5.json",
+      "uuid": "250d2166-04d3-4bdd-b38a-f9b855145b45",
+      "version": "cea68",
+      "reason": "original native extension unresolved"
+    },
+    {
+      "config": "aeon/3.8/web-mobile/assets/aeon-mustHitBy/config.f08a5.json",
+      "uuid": "25b9eb2c-0544-4420-9fb6-2123628097a7",
+      "version": "87ae7",
+      "reason": "original native extension unresolved"
+    },
+    {
+      "config": "aeon/3.8/web-mobile/assets/aeon-mustHitBy/config.f08a5.json",
+      "uuid": "26680964-c9a8-4c9c-9b69-00f33dfc596c",
+      "version": "ada79",
+      "reason": "original native extension unresolved"
+    },
+    {
+      "config": "aeon/3.8/web-mobile/assets/aeon-mustHitBy/config.f08a5.json",
+      "uuid": "2939b9b8-1448-41c3-9c12-ba6b16167394",
+      "version": "99f54",
+      "reason": "original native extension unresolved"
+    },
+    {
+      "config": "aeon/3.8/web-mobile/assets/aeon-mustHitBy/config.f08a5.json",
+      "uuid": "302a2266-cb30-4bb5-8b36-7564db32590e",
+      "version": "b248c",
+      "reason": "original native extension unresolved"
+    },
+    {
+      "config": "aeon/3.8/web-mobile/assets/aeon-mustHitBy/config.f08a5.json",
+      "uuid": "308454d2-7e6f-4c8d-8f5a-9c01c393fbff",
+      "version": "ca1b1",
+      "reason": "original native extension unresolved"
+    },
+    {
+      "config": "aeon/3.8/web-mobile/assets/aeon-mustHitBy/config.f08a5.json",
+      "uuid": "345316e7-d805-41bd-94c7-78bf17751da9",
+      "version": "8b11f",
+      "reason": "original native extension unresolved"
+    },
+    {
+      "config": "aeon/3.8/web-mobile/assets/aeon-mustHitBy/config.f08a5.json",
+      "uuid": "347d6693-f9ea-4559-ab40-d9b1752ef3ab",
+      "version": "f7ec6",
+      "reason": "original native extension unresolved"
+    },
+    {
+      "config": "aeon/3.8/web-mobile/assets/aeon-mustHitBy/config.f08a5.json",
+      "uuid": "3cde54d9-8626-40ae-960e-d5e7146ea7db",
+      "version": "45619",
+      "reason": "original native extension unresolved"
+    },
+    {
+      "config": "aeon/3.8/web-mobile/assets/aeon-mustHitBy/config.f08a5.json",
+      "uuid": "3dfe3ffc-7086-4a1d-aff2-16c921ee452a",
+      "version": "7fa02",
+      "reason": "original native extension unresolved"
+    },
+    {
+      "config": "aeon/3.8/web-mobile/assets/aeon-mustHitBy/config.f08a5.json",
+      "uuid": "3f5affac-e030-4d92-9991-82ef5076d346",
+      "version": "ada79",
+      "reason": "original native extension unresolved"
+    },
+    {
+      "config": "aeon/3.8/web-mobile/assets/aeon-mustHitBy/config.f08a5.json",
+      "uuid": "40b612ae-6b95-4450-81fa-36be2be842d9",
+      "version": "553ba",
+      "reason": "original native extension unresolved"
+    },
+    {
+      "config": "aeon/3.8/web-mobile/assets/aeon-mustHitBy/config.f08a5.json",
+      "uuid": "422250c7-3738-4018-9e6b-d0ca6a9caa7d",
+      "version": "b248c",
+      "reason": "original native extension unresolved"
+    },
+    {
+      "config": "aeon/3.8/web-mobile/assets/aeon-mustHitBy/config.f08a5.json",
+      "uuid": "43463891-694e-4c5b-a9ab-c75c9a3e2e1e",
+      "version": "67608",
+      "reason": "original native extension unresolved"
+    },
+    {
+      "config": "aeon/3.8/web-mobile/assets/aeon-mustHitBy/config.f08a5.json",
+      "uuid": "45756c17-4b34-470b-9fa5-8fc506318d36",
+      "version": "5c991",
+      "reason": "original native extension unresolved"
+    },
+    {
+      "config": "aeon/3.8/web-mobile/assets/aeon-mustHitBy/config.f08a5.json",
+      "uuid": "471dd9b1-ce6c-4d95-8496-491ed6568001",
+      "version": "f079d",
+      "reason": "original native extension unresolved"
+    },
+    {
+      "config": "aeon/3.8/web-mobile/assets/aeon-mustHitBy/config.f08a5.json",
+      "uuid": "4838baa4-2dd5-4878-ac22-a4b5f1dc2793",
+      "version": "08b51",
+      "reason": "original native extension unresolved"
+    },
+    {
+      "config": "aeon/3.8/web-mobile/assets/aeon-mustHitBy/config.f08a5.json",
+      "uuid": "4aef7cd1-279a-4201-97e7-9839fb23e153",
+      "version": "f079d",
+      "reason": "original native extension unresolved"
+    },
+    {
+      "config": "aeon/3.8/web-mobile/assets/aeon-mustHitBy/config.f08a5.json",
+      "uuid": "4d74258f-922d-43ba-8532-9b39e4f111fe",
+      "version": "cb02b",
+      "reason": "original native extension unresolved"
+    },
+    {
+      "config": "aeon/3.8/web-mobile/assets/aeon-mustHitBy/config.f08a5.json",
+      "uuid": "4d9ac899-d21b-4e79-adbc-882459430144",
+      "version": "005b1",
+      "reason": "original native extension unresolved"
+    },
+    {
+      "config": "aeon/3.8/web-mobile/assets/aeon-mustHitBy/config.f08a5.json",
+      "uuid": "512c56a0-5214-4324-ba3a-8144807e450a",
+      "version": "c50fb",
+      "reason": "original native extension unresolved"
+    },
+    {
+      "config": "aeon/3.8/web-mobile/assets/aeon-mustHitBy/config.f08a5.json",
+      "uuid": "53c6d5b3-61c6-4176-94f4-d3f62c373f54",
+      "version": "875b6",
+      "reason": "original native extension unresolved"
+    },
+    {
+      "config": "aeon/3.8/web-mobile/assets/aeon-mustHitBy/config.f08a5.json",
+      "uuid": "54eb4a6a-f511-4dd7-8e2e-1e383e2ed3c5",
+      "version": "570a6",
+      "reason": "original native extension unresolved"
+    },
+    {
+      "config": "aeon/3.8/web-mobile/assets/aeon-mustHitBy/config.f08a5.json",
+      "uuid": "55748ad1-0a80-462e-aaa2-80f3375fc09a",
+      "version": "43573",
+      "reason": "original native extension unresolved"
+    },
+    {
+      "config": "aeon/3.8/web-mobile/assets/aeon-mustHitBy/config.f08a5.json",
+      "uuid": "568d7249-14f5-4d0b-95b4-fcd714d78e80",
+      "version": "67608",
+      "reason": "original native extension unresolved"
+    },
+    {
+      "config": "aeon/3.8/web-mobile/assets/aeon-mustHitBy/config.f08a5.json",
+      "uuid": "57359c92-1a7a-496a-8e9f-bad05492a064",
+      "version": "22def",
+      "reason": "original native extension unresolved"
+    },
+    {
+      "config": "aeon/3.8/web-mobile/assets/aeon-mustHitBy/config.f08a5.json",
+      "uuid": "58ea95c6-ac56-4799-b920-90a2feabed3a",
+      "version": "cdbc9",
+      "reason": "original native extension unresolved"
+    },
+    {
+      "config": "aeon/3.8/web-mobile/assets/aeon-mustHitBy/config.f08a5.json",
+      "uuid": "59314637-a936-440d-8bc0-c92c89bfbbff",
+      "version": "bb108",
+      "reason": "original native extension unresolved"
+    },
+    {
+      "config": "aeon/3.8/web-mobile/assets/aeon-mustHitBy/config.f08a5.json",
+      "uuid": "5e6db9a1-a55d-4ca5-977e-799500e72032",
+      "version": "332e1",
+      "reason": "original native extension unresolved"
+    },
+    {
+      "config": "aeon/3.8/web-mobile/assets/aeon-mustHitBy/config.f08a5.json",
+      "uuid": "6240c856-9d15-436a-be82-88cb9b07ff2f",
+      "version": "ca150",
+      "reason": "original native extension unresolved"
+    },
+    {
+      "config": "aeon/3.8/web-mobile/assets/aeon-mustHitBy/config.f08a5.json",
+      "uuid": "62908b37-3237-4eb8-85bb-b73743bbfc93",
+      "version": "005b1",
+      "reason": "original native extension unresolved"
+    },
+    {
+      "config": "aeon/3.8/web-mobile/assets/aeon-mustHitBy/config.f08a5.json",
+      "uuid": "66784129-5f1d-4411-9bc4-ccadc2d1358b",
+      "version": "a5738",
+      "reason": "original native extension unresolved"
+    },
+    {
+      "config": "aeon/3.8/web-mobile/assets/aeon-mustHitBy/config.f08a5.json",
+      "uuid": "67641989-a4b0-41fb-97d0-ffe513f3edf4",
+      "version": "7fa02",
+      "reason": "original native extension unresolved"
+    },
+    {
+      "config": "aeon/3.8/web-mobile/assets/aeon-mustHitBy/config.f08a5.json",
+      "uuid": "69c9997c-2124-4757-9181-aa18fe9372f7",
+      "version": "3b11a",
+      "reason": "original native extension unresolved"
+    },
+    {
+      "config": "aeon/3.8/web-mobile/assets/aeon-mustHitBy/config.f08a5.json",
+      "uuid": "6c4e95e4-facf-45c4-a7b7-6ededaacc6c6",
+      "version": "005b1",
+      "reason": "original native extension unresolved"
+    },
+    {
+      "config": "aeon/3.8/web-mobile/assets/aeon-mustHitBy/config.f08a5.json",
+      "uuid": "72132c72-eb44-4812-8e5e-35a2af0a528b",
+      "version": "52bc3",
+      "reason": "original native extension unresolved"
+    },
+    {
+      "config": "aeon/3.8/web-mobile/assets/aeon-mustHitBy/config.f08a5.json",
+      "uuid": "724f8532-1a86-47bd-bcd7-864a94cf1bb6",
+      "version": "08b51",
+      "reason": "original native extension unresolved"
+    },
+    {
+      "config": "aeon/3.8/web-mobile/assets/aeon-mustHitBy/config.f08a5.json",
+      "uuid": "73916956-c1f3-4884-ae73-55b501273009",
+      "version": "cdbc9",
+      "reason": "original native extension unresolved"
+    },
+    {
+      "config": "aeon/3.8/web-mobile/assets/aeon-mustHitBy/config.f08a5.json",
+      "uuid": "749b2cc9-fcf1-440a-bf83-75800c230dbf",
+      "version": "6ceaa",
+      "reason": "original native extension unresolved"
+    },
+    {
+      "config": "aeon/3.8/web-mobile/assets/aeon-mustHitBy/config.f08a5.json",
+      "uuid": "77853ee5-1f0d-43f9-8020-f90cfb015f4e",
+      "version": "78916",
+      "reason": "original native extension unresolved"
+    },
+    {
+      "config": "aeon/3.8/web-mobile/assets/aeon-mustHitBy/config.f08a5.json",
+      "uuid": "78cabac9-ce6a-4579-86da-acb0d48ed98d",
+      "version": "9b361",
+      "reason": "original native extension unresolved"
+    },
+    {
+      "config": "aeon/3.8/web-mobile/assets/aeon-mustHitBy/config.f08a5.json",
+      "uuid": "78e5366c-1b72-4ef6-b068-e632b35a9fe7",
+      "version": "cbb12",
+      "reason": "original native extension unresolved"
+    },
+    {
+      "config": "aeon/3.8/web-mobile/assets/aeon-mustHitBy/config.f08a5.json",
+      "uuid": "7bf2e301-a73a-45df-9856-71bf7568014d",
+      "version": "f079d",
+      "reason": "original native extension unresolved"
+    },
+    {
+      "config": "aeon/3.8/web-mobile/assets/aeon-mustHitBy/config.f08a5.json",
+      "uuid": "7cbec157-a4b9-4018-a1c8-f0c2f95f7a86",
+      "version": "ca150",
+      "reason": "original native extension unresolved"
+    },
+    {
+      "config": "aeon/3.8/web-mobile/assets/aeon-mustHitBy/config.f08a5.json",
+      "uuid": "7d7ca88e-b60f-4332-a099-b332583aafdb",
+      "version": "875b6",
+      "reason": "original native extension unresolved"
+    },
+    {
+      "config": "aeon/3.8/web-mobile/assets/aeon-mustHitBy/config.f08a5.json",
+      "uuid": "80ae1489-a5e5-4250-aa9b-ebec79bf9f8a",
+      "version": "61d8d",
+      "reason": "original native extension unresolved"
+    },
+    {
+      "config": "aeon/3.8/web-mobile/assets/aeon-mustHitBy/config.f08a5.json",
+      "uuid": "81ecd4c1-4136-46af-87c4-3fb8d80e8a9c",
+      "version": "57350",
+      "reason": "original native extension unresolved"
+    },
+    {
+      "config": "aeon/3.8/web-mobile/assets/aeon-mustHitBy/config.f08a5.json",
+      "uuid": "82529bc3-e4fc-43c6-bff3-a2875fc07401",
+      "version": "cea68",
+      "reason": "original native extension unresolved"
+    },
+    {
+      "config": "aeon/3.8/web-mobile/assets/aeon-mustHitBy/config.f08a5.json",
+      "uuid": "855a3546-fc38-4227-ba5f-2f23d17dad81",
+      "version": "2c16f",
+      "reason": "original native extension unresolved"
+    },
+    {
+      "config": "aeon/3.8/web-mobile/assets/aeon-mustHitBy/config.f08a5.json",
+      "uuid": "8875f0a2-de64-47dc-b08f-09714fae272e",
+      "version": "553ba",
+      "reason": "original native extension unresolved"
+    },
+    {
+      "config": "aeon/3.8/web-mobile/assets/aeon-mustHitBy/config.f08a5.json",
+      "uuid": "8a2cc447-0616-41f3-b038-2a9fb5d85bd4",
+      "version": "2c16f",
+      "reason": "original native extension unresolved"
+    },
+    {
+      "config": "aeon/3.8/web-mobile/assets/aeon-mustHitBy/config.f08a5.json",
+      "uuid": "8ad88293-82fd-4806-870d-af767fee3e8e",
+      "version": "5c991",
+      "reason": "original native extension unresolved"
+    },
+    {
+      "config": "aeon/3.8/web-mobile/assets/aeon-mustHitBy/config.f08a5.json",
+      "uuid": "8bacf30b-b96f-423f-94c0-5059d3013f02",
+      "version": "9fa3c",
+      "reason": "original native extension unresolved"
+    },
+    {
+      "config": "aeon/3.8/web-mobile/assets/aeon-mustHitBy/config.f08a5.json",
+      "uuid": "90219185-b765-4888-86c9-4012a483607c",
+      "version": "8b11f",
+      "reason": "original native extension unresolved"
+    },
+    {
+      "config": "aeon/3.8/web-mobile/assets/aeon-mustHitBy/config.f08a5.json",
+      "uuid": "974934bc-ac07-4058-a84c-def6a9e65545",
+      "version": "d9a23",
+      "reason": "original native extension unresolved"
+    },
+    {
+      "config": "aeon/3.8/web-mobile/assets/aeon-mustHitBy/config.f08a5.json",
+      "uuid": "99089f59-5398-4bae-a865-47f83aca72d2",
+      "version": "cdbc9",
+      "reason": "original native extension unresolved"
+    },
+    {
+      "config": "aeon/3.8/web-mobile/assets/aeon-mustHitBy/config.f08a5.json",
+      "uuid": "9917ca54-e63a-4b03-9445-fc3545272011",
+      "version": "754fe",
+      "reason": "original native extension unresolved"
+    },
+    {
+      "config": "aeon/3.8/web-mobile/assets/aeon-mustHitBy/config.f08a5.json",
+      "uuid": "99a265de-053f-459f-9dbf-324c1a162575",
+      "version": "cb02b",
+      "reason": "original native extension unresolved"
+    },
+    {
+      "config": "aeon/3.8/web-mobile/assets/aeon-mustHitBy/config.f08a5.json",
+      "uuid": "9e482ef2-d87d-4e35-8d64-87a5f163509e",
+      "version": "43573",
+      "reason": "original native extension unresolved"
+    },
+    {
+      "config": "aeon/3.8/web-mobile/assets/aeon-mustHitBy/config.f08a5.json",
+      "uuid": "9f010b66-3b10-4563-83ae-8c5885542c8f",
+      "version": "a5738",
+      "reason": "original native extension unresolved"
+    },
+    {
+      "config": "aeon/3.8/web-mobile/assets/aeon-mustHitBy/config.f08a5.json",
+      "uuid": "a17de53a-0051-497e-a833-17da513c97e6",
+      "version": "93f29",
+      "reason": "original native extension unresolved"
+    },
+    {
+      "config": "aeon/3.8/web-mobile/assets/aeon-mustHitBy/config.f08a5.json",
+      "uuid": "a380cb6a-615d-4ff1-806c-3afc46eb7393",
+      "version": "40a1a",
+      "reason": "original native extension unresolved"
+    },
+    {
+      "config": "aeon/3.8/web-mobile/assets/aeon-mustHitBy/config.f08a5.json",
+      "uuid": "a688b2df-2650-4bf8-ac65-8ea654ece4f0",
+      "version": "1fcc9",
+      "reason": "original native extension unresolved"
+    },
+    {
+      "config": "aeon/3.8/web-mobile/assets/aeon-mustHitBy/config.f08a5.json",
+      "uuid": "a90469e3-ddc6-44e4-9920-f223a318cca1",
+      "version": "c1fe8",
+      "reason": "original native extension unresolved"
+    },
+    {
+      "config": "aeon/3.8/web-mobile/assets/aeon-mustHitBy/config.f08a5.json",
+      "uuid": "aa19f3e8-6b40-4aba-beda-4018011856ef",
+      "version": "ccead",
+      "reason": "original native extension unresolved"
+    },
+    {
+      "config": "aeon/3.8/web-mobile/assets/aeon-mustHitBy/config.f08a5.json",
+      "uuid": "ad918e8a-08a3-4d83-97a5-b1640fe6a3f0",
+      "version": "b1273",
+      "reason": "original native extension unresolved"
+    },
+    {
+      "config": "aeon/3.8/web-mobile/assets/aeon-mustHitBy/config.f08a5.json",
+      "uuid": "b4c6d5ac-7cee-4cf3-b871-255bd5b00d0f",
+      "version": "1fcc9",
+      "reason": "original native extension unresolved"
+    },
+    {
+      "config": "aeon/3.8/web-mobile/assets/aeon-mustHitBy/config.f08a5.json",
+      "uuid": "b6bc23be-da4a-427d-863f-7ee3ded6a6be",
+      "version": "754fe",
+      "reason": "original native extension unresolved"
+    },
+    {
+      "config": "aeon/3.8/web-mobile/assets/aeon-mustHitBy/config.f08a5.json",
+      "uuid": "b8af3fbd-db55-4411-bc33-e8fdd65aeb3b",
+      "version": "22def",
+      "reason": "original native extension unresolved"
+    },
+    {
+      "config": "aeon/3.8/web-mobile/assets/aeon-mustHitBy/config.f08a5.json",
+      "uuid": "c05432de-a816-40ba-bd51-cd05b46b5c4d",
+      "version": "1bf8e",
+      "reason": "original native extension unresolved"
+    },
+    {
+      "config": "aeon/3.8/web-mobile/assets/aeon-mustHitBy/config.f08a5.json",
+      "uuid": "c399e815-41fa-4fa1-9f24-70fac4b4494a",
+      "version": "67608",
+      "reason": "original native extension unresolved"
+    },
+    {
+      "config": "aeon/3.8/web-mobile/assets/aeon-mustHitBy/config.f08a5.json",
+      "uuid": "c45fa756-edfc-4030-a31f-d4da8735792e",
+      "version": "a5f43",
+      "reason": "original native extension unresolved"
+    },
+    {
+      "config": "aeon/3.8/web-mobile/assets/aeon-mustHitBy/config.f08a5.json",
+      "uuid": "c6a3d461-6dd3-493a-bfdd-64c075b4aa46",
+      "version": "85c55",
+      "reason": "original native extension unresolved"
+    },
+    {
+      "config": "aeon/3.8/web-mobile/assets/aeon-mustHitBy/config.f08a5.json",
+      "uuid": "cf928e79-7b97-4f4d-a8bf-4297b2f826a1",
+      "version": "346a6",
+      "reason": "original native extension unresolved"
+    },
+    {
+      "config": "aeon/3.8/web-mobile/assets/aeon-mustHitBy/config.f08a5.json",
+      "uuid": "d2e944e9-18bf-43c2-9547-63249b39e485",
+      "version": "cbb12",
+      "reason": "original native extension unresolved"
+    },
+    {
+      "config": "aeon/3.8/web-mobile/assets/aeon-mustHitBy/config.f08a5.json",
+      "uuid": "ddc77cea-2ca6-43f7-8087-042577a60ef3",
+      "version": "ada79",
+      "reason": "original native extension unresolved"
+    },
+    {
+      "config": "aeon/3.8/web-mobile/assets/aeon-mustHitBy/config.f08a5.json",
+      "uuid": "dfdd2703-d9e9-4fc9-a9f3-1792e1664b8b",
+      "version": "b248c",
+      "reason": "original native extension unresolved"
+    },
+    {
+      "config": "aeon/3.8/web-mobile/assets/aeon-mustHitBy/config.f08a5.json",
+      "uuid": "e22e0305-8b72-4030-aa32-2add21f33aac",
+      "version": "0fd7d",
+      "reason": "original native extension unresolved"
+    },
+    {
+      "config": "aeon/3.8/web-mobile/assets/aeon-mustHitBy/config.f08a5.json",
+      "uuid": "e6051478-ec73-4ae3-9434-b558dc9a55de",
+      "version": "83925",
+      "reason": "original native extension unresolved"
+    },
+    {
+      "config": "aeon/3.8/web-mobile/assets/aeon-mustHitBy/config.f08a5.json",
+      "uuid": "e62dcf55-aa21-4816-a27d-a7ad802ef6a9",
+      "version": "ca150",
+      "reason": "original native extension unresolved"
+    },
+    {
+      "config": "aeon/3.8/web-mobile/assets/aeon-mustHitBy/config.f08a5.json",
+      "uuid": "e81c918a-1da4-4e7e-86b8-8d7e84b51e8e",
+      "version": "99f54",
+      "reason": "original native extension unresolved"
+    },
+    {
+      "config": "aeon/3.8/web-mobile/assets/aeon-mustHitBy/config.f08a5.json",
+      "uuid": "eab3adc9-061b-48b8-bf3a-f9cd6cada2fb",
+      "version": "17e14",
+      "reason": "original native extension unresolved"
+    },
+    {
+      "config": "aeon/3.8/web-mobile/assets/aeon-mustHitBy/config.f08a5.json",
+      "uuid": "eb592494-1102-4260-bd6b-75f0a76b9e48",
+      "version": "83925",
+      "reason": "original native extension unresolved"
+    },
+    {
+      "config": "aeon/3.8/web-mobile/assets/aeon-mustHitBy/config.f08a5.json",
+      "uuid": "eba41a1d-30cb-4be6-a3f1-0a5fb9eaa47d",
+      "version": "9fa3c",
+      "reason": "original native extension unresolved"
+    },
+    {
+      "config": "aeon/3.8/web-mobile/assets/aeon-mustHitBy/config.f08a5.json",
+      "uuid": "ebb4e224-652f-48e1-8334-7d0015bfd61f",
+      "version": "ef434",
+      "reason": "original native extension unresolved"
+    },
+    {
+      "config": "aeon/3.8/web-mobile/assets/aeon-mustHitBy/config.f08a5.json",
+      "uuid": "ecfb6b84-08e4-4a96-89c9-e73f0e6e3382",
+      "version": "a1af3",
+      "reason": "original native extension unresolved"
+    },
+    {
+      "config": "aeon/3.8/web-mobile/assets/aeon-mustHitBy/config.f08a5.json",
+      "uuid": "f04dc2b5-acce-4af5-a89d-3847a197cd21",
+      "version": "c1fe8",
+      "reason": "original native extension unresolved"
+    },
+    {
+      "config": "aeon/3.8/web-mobile/assets/aeon-mustHitBy/config.f08a5.json",
+      "uuid": "f796d6b8-8987-4e43-aad2-ffbf9baed916",
+      "version": "9fa3c",
+      "reason": "original native extension unresolved"
+    },
+    {
+      "config": "aeon/3.8/web-mobile/assets/aeon-mustHitBy/config.f08a5.json",
+      "uuid": "f7cd0ec2-fb84-4cbd-8c6d-381b72a53f79",
+      "version": "1fa8d",
+      "reason": "original native extension unresolved"
+    },
+    {
+      "config": "aeon/3.8/web-mobile/assets/aeon-mustHitBy/config.f08a5.json",
+      "uuid": "f81c519a-a45d-42cb-aa4c-94aa8702afa1",
+      "version": "cbb12",
+      "reason": "original native extension unresolved"
+    },
+    {
+      "config": "aeon/3.8/web-mobile/assets/aeon-mustHitBy/config.f08a5.json",
+      "uuid": "fac3af41-0a80-4efe-b622-a91f2cde8ade",
+      "version": "cea68",
+      "reason": "original native extension unresolved"
+    },
+    {
+      "config": "aeon/3.8/web-mobile/assets/aeon-notification/config.2dc32.json",
+      "uuid": "01315619-c64d-4c78-b555-f6dd758e288d",
+      "version": "aea19",
+      "reason": "original native extension unresolved"
+    },
+    {
+      "config": "aeon/3.8/web-mobile/assets/aeon-notification/config.2dc32.json",
+      "uuid": "13e00d79a",
+      "version": "52076",
+      "reason": "original native extension unresolved"
+    },
+    {
+      "config": "aeon/3.8/web-mobile/assets/aeon-notification/config.2dc32.json",
+      "uuid": "33152549-f309-4695-b5de-b866b6118275",
+      "version": "21b77",
+      "reason": "original native extension unresolved"
+    },
+    {
+      "config": "aeon/3.8/web-mobile/assets/aeon-notification/config.2dc32.json",
+      "uuid": "7a753020-8af2-423b-93e5-20535986746e",
+      "version": "b78a3",
+      "reason": "original native extension unresolved"
+    },
+    {
+      "config": "aeon/3.8/web-mobile/assets/aeon-notification/config.2dc32.json",
+      "uuid": "ca6c5509-3b9d-46dd-aa33-ca271ff448f0",
+      "version": "e3de8",
+      "reason": "original native extension unresolved"
+    },
+    {
+      "config": "aeon/3.8/web-mobile/assets/aeon-script/config.13bc5.json",
+      "uuid": "0ee42f56-7e81-43b4-99fd-f9368988ae17",
+      "version": "fb53d",
+      "reason": "original native extension unresolved"
+    },
+    {
+      "config": "aeon/3.8/web-mobile/assets/aeon-script/config.13bc5.json",
+      "uuid": "4abd0a71-78f8-45e6-b7fd-f673d7372a14",
+      "version": "b8a57",
+      "reason": "original native extension unresolved"
+    },
+    {
+      "config": "aeon/3.8/web-mobile/assets/aeon-script/config.13bc5.json",
+      "uuid": "6d8e8028-acd1-4838-8370-e914d8b656a8",
+      "version": "fb965",
+      "reason": "original native extension unresolved"
+    },
+    {
+      "config": "aeon/3.8/web-mobile/assets/aeon-script/config.13bc5.json",
+      "uuid": "8e20518b-bda9-4a4e-8d92-bc21b2f9c804",
+      "version": "0f984",
+      "reason": "original native extension unresolved"
+    },
+    {
+      "config": "aeon/3.8/web-mobile/assets/aeon-script/config.13bc5.json",
+      "uuid": "ca99abda-acbe-4f0f-a908-de6150f5be67",
+      "version": "6faaf",
+      "reason": "original native extension unresolved"
+    },
+    {
+      "config": "aeon/3.8/web-mobile/assets/aeon-script/config.13bc5.json",
+      "uuid": "e6f6cfdc-19ab-4aaa-8a43-0ab36f795b7e",
+      "version": "0c35f",
+      "reason": "original native extension unresolved"
+    }
+  ]
+}

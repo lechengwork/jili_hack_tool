@@ -23,6 +23,7 @@ class Client:
   assert envelope.get(3,0)==typ
   return envelope.get(7,0),envelope.get(5,b'')
 def run(source):
+ (HERE/'replay').mkdir(parents=True,exist_ok=True)
  with tempfile.TemporaryDirectory(prefix='jili644-replay-') as directory:
   temporary=Path(directory);math=temporary/'math';shutil.copytree(HERE/'math',math)
   with socket.socket() as sock:sock.bind(('127.0.0.1',0));port=sock.getsockname()[1]
@@ -39,7 +40,12 @@ def run(source):
    else:raise RuntimeError('Replay startup timeout')
    with urllib.request.urlopen(urllib.request.Request(base+'/sso-login.api',data=b'{}')) as response:
     sso=json.load(response);assert sso['token']=='0'*40 and sso['profile']['account']=='local-replay-644'
-   client=Client(base);init=next(r for r in ROWS if r['type']==1);assert client.request(1,bytes.fromhex(init['action_hex']))==(init['ret'],bytes.fromhex(init['raw_hex']))
+   from crypto_compat import patch
+   original=(HERE/'analysis/replay-refresh-21c8e/transport-original.wasm').read_bytes()
+   with urllib.request.urlopen(urllib.request.Request(base+'/__replay_crypto.wasm',data=original))as response:assert response.read()==patch(original)[0]
+   client=Client(base);inits={r['action_hex']:r for r in ROWS if r['type']==1}
+   for action,init in inits.items():assert client.request(1,bytes.fromhex(action))==(init['ret'],bytes.fromhex(init['raw_hex']))
+   latest=[r for r in ROWS if r['type']==1][-1];assert client.request(1,b'\x0a\x00')==(latest['ret'],bytes.fromhex(latest['raw_hex']))
    groups={}
    for row in sorted([r for r in ROWS if r['type']==0 and r['ret']==0],key=lambda r:int(r['round_id'])):
     raw=bytes.fromhex(row['raw_hex']) if source=='wire' else math_to_wire(json.loads((math/(row['round_id']+'.json')).read_text()))
@@ -61,7 +67,7 @@ def run(source):
     path.write_text(json.dumps(value));ret,actual=Client(base).request(0,bytes.fromhex(action));assert ret==0 and stripped(actual)==stripped(math_to_wire(value));hot_reload=True
     cell[0]='invalid-int32';path.write_text(json.dumps(value));assert Client(base).request(0,bytes.fromhex(action))==(400,b'');invalid_math=True
     path.write_text(json.dumps(original))
-   report={'game_id':644,'source':source,'captured_rounds':39,'exact_request_pools':len(groups),'encrypted_spin_responses':count,'two_cycles_each_pool':True,'original_payload_preserved_except_monotonic_round':True,'ed25519_and_aesgcm_verified':True,'client_isolation':True,'uncaptured_request_and_type_rejected':True,'synthetic_sso':True,'isolated_math_symbol_hot_reload':hot_reload,'invalid_math_rejected':invalid_math,'math_edit_scope':'temporary copy only; original working math untouched','wallet_balance_semantics_verified':False,'browser_visual_validation':False}
+   report={'game_id':644,'source':source,'captured_rounds':sum(r['type']==0 and r['ret']==0 for r in ROWS),'exact_request_pools':len(groups),'encrypted_spin_responses':count,'two_cycles_each_pool':True,'original_payload_preserved_except_monotonic_round':True,'ed25519_and_aesgcm_verified':True,'client_isolation':True,'uncaptured_request_and_type_rejected':True,'synthetic_sso':True,'isolated_math_symbol_hot_reload':hot_reload,'invalid_math_rejected':invalid_math,'math_edit_scope':'temporary copy only; original working math untouched','wallet_balance_semantics_verified':False,'browser_visual_validation':False,'frontend_main':'21c8e'}
    (HERE/('replay_validation_'+source+'.json')).write_text(json.dumps(report,indent=2)+'\n');print(json.dumps(report),flush=True)
   finally:
    if proc.poll() is None:proc.terminate()

@@ -6,6 +6,7 @@ HERE=Path(__file__).resolve().parent;ROOT=HERE.parent.parent
 sys.path.insert(0,str(ROOT/'routex'))
 import decrypt_capture as dc,fg5
 from math_adapter import wire_to_math,math_to_wire,request_to_math
+from capture_codec import configure_codec
 import protocol_adapter as wire
 
 def publish(path,value):
@@ -24,18 +25,23 @@ def publish(path,value):
 def build():
  rows=[];sessions=[];seen=set();proof=json.loads((HERE/'analysis/codec_schema_validation.json').read_text())
  summary=json.loads((HERE/'capture_validation_summary_20261204.json').read_text())
+ entries={x['session']:x for x in summary['sessions']}
+ for path in (HERE/'webcap').glob('*/validation.json'):
+  report=json.loads(path.read_text())
+  if report.get('provider_game_id')==644 and report.get('currency')=='THB' and not report.get('errors') and not report.get('conflicts') and report.get('successful_unique_rounds',0)>0:entries[report['session']]=report
+ summary['sessions']=list(entries.values());summary['successful_unique_rounds']=sum(x['successful_unique_rounds']for x in entries.values())
  for entry in sorted(summary['sessions'],key=lambda r:r['session']):
   session=HERE/'webcap'/entry['session'];source=json.loads((session/'source.json').read_text())
   if source.get('actual_currency')!='THB' or source.get('provider_game_id')!=644:raise ValueError('Wrong signed source identity')
   if not json.loads((session/'run_receipt.json').read_text()).get('stopped_at'):raise ValueError('Capture must be closed')
-  carrier=session/'static/gme/assets/main/index.13619.js'
-  if hashlib.sha256(carrier.read_bytes()).hexdigest()!=proof['carrier_sha256']:raise ValueError('Original codec carrier mismatch')
+  codec_proof=configure_codec(session)
   capture=(session/'exchanges.jsonl').read_bytes();records=[json.loads(line) for line in capture.splitlines(keepends=True) if line.endswith(b'\n') and line.strip()]
   pubs={fg5.parse_fields(bytes.fromhex(r['req_body_hex'])).get(4,b'') for r in records};pubs.discard(b'')
   if len(pubs)!=1:raise ValueError('Mixed or missing client public keys')
   private=dc.find_priv(dc.load_grv_outputs(session/'grv.jsonl'),next(iter(pubs)))
-  key=bytes.fromhex(json.loads((session/'key.json').read_text())['key'])
-  if private is None or dc.shared_key(private)!=key:raise ValueError('Independent key proof failed')
+  if private is None:raise ValueError('Independent private-key proof failed')
+  key=dc.shared_key(private)
+  if (session/'key.json').exists() and bytes.fromhex(json.loads((session/'key.json').read_text())['key'])!=key:raise ValueError('Stored key disagrees with independent proof')
   launch=json.loads((session/'launch.local.json').read_text());secrets=[key,key.hex().encode(),private,private.hex().encode()]
   # Check transport authentication tokens without publishing their values.
   for record in records:
@@ -66,5 +72,8 @@ def build():
  math_ids={p.stem for p in (HERE/'math').glob('*.json') if p.stem.isdigit()}
  if seen!=math_ids or len(seen)!=summary['successful_unique_rounds']:raise ValueError('Published math and verified capture sets differ')
  report={'game_id':644,'currency':'THB','successful_rounds':len(seen),'responses':len(rows),'sessions':sessions,'full_request_application_roundtrip':True,'transport_credentials_exported':False,'browser_replay_validated':False}
- publish(HERE/'replay_samples.json',rows);publish(HERE/'replay_sources.json',report);print(json.dumps(report))
+ # Generated public snapshots may advance after the original session evidence is reverified.
+ for name,value in [('replay_samples.json',rows),('replay_sources.json',report)]:
+  target=HERE/name;temporary=target.with_suffix('.tmp');temporary.write_text(json.dumps(value,ensure_ascii=False,indent=2)+'\n');temporary.replace(target)
+ print(json.dumps(report))
 if __name__=='__main__':build()

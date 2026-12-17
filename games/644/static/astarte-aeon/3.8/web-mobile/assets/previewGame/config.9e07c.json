@@ -1,0 +1,1 @@
+{"importBase":"import","nativeBase":"native","name":"previewGame","deps":["jiliMain"],"uuids":["47NJ0kTe5L5r+YPHm08v3q","7dj5uJT9FMn6OrOOx83tfK@f9941"],"paths":{"0":["mainGame",0,1]},"scenes":{},"packs":{},"versions":{"import":[0,"e75ed"],"native":[]},"redirect":[1,"0"],"debug":false,"extensionMap":{},"hasPreloadScript":true,"dependencyRelationships":{},"types":["cc.Prefab"]}

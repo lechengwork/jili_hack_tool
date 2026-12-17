@@ -1,8 +1,8 @@
 {
   "game_id": 644,
   "currency": "THB",
-  "successful_rounds": 39,
-  "responses": 145,
+  "successful_rounds": 46,
+  "responses": 174,
   "sessions": [
     {
       "session": "20261204-093558-55212f9c",
@@ -15,6 +15,13 @@
       "session": "20261204-094222-f98d239a",
       "capture_sha256": "a8136332ff020f0c5d45d80f0db03a761f206fe0e6df00450cd32f5f556ca171",
       "rounds": 39,
+      "all_signatures_valid": true,
+      "independent_key_rederivation": true
+    },
+    {
+      "session": "20261214-105605-f8cacd12",
+      "capture_sha256": "39ade9d19fe8f3df2fa81733ec9e45405d860a403a4fc5fb2e13157bbc50e4c2",
+      "rounds": 7,
       "all_signatures_valid": true,
       "independent_key_rederivation": true
     }

@@ -2,28 +2,31 @@
 
 Wallet/balance metadata keeps captured bytes. No amount normalization is inferred.
 """
-import copy,json,os,socket,sys,threading,time
+import copy,hashlib,json,os,socket,sys,threading,time
 from pathlib import Path
 from urllib.parse import urlsplit
 from http.server import ThreadingHTTPServer
 HERE=Path(__file__).resolve().parent;ROOT=HERE.parent.parent
 PORT=int(os.environ.get('REPLAY_PORT','8645'));SOURCE=os.environ.get('REPLAY_SOURCE','math')
+STATIC=Path(os.environ.get('REPLAY_STATIC_ROOT',str(HERE/'static'))).resolve()
+from replay_frontend import profile
+FRONTEND=profile(STATIC)
 RUNTIME=Path(os.environ.get('REPLAY_RUNTIME_DIR',str(HERE/'replay/runtime'))).resolve();RUNTIME.mkdir(parents=True,exist_ok=True)
-os.environ.update(STATIC=str(HERE/'static'),HOST='127.0.0.1',PORT=str(PORT),TLS='0',GAME_PATH='/gme/',CAPTURE='0',LIVE_DECODE='0',INJECT_BUNDLE='1',ASSET_FALLBACK='0',REPLAY=str(RUNTIME/'unused.jsonl'),RESPONSES=str(RUNTIME/'unused-responses.jsonl'),INIT_SEQ=str(RUNTIME/'unused-init.jsonl'),REPLAY_SPINS='',REPLAY_ROUNDS='',REPLAY_LOG='0',VERBOSE='0',HS_DELAY='0',SSO_DELAY='0',SHARED_HEX_PATH=str(RUNTIME/'mock_shared.hex'))
+os.environ.update(STATIC=str(STATIC),HOST='127.0.0.1',PORT=str(PORT),TLS='0',GAME_PATH='/gme/',CAPTURE='0',LIVE_DECODE='0',INJECT_BUNDLE='1',ASSET_FALLBACK='0',REPLAY=str(RUNTIME/'unused.jsonl'),RESPONSES=str(RUNTIME/'unused-responses.jsonl'),INIT_SEQ=str(RUNTIME/'unused-init.jsonl'),REPLAY_SPINS='',REPLAY_ROUNDS='',REPLAY_LOG='0',VERBOSE='0',HS_DELAY='0',SSO_DELAY='0',SHARED_HEX_PATH=str(RUNTIME/'mock_shared.hex'))
 sys.path.insert(0,str(ROOT/'routex'));import server,fg5
 from replay_pool import ReplayPool
-import sdk_compat
-SDK_FILES,SDK_REPORT=sdk_compat.prepare()
+import sdk_compat_current
+SDK_FILES,SDK_REPORT=sdk_compat_current.prepare(STATIC)
 (HERE/'sdk_validation.json').write_text(json.dumps(SDK_REPORT,indent=2)+'\n')
 import protocol_adapter as wire
 ROWS=json.loads((HERE/'replay_samples.json').read_text());POOL=ReplayPool(ROWS,SOURCE,os.environ.get('MATH_DIR'),os.environ.get('SELECT_ROUNDS',''))
 server.SAMPLES={}
 for row in ROWS:server.SAMPLES.setdefault(row['type'],bytes.fromhex(row['raw_hex']))
 server.SHARED_ROOT=server.STATIC_ROOT;server.origin_fetch_and_cache=lambda path:None
-server.WASM_SHIM=sdk_compat.helper(PORT)+(HERE/'replay_transport.js').read_text()+'\n'+(HERE/'replay_crypto.js').read_text()
+server.WASM_SHIM=sdk_compat_current.helper(PORT)+(HERE/'replay_transport.js').read_text()+'\n'+(HERE/'replay_wasm.js').read_text()
 server.SSO_JSON=copy.deepcopy(server.SSO_JSON);server.SSO_JSON.update(token='0'*40,country='Thailand',subDivision='',homeUrl='',clientApiParam={})
 server.SSO_JSON['profile'].update(id='644',aid=644,siteId=0,account='local-replay-644',nickname='Replay644',newNickname='Replay644',coin=0,meta={'agentAccount':'local-replay-only'},platform='web',liveId='',liveSourceUrls={})
-STATE={'game_id':644,'currency':'THB','source':SOURCE,'network':'local-only; upstream fallback disabled','wallet_model':'captured application bytes; balance polling semantics not normalized','spins':0,'unsupported':0,'missing':[],'errors':[],'transport_diagnostics':[],'recent_spins':[],'browser_validated':False}
+STATE={'game_id':644,'currency':'THB','source':SOURCE,'network':'local-only; upstream fallback disabled','wallet_model':'captured application bytes; balance polling semantics not normalized','spins':0,'unsupported':0,'missing':[],'errors':[],'transport_diagnostics':[],'recent_spins':[],'browser_validated':False,'frontend':FRONTEND}
 clients={};lock=threading.Lock()
 
 def monotonic_round(raw,last):
@@ -53,7 +56,7 @@ def pick(req):
   matches=[r for r in ROWS if r['type']==typ and r['action_hex']==action.hex()]
   if not matches:matches=[r for r in ROWS if r['type']==typ]
   if not matches:STATE['unsupported']+=1;return typ,b'',400,'unsupported-type'
-  row=matches[0];return typ,bytes.fromhex(row['raw_hex']),row['ret'],'captured-type'
+  row=matches[-1];return typ,bytes.fromhex(row['raw_hex']),row['ret'],'captured-type'
 server.pick_response=pick
 
 class Handler(server.Handler):
@@ -69,14 +72,22 @@ class Handler(server.Handler):
   except (BrokenPipeError,ConnectionResetError):return
  def do_GET(self):
   path=urlsplit(self.path).path
-  if path.endswith('.wasm') and 'crypto' not in path and server.resolve_static(path) is None:return self._send(404,b'missing original wasm','text/plain')
+  if path.endswith('.wasm') and server.resolve_static(path) is None:return self._send(404,b'missing original wasm','text/plain')
   if path.lstrip('/') in SDK_FILES:return self._send(200,SDK_FILES[path.lstrip('/')],'application/javascript')
-  if path=='/__replay_status':return self._send(200,json.dumps({**STATE,'rounds':len(POOL.rows),'request_pools':len(POOL.pools())}).encode(),'application/json')
+  if path=='/__replay_status':return self._send(200,json.dumps({**STATE,'rounds':len(POOL.rows),'request_pools':len({r['action_hex']for r in POOL.rows})}).encode(),'application/json')
   if path=='/':return self._send(302,b'','text/plain',{'Location':'/gme/'})
   if path=='/time/1/current':return self._send(200,json.dumps({'time':int(time.time()*1000),'timestamp':int(time.time()*1000)}).encode(),'application/json')
   return super().do_GET()
  def do_POST(self):
   path=urlsplit(self.path).path
+  if path=='/__replay_crypto.wasm':
+   from crypto_compat import patch
+   try:
+    data,proof=patch(self._read_body());(RUNTIME/'crypto_validation.json').write_text(json.dumps(proof,indent=2)+'\n');STATE['crypto']=proof;return self._send(200,data,'application/wasm')
+   except ValueError as error:
+    STATE['errors'].append(str(error));return self._send(400,b'unverified original transport','text/plain')
+  if path=='/webservice/event/jscrambler':
+   data=self._read_body();(RUNTIME/'sdk_diagnostic.jsonl').open('ab').write(data+b'\n');return self._send(200,b'{}','application/json')
   if path=='/__replay_diagnostic':
    data=json.loads(self._read_body())
    bucket='transport_diagnostics' if data.get('kind') in ('fetch','xhr') else 'errors'
