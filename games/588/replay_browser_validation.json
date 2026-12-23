@@ -29,5 +29,70 @@
     "/longhu/GetLonghuListV4"
   ],
   "console_scope": "one deprecated-parameters warning; no observed media/resource/runtime failure; offline CSP may block external telemetry",
-  "transport_trace_note": "old runner stored fetch/xhr routing observations under errors; final runner separates transport_diagnostics from actual errors"
+  "transport_trace_note": "old runner stored fetch/xhr routing observations under errors; final runner separates transport_diagnostics from actual errors",
+  "revalidation_20261223": {
+    "method": "Claude desktop built-in browser (macOS), local mock only; screenshots and /__replay_status",
+    "front_end": "old mirrored 074e9 build",
+    "source": "math",
+    "rounds_available": 49,
+    "evidence_runs": [
+      "replay/runs/view-20261223-105622-db971667",
+      "replay/runs/view-20261223-105729-1c5080b6"
+    ],
+    "visible_rounds": [
+      {
+        "mode": "normal",
+        "bet": 3,
+        "source_rounds": [
+          "2527379861000030588",
+          "2527380405000030588",
+          "2554826341000000588",
+          "2554833317000020588"
+        ]
+      },
+      {
+        "mode": "purchase option 0",
+        "bet": 1,
+        "source_round": "2554829557000000588",
+        "free_spins": 10,
+        "displayed_win": 34.1,
+        "math_win": 34.1
+      },
+      {
+        "mode": "purchase option 2",
+        "bet": 1,
+        "source_round": "2554833525000030588",
+        "free_spins": 15,
+        "displayed_win": 161.85,
+        "math_win": 161.85
+      },
+      {
+        "mode": "extra bet",
+        "bet": 3,
+        "displayed_stake": 9,
+        "source_round": "2554841637000000588",
+        "displayed_win": 12.0,
+        "math_win": 12.0
+      }
+    ],
+    "unsupported": 0,
+    "server_errors": [],
+    "missing_game_assets": [],
+    "missing_nonasset_services": [
+      "/rankingservice/user/GetMailList",
+      "/favoriteservice/OnLogin",
+      "/rankingservice/user/GetRankingListV2",
+      "/longhu/GetLonghuListV4",
+      "/favicon.ico"
+    ],
+    "not_visually_tested_this_time": [
+      "purchase option 1 (2554831541000000588; backend replay passed, older round seen 2026-12-04)",
+      "Windows",
+      "new 5f98f front end"
+    ],
+    "observations": [
+      "Extra bet: press confirm directly after switching on; the red button toggles the selection off and the next spin is a normal one.",
+      "Once, switching extra bet off and immediately on again left the page unresponsive to spin; reload recovered. Cause not determined; not reproduced again."
+    ]
+  }
 }

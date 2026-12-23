@@ -1,0 +1,88 @@
+{
+  "provider_game_id": 588,
+  "currency": "THB",
+  "session": "20261223-103505-8fed0e09",
+  "responses_reverified": 31,
+  "response_types": {
+    "1": 1,
+    "60": 1,
+    "56": 1,
+    "49": 1,
+    "10": 1,
+    "51": 1,
+    "69": 1,
+    "19": 1,
+    "43": 1,
+    "42": 1,
+    "57": 1,
+    "58": 2,
+    "71": 10,
+    "21": 1,
+    "25": 1,
+    "33": 1,
+    "27": 1,
+    "0": 4
+  },
+  "independent_key_rederivation": true,
+  "successful_unique_rounds": 4,
+  "published_unique_rounds": 4,
+  "errors": [],
+  "conflicts": [],
+  "rounds": [
+    {
+      "round_id": "2554826197000020588",
+      "request_sha256": "1b482e356073ef4c539742f01c6758571d81c5b5ebd4e43fb7fabbbfbad7c7c9",
+      "response_payload_sha256": "8c68d1a2640b670012e44242f398eafe3e9b0e82bf2097bb309d6fef9b1722a4",
+      "response_payload_bytes": 146,
+      "plate_count": 1,
+      "bonus_type": [],
+      "bonus_freeCount": 10,
+      "request_unknown_field_numbers": [],
+      "response_unknown_field_numbers": []
+    },
+    {
+      "round_id": "2554826341000000588",
+      "request_sha256": "1b482e356073ef4c539742f01c6758571d81c5b5ebd4e43fb7fabbbfbad7c7c9",
+      "response_payload_sha256": "30422e402ce85bcb4e9641994a5e47b68a759df62b20c3ec747197f6098305fd",
+      "response_payload_bytes": 225,
+      "plate_count": 1,
+      "bonus_type": [],
+      "bonus_freeCount": 10,
+      "request_unknown_field_numbers": [],
+      "response_unknown_field_numbers": [
+        3
+      ]
+    },
+    {
+      "round_id": "2554826421000000588",
+      "request_sha256": "1b482e356073ef4c539742f01c6758571d81c5b5ebd4e43fb7fabbbfbad7c7c9",
+      "response_payload_sha256": "5164aba417f18ba35ef80020ea9488fbb213c34d7f219a9bb2fb07db177f6061",
+      "response_payload_bytes": 150,
+      "plate_count": 1,
+      "bonus_type": [],
+      "bonus_freeCount": 10,
+      "request_unknown_field_numbers": [],
+      "response_unknown_field_numbers": []
+    },
+    {
+      "round_id": "2554826469000020588",
+      "request_sha256": "1b482e356073ef4c539742f01c6758571d81c5b5ebd4e43fb7fabbbfbad7c7c9",
+      "response_payload_sha256": "6264bddd7b28772670f5c47da66a655bc4f148d511f04606d2bb34f88321b4c2",
+      "response_payload_bytes": 241,
+      "plate_count": 1,
+      "bonus_type": [],
+      "bonus_freeCount": 10,
+      "request_unknown_field_numbers": [],
+      "response_unknown_field_numbers": [
+        3
+      ]
+    }
+  ],
+  "incomplete_final_line": false,
+  "original_AllPlate_codec_verified": true,
+  "full_request_and_application_roundtrip": true,
+  "sdk_metadata_semantics": "neutral; unknown field wire representations retained read-only",
+  "complete_asset_audit": false,
+  "replay_browser_validation": false,
+  "windows_validation": false
+}

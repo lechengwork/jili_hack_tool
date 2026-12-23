@@ -27,9 +27,7 @@ if (SESSION / 'capture.claim').exists():
 STATIC = SESSION / 'static'
 if not (SESSION / 'frontend_refresh.json').exists():
     raise ValueError('Refresh the current login frontend before capture')
-codec_proof = json.loads((HERE / 'analysis/codec_schema_validation.json').read_text())
-if not codec_proof.get('ok'):
-    raise ValueError('588 original codec extraction required')
+codec_proof = {'ok': False, 'source': 'current original carrier; runtime extraction pending'}
 resume = None  # Every login gets independent random values and keys
 resume_key = json.loads((Path(resume) / 'key.json').read_text()) if resume else None
 os.environ.update({
@@ -65,7 +63,7 @@ lock = threading.Lock()
 status = {'provider_game_id': 588, 'brand': profile['brand'],
           'expected_currency': profile['expected_currency'], 'actual_currency': None,
           'verified_responses': 0, 'verified_success_spins': 0, 'published': 0, 'errors': 0,
-          'original_custom_codec_extracted': True, 'full_application_schema_verified': False, 'mode':'diagnostic-first-packet'}
+          'original_custom_codec_extracted': False, 'full_application_schema_verified': False, 'mode':'diagnostic-first-packet'}
 
 def save_status():
     temporary = SESSION / 'capture_status.json.tmp'
@@ -84,7 +82,7 @@ def asset_fallback(path):
     # can return an empty JSON response for a missing asset. Use the document CDN only.
     rel = path.lstrip('/')
     dest = (STATIC / rel).resolve()
-    if not rel.startswith(('fullhouse9/', 'astarte2/', 'smallicon/')):
+    if not rel.startswith(('fullhouse9/', 'astarte/', 'astarte2/', 'astarte3/', 'astarte4/', 'astarte5/', 'aeon/', 'astarte-aeon/', 'annin/', 'smallicon/')):
         return None
     if STATIC not in dest.parents:
         return None
@@ -195,6 +193,9 @@ class CaptureHandler(server.Handler):
                 evidence.write(json.dumps(record) + '\n')
             return self._send(200, b'{}', 'application/json')
         return super().do_POST()
+
+from runtime_string_probe import wrap as wrap_runtime_probe
+CaptureHandler = wrap_runtime_probe(CaptureHandler, SESSION, STATIC, HERE / 'analysis/current/codec_probe_requirements.json')
 
 if __name__ == '__main__':
     from http.server import ThreadingHTTPServer

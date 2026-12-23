@@ -11,9 +11,9 @@ from live_math_588 import export_spin
 def scan(session):
     session=session.resolve()
     if session.parent!=HERE/'webcap':raise ValueError('Unexpected session directory')
-    source=json.loads((session/'source.json').read_text());proof=json.loads((HERE/'analysis/codec_schema_validation.json').read_text())
-    carrier=session/'static/fullhouse9/assets/game/index.074e9.js'
-    if hashlib.sha256(carrier.read_bytes()).hexdigest()!=proof['carrier_sha256']:raise ValueError('Current original codec carrier differs')
+    source=json.loads((session/'source.json').read_text())
+    from capture_codec import configure_codec
+    proof=configure_codec(session)
     lines=(session/'exchanges.jsonl').read_bytes().splitlines(keepends=True)
     complete=[json.loads(line) for line in lines if line.endswith(b'\n')]
     key=bytes.fromhex(json.loads((session/'key.json').read_text())['key'])
@@ -47,7 +47,7 @@ def scan(session):
     report={'provider_game_id':588,'currency':currency,'session':session.name,'responses_reverified':sum(types.values()),'response_types':dict(types),'independent_key_rederivation':True,'successful_unique_rounds':len(rounds),'published_unique_rounds':len(published),'errors':errors,'conflicts':conflicts,'rounds':list(rounds.values()),'incomplete_final_line':bool(lines and not lines[-1].endswith(b'\n')),'original_AllPlate_codec_verified':True,'full_request_and_application_roundtrip':not errors,'sdk_metadata_semantics':'neutral; unknown field wire representations retained read-only','complete_asset_audit':False,'replay_browser_validation':False,'windows_validation':False}
     (session/'validation.json').write_text(json.dumps(report,indent=2)+'\n')
     (HERE/('capture_validation_'+session.name+'.json')).write_text(json.dumps(report,indent=2)+'\n')
-    (HERE/'capture_validation_20261203.json').write_text(json.dumps(report,indent=2)+'\n')
+    (HERE/('capture_validation_'+session.name[:8]+'.json')).write_text(json.dumps(report,indent=2)+'\n')
     print(json.dumps({k:v for k,v in report.items() if k!='rounds'},ensure_ascii=False))
     if errors or conflicts:return 1
     return 0

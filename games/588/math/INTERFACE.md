@@ -52,3 +52,9 @@ Python 入口：`wire_to_math(payload)`、`math_to_wire(value)`、`request_to_ma
 ## 2026-12-04 擷取與回放狀態
 
 30 筆 THB math 已完成獨立金鑰重推、驗章及完整請求／應用層 byte round-trip。來源與回放命令見本款 README；math 每次請求熱讀，未知欄位保持唯讀。已知素材清單及全部 3164 個鏡像檔通過真正 replay HTTP，WebP 109/109。原始及即時工作檔未被驗收測試修改。Windows、任意動態 URL 及完整 SDK 財務語意仍未驗收，最新驗收範圍以本節、README 與正式報告為準。
+
+## 2026-12-23 新版擷取
+
+官方新版（main `5f98f`）封包格式與本文件相同，欄位不變；新增 19 筆（三個特色購買選項各 1 筆、extra bet 1 筆，其餘一般局），math 共 49 筆。新版自然觸發免費局尚未取樣。
+
+replay 已納入全部 49 筆：wire／math 各 8 個 request 池、98 筆加密回應通過，取代上文 30 局／5 池的舊數字；瀏覽器畫面也已實測（取代上文「瀏覽器控制逾時」），範圍與操作方式見 README 2026-12-23 節。前端仍為舊版，Windows 未驗。

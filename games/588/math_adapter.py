@@ -8,10 +8,11 @@ import json,os,signal,subprocess
 from pathlib import Path
 import protocol_adapter as wire
 HERE=Path(__file__).resolve().parent
+ORIGINAL_CODEC_CHECK=HERE/'analysis/check_payload.cjs'
 wire.SCHEMA.update(json.loads((HERE/'math_schema.json').read_text()))
 
 def original_check(data):
-    process=subprocess.Popen(['node','--max-old-space-size=128',str(HERE/'analysis/check_payload.cjs')],stdin=subprocess.PIPE,stdout=subprocess.PIPE,stderr=subprocess.PIPE,text=True)
+    process=subprocess.Popen(['node','--max-old-space-size=128',str(ORIGINAL_CODEC_CHECK)],stdin=subprocess.PIPE,stdout=subprocess.PIPE,stderr=subprocess.PIPE,text=True)
     try:
         stdout,stderr=process.communicate(json.dumps({'payload_hex':data.hex()}),timeout=8)
         if process.returncode:raise ValueError('Original 588 codec check failed: '+stderr[:300])

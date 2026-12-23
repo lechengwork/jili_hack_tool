@@ -26,7 +26,7 @@ def run(source):
  with tempfile.TemporaryDirectory(prefix='jili588-replay-') as directory:
   temporary=Path(directory);math=temporary/'math';shutil.copytree(HERE/'math',math)
   with socket.socket() as sock:sock.bind(('127.0.0.1',0));port=sock.getsockname()[1]
-  base='http://127.0.0.1:'+str(port);log=(HERE/'replay'/('verify-'+source+'.log')).open('w')
+  (HERE/'replay').mkdir(exist_ok=True);base='http://127.0.0.1:'+str(port);log=(HERE/'replay'/('verify-'+source+'.log')).open('w')
   env=dict(os.environ,REPLAY_PORT=str(port),REPLAY_SOURCE=source,MATH_DIR=str(math),REPLAY_RUNTIME_DIR=str(temporary/'runtime'))
   proc=subprocess.Popen([sys.executable,'-B','-u',str(HERE/'replay_server.py')],env=env,stdout=log,stderr=log)
   try:
@@ -61,7 +61,7 @@ def run(source):
     path.write_text(json.dumps(value));ret,actual=Client(base).request(0,bytes.fromhex(action));assert ret==0 and stripped(actual)==stripped(math_to_wire(value));hot_reload=True
     cell['symbol']='invalid-int32';path.write_text(json.dumps(value));assert Client(base).request(0,bytes.fromhex(action))==(400,b'');invalid_math=True
     path.write_text(json.dumps(original))
-   report={'game_id':588,'source':source,'captured_rounds':30,'exact_request_pools':len(groups),'encrypted_spin_responses':count,'two_cycles_each_pool':True,'original_payload_preserved_except_monotonic_round':True,'ed25519_and_aesgcm_verified':True,'client_isolation':True,'uncaptured_request_and_type_rejected':True,'synthetic_sso':True,'isolated_math_symbol_hot_reload':hot_reload,'invalid_math_rejected':invalid_math,'math_edit_scope':'temporary copy only; original working math untouched','wallet_balance_semantics_verified':False,'browser_visual_validation':False}
+   report={'game_id':588,'source':source,'captured_rounds':sum(len(p) for p in groups.values()),'exact_request_pools':len(groups),'encrypted_spin_responses':count,'two_cycles_each_pool':True,'original_payload_preserved_except_monotonic_round':True,'ed25519_and_aesgcm_verified':True,'client_isolation':True,'uncaptured_request_and_type_rejected':True,'synthetic_sso':True,'isolated_math_symbol_hot_reload':hot_reload,'invalid_math_rejected':invalid_math,'math_edit_scope':'temporary copy only; original working math untouched','wallet_balance_semantics_verified':False,'browser_visual_validation':False}
    (HERE/('replay_validation_'+source+'.json')).write_text(json.dumps(report,indent=2)+'\n');print(json.dumps(report),flush=True)
   finally:
    if proc.poll() is None:proc.terminate()

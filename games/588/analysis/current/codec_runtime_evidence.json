@@ -1,0 +1,10 @@
+{
+  "sha256": "c0040918095b1f1268185980026d824073064131c4930113239831d46063e2e7",
+  "guard_values": {
+    "B7i": true,
+    "C2m": true,
+    "I3k": true,
+    "o3V": true
+  },
+  "scope": "Observed native browser guard values; no token, URL, key or string table"
+}

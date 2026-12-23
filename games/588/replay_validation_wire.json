@@ -1,9 +1,9 @@
 {
   "game_id": 588,
   "source": "wire",
-  "captured_rounds": 30,
-  "exact_request_pools": 5,
-  "encrypted_spin_responses": 60,
+  "captured_rounds": 49,
+  "exact_request_pools": 8,
+  "encrypted_spin_responses": 98,
   "two_cycles_each_pool": true,
   "original_payload_preserved_except_monotonic_round": true,
   "ed25519_and_aesgcm_verified": true,

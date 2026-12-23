@@ -1,0 +1,22 @@
+{
+  "source_relative": "fullhouse9/assets/main/index.5f98f.js",
+  "sha256": "c0040918095b1f1268185980026d824073064131c4930113239831d46063e2e7",
+  "guard_methods": [
+    "B7i",
+    "C2m",
+    "I3k",
+    "o3V"
+  ],
+  "helper_contracts": {
+    "q2nVK1": "Object",
+    "F5DCis": "Number",
+    "H7Bxfc": "String",
+    "G3Czsu": "isFinite",
+    "M1IESR": "Array",
+    "k_hEHx": "TypeError",
+    "g2EiNQ": "Boolean"
+  },
+  "helper_contract_scope": "Standard protobuf utility contracts in isolated harness; original encoder/decoder bodies unchanged; observed guards required.",
+  "factory_sha256": "7a8115e38e805569f7f9d04c4fd98aa980e14a0efb26f4a6e8031e5e26515746",
+  "outer_constants_sha256": "8487e868ff909c37aafde3c2d9e0a4d77603fedec54772051d994873ea761e24"
+}

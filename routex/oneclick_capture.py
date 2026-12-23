@@ -152,6 +152,17 @@ def country(expected,deadline):
         time.sleep(2)
     raise RuntimeError('VPN exit verification failed: '+json.dumps(last,ensure_ascii=False))
 
+def connect_brazil(deadline,progress):
+    # The first tunnel start after a Surfshark update can stay down; the exit
+    # is still verified as Sao Paulo before any browser opens.
+    for attempt in (1,2):
+        command(['/usr/sbin/scutil','--nc','start',VPN])
+        try:return country('BR',min(deadline,time.monotonic()+(40 if attempt==1 else 75)))
+        except RuntimeError:
+            if attempt==2:raise
+            progress('[3] Brazil exit not reached; restarting the VPN once')
+            command(['/usr/sbin/scutil','--nc','stop',VPN]);time.sleep(4)
+
 def launch(gid,probe):
     if gid not in (588,859,644) and not probe:
         raise RuntimeError(str(gid)+' full capture is not ready: game-specific full-payload schema/adapter required.')
@@ -201,7 +212,7 @@ def launch(gid,probe):
             time.sleep(.25)
         else:raise RuntimeError('Capture server readiness timeout')
         progress('[3] VPN on; verifying Brazil / Sao Paulo')
-        command(['/usr/sbin/scutil','--nc','start',VPN]);record['br_exit']=country('BR',time.monotonic()+75);write(session/'oneclick_run.json',record)
+        record['br_exit']=connect_brazil(deadline,progress);write(session/'oneclick_run.json',record)
         (session/'vpn_ready').touch()
         f=open(session/'browser_manager.log','a');logs.append(f)
         browser=subprocess.Popen([str(PY),'-B','-u',str(here/'open_capture.py'),'--session',str(session)],cwd=ROOT,stdout=f,stderr=f,start_new_session=True)

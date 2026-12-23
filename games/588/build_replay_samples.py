@@ -7,29 +7,37 @@ sys.path.insert(0,str(ROOT/'routex'))
 import decrypt_capture as dc,fg5
 from math_adapter import wire_to_math,math_to_wire,request_to_math
 import protocol_adapter as wire
+from capture_codec import configure_codec
 
 def publish(path,value):
  data=(json.dumps(value,ensure_ascii=False,indent=2)+'\n').encode()
  if path.exists():
-  if path.read_bytes()!=data:raise FileExistsError('Existing generated replay source differs; preserved: '+str(path))
-  return
+  if path.read_bytes()==data:return
+  # Later captures may only extend the snapshot; verified rows/sessions never change.
+  old=json.loads(path.read_text());before,after=(old,value) if isinstance(value,list) else (old['sessions'],value['sessions'])
+  if after[:len(before)]!=before:raise FileExistsError('Existing generated replay source differs; preserved: '+str(path))
  temporary=None
  try:
   with tempfile.NamedTemporaryFile(dir=path.parent,prefix='.'+path.name,delete=False) as f:
    temporary=Path(f.name);f.write(data);f.flush();os.fsync(f.fileno())
-  os.link(temporary,path)
+  os.chmod(temporary,0o600);os.replace(temporary,path);temporary=None
  finally:
   if temporary:temporary.unlink(missing_ok=True)
 
 def build():
- rows=[];sessions=[];seen=set();proof=json.loads((HERE/'analysis/codec_schema_validation.json').read_text())
+ rows=[];sessions=[];seen=set()
  summary=json.loads((HERE/'capture_validation_summary_20261203.json').read_text())
- for entry in sorted(summary['sessions'],key=lambda r:r['session']):
+ entries=list(summary['sessions'])
+ for path in HERE.glob('capture_validation_*-*-*.json'):
+  report=json.loads(path.read_text())
+  if report['session'] in {e['session'] for e in entries}:continue
+  if report['errors'] or report['conflicts'] or not report['full_request_and_application_roundtrip']:raise ValueError('Capture session not fully verified: '+path.name)
+  entries.append({'session':report['session'],'rounds':report['successful_unique_rounds']})
+ for entry in sorted(entries,key=lambda r:r['session']):
   session=HERE/'webcap'/entry['session'];source=json.loads((session/'source.json').read_text())
   if source.get('actual_currency')!='THB' or source.get('provider_game_id')!=588:raise ValueError('Wrong signed source identity')
   if not json.loads((session/'run_receipt.json').read_text()).get('stopped_at'):raise ValueError('Capture must be closed')
-  carrier=session/'static/fullhouse9/assets/game/index.074e9.js'
-  if hashlib.sha256(carrier.read_bytes()).hexdigest()!=proof['carrier_sha256']:raise ValueError('Original codec carrier mismatch')
+  configure_codec(session)
   capture=(session/'exchanges.jsonl').read_bytes();records=[json.loads(line) for line in capture.splitlines(keepends=True) if line.endswith(b'\n') and line.strip()]
   pubs={fg5.parse_fields(bytes.fromhex(r['req_body_hex'])).get(4,b'') for r in records};pubs.discard(b'')
   if len(pubs)!=1:raise ValueError('Mixed or missing client public keys')
@@ -64,7 +72,7 @@ def build():
   if count!=entry['rounds']:raise ValueError('Session count differs from formal validation')
   sessions.append({'session':session.name,'capture_sha256':hashlib.sha256(capture).hexdigest(),'rounds':count,'all_signatures_valid':True,'independent_key_rederivation':True})
  math_ids={p.stem for p in (HERE/'math').glob('*.json') if p.stem.isdigit()}
- if seen!=math_ids or len(seen)!=30:raise ValueError('Published math and verified capture sets differ')
+ if seen!=math_ids:raise ValueError('Published math and verified capture sets differ')
  report={'game_id':588,'currency':'THB','successful_rounds':len(seen),'responses':len(rows),'sessions':sessions,'full_request_application_roundtrip':True,'transport_credentials_exported':False,'browser_replay_validated':False}
  publish(HERE/'replay_samples.json',rows);publish(HERE/'replay_sources.json',report);print(json.dumps(report))
 if __name__=='__main__':build()

@@ -17,7 +17,4 @@ def launch_profile(launch):
     remote=q.get('remoteVersion',[''])
     if len(remote)!=1 or not re.fullmatch(r'[A-Za-z0-9_.-]{0,24}',remote[0]):
         raise ValueError('Unexpected SDK version prefix')
-    # Current original 588 LoadVersion uses astarte2 + prefix + engine major.minor.
-    # Its iu override applies only to 258/379/558/623, not 588.
-    sdk_base='astarte2/'+remote[0]+'3.6/web-mobile'
-    return {'provider_game_id':588,'aggregate_game_id':'111000588','player_id':'player001','expected_currency':'THB','actual_currency':None,'brand':'jili','document_host':u.hostname,'backend_host':hosts['be'],'game_host':hosts['gs'],'platform_host':hosts['domain_platform'],'origin':'https://'+u.hostname,'sdk_base_path':sdk_base}
+    return {'provider_game_id':588,'aggregate_game_id':'111000588','player_id':'player001','expected_currency':'THB','actual_currency':None,'brand':'jili','document_host':u.hostname,'backend_host':hosts['be'],'game_host':hosts['gs'],'platform_host':hosts['domain_platform'],'origin':'https://'+u.hostname}

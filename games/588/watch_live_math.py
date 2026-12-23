@@ -13,9 +13,8 @@ def run(session,manager):
     if session.parent!=HERE/'webcap':raise ValueError('Unexpected session directory')
     run=json.loads((session/'oneclick_run.json').read_text());deadline=run.get('hard_deadline_epoch',datetime.fromisoformat(run['started_at']).timestamp()+run['hard_timeout_seconds'])
     key=bytes.fromhex(json.loads((session/'key.json').read_text())['key'])
-    proof=json.loads((HERE/'analysis/codec_schema_validation.json').read_text())
-    carrier=session/'static/fullhouse9/assets/game/index.074e9.js'
-    if hashlib.sha256(carrier.read_bytes()).hexdigest()!=proof['carrier_sha256']:raise ValueError('Current codec carrier mismatch')
+    from capture_codec import configure_codec
+    proof=configure_codec(session)
     currency=None;rids=set();errors=0;verified=0;responses=0
     status={'provider_game_id':588,'session':session.name,'currency':None,'published_unique_rounds':0,'errors':0,'mode':'passive verified live math'}
     def save():
