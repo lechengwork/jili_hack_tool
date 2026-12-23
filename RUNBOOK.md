@@ -1,5 +1,7 @@
 # JILI 696 RUNBOOK — 解壓 → 跑(擷取) → 跑完(匯出) → 播(重播)
 
+> 換電腦抓 588／644／859 的安裝步驟見 [CAPTURE_SETUP.md](CAPTURE_SETUP.md)。
+
 ## 2026-11-09 WebP 全專案補齊與驗證
 
 已掃描 12 款遊戲及 games/shared、舊 696 的 game_site_backup 實際素材根目錄。共新增 1,447 個原站同版本 WebP，修復 2 個 1×1 佔位圖；另 2 個無原檔來源的錯誤佔位圖已備份隔離。12 款現行已辨識目標共 2,149/2,149 有效；連同歷史／共用 mirror 共 2,326 個檔案通過格式、尺寸、HTTP 200、MIME 與完整 bytes 檢查。完整固定快照：artifacts/texture_webp_batch_20261109.json；逐款報告：games/<gameID>/texture_validation.json。
