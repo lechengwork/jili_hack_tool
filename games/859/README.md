@@ -1,5 +1,9 @@
 # Fortune Garuda 500 JACKPOT／迦羅戰神 500 JACKPOT
 
+## 2026-12-23 擷取更新至 main `aa5fe`（Cocos 3.8.8）
+
+原流程綁定舊檔 `60c60`，官方換版後會停止。現在每次登入由 `refresh_capture_assets.py` 解析當下入口，`capture_codec.py` 依來源 SHA 選用已驗證的 codec（新版 `analysis/current/`，舊版 `analysis/`），未驗證版本在開 VPN 前停止。6 個訊息、44 欄位與 `protocol_schema.json` 相同，math 格式不變；既有 73 局以新舊 codec 回歸通過。真站新增 1 局一般局，28 筆回應重驗通過，見 `capture_validation_20261223-155433-31b3b4cf.json`；math 共 74 筆，replay 仍為 73 筆。新版特色局未取樣。換電腦安裝見根目錄 `CAPTURE_SETUP.md`。
+
 平台 1841 → JILI 原始 gameID 859，入口 `/fg5jp/`；已核對 THB 清單、新登入及驗章初始化。指定 THB try2/player001，禁止使用機率團隊保留的 tryplayer004brl。
 
 已收 73 筆成功 SPIN，全部即時原子輸出到 `math/`；完整真正請求在 `request_math/`，機率入口為 `math/INTERFACE.md`、`math_859.proto` 與 `math_adapter.py`。每場獨立重推金鑰、重新驗章，完整請求與應用層回應 byte round-trip 通過，錯誤／衝突 0；見 `capture_validation_summary_20261204.json`。原廠 codec 為 `fg5jp_859.proto`、`protocol_schema.json`（6個訊息，18組獨立比對），不套用其他遊戲盤面、倍率或 enum。未知 SDK 欄位與原始表示保留，未確認的下注／餘額語意不可拿來推導 RTP。

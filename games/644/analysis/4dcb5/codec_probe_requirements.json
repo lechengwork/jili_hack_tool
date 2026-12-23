@@ -1,0 +1,22 @@
+{
+  "source_relative": "gme/assets/main/index.4dcb5.js",
+  "sha256": "14f8e4cee6df43bcb516ffc7f26352b5fb5c20d0cd025d8183cc1f9271739fd1",
+  "guard_methods": [
+    "E7n",
+    "L3H",
+    "b4u",
+    "s5f"
+  ],
+  "helper_contracts": {
+    "C7n009": "Array",
+    "O8z2UN": "TypeError",
+    "H5B1Ko": "Object",
+    "r84JRO": "Number",
+    "v$Fmlg": "isFinite",
+    "u7GG2v": "String",
+    "u_GDz7": "Boolean"
+  },
+  "helper_contract_scope": "Standard protobuf utility contracts in isolated harness; original encoder/decoder bodies unchanged; observed guards required.",
+  "factory_sha256": "27d5740154cd0204c4868dd44be8de17dfd4bc9c9188cf120c824304eb54dca4",
+  "outer_constants_sha256": "6badb58e23f919483552eaac0eebe2838536828bf8c7e7da7c9b57da790c6bb6"
+}

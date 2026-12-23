@@ -257,8 +257,8 @@ python3 -B routex/test_static_paths.py
 
 | 平台 | JILI ID | 遊戲 | math 局數 | 本機回放 |
 |---|---:|---|---:|---|
-|1841|859|Fortune Garuda 500 JACKPOT|73|`.venv/bin/python -B replay_859.py`|
-|1842|644|Gold Mine Express|39|`.venv/bin/python -B replay_644.py`|
+|1841|859|Fortune Garuda 500 JACKPOT|74（replay 73）|`.venv/bin/python -B replay_859.py`|
+|1842|644|Gold Mine Express|48（replay 46）|`.venv/bin/python -B replay_644.py`|
 |1843|588|3 Super Ace|49|`.venv/bin/python -B replay_588.py`|
 
 各款 `games/<ID>/math/INTERFACE.md`、專用 math proto／adapter、README 與正式 validation 報告為準。指定 THB try2/player001，不使用 tryplayer004brl。已知 metadata、全部鏡像 HTTP／WebP 與後端 wire／math 回放通過；859／644 使用專用 Chrome 程序內 DNS 對應，未改系統 hosts。全語系、任意動態路徑、完整 SDK wallet 語意及 Windows 實機未驗收，不宣稱完整平台驗收。

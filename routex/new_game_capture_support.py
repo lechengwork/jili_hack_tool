@@ -23,14 +23,14 @@ def private_json(path,value):
     fd=os.open(path,os.O_WRONLY|os.O_CREAT|os.O_EXCL,0o600)
     with os.fdopen(fd,'w') as f:json.dump(value,f,ensure_ascii=False)
 
-def prepare(gid):
+def prepare(gid,require_codec=False):
     sys.path.insert(0,str(ROOT));import jili_login
     here=ROOT/'games'/str(gid);jili_login.CONFIG_PATH=here/'capture_config.thb.local.json'
     launch=jili_login.login(str(gid),verbose=False);launch['capture_currency']='THB'
     pending=here/('pending_launch.'+uuid.uuid4().hex+'.local.json');private_json(pending,launch)
     profile=launch_profile(launch,gid)
-    if gid==644:
-        # 644 moved to a new Cocos/SDK build. Resolve each fresh entry rather
+    if gid in (644,859):
+        # Both moved to new Cocos/SDK builds. Resolve each fresh entry rather
         # than copying the archived December 3 bootstrap into a new login.
         session=here/'webcap'/(datetime.now().strftime('%Y%m%d-%H%M%S')+'-'+uuid.uuid4().hex[:8]);session.mkdir(parents=True,mode=0o700)
         launch['capture_session']=str(session)
@@ -38,8 +38,12 @@ def prepare(gid):
         sys.path.insert(0,str(here))
         from refresh_capture_assets import refresh
         report=refresh(launch)
+        if require_codec:
+            # Stop here, before VPN and Chrome, when upstream has changed again.
+            from capture_codec import configure_codec
+            configure_codec(session)
         target=here/('login_session.'+uuid.uuid4().hex+'.local.json');private_json(target,launch);target.replace(here/'login_session.local.json');pending.unlink()
-        print('644 fresh THB source prepared; main='+report['main_version']+'; '+str(session),flush=True)
+        print(str(gid)+' fresh THB source prepared; main='+report['main_version']+'; '+str(session),flush=True)
         return
     cache=json.loads((here/'analysis/bootstrap_thb_validation.json').read_text());static=here/'capture_static_thb'
     if not static.is_dir():static=here/'static'

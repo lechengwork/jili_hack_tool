@@ -30,3 +30,7 @@ SDK 外層 `f6_bits`、請求 `f1_bits` 保留 wire-type1 的64位原始位元�
 原394個缺項已補齊；31份config／5,234清單項無缺少或未解析，6,364檔完整HTTP bytes通過。WebP703/703另加原metadata明列的PNG fallback；未改副檔名補假WebP。使用者確認฿3一般轉局及40倍購買、10局免費遊戲完整播放／結算฿20.70。後者原始請求含f23，只算購買Bonus；沒有自然Bonus樣本。math／wire各92次回放再驗通過，46個機率工作檔SHA不變。其他購買次數／未見EX／稀有模式／Windows不宣稱全覆蓋；版本表廣告但未觀察使用的SDK main a616e仍原站404，見asset_unresolved.json。
 
 另逐項檢查4,861個原metadata宣告圖片格式，4,860存在；一個PNG備援原站仍404（同UUID ASTC／WebP可用）。完整格式驗證因此保持exit1，不能將UUID清單缺項0當成全部格式或所有平台通過。詳見asset_unresolved.json及image_variant_inventory.json。
+
+## 2026-12-23 新版擷取
+
+官方新版封包格式與本文件相同，欄位不變；新增局數與驗證見 `games/644/README.md`。

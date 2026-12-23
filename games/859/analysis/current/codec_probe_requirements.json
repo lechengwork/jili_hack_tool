@@ -1,0 +1,23 @@
+{
+  "source_relative": "fg5jp/assets/main/index.aa5fe.js",
+  "sha256": "fe28d8ab9fdab8fb3ed7f9456d7d682749f3b9f9a11166b06c664b0190e366b7",
+  "guard_methods": [
+    "C1x",
+    "G3k",
+    "Z$k",
+    "n2a"
+  ],
+  "helper_contracts": {
+    "n5N_Xq": "Array",
+    "b3bzf_": "TypeError",
+    "g9PN7d": "Object",
+    "i6gtbU": "Number",
+    "e_aP86": "isFinite",
+    "k8SYWL": "String",
+    "C$sd9t": "Boolean",
+    "r9VVj3": "parseInt"
+  },
+  "helper_contract_scope": "Standard protobuf utility contracts in isolated harness; original encoder/decoder bodies unchanged; observed guards required.",
+  "factory_sha256": "96094e09b2de156239170da5b7b65d9699d15914023460c7fb6409575f1e9b54",
+  "outer_constants_sha256": "d6f90e3136032227596d8b4290a5e0eba73a4accd80da14b556e5424407b8149"
+}

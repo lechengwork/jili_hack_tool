@@ -12,4 +12,4 @@ if __name__=='__main__':
             if n<16 or ctypes.c_uint64.from_buffer(buf,8).value>512*1024**2:os._exit(137)
             time.sleep(.25)
     threading.Thread(target=monitor,daemon=True).start()
-    prepare(859)
+    prepare(859,require_codec=True)

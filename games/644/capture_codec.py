@@ -39,7 +39,8 @@ def configure_codec(session):
     digest = hashlib.sha256((session / 'static' / carrier).read_bytes()).hexdigest()
     if digest != manifest['files'][carrier]['sha256']:
         raise ValueError('Current source changed after refresh')
-    for analysis in [HERE / 'analysis/current', HERE / 'analysis']:
+    # analysis/current stays bound to the 21c8e build used by replay.
+    for analysis in [HERE / 'analysis/4dcb5', HERE / 'analysis/current', HERE / 'analysis']:
         proof = json.loads((analysis / 'codec_schema_validation.json').read_text())
         if not proof.get('ok') or digest != proof['carrier_sha256']:
             continue

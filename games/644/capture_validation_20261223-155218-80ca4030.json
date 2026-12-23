@@ -1,0 +1,64 @@
+{
+  "provider_game_id": 644,
+  "currency": "THB",
+  "session": "20261223-155218-80ca4030",
+  "responses_reverified": 22,
+  "response_types": {
+    "1": 1,
+    "42": 1,
+    "43": 1,
+    "57": 1,
+    "60": 1,
+    "51": 1,
+    "49": 1,
+    "56": 1,
+    "19": 1,
+    "69": 1,
+    "10": 1,
+    "58": 2,
+    "71": 3,
+    "0": 2,
+    "21": 1,
+    "33": 1,
+    "25": 1,
+    "27": 1
+  },
+  "independent_key_rederivation": true,
+  "successful_unique_rounds": 2,
+  "published_unique_rounds": 2,
+  "errors": [],
+  "conflicts": [],
+  "rounds": [
+    {
+      "round_id": "2555130164000060644",
+      "request_sha256": "faf32520982b021f5ece6e3c0c8c39d8888e8dadab233c4883cbb2278fe0ad47",
+      "response_payload_sha256": "a22084fec62cea6e069971261cb346236beef2aa00ea5152c348b0252748ce8c",
+      "response_payload_bytes": 492,
+      "native_RoundQueue_count": 1,
+      "native_AwardTypeFlag_values": [
+        0
+      ],
+      "request_unknown_field_numbers": [],
+      "response_unknown_field_numbers": []
+    },
+    {
+      "round_id": "2555130212000020644",
+      "request_sha256": "faf32520982b021f5ece6e3c0c8c39d8888e8dadab233c4883cbb2278fe0ad47",
+      "response_payload_sha256": "fd0255192119cd1019f6235ab5eed919e5464c73c7223166154e118bcea130a2",
+      "response_payload_bytes": 492,
+      "native_RoundQueue_count": 1,
+      "native_AwardTypeFlag_values": [
+        0
+      ],
+      "request_unknown_field_numbers": [],
+      "response_unknown_field_numbers": []
+    }
+  ],
+  "incomplete_final_line": false,
+  "original_SpinAck_codec_verified": true,
+  "full_request_and_application_roundtrip": true,
+  "sdk_metadata_semantics": "neutral; unknown field wire representations retained read-only",
+  "complete_asset_audit": false,
+  "replay_browser_validation": false,
+  "windows_validation": false
+}

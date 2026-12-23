@@ -1,5 +1,9 @@
 # Gold Mine Express／淘金快車
 
+## 2026-12-23 擷取更新至 main `4dcb5`
+
+官方再次換版。新版 codec 證據在 `analysis/4dcb5/`（8 個訊息、41 欄位，與 `protocol_schema.json` 相同，math 格式不變）；`analysis/current/` 保留給 21c8e replay 使用，不可覆蓋。既有 46 局以新舊 codec 回歸通過。真站新增 2 局一般局，22 筆回應重驗、金鑰獨立重推及完整 byte round-trip 通過，見 `capture_validation_20261223-155218-80ca4030.json`；math 共 48 筆，replay 仍為 46 筆。新版特色局未取樣。換電腦安裝見根目錄 `CAPTURE_SETUP.md`。
+
 平台 **1842 → JILI 原始 gameID 644**，入口 `/gme/`。644 的 replay 原本已存在，但停留在 main `13619`；2026-12-14 僅更新了 capture。2026-12-17 已將預設 replay 更新為 **main `21c8e`／Cocos 3.8.8**，與已驗證的新版擷取來源一致。
 
 在專案根目錄啟動：

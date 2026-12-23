@@ -11,9 +11,9 @@ from live_math_859 import export_spin
 def scan(session):
     session=session.resolve()
     if session.parent!=HERE/'webcap':raise ValueError('Unexpected session directory')
-    source=json.loads((session/'source.json').read_text());proof=json.loads((HERE/'analysis/codec_schema_validation.json').read_text())
-    carrier=session/'static/fg5jp/assets/main/index.60c60.js'
-    if hashlib.sha256(carrier.read_bytes()).hexdigest()!=proof['carrier_sha256']:raise ValueError('Current original codec carrier differs')
+    source=json.loads((session/'source.json').read_text())
+    from capture_codec import configure_codec
+    proof=configure_codec(session)
     lines=(session/'exchanges.jsonl').read_bytes().splitlines(keepends=True)
     complete=[json.loads(line) for line in lines if line.endswith(b'\n')]
     key=bytes.fromhex(json.loads((session/'key.json').read_text())['key'])

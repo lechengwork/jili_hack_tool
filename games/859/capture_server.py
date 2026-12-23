@@ -27,7 +27,8 @@ if (SESSION / 'capture.claim').exists():
 STATIC = SESSION / 'static'
 if not (SESSION / 'frontend_refresh.json').exists():
     raise ValueError('Refresh the current login frontend before capture')
-codec_proof = json.loads((HERE / 'analysis/codec_schema_validation.json').read_text())
+from capture_codec import configure_codec, persist_capture_key
+codec_proof = configure_codec(SESSION)
 if not codec_proof.get('ok'):
     raise ValueError('859 original codec extraction required')
 resume = None  # Every login gets independent random values and keys
@@ -88,7 +89,7 @@ def asset_fallback(path):
     # can return an empty JSON response for a missing asset. Use the document CDN only.
     rel = path.lstrip('/')
     dest = (STATIC / rel).resolve()
-    if not rel.startswith(('fg5jp/', 'astarte2/', 'smallicon/')):
+    if not rel.startswith(('fg5jp/', 'astarte/', 'astarte2/', 'astarte3/', 'astarte4/', 'astarte5/', 'aeon/', 'astarte-aeon/', 'annin/', 'smallicon/')):
         return None
     if STATIC not in dest.parents:
         return None
@@ -142,6 +143,8 @@ def live_decode(rec):
                 private = dc.find_priv(server._cap_grv, pub)
                 if private:
                     server._cap_key = dc.shared_key(private)
+                    # Persist for finish/watchers; the shared collector may not see it.
+                    persist_capture_key(SESSION, server._cap_key)
         if server._cap_key is None:
             return None
         d = dc.decrypt_response(bytes.fromhex(rec['resp_body_hex']), server._cap_key)
